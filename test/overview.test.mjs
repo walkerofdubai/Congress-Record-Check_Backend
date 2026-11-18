@@ -2,11 +2,11 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
 const data=JSON.parse(await fs.readFile(new URL('../public/research.json',import.meta.url),'utf8'));
-const people=data.members.concat(data.cands||[]);
+const people=data.members.concat(data.cands||[],data.featured||[]);
 test('every ethics item that is shown on the Overview has a valid status tag',()=>{
   for(const p of people)for(const e of p.ethics){
     if(e.outcome==='None found')continue;
-    assert.ok(['allegation','investigation','finding'].includes(e.status),`${p.id}: "${e.title}" needs status allegation, investigation or finding`);
+    assert.ok(['allegation','investigation','finding','context'].includes(e.status),`${p.id}: "${e.title}" needs status allegation, investigation, finding or context`);
   }
 });
 test('campaign money sources add up to total receipts, so the Overview bar is a complete split',()=>{

@@ -1,10 +1,23 @@
 import config from '../data/config.json' with {type:'json'};
-import {fetchPage,summarize,SourceError} from './sources.mjs';
+import COMMITTEES from '../public/committees.json' with {type:'json'};
+import {fetchPage,summarize,SourceError,describeFailure,requestSource,missingKey,voteURL,HOSTS,DEFAULT_PER_RUN} from './sources.mjs';
+import {voteviewFiles,voteviewSenateVote,voteviewSenateIndex} from './voteview.mjs';
+import {FEEDS,FEED_KINDS,RETIRED_FEEDS,RESHAPED_FEEDS,FEEDS_VERSION,normalizeHouseApiVote,houseApiURL,history,SINCE} from './feeds.mjs';
+import {mergeTrades,mergeStateBills,mergeNews,committeeDiff,mergeHearings,mergeLegal,mergeStatements,donorOrgs} from './merge.mjs';
 
 const DAY=86400000;
 // A recorded roll call does not change, so a published vote is never fetched again.
 const NEVER=Number.MAX_SAFE_INTEGER;
-const nextRefresh=(kind,from=Date.now())=>kind==='vote'?NEVER:from+(kind==='committee'?7*DAY:DAY);
+// How often a job runs: its source's setting, which can depend on the job (a past year's index is checked weekly).
+const everyOf=(kind,args)=>{const e=FEEDS[kind]?.every;const v=typeof e==='function'?e(typeof args==='string'?JSON.parse(args):args||{}):e;return v??(kind==='vote'?NEVER:kind==='committee'?7*DAY:DAY);};
+const nextRefresh=(kind,from=Date.now(),args)=>{const every=everyOf(kind,args);return every===NEVER?NEVER:from+every;};
+// A job still catching up on its history (a backlog of trade reports, CRS reports back to historyFrom) publishes what
+// it has read and runs again this soon, instead of waiting a day.
+const CATCH_UP=10*60_000;
+// The host each job kind calls, which decides the key it needs and which jobs share a rate limit.
+const LEGACY_HOST={campaign:'api.open.fec.gov',committee:'api.open.fec.gov',pac:'api.open.fec.gov',outside:'api.open.fec.gov',legislation:'api.congress.gov','senate-index':'www.senate.gov','house-next':'clerk.house.gov',vote:'clerk.house.gov'};
+const hostOf=kind=>FEEDS[kind]?.host||LEGACY_HOST[kind];
+export const ALL_KINDS=[...Object.keys(LEGACY_HOST),...FEED_KINDS];
 const nowISO=()=>new Date().toISOString();
 export const statement=(db,sql,...args)=>db.prepare(sql).bind(...args);
 export async function addJob(db,id,kind,subject,args,due=0) {
@@ -12,43 +25,176 @@ export async function addJob(db,id,kind,subject,args,due=0) {
 }
 async function addFinance(db,p,committee,cycle) {
   await addJob(db,`campaign:${p.id}`,'campaign',p.id,{committee,cycle});
-  await addJob(db,`pac:${p.id}`,'pac',p.id,{committee,cycle});
+  if(!p.light)await addJob(db,`pac:${p.id}`,'pac',p.id,{committee,cycle});
 }
 export const seedScope=c=>({cycle:c.cycle,congress:c.congress,session:c.session,year:c.year});
 // A bundled seed lets a new database start from previously published snapshots instead of empty.
 async function applySeed(db,seed) {
   const scope=JSON.stringify(seedScope(config));
   if(seed?.version!==1||JSON.stringify(seed.scope)!==scope||!Array.isArray(seed.jobs))return 0;
+  // Roll calls in the seed hold the positions of the people configured when it was exported.
+  for(const [chamber,value] of Object.entries(seed.voters||{}))await statement(db,'INSERT OR REPLACE INTO metadata(key,value) VALUES(?,?)',`voters-${chamber}`,value).run();
   for(const j of seed.jobs) {
     await addJob(db,j.id,j.kind,j.subject,j.args);
     // Seeded data keeps its original check date, so an old seed is refreshed promptly once keys are present.
     await db.batch([
-      statement(db,"UPDATE jobs SET args=?,status='ready',last_success=?,checked_through=?,published_run=?,next_due=? WHERE id=?",JSON.stringify(j.args),j.lastSuccess,j.checkedThrough,j.run,nextRefresh(j.kind,Date.parse(j.lastSuccess)),j.id),
+      statement(db,"UPDATE jobs SET args=?,status='ready',last_success=?,checked_through=?,published_run=?,next_due=? WHERE id=?",JSON.stringify(j.args),j.lastSuccess,j.checkedThrough,j.run,nextRefresh(j.kind,Date.parse(j.lastSuccess),j.args),j.id),
       statement(db,'INSERT OR REPLACE INTO snapshots(job_id,run_id,payload,updated_at) VALUES(?,?,?,?)',j.id,j.run,JSON.stringify(j.snapshot),j.lastSuccess)
     ]);
   }
   return seed.jobs.length;
 }
+// The jobs the configured sources call for, and a signature of them: when a source, a person or a key bill is added,
+// the signature changes and the missing jobs are added, without touching existing ones.
+// House members with a basic profile (light: true, scripts/build-house.mjs) get the lighter set: their cosponsored
+// bills and their House disclosures here, and their sponsored bills and campaign committee and totals in addPerson.
+export const LIGHT_KINDS=new Set(['cosponsored','trades-house','net-worth-house']);
+const feedJobs=()=>{const light=new Set(config.people.filter(p=>p.light).map(p=>p.id));
+  return FEED_KINDS.flatMap(kind=>FEEDS[kind].jobs(config).filter(j=>!light.has(j.subject)||LIGHT_KINDS.has(kind)).map(j=>({...j,kind})));};
+const hash=text=>{let h=0;for(const c of text)h=(Math.imul(h,31)+c.charCodeAt(0))|0;return (h>>>0).toString(36);};
+// Whose positions each chamber's roll calls record: Senate votes match people by LIS ID, House votes by Bioguide ID.
+const voters=chamber=>hash(config.people.filter(p=>chamber==='S'?p.lis:p.bioguide&&p.chamber==='H').map(p=>p.id).sort().join('|'));
+export const voterHashes=()=>({S:voters('S'),H:voters('H')});
+export function feedSignature(){
+  return `${FEEDS_VERSION}:${hash(FEEDS_VERSION+feedJobs().map(j=>j.id).join('|')+'#'+voters('S')+voters('H'))}`;
+}
+// Each person's campaign, PAC, outside-spending and sponsored-bill jobs. Added again with the feed jobs, so a person
+// added to the config later gets them in an existing database too.
+async function addPerson(db,p,c){
+  if(p.fecCmte)await addFinance(db,p,p.fecCmte,c.cycle);
+  else if(p.fecCand)await addJob(db,`committee:${p.id}`,'committee',p.id,{candidate:p.fecCand,cycle:c.cycle});
+  if(p.fecCand&&!p.light)await addJob(db,`outside:${p.id}`,'outside',p.id,{candidate:p.fecCand,cycle:c.cycle});
+  if(p.bioguide)await addJob(db,`legislation:${p.id}`,'legislation',p.id,{bioguide:p.bioguide,congress:c.congress,cycle:c.cycle});
+}
+async function ensureFeeds(db){
+  const v=await statement(db,"SELECT value FROM metadata WHERE key='feeds'").first(),sig=feedSignature();
+  if(v?.value===sig)return;
+  await removeRetired(db);
+  await removeReshaped(db);
+  await removeDeparted(db);
+  for(const p of config.people)await addPerson(db,p,config);
+  for(const j of feedJobs())await addJob(db,j.id,j.kind,j.subject,j.args);
+  // Checks whose details come only from the config are brought up to date and run again; others keep theirs, since
+  // another check fills them in (a person's top donor organizations, their outside spenders).
+  for(const j of feedJobs())if(FEEDS[j.kind].configArgs)
+    await statement(db,"UPDATE jobs SET args=?,next_due=0,cursor=NULL,page=0,status=CASE WHEN status='blocked' THEN status ELSE 'pending' END WHERE id=? AND args!=? AND status!='running'",JSON.stringify(j.args),j.id,JSON.stringify(j.args)).run();
+  const version=await statement(db,"SELECT value FROM metadata WHERE key='feeds-version'").first();
+  if(version?.value!==String(FEEDS_VERSION)){
+    const kinds=FEED_KINDS.filter(k=>FEEDS[k].rereadOnUpgrade);
+    if(kinds.length)await statement(db,`UPDATE jobs SET next_due=0 WHERE kind IN (${kinds.map(()=>'?').join(',')}) AND status!='running'`,...kinds).run();
+    await statement(db,"INSERT OR REPLACE INTO metadata(key,value) VALUES('feeds-version',?)",String(FEEDS_VERSION)).run();
+  }
+  // A roll call is read once, with the positions of the people configured then. When someone who votes in that chamber
+  // is added (every senator, say), the roll calls already read are read again once, so their positions are filled in.
+  for(const chamber of ['S','H']){
+    const key=`voters-${chamber}`,now=voters(chamber),known=await statement(db,'SELECT value FROM metadata WHERE key=?',key).first();
+    if(known?.value===now)continue;
+    await statement(db,"UPDATE jobs SET next_due=0,status='pending' WHERE kind='vote' AND id LIKE ? AND last_success IS NOT NULL AND status!='running'",`vote:${chamber}:%`).run();
+    await statement(db,'INSERT OR REPLACE INTO metadata(key,value) VALUES(?,?)',key,now).run();
+  }
+  await statement(db,"INSERT OR REPLACE INTO metadata(key,value) VALUES('feeds',?)",sig).run();
+}
+// A source that was one check for each member and is now one for everyone (RESHAPED_FEEDS): the old checks, named
+// "<kind>:<id>", go with their results; the new one is named after the kind alone.
+async function removeReshaped(db){
+  for(const kind of RESHAPED_FEEDS){
+    const like=`${kind}:%`;
+    await statement(db,'DELETE FROM records WHERE run_id IN (SELECT run_id FROM snapshots WHERE job_id LIKE ?)',like).run();
+    await statement(db,'DELETE FROM snapshots WHERE job_id LIKE ?',like).run();
+    await statement(db,'DELETE FROM refresh_history WHERE job_id LIKE ?',like).run();
+    await statement(db,'DELETE FROM metadata WHERE key LIKE ?',`ticker:${like}`).run();
+    await statement(db,'DELETE FROM jobs WHERE id LIKE ?',like).run();
+  }
+}
+// The checks, saved results and history of sources that were turned off (RETIRED_FEEDS), so they no longer show on the
+// Updates page or wait for a key.
+async function removeRetired(db){
+  for(const kind of RETIRED_FEEDS){
+    const like=`${kind}:%`;
+    await statement(db,'DELETE FROM records WHERE run_id IN (SELECT run_id FROM snapshots WHERE job_id LIKE ?)',like).run();
+    await statement(db,'DELETE FROM snapshots WHERE job_id LIKE ?',like).run();
+    await statement(db,'DELETE FROM refresh_history WHERE job_id LIKE ?',like).run();
+    await statement(db,'DELETE FROM jobs WHERE kind=?',kind).run();
+  }
+}
+// Someone taken out of the config (a House member who left, when scripts/build-house.mjs runs after a new Congress is
+// sworn in): their own checks and results go, so the refresh stops reading for them. Only the kinds of checks that are
+// one per person are looked at, and only checks named "<kind>:<their id>".
+const PERSON_LEGACY=['campaign','committee','pac','outside','legislation'];
+async function removeDeparted(db){
+  const ids=new Set(config.people.map(p=>p.id));
+  const perPerson=new Set([...PERSON_LEGACY,...FEED_KINDS.filter(k=>!FEEDS[k].scope&&(()=>{const js=FEEDS[k].jobs(config);return js.length>0&&js.every(j=>ids.has(j.subject));})())]);
+  const {results}=await statement(db,'SELECT id,kind,subject FROM jobs').all();
+  for(const j of results||[]){
+    if(!perPerson.has(j.kind)||ids.has(j.subject)||j.id!==`${j.kind}:${j.subject}`)continue;
+    await statement(db,'DELETE FROM records WHERE run_id IN (SELECT run_id FROM snapshots WHERE job_id=?)',j.id).run();
+    await statement(db,'DELETE FROM snapshots WHERE job_id=?',j.id).run();
+    await statement(db,'DELETE FROM refresh_history WHERE job_id=?',j.id).run();
+    await statement(db,'DELETE FROM metadata WHERE key=?',`ticker:${j.id}`).run();
+    await statement(db,'DELETE FROM jobs WHERE id=?',j.id).run();
+  }
+}
 export async function initialize(db,seed=null) {
   // INSERT OR IGNORE preserves checkpoints and dates between restarts/deployments.
   const initialized=await statement(db,"SELECT value FROM metadata WHERE key='initialized'").first();
-  if(initialized) return;
+  if(initialized) return ensureFeeds(db);
   const c=config;
   await addJob(db,'senate-index','senate-index','Senate',{congress:c.congress,session:c.session});
   const house=c.selectedVotes.filter(v=>v.chamber==='H'&&v.year===c.year);
   const latest=Math.max(0,...house.map(v=>v.number));
   await addJob(db,'house-next','house-next','House',{year:c.year,number:latest+1});
   for(const v of [...c.selectedVotes].reverse())await addJob(db,`vote:${v.chamber}:${v.chamber==='H'?v.year:v.congress+':'+v.session}:${v.number}`,'vote',v.id,v);
-  for(const p of c.people){
-    if(p.fecCmte)await addFinance(db,p,p.fecCmte,c.cycle);
-    else if(p.fecCand)await addJob(db,`committee:${p.id}`,'committee',p.id,{candidate:p.fecCand,cycle:c.cycle});
-    if(p.fecCand)await addJob(db,`outside:${p.id}`,'outside',p.id,{candidate:p.fecCand,cycle:c.cycle});
-    if(p.bioguide)await addJob(db,`legislation:${p.id}`,'legislation',p.id,{bioguide:p.bioguide,congress:c.congress,cycle:c.cycle});
-  }
+  for(const p of c.people)await addPerson(db,p,c);
   if(seed&&await applySeed(db,seed))await statement(db,"INSERT OR REPLACE INTO metadata(key,value) VALUES('seeded',?)",seed.exportedAt).run();
+  await ensureFeeds(db);
   await statement(db,"INSERT OR REPLACE INTO metadata(key,value) VALUES('initialized',?)",nowISO()).run();
 }
-function needsKey(kind,env){return ['campaign','committee','pac','outside'].includes(kind)&&!env.FEC_API_KEY?'FEC':kind==='legislation'&&!env.CONGRESS_API_KEY?'Congress.gov':null;}
+function needsKey(kind,env){const h=hostOf(kind);return h?missingKey(h,env):null;}
+const keyMessage=m=>m==='SEC contact line'?'SEC contact line needed (SEC_USER_AGENT)':m==='Threads'?'Threads access token needed (THREADS_ACCESS_TOKEN)':`${m} API key needed`;
+// Jobs whose args are filled in when another job finishes (a person's top donor organizations, their outside spenders).
+const chainContext=db=>({
+  addJob:(id,kind,subject,args)=>addJob(db,id,kind,subject,args),
+  async setArgs(id,patch){
+    const job=await statement(db,'SELECT args FROM jobs WHERE id=?',id).first();if(!job)return;
+    const args={...JSON.parse(job.args),...patch};if(JSON.stringify(args)===job.args)return;
+    await statement(db,"UPDATE jobs SET args=?,next_due=0,status=CASE WHEN status='blocked' THEN status ELSE 'pending' END WHERE id=?",JSON.stringify(args),id).run();
+  }
+});
+const AFTER={outside:async(snapshot,job,ctx)=>{
+  const by=new Map();for(const r of snapshot.rows||[])by.set(r.name,(by.get(r.name)||0)+Math.abs(r.amount||0));
+  await ctx.setArgs(`outside-groups:${job.subject}`,{groups:[...by].sort((a,b)=>b[1]-a[1]).slice(0,10).map(x=>x[0]).filter(Boolean)});
+}};
+// Senate roll calls and the Senate's list of new votes come from Senate.gov; when it turns scripts away (HTTP 403), from
+// Voteview's files instead (src/voteview.mjs), and for the next six hours every Senate vote goes straight to Voteview.
+const SENATE_PAUSE=6*60*60_000;let senateRefused=0;
+const senateViaVoteview=(job,a)=>(job.kind==='vote'&&a.chamber==='S')||job.kind==='senate-index';
+async function fromVoteview(job,a,env){
+  const files=await voteviewFiles(a.congress,env);
+  if(job.kind==='senate-index')return {rows:voteviewSenateIndex(files,a),next:null};
+  return {rows:[voteviewSenateVote(files,a,config.people,voteURL(a))],next:null};
+}
+export const resetSenateRefusal=()=>{senateRefused=0;};
+// House roll calls from 2023 on come from Congress.gov's House vote endpoint when its key is set; otherwise, and for
+// votes it does not cover yet, from the House Clerk.
+async function fetchJob(job,env){
+  const a=JSON.parse(job.args);
+  if(FEEDS[job.kind])return FEEDS[job.kind].page(job,a,env,config);
+  if(senateViaVoteview(job,a)){
+    if(Date.now()-senateRefused<SENATE_PAUSE)return fromVoteview(job,a,env);
+    try{return await fetchPage(job,env,config);}
+    catch(e){if(e?.statusCode!==403)throw e;senateRefused=Date.now();return fromVoteview(job,a,env);}
+  }
+  if(job.kind==='vote'&&a.chamber==='H'&&a.year>=2023&&env.CONGRESS_API_KEY){
+    const d=await requestSource(houseApiURL(a),env,{allow404:true});
+    if(d)return {rows:[{...normalizeHouseApiVote(d,a,config.people),source:`https://clerk.house.gov/Votes/${a.year}${a.number}`}],next:null};
+  }
+  return fetchPage(job,env,config);
+}
+const summarizeJob=(job,rows)=>FEEDS[job.kind]?(()=>{const s=FEEDS[job.kind].summarize(rows,JSON.parse(job.args),job,config);s.through=s.through||job.started_at.slice(0,10);return s;})():summarize(job,rows);
+// steps: how many source pages one run fetches (the hosted worker's default stays small; the local server asks for more).
+// Each source gets at most its perRun share of them, so a long queue for one source doesn't hold up the others, and a
+// job that has started fetching pages finishes before new ones start, so its records are published sooner.
+const perRun=host=>HOSTS[host]?.perRun??DEFAULT_PER_RUN;
 export async function runRefresh(env,{steps=8}={}) {
   const db=env.DB;await initialize(db);
   const owner=crypto.randomUUID(),now=Date.now();
@@ -57,20 +203,23 @@ export async function runRefresh(env,{steps=8}={}) {
   let processed=0;
   try {
     // Missing keys are a setup state. Do not consume the work budget retrying them.
-    await statement(db,"UPDATE jobs SET status='blocked',error='FEC API key needed' WHERE kind IN ('campaign','committee','pac','outside') AND status!='blocked' AND ?=0",env.FEC_API_KEY?1:0).run();
-    await statement(db,"UPDATE jobs SET status='blocked',error='Congress.gov API key needed' WHERE kind='legislation' AND status!='blocked' AND ?=0",env.CONGRESS_API_KEY?1:0).run();
-    if(env.FEC_API_KEY)await statement(db,"UPDATE jobs SET status='pending',error=NULL,next_due=0 WHERE status='blocked' AND kind IN ('campaign','committee','pac','outside')").run();
-    if(env.CONGRESS_API_KEY)await statement(db,"UPDATE jobs SET status='pending',error=NULL,next_due=0 WHERE status='blocked' AND kind='legislation'").run();
-    for(let step=0;step<Math.min(steps,8);step++) {
-      const job=await statement(db,"SELECT * FROM jobs WHERE status!='blocked' AND next_due<=? ORDER BY next_due, CASE kind WHEN 'senate-index' THEN 0 WHEN 'house-next' THEN 1 WHEN 'campaign' THEN 2 WHEN 'vote' THEN 3 ELSE 4 END, id LIMIT 1",Date.now()).first();
+    for(const kind of ALL_KINDS){
+      const missing=needsKey(kind,env);
+      if(missing)await statement(db,"UPDATE jobs SET status='blocked',error=? WHERE kind=? AND status!='blocked'",keyMessage(missing),kind).run();
+      else await statement(db,"UPDATE jobs SET status='pending',error=NULL,next_due=0 WHERE status='blocked' AND kind=?",kind).run();
+    }
+    const used={};
+    for(let step=0;step<Math.min(steps,200);step++) {
+      const skip=ALL_KINDS.filter(k=>(used[hostOf(k)]||0)>=perRun(hostOf(k)));
+      const job=await statement(db,`SELECT * FROM jobs WHERE status!='blocked' AND next_due<=?${skip.length?` AND kind NOT IN (${skip.map(()=>'?').join(',')})`:''} ORDER BY CASE WHEN cursor IS NULL THEN 1 ELSE 0 END, next_due, CASE kind WHEN 'senate-index' THEN 0 WHEN 'house-next' THEN 1 WHEN 'campaign' THEN 2 WHEN 'vote' THEN 3 ELSE 4 END, id LIMIT 1`,Date.now(),...skip).first();
       if(!job)break;
       if(needsKey(job.kind,env))continue;
-      processed++;
+      processed++;used[hostOf(job.kind)]=(used[hostOf(job.kind)]||0)+1;
       try {
         if(!job.run_id){job.run_id=crypto.randomUUID();job.started_at=nowISO();job.page=0;job.cursor=null;}
         await statement(db,"UPDATE jobs SET status='running',run_id=?,started_at=?,last_attempt=? WHERE id=?",job.run_id,job.started_at,nowISO(),job.id).run();
         if(job.page>=2000)throw new SourceError('Page limit exceeded; previous published data retained');
-        const result=await fetchPage(job,env,config);
+        const result=await fetchJob(job,env);
         const writes=result.rows.map(r=>statement(db,'INSERT OR REPLACE INTO records (run_id,id,payload) VALUES (?,?,?)',job.run_id,String(r.id),JSON.stringify(r)));
         for(let offset=0;offset<writes.length;offset+=80)await db.batch(writes.slice(offset,offset+80));
         if(result.next) {
@@ -80,22 +229,28 @@ export async function runRefresh(env,{steps=8}={}) {
           continue;
         }
         const records=(await statement(db,'SELECT payload FROM records WHERE run_id=?',job.run_id).all()).results.map(r=>JSON.parse(r.payload));
-        let snapshot=summarize(job,records);
+        let snapshot=summarizeJob(job,records);
         const completed=nowISO(),oldRun=job.published_run;
         const through=snapshot.end||snapshot.through||snapshot.date||null;
         // Snapshot publication and success stamp are atomic; unfinished pages are never served.
         await db.batch([
           statement(db,'INSERT INTO snapshots(job_id,run_id,payload,updated_at) VALUES(?,?,?,?) ON CONFLICT(job_id) DO UPDATE SET run_id=excluded.run_id,payload=excluded.payload,updated_at=excluded.updated_at',job.id,job.run_id,JSON.stringify(snapshot),completed),
-          statement(db,"UPDATE jobs SET status='ready',last_success=?,checked_through=?,published_run=?,next_due=?,run_id=NULL,cursor=NULL,page=0,failures=0,error=NULL WHERE id=?",completed,through,job.run_id,nextRefresh(job.kind),job.id),
+          statement(db,"UPDATE jobs SET status='ready',last_success=?,checked_through=?,published_run=?,next_due=?,run_id=NULL,cursor=NULL,page=0,failures=0,error=NULL WHERE id=?",completed,through,job.run_id,snapshot.more?Date.now()+CATCH_UP:nextRefresh(job.kind,Date.now(),job.args),job.id),
           statement(db,'INSERT INTO refresh_history(job_id,status,at,message,row_count) VALUES(?,?,?,?,?)',job.id,'success',completed,'Validated and published',records.length)
         ]);
         if(oldRun&&oldRun!==job.run_id)await statement(db,'DELETE FROM records WHERE run_id=?',oldRun).run();
+        // The ticker's newest records from this check, kept small beside it (getTicker reads only these).
+        if(TICKER_KINDS.includes(job.kind)){
+          const was=tickerList((await statement(db,'SELECT value FROM metadata WHERE key=?',`ticker:${job.id}`).first())?.value);
+          await statement(db,'INSERT OR REPLACE INTO metadata(key,value) VALUES(?,?)',`ticker:${job.id}`,JSON.stringify({v:TICKER_VERSION,from:completed,items:tickerRecent(job.kind,job.subject,snapshot,{previous:was?.items||null,stampNew:was?.v===TICKER_VERSION})})).run();
+        }
         if(job.kind==='committee'){const p=config.people.find(p=>p.id===job.subject);await addFinance(db,p,snapshot.committee,config.cycle);}
         if(job.kind==='senate-index')for(const v of snapshot.rows){const a=JSON.parse(job.args);await addJob(db,`vote:S:${a.congress}:${a.session}:${v.number}`,'vote',`s-${a.congress}-${a.session}-${v.number}`,{chamber:'S',...a,number:v.number});}
+        const after=FEEDS[job.kind]?.after||AFTER[job.kind];if(after)await after(snapshot,job,chainContext(db));
         if(job.kind==='house-next'&&result.nextProbe)await statement(db,'UPDATE jobs SET args=? WHERE id=?',JSON.stringify({...JSON.parse(job.args),number:result.nextProbe}),job.id).run();
       }catch(error){
-        // Never save upstream URLs or response bodies: they may contain API credentials.
-        const message=error instanceof SourceError?error.message:'Source request or validation failed; previous data retained';
+        // Never save upstream URLs or response bodies: they may contain API credentials (see describeFailure).
+        const message=error instanceof SourceError?error.message:describeFailure(error);
         const delay=Math.max(error.retryAfter||0,Math.min(DAY,60_000*2**Math.min(job.failures,10)));
         await db.batch([
           statement(db,"UPDATE jobs SET status='error',failures=failures+1,last_attempt=?,error=?,next_due=?,run_id=NULL,cursor=NULL,page=0 WHERE id=?",nowISO(),message,Date.now()+delay,job.id),
@@ -103,8 +258,9 @@ export async function runRefresh(env,{steps=8}={}) {
         ]);
         if(error.statusCode===429){
           const until=Date.now()+Math.max(delay,error.retryAfter||60*60_000);
-          if(['campaign','committee','pac','outside'].includes(job.kind))await statement(db,"UPDATE jobs SET next_due=MAX(next_due,?) WHERE kind IN ('campaign','committee','pac','outside')",until).run();
-          else if(job.kind==='legislation')await statement(db,"UPDATE jobs SET next_due=MAX(next_due,?) WHERE kind='legislation'",until).run();
+          // A rate limit applies to the whole host, so every job on that host waits.
+          const host=hostOf(job.kind),kinds=ALL_KINDS.filter(k=>hostOf(k)===host);
+          await statement(db,`UPDATE jobs SET next_due=MAX(next_due,?) WHERE kind IN (${kinds.map(()=>'?').join(',')})`,until,...kinds).run();
         }
         if(job.run_id){const published=await statement(db,'SELECT published_run FROM jobs WHERE id=?',job.id).first();if(published?.published_run!==job.run_id)await statement(db,'DELETE FROM records WHERE run_id=?',job.run_id).run();}
       }
@@ -115,21 +271,183 @@ export async function runRefresh(env,{steps=8}={}) {
 }
 async function registerHouse(db,vote,year) {await addJob(db,`vote:H:${year}:${vote.number}`,'vote',vote.id,{chamber:'H',year,number:vote.number});}
 
+// Whether a job reads a website directly rather than an API. House roll calls from 2023 on come through Congress.gov's
+// API when its key is set (see fetchJob).
+const isSite=(j,env)=>j.kind==='vote'&&/^vote:H:/.test(j.id)&&Number(j.id.split(':')[2])>=2023&&env.CONGRESS_API_KEY?false:!!HOSTS[hostOf(j.kind)]?.site;
+// Campaign and outside-money totals for everyone, in one request: the home cards of people without reviewed research
+// (the basic senator profiles) show these instead of loading each full profile.
+// The Super PACs page's data: the site-wide super PAC check's latest snapshot, or null before its first read.
+// ---------- The ticker's newest records (public/ticker.js, /api/ticker) ----------
+// Stock trades reported in the last 45 days (with the date traded, for lateness) and annual disclosures filed in the last
+// 45 days (with the net worth range they give, and the year before's), from each person's official trade and disclosure
+// checks: the Latest updates page's 45 days. Each check keeps its own short list in metadata ("ticker:<job id>", as
+// {v: TICKER_VERSION, from: the snapshot's time, items}) when it publishes, so the ticker reads a full snapshot only when
+// its list is missing or older than the snapshot (a check published before this list was kept, or reports imported by
+// hand with npm run efd:import). Each item carries "seen", when a check first read it: kept from the check's previous
+// list, the time of this publish for an item new to it, and null on a check's first list (nothing on it is news; the
+// ticker goes by its own date). Eulerpool's daily list of the newest trades in Congress (trades-eulerpool, one check for
+// everyone) adds the trades it matched to a member; a trade the member's own House or Senate check also has shows once.
+export const TICKER_KINDS=['trades-house','trades-senate','trades-eulerpool','net-worth-house','net-worth-senate'];
+export const TICKER_DAYS={trade:45,filing:45};
+export const TICKER_VERSION=2;
+// A check's stored list: {v, from, items}, or a plain array (the first version's).
+export function tickerList(value){
+  let v=value;if(typeof v==='string'){try{v=JSON.parse(v);}catch{return null;}}
+  return Array.isArray(v)?{v:1,from:null,items:v}:v&&Array.isArray(v.items)?v:null;
+}
+const daysBefore=(now,d)=>new Date(now-d*864e5).toISOString().slice(0,10);
+const tickerKey=x=>x.kind==='trade'?`t:${x.id||[x.disclosed,x.ticker||x.asset,x.type,x.amount].join('|')}`:`f:${x.year}:${x.filed}`;
+// stampNew false: an item new to the list is not news (the list was rebuilt with a wider window), so it goes by its date.
+export function tickerRecent(kind,subject,snapshot,{now=Date.now(),previous=null,stampNew=true}={}){
+  const today=new Date(now+864e5).toISOString().slice(0,10),out=[];
+  const addTrades=(rows,who,src)=>{for(const x of rows||[])if(x?.disclosed&&x.disclosed>=daysBefore(now,TICKER_DAYS.trade)&&x.disclosed<=today)
+    out.push({kind:'trade',subject:who,id:x.id||null,disclosed:x.disclosed,traded:x.traded||null,type:x.type||null,ticker:x.ticker||null,asset:x.ticker?null:(x.asset||null),amount:x.amount||null,owner:x.owner||null,...(src?{src}:{})});};
+  if(kind==='trades-eulerpool'){
+    // One list for everyone: each matched member's trades, keyed by member so the same trade for two people stays two.
+    for(const [who,rows] of Object.entries(snapshot?.byPerson||{}))addTrades(rows.map(x=>({...x,id:x.id?`${who}:${x.id}`:null})),who,'eulerpool');
+  }else if(/^trades-/.test(kind)){
+    addTrades(snapshot?.rows,subject,null);
+  }else if(snapshot?.filed){const f=String(snapshot.filed).slice(0,10);if(f>=daysBefore(now,TICKER_DAYS.filing)&&f<=today){
+    // The net worth range it gives, and the year before's when that report was read too.
+    const was=(snapshot.history||[]).find(h=>h&&h.year!=null&&snapshot.year!=null&&Number(h.year)<Number(snapshot.year));
+    const range=x=>x&&Number.isFinite(x.low)&&Number.isFinite(x.high)?[x.low,x.high]:null;
+    out.push({kind:'filing',subject,filed:f,year:snapshot.year??null,...(range(snapshot)?{worth:range(snapshot)}:{}),...(range(was)?{was:range(was),wasYear:was.year}:{})});}}
+  const before=Array.isArray(previous)?new Map(previous.map(x=>[tickerKey(x),x.seen??null])):null,stamp=new Date(now).toISOString();
+  for(const x of out)x.seen=before?(before.has(tickerKey(x))?before.get(tickerKey(x)):stampNew?stamp:null):null;
+  return out.sort((a,b)=>String(b.disclosed||b.filed).localeCompare(String(a.disclosed||a.filed))).slice(0,kind==='trades-eulerpool'?80:20);
+}
+// The same trade from two checks (a member's own House or Senate report and Eulerpool's list): who, the day traded, the
+// company and buy or sell.
+const sameTrade=x=>[x.subject,x.traded,x.ticker||String(x.asset||'').toLowerCase().replace(/[^a-z0-9]/g,'').slice(0,40),x.type].join('|');
+// All the checks' lists, still within their windows, newest first, at most 80.
+export function tickerMerge(lists,{now=Date.now()}={}){
+  const fresh=x=>x.kind==='trade'?x.disclosed>=daysBefore(now,TICKER_DAYS.trade):x.filed>=daysBefore(now,TICKER_DAYS.filing);
+  const all=lists.flat().filter(x=>x&&fresh(x)),official=new Set(all.filter(x=>x.kind==='trade'&&x.src!=='eulerpool').map(sameTrade));
+  return all.filter(x=>x.src!=='eulerpool'||!official.has(sameTrade(x))).sort((a,b)=>String(b.disclosed||b.filed).localeCompare(String(a.disclosed||a.filed))).slice(0,80);
+}
+// The checks' lists, each brought up to date with its snapshot first: a check with no list of this version, or one older
+// than its snapshot, has its list made from the snapshot (what the old list held keeps its "seen"; what's new is news
+// only when a list of this version was there before, as when reports are imported by hand).
+export async function getTicker(env,{now=Date.now()}={}){
+  await initialize(env.DB);
+  const db=env.DB,have=new Map();
+  for(const r of (await statement(db,"SELECT key,value FROM metadata WHERE key LIKE 'ticker:%'").all()).results||[]){const l=tickerList(r.value);if(l)have.set(r.key.slice(7),l);}
+  const checks=(await statement(db,`SELECT j.id,j.kind,j.subject,s.updated_at FROM snapshots s JOIN jobs j ON j.id=s.job_id WHERE j.kind IN (${TICKER_KINDS.map(()=>'?').join(',')})`,...TICKER_KINDS).all()).results||[];
+  for(const c of checks){
+    const was=have.get(c.id);if(was&&was.v===TICKER_VERSION&&was.from===c.updated_at)continue;
+    let snapshot=null;try{snapshot=JSON.parse((await statement(db,'SELECT payload FROM snapshots WHERE job_id=?',c.id).first())?.payload||'null');}catch{}
+    const list={v:TICKER_VERSION,from:c.updated_at,items:tickerRecent(c.kind,c.subject,snapshot,{now,previous:was?.items||null,stampNew:was?.v===TICKER_VERSION})};
+    await statement(db,'INSERT OR REPLACE INTO metadata(key,value) VALUES(?,?)',`ticker:${c.id}`,JSON.stringify(list)).run();have.set(c.id,list);
+  }
+  return {generatedAt:nowISO(),items:tickerMerge([...have.values()].map(l=>l.items),{now})};
+}
+export async function getSuperPacs(env) {
+  await initialize(env.DB);
+  const r=await statement(env.DB,"SELECT s.payload,s.updated_at FROM snapshots s WHERE s.job_id='super-pacs'").first();
+  return r?{...JSON.parse(r.payload),checkedAt:r.updated_at}:{superPacs:null};
+}
+export async function getCards(env) {
+  await initialize(env.DB);
+  const rows=(await statement(env.DB,"SELECT j.subject,j.kind,s.payload FROM snapshots s JOIN jobs j ON j.id=s.job_id WHERE j.kind IN ('campaign','outside')").all()).results,people={};
+  for(const r of rows){
+    const d=JSON.parse(r.payload),o=people[r.subject]||={};
+    // (with every total a basic profile's campaign is built from, for the home cards' Big Money Independence)
+    if(r.kind==='campaign')o.campaign={receipts:d.receipts??null,cash:d.cash??null,start:d.start||null,end:d.end||null,
+      ...Object.fromEntries(['individual','itemized','unitemized','party','pac','transfers','candidate','loans','self','disbursements','debts','committee','source'].map(k=>[k,d[k]??null]))};
+    else o.outside={support:d.support||0,oppose:d.oppose||0,through:d.through||null};
+  }
+  return {people};
+}
 export async function getStatus(env) {
   await initialize(env.DB);
-  const jobs=(await statement(env.DB,'SELECT id,kind,subject,status,last_attempt,last_success,checked_through,error,failures,page FROM jobs ORDER BY kind,subject').all()).results;
-  for(const j of jobs){const missing=needsKey(j.kind,env);if(missing){j.status='blocked';j.error=`${missing} API key needed`;}
-    j.stale=j.kind==='vote'?!j.last_success:!j.last_success||Date.now()-Date.parse(j.last_success)>36*60*60_000;
-    j.name=config.people.find(p=>p.id===j.subject)?.name||j.subject;
+  const jobs=(await statement(env.DB,'SELECT id,kind,subject,args,status,last_attempt,last_success,checked_through,error,failures,page FROM jobs ORDER BY kind,subject').all()).results;
+  for(const j of jobs){const missing=needsKey(j.kind,env);if(missing){j.status='blocked';j.error=keyMessage(missing);}
+    const every=everyOf(j.kind,j.args);delete j.args;
+    j.stale=j.kind==='vote'||every===NEVER?!j.last_success:!j.last_success||Date.now()-Date.parse(j.last_success)>every*1.5;
+    j.label=FEEDS[j.kind]?.label||null;j.tab=FEEDS[j.kind]?.tab||null;j.site=isSite(j,env);
+    const who=config.people.find(p=>p.id===j.subject);j.name=who?.name||j.subject;j.person=!!who;
   }
-  return {generatedAt:nowISO(),local:env.LOCAL_MODE===true,reviewedAt:config.reviewedAt,cycle:config.cycle,keys:{fec:!!env.FEC_API_KEY,congress:!!env.CONGRESS_API_KEY},jobs,
-    history:(await statement(env.DB,'SELECT job_id,status,at,message,row_count FROM refresh_history ORDER BY id DESC LIMIT 60').all()).results};
+  const off=new Set(RETIRED_FEEDS.map(k=>FEEDS[k].host).filter(h=>!ALL_KINDS.some(k=>hostOf(k)===h)));
+  const keyNames=[...new Set(Object.entries(HOSTS).filter(([h])=>!off.has(h)).flatMap(([,h])=>[...(h.keys||[]),...(h.agent?[h.agent]:[])]))];
+  return {generatedAt:nowISO(),local:env.LOCAL_MODE===true,reviewedAt:config.reviewedAt,cycle:config.cycle,keys:{fec:!!env.FEC_API_KEY,congress:!!env.CONGRESS_API_KEY,...Object.fromEntries(keyNames.map(k=>[k,!!env[k]]))},jobs,
+    history:(await statement(env.DB,'SELECT job_id,status,at,message,row_count FROM refresh_history ORDER BY id DESC LIMIT 120').all()).results};
+}
+const GLOBAL_KINDS=FEED_KINDS.filter(k=>FEEDS[k].scope==='global');
+// The lobbying counts for each key bill, for the People First bill scores.
+export async function getBills(env){
+  const rows=(await statement(env.DB,"SELECT j.subject,s.payload,s.updated_at FROM snapshots s JOIN jobs j ON j.id=s.job_id WHERE j.kind='bill-lobbying'").all()).results;
+  const co=await statement(env.DB,"SELECT s.payload,s.updated_at FROM snapshots s WHERE s.job_id='lobby-coalitions'").first();
+  return {lobbying:Object.fromEntries(rows.map(r=>[r.subject,{...JSON.parse(r.payload),checkedAt:r.updated_at}])),
+    coalitions:co?{...JSON.parse(co.payload),checkedAt:co.updated_at}:null};
+}
+// Global sources with one snapshot per day of the Record, hearing or meeting, each listing records by person: there are
+// thousands of them back to historyFrom, so a profile reads only the ones that name the person.
+const BY_PERSON=['crec-day','hearing','meeting'];
+// Index jobs list what to read (days of the Record, hearings, meetings, key bills' lobbying); a profile doesn't use them.
+const NOT_PROFILE=['meetings','crec-index','crec-archive','hearing-index','hearing-archive','bill-lobbying','lobby-coalitions','super-pacs'];
+const named=id=>`%"${String(id).replace(/[%_\\]/g,'')}":[%`;
+// The meetings and transcripts that share a jacket number with this person's (the number in a transcript's GovInfo ID,
+// which a meeting lists): a member's meeting can have a transcript that doesn't list them, and the other way round.
+async function hearingPairs(db,meetings,transcripts){
+  const jackets=[...new Set(meetings.flatMap(m=>m.transcripts||[]).filter(j=>/^\d+$/.test(j)))];
+  const own=[...new Set(transcripts.map(t=>/[hsj]hrg(\d+)$/i.exec(t.id||'')?.[1]).filter(Boolean))];
+  const out={meeting:[],hearing:[]},read=async(kind,clause,values)=>{
+    for(let i=0;i<values.length;i+=80){const part=values.slice(i,i+80);
+      const r=await statement(db,`SELECT s.payload FROM snapshots s JOIN jobs j ON j.id=s.job_id WHERE j.kind=? AND (${part.map(()=>clause).join(' OR ')})`,kind,...part).all();
+      for(const x of r.results)out[kind].push(...Object.values(JSON.parse(x.payload).byPerson||{}).flat());}
+  };
+  await read('hearing','j.id LIKE ?',jackets.map(j=>`hearing:CHRG-%hrg${j}`));
+  await read('meeting','s.payload LIKE ?',own.map(j=>`%"${j}"%`));
+  const uniq=l=>[...new Map(l.map(r=>[r.id,r])).values()];
+  return {meeting:uniq([...meetings,...out.meeting]),hearing:uniq([...transcripts,...out.hearing])};
 }
 export async function getProfile(env,id) {
   const person=config.people.find(p=>p.id===id);if(!person)return null;
-  const rows=(await statement(env.DB,'SELECT s.job_id,s.payload,s.updated_at,j.kind,j.subject FROM snapshots s JOIN jobs j ON j.id=s.job_id WHERE j.subject=? OR j.kind=\'vote\'',id).all()).results;
-  const sections={},votes=[];
-  for(const row of rows){const data=JSON.parse(row.payload);if(row.kind==='vote'){if(data.positions[id])votes.push({...data,position:data.positions[id],checkedAt:row.updated_at});}else sections[row.kind]={...data,checkedAt:row.updated_at};}
+  const kinds=['vote',...GLOBAL_KINDS.filter(k=>!BY_PERSON.includes(k)&&!NOT_PROFILE.includes(k))];
+  const rows=(await statement(env.DB,`SELECT s.job_id,s.payload,s.updated_at,j.kind,j.subject FROM snapshots s JOIN jobs j ON j.id=s.job_id WHERE j.subject=? OR j.kind IN (${kinds.map(()=>'?').join(',')}) OR (j.kind IN (${BY_PERSON.map(()=>'?').join(',')}) AND s.payload LIKE ?)`,id,...kinds,...BY_PERSON,named(id)).all()).results;
+  const sections={},votes=[],global={};
+  for(const row of rows){
+    const data=JSON.parse(row.payload);
+    if(row.kind==='vote'){if(data.positions[id])votes.push({...data,position:data.positions[id],checkedAt:row.updated_at});continue;}
+    if(GLOBAL_KINDS.includes(row.kind)){
+      (global[row.kind]||=[]).push(data);
+      // Global sources list each person's records separately; several jobs of one kind (daily Record issues) add up.
+      if(data.byPerson?.[id]){const s=sections[row.kind]||={rows:[],checkedAt:row.updated_at};s.rows.push(...data.byPerson[id]);if(row.updated_at>s.checkedAt)s.checkedAt=row.updated_at;}
+      continue;
+    }
+    if(row.subject===id)sections[row.kind]={...data,checkedAt:row.updated_at};
+  }
+  for(const s of Object.values(sections))if(Array.isArray(s.rows)&&s.rows.every(r=>r&&r.date!==undefined))s.rows.sort((a,b)=>String(b.date||'').localeCompare(String(a.date||'')));
+  const pairs=sections.meeting||sections.hearing?await hearingPairs(env.DB,sections.meeting?.rows||[],sections.hearing?.rows||[]):{meeting:[],hearing:[]};
+  // Ten years of floor speeches can run to thousands: the newest 40 of each year are sent, with every year's count.
+  for(const k of BY_PERSON)if(sections[k]){const h=history(sections[k].rows,40);sections[k]={...sections[k],...h};}
   votes.sort((a,b)=>b.date.localeCompare(a.date)||b.number-a.number);
-  return {person,sections,votes:votes.slice(0,60),voteScope:'Selected historical votes and the latest discovered roll calls. New votes do not change reviewed alignment scores.'};
+  // Merged views: one row per trade, state bill and article, whichever sources reported it.
+  // The official reports first, so their descriptions and dates win; then the three services.
+  const official=['trades-house','trades-senate'].filter(k=>sections[k]);
+  const tradeLists=[...official,'trades-bargo','trades-eulerpool','trades-fmp'].map(k=>sections[k]?.rows).filter(Boolean);
+  const merged={};
+  if(tradeLists.length)merged.trades=mergeTrades(tradeLists,sections['house-fd']?.rows||[],global['sec-sic']?.[0]?.byTicker||{},{officialFrom:official.length?`${SINCE(config)}-01-01`:null}).slice(0,1500);
+  // Official reports that couldn't be read (filed on paper, or no text), for review by hand.
+  merged.tradesUnread=official.flatMap(k=>sections[k].unread||[]);
+  if(sections['state-openstates']||sections['state-legiscan'])merged.stateBills=mergeStateBills(sections['state-openstates']?.rows,sections['state-legiscan']?.rows).slice(0,150);
+  // The newest 40 articles, then up to 10 from each earlier year.
+  if(sections['news-gdelt']||sections['news-nyt']){const all=mergeNews(sections['news-gdelt']?.rows,sections['news-nyt']?.rows);merged.news=[...all.slice(0,40),...history(all.slice(40),10).rows];}
+  const lists=sections['senate-committees']||sections['house-committees'];
+  if(lists)merged.committees={rows:lists.rows,checkedAt:lists.checkedAt,...committeeDiff(lists.rows,COMMITTEES.people[id]||[])};
+  // Bills they sponsored or cosponsored from historyFrom on (the snapshots list every bill, past the rows they show).
+  const theirBills=new Set([...(sections.legislation?.rows||[]),...(sections.cosponsored?.rows||[])].map(r=>r.bill||String(r.id).toLowerCase()).concat(sections.legislation?.bills||[],sections.cosponsored?.bills||[]));
+  merged.crs=(global.crs||[]).flatMap(c=>Object.entries(c.byBill||{}).filter(([b])=>theirBills.has(b)).flatMap(([b,list])=>list.map(r=>({...r,bill:b})))).sort((a,b)=>String(b.date||'').localeCompare(String(a.date||''))).slice(0,60);
+  // Foreign-agent registrants whose name matches one of this person's top donor organizations.
+  const norm=v=>String(v||'').toLowerCase().replace(/[^a-z0-9]/g,'').replace(/(inc|llc|corp|corporation|co|company|lp|llp)$/,'');
+  const orgs=new Set((sections.donors?.orgs||[]).slice(0,20).map(o=>norm(o.employer)));
+  merged.fara=(global.fara?.[0]?.rows||[]).filter(r=>orgs.has(norm(r.name))||orgs.has(norm(r.business)));
+  // Sources that cover the same thing, joined: each fills in what the others don't have yet (see src/merge.mjs).
+  if(sections.meeting||sections.hearing){const all=mergeHearings({meetings:sections.meeting?.rows||[],transcripts:sections.hearing?.rows||[]},{allMeetings:pairs.meeting,allTranscripts:pairs.hearing},id);merged.hearings=[...all.slice(0,30),...history(all.slice(30),15).rows];}
+  if(sections.courts||sections['fec-legal']||sections.doj)merged.legal=mergeLegal(sections.courts?.rows,sections['fec-legal']?.rows,sections.doj?.rows).slice(0,60);
+  if(sections.press||sections.bluesky||sections.threads||sections.youtube)merged.statements={rows:mergeStatements({press:sections.press?.rows,bluesky:sections.bluesky?.rows,threads:sections.threads?.rows,youtube:sections.youtube?.rows}).slice(0,80),
+    feed:sections.press?.feed||null,accounts:sections.bluesky?.accounts||[],missing:sections.bluesky?.missing||[]};
+  merged.donorOrgs=donorOrgs(sections,global.fara?.length?merged.fara:null);
+  const bills=Object.fromEntries((await statement(env.DB,"SELECT j.subject,s.payload FROM snapshots s JOIN jobs j ON j.id=s.job_id WHERE j.kind='bill'").all()).results.map(r=>[r.subject,JSON.parse(r.payload)]));
+  return {person,sections,merged,bills,votes:votes.slice(0,60),voteScope:'Selected historical votes and the latest discovered roll calls. New votes do not change reviewed alignment scores.'};
 }

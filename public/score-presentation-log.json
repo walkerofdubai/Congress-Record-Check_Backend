@@ -1,0 +1,96 @@
+{
+ "about": "Dated presentation changes only. These entries do not recalculate historical grades or replace the separate monthly Integrity comparison log.",
+ "entries": [
+  {
+   "date": "2026-11-02",
+   "note": "Consolidated the current grading interface to Your Match, Integrity, and Workers > Profit. Ethics and Promises Delivered remain preserved in the official monthly history and their evidence is now grouped inside Integrity. No historical values or scoring formulas were recalculated by this presentation migration. Integrity remains provisional and uncalibrated; its monthly comparison log continues separately."
+  },
+  {
+   "date": "2026-11-03",
+   "note": "Renamed Workers > Profit to People First and rewrote the three grade descriptions (Your Match, Integrity, People First). The calculations are unchanged: People First is still 75% the legislative-action score plus 25% of (100 − the existing Corporation Compromised Index), and the proposed CCI revision stays a comparison preview until it is explicitly adopted. Historical values were not recalculated; earlier entries keep the old name."
+  },
+  {
+   "date": "2026-11-07",
+   "note": "Rule change: six scores replace Your Match, Integrity and People First on every profile (Scores/06_SIX_GRADES_PROPOSAL.md). Ideology is a position from liberal to conservative, not a grade, with Your Match inside it. The five grades are Keeps Their Word (Integrity's Honesty part), Shows Up (its Showing Up part), Unbought (IntegrityIndex.us's published formula, replacing Fundraising and Personal Finances), Above Board (Conflicts of Interest, the renamed Trade Conflicts Index without its single-stock activity part, Stock Disclosure Dodger and Legal Trouble) and People First (its Corporation Compromised Index now keeps only its behavior parts). Past Integrity, Ethics, Promises Delivered and People First values stay as recorded and are not recalculated."
+  },
+  {
+   "date": "2026-11-07",
+   "note": "Rule change (Unbought): money a joint fundraising committee passed on is credited back to the people who gave it, by the size of each one's share, where the FEC's records have been read; before, all of it counted at the joint fundraising weight. Earmarks cover every committee the FEC shows forwarding gifts to the campaign once npm run funders:bundled has run, not just 5 groups. When a profile has no reviewed PAC table, the PAC lines the FEC has processed for the cycle sort its PAC money by type. Earlier values stay as recorded."
+  },
+  {
+   "date": "2026-11-08",
+   "note": "Rule change: basic profiles (every senator and, new, every House member without a reviewed profile) now get Ideology, Shows Up and People First from official records alone, figured the same way as on the full profiles: their positions on the coded roll calls (filled in by scripts/fill-vote-positions.mjs), their attendance and their bills. Keeps Their Word, Unbought and Above Board still wait on reviewed research. Before, basic profiles showed no scores."
+  },
+  {
+   "date": "2026-11-08",
+   "headline": "Interest-group ratings are shown as letter grades",
+   "note": "Interest-group ratings on the Ideology tab are shown as letter grades: a group's percent becomes a letter on the site's scale (A 90 and up, B 80, C 70, D 60, F below 60), with the group's percent beside it, and a group's own letter grades are shown as given. Each letter is colored like the site's grades, from green (the group rates them highly) to red (poorly). Display only: the ratings file still holds each rating exactly as published, and the Ratings lean is unchanged."
+  },
+  {
+   "date": "2026-11-09",
+   "note": "A ticker under the top bar shows the latest updates the site keeps, newest first: race calls and counts after an election, newly reported stock trades and annual disclosures from the refresh, interest-group ratings as they are read, and rule changes and site updates from this log. Each kind shows for a set number of days. It pauses when hovered or focused and stands still for visitors whose device asks for reduced motion. Display only: no score is calculated from it."
+  },
+  {
+   "date": "2026-11-11",
+   "headline": "Unbought is now called Big Money Independence",
+   "note": "The grade that was called Unbought is now called Big Money Independence, a plainer name for what it measures: how independent a campaign's money is from big donors, PACs and corporate money, and the stocks they hold and trade. The formula, the inputs and every grade are unchanged, and old links to the tab still work. Display only."
+  },
+  {
+   "date": "2026-11-11",
+   "headline": "Above Board is now called Plays by the Rules",
+   "note": "The grade that was called Above Board is now called Plays by the Rules: whether their own money is tied to the power of their office, whether they follow the disclosure rules, and whether they're in legal trouble. The formula, the inputs and every grade are unchanged, and old links to the tab still work. Display only."
+  },
+  {
+   "date": "2026-11-14",
+   "note": "Rule change (Plays by the Rules, Legal Trouble): an allegation that no official body has resolved yet now counts like an open investigation, 15 points × its kind, where it cost nothing before. A complaint that was dismissed, declined or decided in the person's favor counts as closed without a finding, 5 × its kind, like an acquittal or a dropped investigation. Reported ties with no accusation of breaking a rule are shown as context and cost nothing. Historical values were not recalculated."
+  },
+  {
+   "date": "2026-11-14",
+   "note": "Presentation only: the five grades now show as percentages (84%) instead of out of 100 (84 / 100), on the tiles, score cards, breakdowns, the Scores page and the report card image. The 0–100 indexes they're built from (Trade Conflicts, Stock Disclosure Dodger, Outside Income & Conflicts, Gifts & Travel, Insider Trading, the Corporation Compromised Index and Donor Loyalty) show as percentages too. Legal Trouble stays in points, since it adds up each case's points, and Ideology stays a position from −100 to +100. No score changed."
+  },
+  {
+   "date": "2026-11-14",
+   "note": "Rule change (all five grades), replacing today's earlier presentation note: there are no indexes any more. Every grade and every part of one is a percentage worked out to one decimal (84.3%), and the letter comes from that one-decimal percentage instead of a whole-number rounding. Trade Conflicts, Stock Disclosure Dodger, Outside Income & Conflicts, Gifts & Travel, Corporation Compromised and Donor Loyalty are percentages; Legal Trouble is the percentage points its cases take off. Ideology stays a position from −100 to +100. 26 Shows Up letters went down one step, each a score just under a line that used to round up (89.6% was 90, an A, and is now a B): Tom Cotton, Tina Smith, Deb Fischer, Julia Brownley, Nanette Diaz Barragán, Scott Peters, Sanford Bishop, Austin Scott, James Baird, Jake Auchincloss, Andy Harris, Julie Fedorchak, Ritchie Torres, Mary Gay Scanlon, Morgan Luttrell, Brandon Gill and Sylvia Garcia (A to B); Lois Frankel, Steny Hoyer, Michael Rulli, Michael Turner and Scott DesJarlais (B to C); Seth Moulton and Daniel Goldman (C to D); Darline Graham and Thomas Kean (D to F). No Keeps Their Word or People First letter changed. Big Money Independence and Plays by the Rules are figured from the refresh's disclosures, so their changes show there. Historical values were not recalculated."
+  },
+  {
+   "date": "2026-11-17",
+   "headline": "New Legislation tab: a card for each bill, with who took a side and the money behind them",
+   "note": "A Legislation tab in the top menu has a card for each of the 49 bills the site follows, and a page for each bill: where it stands, the groups that took a side and the money they put into the races tracked here, a flag for groups that list few donors, each roll call with each party's split, and whether the lawmakers a group helped voted its way. Old Bills page links open it. Display only: no score changed."
+  },
+  {
+   "date": "2026-11-17",
+   "headline": "Grades show as percentages to one decimal; their parts show as numbers from 0 to 100",
+   "note": "Presentation only: the five grades show as percentages to one decimal (84.3%). The parts of Plays by the Rules (Outside Income & Conflicts, Gifts & Travel, Trade Conflicts, Stock Disclosure Dodger and Legal Trouble) and Corporation Compromised in People First show as numbers from 0 to 100 with one decimal and no % sign, since they aren't shares of anything. No score changed."
+  },
+  {
+   "date": "2026-11-18",
+   "headline": "Profiles show ads that named them, corporations' and unions' messages to members, and lobbyists' gifts; bill pages show lobbying coalitions' members",
+   "note": "Presentation only: on each profile's Big Money Independence tab, under \"Shown, not counted\": ads that named them near an election (FEC electioneering communications), what corporations and unions spent telling their members how to vote on them (FEC communication costs), and lobbyists' political gifts that name them (LDA.gov LD-203; lobbyists added up, never named). On each bill's page: the lobbying coalitions among the reports' clients and the member organizations on their registrations. No score changed."
+  },
+  {
+   "date": "2026-11-18",
+   "headline": "Nonprofits' tax returns: political spending, the super PACs they paid and their grants, beside group names",
+   "note": "Presentation only: the tracked groups' nonprofit arms, outside spenders that are nonprofits, groups that ran ads naming a candidate and super PACs' largest organization donors now show their newest IRS Form 990: political spending, every super PAC and other political group they paid, their grants and the grants they got from other nonprofits followed here. On bill pages, the funder comparisons, the outside-spending and ads cards, and the Super PACs page, where a donor that's a nonprofit is marked \"doesn't name its donors\". No score changed."
+  },
+  {
+   "date": "2026-11-18",
+   "headline": "Big Pharma and Health Insurers + PBMs are two trackers",
+   "note": "Presentation only: the health insurers and the pharmacy benefit managers they own (UnitedHealth and Optum Rx, CVS Health with Aetna and Caremark, Cigna and Express Scripts, Elevance, Humana, Centene, Molina, the Blue Cross Blue Shield plans, AHIP and PCMA) split off from Big Pharma, since they often lobby against the drugmakers on drug prices and PBM rules. Each profile's Tracking Major Super PACs box and trackers and the Trackers page split at once; the seating charts' basic profiles and Career Totals show both as not read yet until the next run of the FEC bulk files. No score changed."
+  },
+  {
+   "date": "2026-11-18",
+   "headline": "Big Money Independence on the home cards",
+   "note": "Presentation only: the home cards' Big Money Independence tile shows the grade the profile's Overview shows, from the same records the refresh has read, or what it's waiting for. No score changed."
+  },
+  {
+   "date": "2026-11-18",
+   "headline": "The Summary of Major Lookouts is now \"Tracking Major Super PACs\"",
+   "note": "Presentation only: the same box on each profile's Big Money Independence tab and on the share card, with the same marks (PAC checks and gifts passed on; super PAC spending shown under three trackers, never counted). No score changed."
+  },
+  {
+   "date": "2026-11-18",
+   "headline": "The Methodology page is a tree",
+   "note": "Presentation only: the same text in seven boxes that open to their topics, with a search. The grades retired on November 7, 2026 and the earlier score logs moved under \"What changed, and when\", and a Trackers topic was added under Money. No score changed."
+  }
+ ]
+}
