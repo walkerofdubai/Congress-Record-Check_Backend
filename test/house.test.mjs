@@ -1,10 +1,13 @@
 // Every member of the House (scripts/build-house.mjs): the directory, the basic members in the config, the lighter set
 // of checks the refresh makes for them, and their checks going when they leave.
+import {withRemovedConfig,withRemovedHouse} from './fixtures/with-removed.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
-import config from '../data/config.json' with {type:'json'};
-import house from '../public/house.json' with {type:'json'};
+import configFile from '../data/config.json' with {type:'json'};
+const config=withRemovedConfig(configFile);
+import houseFile from '../public/house.json' with {type:'json'};
+const house=withRemovedHouse(houseFile);
 import {addMembers,memberEntry,houseFecId,seatOf,isDelegate} from '../scripts/build-house.mjs';
 import {initialize,statement,LIGHT_KINDS} from '../src/refresh.mjs';
 import {openDatabase} from '../scripts/sqlite.mjs';
@@ -42,7 +45,8 @@ test('refresh: a House basic profile gets only the lighter set of checks',async(
   await initialize(db);
   const p=config.people.find(x=>x.light&&x.fecCand);assert.ok(p);
   const kinds=new Set((await statement(db,'SELECT kind FROM jobs WHERE subject=?',p.id).all()).results.map(r=>r.kind));
-  for(const k of LIGHT_KINDS)if(k!=='trades-house'||p.inOffice!==false)assert.ok(kinds.has(k)||k==='trades-house',`${k} for ${p.id}`);
+  // (the state legislative feeds only for those who served in a state legislature)
+  for(const k of LIGHT_KINDS)if((k!=='trades-house'||p.inOffice!==false)&&(!/^state-/.test(k)||p.stateLeg))assert.ok(kinds.has(k)||k==='trades-house',`${k} for ${p.id}`);
   assert.ok(kinds.has('committee')&&kinds.has('legislation'),'campaign committee and sponsored bills');
   for(const k of ['press','bluesky','news-gdelt','news-nyt','courts','doj','fec-legal','factcheck','outside','pac','youtube'])assert.ok(!kinds.has(k),`no ${k}`);
   // A full profile still gets everything.

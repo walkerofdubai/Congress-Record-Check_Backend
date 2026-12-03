@@ -107,7 +107,7 @@ export function describeFailure(error){
 // is returned rather than followed. follow allows up to 3 redirects, each to an approved https host; otherwise any
 // redirect fails. headers adds request headers (never a credential header); withHeaders returns {body, status,
 // headers} so a caller can read the response's cookies. timeout: milliseconds to wait for an answer (20 seconds).
-export async function requestSource(url, env, {json=true,as=json?'json':'xml',allow404=false,allow=allow404?[404]:[],follow=false,body=null,form=null,headers:extra=null,withHeaders=false,maxChars=12_000_000,timeout=20000}={}) {
+export async function requestSource(url, env, {json=true,as=json?'json':'xml',allow404=false,allow=allow404?[404]:[],follow=false,body=null,form=null,headers:extra=null,withHeaders=false,maxChars=12_000_000,timeout=20000,big=false}={}) {
   let u=new URL(url),h=hostRule(u.hostname); if(u.protocol!=='https:' || !h) throw new SourceError('Unapproved data source');
   const missing=missingKey(u.hostname,env);if(missing)throw new SourceError(`${missing} API key needed`);
   const headers={Accept:as==='json'?'application/json':as==='xml'?'application/rss+xml,application/atom+xml,application/xml,text/xml':'*/*'};
@@ -140,7 +140,9 @@ export async function requestSource(url, env, {json=true,as=json?'json':'xml',al
     throw new SourceError(`${u.hostname} returned HTTP ${response.status}${response.status===429&&h.dailyLimit&&!seconds?' (its daily allowance is used up; trying again in 6 hours)':''}`,wait,response.status);
   }
   if(as==='bytes'){const b=new Uint8Array(await response.arrayBuffer());if(b.length>40_000_000)throw new SourceError('Source response exceeds safe page size');return out(b);}
-  const text=await response.text(); if(text.length>Math.min(maxChars,40_000_000)) throw new SourceError('Source response exceeds safe page size');
+  // big (since Dec. 2, 2026): a whole download asked for on purpose, such as a big state's LegiScan session dataset, may run
+  // to 450 million characters; anything else stops at 40 million.
+  const text=await response.text(); if(text.length>Math.min(maxChars,big?450_000_000:40_000_000)) throw new SourceError('Source response exceeds safe page size');
   if(as==='text')return out(text);
   if(as==='json') { try {
     // FEC identifiers can exceed JavaScript's safe integer range. Preserve them before parsing.

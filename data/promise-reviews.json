@@ -2,44 +2,194 @@
  "about": "Reviewed verdicts for the promises in public/promises.json (scripts/build-promises.mjs), by person and promise key (\"<first question>@<date>\"). status: kept, partly (partially kept: they acted on part of it, such as a bill that goes only partway or a compromised version; counts 1/2), broken (they voted against it), alleged (allegedly broken: no action on it in office while others acted, counted the same as broken), unclear, no-action, not-tested, not-a-promise (left out), promise (a statement the wording test missed). why is shown on the profile; date is when it was reviewed.",
  "people": {
   "booker": {
-   "decriminalize-drugs@2021-04-21": {"status": "partly", "why": "He introduced the Cannabis Administration and Opportunity Act (2022, 2024 and 2026), which ends the federal ban on marijuana: a narrower version of the promise. No bill from him decriminalizes small amounts of other drugs.", "date": "2026-11-13"},
-   "police-funding-shift@2022-08-02": {"status": "kept", "why": "He cosponsored the COPS on the Beat Grant Program Parity Act (2023), on the grants that pay for hiring police officers, sponsored the Law Enforcement Officers Parity Act (2023) and cosponsored the National Police Week resolutions.", "date": "2026-11-13"}
+   "decriminalize-drugs@2021-04-21": {
+    "status": "partly",
+    "why": "He introduced the Cannabis Administration and Opportunity Act (2022, 2024 and 2026), which ends the federal ban on marijuana: a narrower version of the promise. No bill from him decriminalizes small amounts of other drugs.",
+    "date": "2026-11-13"
+   },
+   "police-funding-shift@2022-08-02": {
+    "status": "kept",
+    "why": "He cosponsored the COPS on the Beat Grant Program Parity Act (2023), on the grants that pay for hiring police officers, sponsored the Law Enforcement Officers Parity Act (2023) and cosponsored the National Police Week resolutions.",
+    "date": "2026-11-13"
+   }
   },
   "brown": {
-   "border-security@2019-01-09": {"status": "kept", "why": "He named agents and technology rather than a wall, and voted for both bipartisan border bills in 2024 that funded them. Four of his five votes the other way were on amendments to keep building the border wall; the fifth was a party-line budget amendment in February 2021.", "date": "2026-11-13"}
-  },
-  "collins": {
-   "abortion@2022-08-01": {"status": "kept", "why": "She cosponsored the Reproductive Freedom for All Act (2023), voted for the Reproductive Freedom for Women Act (2024) and voted against extending the ban on Medicaid payments to abortion providers (2026). Her one vote the other way, on the Born-Alive Abortion Survivors Protection Act (2025), sets care rules for infants born alive after an attempted abortion rather than limiting the right itself.", "date": "2026-11-13"},
-   "abortion@2023-02-09": {"status": "kept", "why": "She voted for the Reproductive Freedom for Women Act (2024) and against extending the ban on Medicaid payments to abortion providers (2026). Her one vote the other way, on the Born-Alive Abortion Survivors Protection Act (2025), sets care rules for infants born alive after an attempted abortion rather than limiting the right itself.", "date": "2026-11-13"},
-   "affordable-care-act@2025-11-10": {"status": "kept", "why": "She voted to extend the enhanced premium tax credits (Dec. 11, 2025). Her vote the other way (Jan. 13, 2026) was on the 2025 marketplace enrollment rules, not the credits, and in September 2026 she voted to take up a resolution overturning those rules.", "date": "2026-11-13"},
-   "border-security@2019-02-28": {"status": "kept", "why": "She voted for 5 of the 6 border-security amendments in 2021–22 and for the 2026 Secure America Act. The votes the other way were a February 2021 budget amendment and cloture on the 2024 Border Act.", "date": "2026-11-13"}
+   "border-security@2019-01-09": {
+    "status": "kept",
+    "why": "He named agents and technology rather than a wall, and voted for both bipartisan border bills in 2024 that funded them. Four of his five votes the other way were on amendments to keep building the border wall; the fifth was a party-line budget amendment in February 2021.",
+    "date": "2026-11-13"
+   },
+   "homeless-funding@2021-03-11": {
+    "status": "not-tested",
+    "why": "Not counted as broken: he sponsored a bill to extend the eviction moratorium (July 2021) and cosponsored the Eviction Crisis Act (2021) and the Housing for Homeless Students Act (2022).",
+    "date": "2026-11-24"
+   },
+   "transit-spending@2021-02-03": {
+    "status": "not-tested",
+    "why": "Not counted as broken: he cosponsored the Moving Transit Forward Act (2024) and voted for the infrastructure law, which funds public transit.",
+    "date": "2026-11-24"
+   }
   },
   "kaptur": {
-   "tariffs@2024-11-05": {"status": "unclear", "why": "She promised tariffs that protect Ohio factories. The votes against were to end the 2025 national emergency behind the tariffs on Canadian goods, a broad tariff rather than a targeted one, so whether they go against the promise depends on how it is read.", "date": "2026-11-13"}
-  },
-  "marshall": {
-   "border-security@2019-01-08": {"status": "kept", "why": "Every border action after the promise went its way (border amendments in 2019 and 2021–22, cosponsoring the Secure the Border Act in 2023 and voting for the 2026 Secure America Act) except one vote against cloture on the 2024 Border Act.", "date": "2026-11-13"},
-   "border-security@2022-02-02": {"status": "kept", "why": "Every border action after the promise went its way (a 2022 border amendment, cosponsoring the Secure the Border Act in 2023 and voting for the 2026 Secure America Act) except one vote against cloture on the 2024 Border Act.", "date": "2026-11-13"},
-   "pre-existing-conditions@2025-12-09": {"status": "not-tested", "why": "A promise to keep protections that already exist. Nothing to change them has come up in the Senate since, and his own health bill that day (S. 3389, the Lowering Health Care Costs for Americans Act) leaves them in place.", "date": "2026-11-13"}
+   "tariffs@2024-11-05": {
+    "status": "unclear",
+    "why": "She promised tariffs that protect Ohio factories. The votes against were to end the 2025 national emergency behind the tariffs on Canadian goods, a broad tariff rather than a targeted one, so whether they go against the promise depends on how it is read.",
+    "date": "2026-11-13"
+   }
   },
   "ossoff": {
-   "paris-agreement@2020-11-03": {"status": "not-tested", "why": "The President rejoined the Paris Agreement on Jan. 20, 2021, the day Ossoff took office, so there was nothing left to push for; the U.S. left again by executive order in 2025, and neither step came to a Senate vote.", "date": "2026-11-13"},
-   "private-prisons@2020-11-03": {"status": "alleged", "why": "There was no Senate bill to ban private prisons in these years, and he didn't introduce one. He also didn't join the related bills: the Private Prison Information Act (2021 and 2023, 15 cosponsors each) and the 2026 Private Detention Accountability Act.", "date": "2026-11-13"}
-  },
-  "perry": {
-   "gun-purchase-limits@2018-10-24": {"status": "kept", "why": "22 of his 23 actions after the promise went its way. The exception is one vote on an amendment to the 2019 background-check bill, which he then voted against.", "date": "2026-11-13"}
+   "paris-agreement@2020-11-03": {
+    "status": "not-tested",
+    "why": "The President rejoined the Paris Agreement on Jan. 20, 2021, the day Ossoff took office, so there was nothing left to push for; the U.S. left again by executive order in 2025, and neither step came to a Senate vote.",
+    "date": "2026-11-13"
+   },
+   "private-prisons@2020-11-03": {
+    "status": "alleged",
+    "why": "There was no Senate bill to ban private prisons in these years, and he didn't introduce one. He also didn't join the related bills: the Private Prison Information Act (2021 and 2023, 15 cosponsors each) and the 2026 Private Detention Accountability Act.",
+    "date": "2026-11-13"
+   },
+   "block-mega-mergers@2020-11-03": {
+    "status": "alleged",
+    "why": "He didn't join either major tech-antitrust bill, the American Innovation and Choice Online Act or the Open App Markets Act, in 2021 or 2023, and introduced no antitrust bill of his own.",
+    "date": "2026-11-24"
+   },
+   "marijuana@2020-11-03": {
+    "status": "alleged",
+    "why": "He didn't cosponsor the Cannabis Administration and Opportunity Act (2022, 2024) or the SAFE Banking Act (2021, 2023), and introduced no bill to legalize cannabis.",
+    "date": "2026-11-24"
+   },
+   "military-equipment-police@2020-11-03": {
+    "status": "alleged",
+    "why": "He didn't join the Stop Militarizing Our Streets Act (2024), and introduced no bill on military equipment for police.",
+    "date": "2026-11-24"
+   },
+   "release-nonviolent@2020-11-03": {
+    "status": "partly",
+    "why": "He cosponsored the EQUAL Act (October 2021), which ends the longer sentences for crack than for powder cocaine and lets people already sentenced ask for a new one: a narrower step than ending prison for nonviolent drug offenses.",
+    "date": "2026-11-24"
+   },
+   "work-amnesty@2020-11-03": {
+    "status": "partly",
+    "why": "He voted for the 2024 bipartisan border bill (the border half), but didn't cosponsor the Dream Act (2021 or 2023) or another bill giving undocumented immigrants a path to legal status; he cosponsored only the American Dream Employment Act, which lets Dreamers work in congressional offices.",
+    "date": "2026-11-24"
+   }
   },
   "ricketts": {
-   "police-funding-shift@2024-05-15": {"status": "kept", "why": "He cosponsored the Back the Blue Act of 2025, the Federal Law Enforcement Officer Service Weapon Purchase Act (2026) and the National Police Week resolutions.", "date": "2026-11-13"}
-  },
-  "rogers": {
-   "ev-mandate@2024-07-24": {"status": "not-a-promise", "why": "A warning, not a commitment.", "date": "2026-11-13"}
+   "police-funding-shift@2024-05-15": {
+    "status": "kept",
+    "why": "He cosponsored the Back the Blue Act of 2025, the Federal Law Enforcement Officer Service Weapon Purchase Act (2026) and the National Police Week resolutions.",
+    "date": "2026-11-13"
+   }
   },
   "stelson": {
-   "national-sales-tax@2024-11-05": {"status": "not-a-promise", "why": "About her opponent's positions, not a promise of hers.", "date": "2026-11-13"}
+   "national-sales-tax@2024-11-05": {
+    "status": "not-a-promise",
+    "why": "About her opponent's positions, not a promise of hers.",
+    "date": "2026-11-13"
+   }
   },
-  "sullivan": {
-   "border-security@2019-01-15": {"status": "kept", "why": "Every border action after the promise went its way (the 2021–22 border amendments, cosponsoring the Secure the Border Act in 2023 and voting for the 2026 Secure America Act) except one vote against cloture on the 2024 Border Act.", "date": "2026-11-13"}
+  "hickenlooper": {
+   "fuel-efficiency@2020-11-01": {
+    "status": "not-tested",
+    "why": "Not counted as broken: he sponsored a 2021 bill on electric-vehicle charging rates and voted for the Inflation Reduction Act's EV tax credits and the infrastructure law's charging money, though no bill on fuel-economy standards themselves.",
+    "date": "2026-11-24"
+   }
+  },
+  "mgp": {
+   "chips-industry@2023-03-28": {
+    "status": "not-tested",
+    "why": "Not counted as broken: she cosponsored the Investing in Rural Manufacturing Act (2023).",
+    "date": "2026-11-24"
+   }
+  },
+  "pappas": {
+   "dense-housing@2024-11-05": {
+    "status": "alleged",
+    "why": "No bill on zoning or housing supply introduced, sponsored or cosponsored, and no vote on it, in the two years after the promise, while other House members acted on it 16 times. Checked against every bill they sponsored or cosponsored, 2021–2026 (GovInfo).",
+    "date": "2026-12-02"
+   }
+  },
+  "barr": {
+   "licensing-reform@2020-09-22": {
+    "status": "alleged",
+    "why": "No bill on occupational licensing introduced, sponsored or cosponsored, and no vote on it, in the six years since, while other House members acted on it. He said it about his party’s agenda. Checked against every bill they sponsored or cosponsored, 2021–2026 (GovInfo).",
+    "date": "2026-12-02"
+   }
+  },
+  "slotkin": {
+   "charter-schools@2022-11-05": {
+    "status": "alleged",
+    "why": "No bill on charter schools introduced, sponsored or cosponsored, and no vote on it, in four years in office since, while others in her chamber acted on it. Checked against every bill they sponsored or cosponsored, 2021–2026 (GovInfo).",
+    "date": "2026-12-02"
+   }
+  },
+  "fetterman": {
+   "work-amnesty@2022-11-08": {
+    "status": "alleged",
+    "why": "No bill for a path to citizenship introduced, sponsored or cosponsored, and no vote on it, in three years in office, while other senators acted on it 14 times. The only related bill he cosponsored gives Haitians temporary protected status (2026), which isn’t a path to citizenship. Checked against every bill they sponsored or cosponsored, 2021–2026 (GovInfo).",
+    "date": "2026-12-02"
+   },
+   "congress-stock-trading@2022-11-08": {
+    "status": "kept",
+    "why": "He was an original cosponsor of the ETHICS Act (S. 1171, Apr. 17, 2023), a bill to ban members of Congress from holding or trading stocks.",
+    "date": "2026-12-02"
+   }
+  },
+  "thune": {
+   "support-israel@2025-01-08": {
+    "status": "kept",
+    "why": "He brought the Illegitimate Court Counteraction Act (H.R. 23), sanctions on the International Criminal Court, to the vote he promised on Jan. 28, 2025, and voted for it (cloture failed 54–45); and he was an original cosponsor of S. Res. 438 (Oct. 7, 2025), supporting Israel after the Oct. 7 attack.",
+    "date": "2026-12-02"
+   }
+  },
+  "bonamici": {
+   "drug-prices@2024-11-05": {
+    "status": "kept",
+    "why": "She cosponsored the Lowering Drug Costs for American Families Act (H.R. 6166, Dec. 3, 2025) and the Medicare for All Act (H.R. 3069, Apr. 29, 2025).",
+    "date": "2026-12-02"
+   }
+  },
+  "jayapal": {
+   "epstein-files@2025-11-18": {
+    "status": "kept",
+    "why": "She voted for the Epstein Files Transparency Act (H.R. 4405) the day she said it, Nov. 18, 2025; it passed 427–1 and became law the next day.",
+    "date": "2026-12-02"
+   }
+  },
+  "gallego": {
+   "epstein-files@2025-11-18": {
+    "status": "kept",
+    "why": "The Epstein Files Transparency Act (H.R. 4405) passed the Senate the next day with no recorded vote and became law on Nov. 19, 2025.",
+    "date": "2026-12-02"
+   }
+  },
+  "grassley": {
+   "union-rights@2025-06-27": {
+    "status": "kept",
+    "why": "He is an original cosponsor of the National Right-to-Work Act (S. 533, Feb. 12, 2025), which this statement restates.",
+    "date": "2026-12-02"
+   }
+  },
+  "arrington": {
+   "undocumented-healthcare@2025-05-21": {
+    "status": "not-a-promise",
+    "why": "It describes what the One Big Beautiful Bill Act would do, not something he pledged.",
+    "date": "2026-12-02"
+   }
+  },
+  "baldwin": {
+   "qualified-immunity@2024-10-06": {
+    "status": "unclear",
+    "why": "No Senate version of the Justice in Policing Act was introduced this Congress for her to join, and she didn’t join the 2024 one (S. 4991). She cosponsored a different policing bill, the Preventing Authoritarian Policing Tactics on America’s Streets Act (S. 2386, July 2025).",
+    "date": "2026-12-02"
+   }
+  },
+  "warner": {
+   "voter-id@2026-03-17": {
+    "status": "alleged",
+    "date": "2026-12-02",
+    "why": "He said \"I support voter ID\" on the Senate floor (Mar. 17, 2026), then voted against the SAVE Act and its versions five times (Mar. 26 to Aug. 8, 2026). The SAVE Act requires photo ID to vote but also proof of citizenship to register, so his votes may have been about the citizenship part; he hasn't backed a voter-ID bill on its own. Allegedly broken rather than broken because the bill mixed the two."
+   }
   }
  }
 }

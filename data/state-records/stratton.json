@@ -1,0 +1,7759 @@
+{
+ "about": "The state legislature bills this person sponsored or cosponsored, with their votes on them, from Open States and LegiScan as the local refresh collected them, and (with --legiscan, since Dec. 2, 2026) the other bills on the issue questions they voted on (role null), with the votes that decided them. Written by npm run state:export (scripts/export-state-records.mjs); matched to the alignment questions with npm run state:acts.",
+ "person": "stratton",
+ "name": "Juliana Stratton",
+ "built": "2026-12-03",
+ "counts": {
+  "bills": 433,
+  "votes": 308
+ },
+ "bills": [
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB0337",
+   "title": "GUN DEALER LICENSING-VARIOUS",
+   "role": "cosponsor",
+   "date": "2019-01-18",
+   "url": "https://legiscan.com/IL/bill/SB0337/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-29",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB0337-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th",
+   "year": "2019",
+   "identifier": "SB 337",
+   "title": "GUN DEALER LICENSING-VARIOUS",
+   "role": "cosponsor",
+   "date": "2019-01-18",
+   "url": "https://openstates.org/il/bills/100th/SB337/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2018-05-29",
+     "motion": "Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB337-2019"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB0032",
+   "title": "ILLINOIS TRUST ACT",
+   "role": "cosponsor",
+   "date": "2019-01-09",
+   "url": "https://legiscan.com/IL/bill/SB0032/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-SB0032-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB0263",
+   "title": "IDOT-CONTRACTORS-EVALUATION",
+   "role": "cosponsor",
+   "date": "2019-01-09",
+   "url": "https://legiscan.com/IL/bill/SB0263/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-25",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB0263-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB0903",
+   "title": "CRIM PRO-INCARCERATION CREDIT",
+   "role": "cosponsor",
+   "date": "2019-01-09",
+   "url": "https://legiscan.com/IL/bill/SB0903/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-SB0903-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB0982",
+   "title": "ELEC CD-PRESIDENT-TAX RETURNS",
+   "role": "cosponsor",
+   "date": "2019-01-09",
+   "url": "https://legiscan.com/IL/bill/SB0982/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-SB0982-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB1402",
+   "title": "CRIM PRO-ASSET FREEZE ORDER",
+   "role": "cosponsor",
+   "date": "2019-01-09",
+   "url": "https://legiscan.com/IL/bill/SB1402/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-SB1402-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th",
+   "year": "2019",
+   "identifier": "SB 1402",
+   "title": "CRIM PRO-ASSET FREEZE ORDER",
+   "role": "cosponsor",
+   "date": "2019-01-09",
+   "url": "https://openstates.org/il/bills/100th/SB1402/",
+   "source": "Open States",
+   "votes": [],
+   "key": "IL-SB1402-2019"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB1502",
+   "title": "RIGHT TO KNOW ACT",
+   "role": "cosponsor",
+   "date": "2019-01-09",
+   "url": "https://legiscan.com/IL/bill/SB1502/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-05-29",
+     "motion": "Motion in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB1502-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th",
+   "year": "2019",
+   "identifier": "SB 1502",
+   "title": "RIGHT TO KNOW ACT",
+   "role": "cosponsor",
+   "date": "2019-01-09",
+   "url": "https://openstates.org/il/bills/100th/SB1502/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2017-05-29",
+     "motion": "Motion",
+     "option": "yes",
+     "result": "fail"
+    }
+   ],
+   "key": "IL-SB1502-2019"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB1531",
+   "title": "REAL ESTATE APPRAISER-BOARD",
+   "role": "cosponsor",
+   "date": "2019-01-09",
+   "url": "https://legiscan.com/IL/bill/SB1531/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-SB1531-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB1628",
+   "title": "COMMUNITY CARE-MEDICAID ENROLL",
+   "role": "cosponsor",
+   "date": "2019-01-09",
+   "url": "https://legiscan.com/IL/bill/SB1628/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-25",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB1628-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB1690",
+   "title": "CRIM PRO-BAIL HEARING-COUNSEL",
+   "role": "cosponsor",
+   "date": "2019-01-09",
+   "url": "https://legiscan.com/IL/bill/SB1690/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-SB1690-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB2213",
+   "title": "EPA-PUBLIC INTEREST ACTIONS",
+   "role": "sponsor",
+   "date": "2019-01-09",
+   "url": "https://legiscan.com/IL/bill/SB2213/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-SB2213-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th",
+   "year": "2019",
+   "identifier": "SB 263",
+   "title": "IDOT-CONTRACTORS-EVALUATION",
+   "role": "cosponsor",
+   "date": "2019-01-09",
+   "url": "https://openstates.org/il/bills/100th/SB263/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2018-05-25",
+     "motion": "Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB263-2019"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB2881",
+   "title": "SALES TAX-REDUCED RATE-CONDOMS",
+   "role": "cosponsor",
+   "date": "2019-01-09",
+   "url": "https://legiscan.com/IL/bill/SB2881/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-SB2881-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB2969",
+   "title": "HIGHER ED-GRAD GRANT PROGRAM",
+   "role": "cosponsor",
+   "date": "2019-01-09",
+   "url": "https://legiscan.com/IL/bill/SB2969/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-SB2969-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th",
+   "year": "2019",
+   "identifier": "SB 2969",
+   "title": "HIGHER ED-GRAD GRANT PROGRAM",
+   "role": "cosponsor",
+   "date": "2019-01-09",
+   "url": "https://openstates.org/il/bills/100th/SB2969/",
+   "source": "Open States",
+   "votes": [],
+   "key": "IL-SB2969-2019"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB3115",
+   "title": "TANF-GRANT AMOUNT INCREASES",
+   "role": "cosponsor",
+   "date": "2019-01-09",
+   "url": "https://legiscan.com/IL/bill/SB3115/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-30",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB3115-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th",
+   "year": "2019",
+   "identifier": "SB 3115",
+   "title": "TANF-GRANT AMOUNT INCREASES",
+   "role": "cosponsor",
+   "date": "2019-01-09",
+   "url": "https://openstates.org/il/bills/100th/SB3115/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2018-05-30",
+     "motion": "Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB3115-2019"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB3249",
+   "title": "SCH CD-LGBT-UNIT OF INSTRCTION",
+   "role": "cosponsor",
+   "date": "2019-01-09",
+   "url": "https://legiscan.com/IL/bill/SB3249/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-SB3249-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB3500",
+   "title": "CUSTODIAL SEXUAL MISCONDUCT",
+   "role": "cosponsor",
+   "date": "2019-01-09",
+   "url": "https://legiscan.com/IL/bill/SB3500/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-SB3500-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB3508",
+   "title": "FRONT-LINE PERSONNEL-BASE WAGE",
+   "role": "cosponsor",
+   "date": "2019-01-09",
+   "url": "https://legiscan.com/IL/bill/SB3508/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-SB3508-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th",
+   "year": "2019",
+   "identifier": "SB 3508",
+   "title": "FRONT-LINE PERSONNEL-BASE WAGE",
+   "role": "cosponsor",
+   "date": "2019-01-09",
+   "url": "https://openstates.org/il/bills/100th/SB3508/",
+   "source": "Open States",
+   "votes": [],
+   "key": "IL-SB3508-2019"
+  },
+  {
+   "state": "IL",
+   "session": "100th",
+   "year": "2019",
+   "identifier": "SB 982",
+   "title": "ELEC CD-PRESIDENT-TAX RETURNS",
+   "role": "cosponsor",
+   "date": "2019-01-09",
+   "url": "https://openstates.org/il/bills/100th/SB982/",
+   "source": "Open States",
+   "votes": [],
+   "key": "IL-SB982-2019"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB0068",
+   "title": "REGULATION-TECH",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB0068/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HB0068-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB0220",
+   "title": "MOTOR FUEL-LOCAL GOV DBE",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB0220/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HB0220-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB0230",
+   "title": "HIGHER ED-UNIFORM ADMISSION",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB0230/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HB0230-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB0234",
+   "title": "REGULATION-TECH",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB0234/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HB0234-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB0259",
+   "title": "ISOLATED CONFINEMENT",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB0259/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HB0259-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB0274",
+   "title": "PHARMACY-BIRTH CONTROL",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB0274/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-27",
+     "motion": "Motion in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB0274-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB0426",
+   "title": "IMMIGRATION SAFE ZONES",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB0426/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HB0426-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB0456",
+   "title": "PUBLIC UNIVERSITY GRANT PROG",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB0456/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HB0456-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB0536",
+   "title": "SCH CD-TRANSPORTATION-HAZARD",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB0536/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HB0536-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB0721",
+   "title": "CHILD CARE-INCOME THRESHOLD",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB0721/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HB0721-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB0780",
+   "title": "ELEC CD-TAX RELEASE",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB0780/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HB0780-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB1132",
+   "title": "REVENUE-TECH",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB1132/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HB1132-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB1252",
+   "title": "EDUCATION-TECH",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB1252/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HB1252-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB1317",
+   "title": "REGULATION-TECH",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB1317/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HB1317-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB1438",
+   "title": "SAFETY-TECH",
+   "role": "sponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB1438/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HB1438-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th",
+   "year": "2019",
+   "identifier": "HB 1438",
+   "title": "SAFETY-TECH",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://openstates.org/il/bills/100th/HB1438/",
+   "source": "Open States",
+   "votes": [],
+   "key": "IL-HB1438-2019"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB1465",
+   "title": "CRIMINAL LAW-TECH",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB1465/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-02-28",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB1465-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB1467",
+   "title": "CRIMINAL LAW-TECH",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB1467/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-02-28",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB1467-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB1469",
+   "title": "CRIMINAL LAW-TECH",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB1469/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HB1469-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB1592",
+   "title": "EMPLOYMENT-TECH",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB1592/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HB1592-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB1664",
+   "title": "SAFETY-TECH",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB1664/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HB1664-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB1774",
+   "title": "ELECTED CHICAGO SCHOOL BOARD",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB1774/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-05-25",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB1774-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB1776",
+   "title": "COM COL-CHICAGO-ELECT BOARD",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB1776/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-27",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB1776-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB2367",
+   "title": "CRIM ID-SEALING RECORDS",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB2367/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-11-29",
+     "motion": "Motion in House",
+     "option": "absent",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB2367-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB2511",
+   "title": "MEDICAID-EXCEPTION TO RX LIMIT",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB2511/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HB2511-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB2513",
+   "title": "PERSONAL NEEDS ALLOWANCE $100",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB2513/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HB2513-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB2541",
+   "title": "GUN DEALER LICENSING",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB2541/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HB2541-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB2588",
+   "title": "COURTS-TECH",
+   "role": "sponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB2588/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HB2588-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th",
+   "year": "2019",
+   "identifier": "HB 2588",
+   "title": "COURTS-TECH",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://openstates.org/il/bills/100th/HB2588/",
+   "source": "Open States",
+   "votes": [],
+   "key": "IL-HB2588-2019"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB2619",
+   "title": "JUV CT-AGE OF DETENTION",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB2619/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HB2619-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB2771",
+   "title": "HEALTHY WORKPLACE ACT",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB2771/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-27",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-06-26",
+     "motion": "Concurrence in House",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-06-26",
+     "motion": "Concurrence in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB2771-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB2774",
+   "title": "RIGHT TO KNOW ACT",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB2774/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HB2774-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB2802",
+   "title": "TRANSPORTATION BENEFIT PROGRAM",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB2802/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-27",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB2802-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB2833",
+   "title": "CRIM CD-MULTIP SALE OF FIREARM",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB2833/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HB2833-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB2892",
+   "title": "WORKER COMP-FILL PRESCRIPTIONS",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB2892/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HB2892-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB2958",
+   "title": "EPA-COAL TAR BAN",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB2958/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HB2958-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB3142",
+   "title": "CRIM HISTORY IN COLLEGE APPS",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB3142/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-05",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB3142-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB3166",
+   "title": "GOVERNMENT-TECH",
+   "role": "sponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB3166/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HB3166-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th",
+   "year": "2019",
+   "identifier": "HB 3166",
+   "title": "GOVERNMENT-TECH",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://openstates.org/il/bills/100th/HB3166/",
+   "source": "Open States",
+   "votes": [],
+   "key": "IL-HB3166-2019"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB3208",
+   "title": "TOBACCO PRODUCTS-UNDER 21",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB3208/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HB3208-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB3259",
+   "title": "$DOMESTIC VIOLENCE SHELTERS",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB3259/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HB3259-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB3301",
+   "title": "INC TX-CROP DONATION",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB3301/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HB3301-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB3371",
+   "title": "SCH CD-SUICIDE PREV TRAINING",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB3371/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-28",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB3371-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB3421",
+   "title": "CRIM PRO-POSTING BAIL ABOLISH",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB3421/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HB3421-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB3539",
+   "title": "PROCUREMENT EQUAL PAY",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB3539/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-27",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB3539-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB3626",
+   "title": "OPEN MEETINGS-RIGHT TO SPEAK",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB3626/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HB3626-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB3644",
+   "title": "CRIM JUSTICE INFO-TASK FORCE",
+   "role": "sponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB3644/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HB3644-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th",
+   "year": "2019",
+   "identifier": "HB 3644",
+   "title": "CRIM JUSTICE INFO-TASK FORCE",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://openstates.org/il/bills/100th/HB3644/",
+   "source": "Open States",
+   "votes": [],
+   "key": "IL-HB3644-2019"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB3691",
+   "title": "HIGHER ED-SAVINGS PROGRAM",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB3691/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-24",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB3691-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB3695",
+   "title": "ELEC-AUTO VOTER REGISTRATION",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB3695/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HB3695-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB3734",
+   "title": "CRIM CD ASSAULT WEAPONS BAN",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB3734/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HB3734-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB3755",
+   "title": "CONDOMINIUM ACT-ATTORNEY FEES",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB3755/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-27",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB3755-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB3778",
+   "title": "CD CORR-DJJ-FAMILY COUNSELING",
+   "role": "sponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB3778/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HB3778-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th",
+   "year": "2019",
+   "identifier": "HB 3778",
+   "title": "CD CORR-DJJ-FAMILY COUNSELING",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://openstates.org/il/bills/100th/HB3778/",
+   "source": "Open States",
+   "votes": [],
+   "key": "IL-HB3778-2019"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB3788",
+   "title": "SEX OFFENDER REG-MINOR NO FEE",
+   "role": "sponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB3788/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HB3788-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th",
+   "year": "2019",
+   "identifier": "HB 3788",
+   "title": "SEX OFFENDER REG-MINOR NO FEE",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://openstates.org/il/bills/100th/HB3788/",
+   "source": "Open States",
+   "votes": [],
+   "key": "IL-HB3788-2019"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB3810",
+   "title": "SCH CD-TRAUMA PROTOCOL",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB3810/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HB3810-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB3863",
+   "title": "LOCAL GOVERNMENT-TECH",
+   "role": "sponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB3863/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HB3863-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th",
+   "year": "2019",
+   "identifier": "HB 3863",
+   "title": "LOCAL GOVERNMENT-TECH",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://openstates.org/il/bills/100th/HB3863/",
+   "source": "Open States",
+   "votes": [],
+   "key": "IL-HB3863-2019"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB3884",
+   "title": "DHS-MUNICIPALITIES-FOOD DESERT",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB3884/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HB3884-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB3895",
+   "title": "DHS-DIAPER ALLOWANCE",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB3895/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HB3895-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB3905",
+   "title": "ADULT REDEPLOY-ELIGIBILITY",
+   "role": "sponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB3905/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HB3905-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th",
+   "year": "2019",
+   "identifier": "HB 3905",
+   "title": "ADULT REDEPLOY-ELIGIBILITY",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://openstates.org/il/bills/100th/HB3905/",
+   "source": "Open States",
+   "votes": [],
+   "key": "IL-HB3905-2019"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB3909",
+   "title": "ELEC CD-PRE-REGISTRATION",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB3909/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HB3909-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB4000",
+   "title": "$DCEO-TECHNOLOGY GRANTS",
+   "role": "sponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB4000/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HB4000-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th",
+   "year": "2019",
+   "identifier": "HB 4000",
+   "title": "$DCEO-TECHNOLOGY GRANTS",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://openstates.org/il/bills/100th/HB4000/",
+   "source": "Open States",
+   "votes": [],
+   "key": "IL-HB4000-2019"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB4173",
+   "title": "CD CORR-PATHWAY TO COMMUNITY",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB4173/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HB4173-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB4287",
+   "title": "BAIL POSTING-PUBLIC DEFENDER",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB4287/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HB4287-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB4297",
+   "title": "TOBACCO PRODUCTS-UNDER 21",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB4297/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HB4297-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB4310",
+   "title": "VETERANS HOMES-LEGIONNAIRES'",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB4310/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-17",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB4310-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB4324",
+   "title": "WAGE LIEN ACT",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB4324/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-27",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB4324-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB4390",
+   "title": "CRIM CD-CRIMINAL BUILDING MGMT",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB4390/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-03-07",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB4390-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB4441",
+   "title": "MHDDC-COUNSELING SERVICES",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB4441/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HB4441-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB4495",
+   "title": "VOCATIONAL OPPORTUNITY ACT",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB4495/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HB4495-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB4513",
+   "title": "PRO CD-CONSTRUCT MAN-HOURS REQ",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB4513/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-26",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB4513-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB4543",
+   "title": "JUV CT-AGE OF DETENTION",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB4543/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HB4543-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB4551",
+   "title": "CHILD DAY CARE-FEE DISCLOSURE",
+   "role": "sponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB4551/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HB4551-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th",
+   "year": "2019",
+   "identifier": "HB 4551",
+   "title": "CHILD DAY CARE-FEE DISCLOSURE",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://openstates.org/il/bills/100th/HB4551/",
+   "source": "Open States",
+   "votes": [],
+   "key": "IL-HB4551-2019"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB4664",
+   "title": "LIFE CARE FACILITIES-CONTRACTS",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB4664/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HB4664-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB4725",
+   "title": "GUN DEALER LICENSING",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB4725/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HB4725-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB4744",
+   "title": "MUNI/EPA-LAKE MICHIGAN WATER",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB4744/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HB4744-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB4760",
+   "title": "EVICTIONS-SEAL COURT RECORD",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB4760/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HB4760-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB4776",
+   "title": "EDU EMPLOYEE-IMPASSE PROCEDURE",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB4776/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HB4776-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB4819",
+   "title": "BROADBAND PROCURE & DISCLOSURE",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB4819/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HB4819-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB4828",
+   "title": "CRIM PRO-PENALTY REDUCTION",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB4828/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HB4828-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB4844",
+   "title": "INS CD-SERIOUS MENTAL ILLNESS",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB4844/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HB4844-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB4900",
+   "title": "GENERIC DRUG PRICING FAIRNESS",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB4900/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-19",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB4900-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB4950",
+   "title": "EARLY MENTAL HEALTH ACT",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB4950/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HB4950-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB4962",
+   "title": "INVESTIGATIONS OF POLICE",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB4962/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HB4962-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB5135",
+   "title": "TANF-GRANT AMOUNT INCREASES",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB5135/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HB5135-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB5163",
+   "title": "COMMUNITY CARE-DISABILITIES",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB5163/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HB5163-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB5332",
+   "title": "HEALTHY FOOD ACCESS PROGRAM",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB5332/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HB5332-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB5334",
+   "title": "BACKGROUND FAIRNESS ACT",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB5334/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HB5334-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB5340",
+   "title": "VEH CD-LICENSE-SUSPENSION",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB5340/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HB5340-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB5482",
+   "title": "DFPR LICENSURE-IMMIGRATION",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB5482/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HB5482-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB5484",
+   "title": "CIV PRO-DEBTOR PROTECTION",
+   "role": "sponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB5484/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HB5484-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th",
+   "year": "2019",
+   "identifier": "HB 5484",
+   "title": "CIV PRO-DEBTOR PROTECTION",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://openstates.org/il/bills/100th/HB5484/",
+   "source": "Open States",
+   "votes": [],
+   "key": "IL-HB5484-2019"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB5498",
+   "title": "HUMAN RIGHTS-CHARGE PROCEDURES",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB5498/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HB5498-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB5499",
+   "title": "ETHICS-EMPLOYEE ADVOCACY",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB5499/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HB5499-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB5500",
+   "title": "MEDICAID-RATES-MENTAL HEALTH",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB5500/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HB5500-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB5508",
+   "title": "HOMELESS BILL OF RIGHTS",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB5508/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HB5508-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB5519",
+   "title": "IMMIGRANT TENANT PROTECTION",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB5519/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HB5519-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB5596",
+   "title": "SCH CD-LGBT-UNIT OF INSTRCTION",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB5596/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HB5596-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB5616",
+   "title": "IL VIOLENCE REDUCTION ACT",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB5616/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HB5616-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB5622",
+   "title": "FRONT-LINE PERSONNEL-BASE WAGE",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB5622/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HB5622-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB5626",
+   "title": "ALTERNATIVE ENERGY RATES",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB5626/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HB5626-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB5697",
+   "title": "HEALTH CARE-TECH",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB5697/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HB5697-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB5828",
+   "title": "$CDB-EARLY CHILDHOOD",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB5828/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HB5828-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB5857",
+   "title": "SCH CD-UNIT OF INSTRUCTION",
+   "role": "sponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB5857/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HB5857-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th",
+   "year": "2019",
+   "identifier": "HB 5857",
+   "title": "SCH CD-UNIT OF INSTRUCTION",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://openstates.org/il/bills/100th/HB5857/",
+   "source": "Open States",
+   "votes": [],
+   "key": "IL-HB5857-2019"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB5882",
+   "title": "$FY19 CAPITAL QUINCY",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB5882/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HB5882-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB5930",
+   "title": "DURABLE MEDICAL SUPPLIES-RATES",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB5930/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HB5930-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB5946",
+   "title": "ST POLICE-3D PRINTER PROTOCOL",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HB5946/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HB5946-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HJR0005",
+   "title": "UNIV. OF ILLINOIS DAY",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HJR0005/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HJR0005-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HJR0017",
+   "title": "PRES. OBAMA TOLLWAY",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HJR0017/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-06-26",
+     "motion": "Motion in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HJR0017-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HJR0076",
+   "title": "CONGRATS - DAN LONG",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HJR0076/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HJR0076-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HR0027",
+   "title": "EDUCATION PENSION COST SHIFT",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HR0027/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HR0027-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HR0579",
+   "title": "SNAP BENEFITS - GOVERNOR",
+   "role": "sponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HR0579/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HR0579-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HR0677",
+   "title": "U OF I BOARD-DIVERSITY",
+   "role": "sponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HR0677/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HR0677-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HR1126",
+   "title": "PLANNED PARENTHOOD-FUND",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HR1126/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HR1126-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HR1178",
+   "title": "U.S. BORDER POLICIES",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HR1178/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HR1178-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HR1205",
+   "title": "RECOGNIZE-QUINN CHAPEL",
+   "role": "sponsor",
+   "date": "2019-01-08",
+   "url": "https://legiscan.com/IL/bill/HR1205/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HR1205-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th",
+   "year": "2019",
+   "identifier": "HR 1205",
+   "title": "RECOGNIZE-QUINN CHAPEL",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://openstates.org/il/bills/100th/HR1205/",
+   "source": "Open States",
+   "votes": [],
+   "key": "IL-HR1205-2019"
+  },
+  {
+   "state": "IL",
+   "session": "100th",
+   "year": "2019",
+   "identifier": "HR 579",
+   "title": "SNAP BENEFITS - GOVERNOR",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://openstates.org/il/bills/100th/HR579/",
+   "source": "Open States",
+   "votes": [],
+   "key": "IL-HR579-2019"
+  },
+  {
+   "state": "IL",
+   "session": "100th",
+   "year": "2019",
+   "identifier": "HR 677",
+   "title": "U OF I BOARD-DIVERSITY",
+   "role": "cosponsor",
+   "date": "2019-01-08",
+   "url": "https://openstates.org/il/bills/100th/HR677/",
+   "source": "Open States",
+   "votes": [],
+   "key": "IL-HR677-2019"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB5971",
+   "title": "ARAB AMERICAN HERITAGE MONTH",
+   "role": "cosponsor",
+   "date": "2018-12-14",
+   "url": "https://legiscan.com/IL/bill/HB5971/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-11-15",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB5971-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB3418",
+   "title": "URBAN AGRICULTURAL ZONES",
+   "role": "cosponsor",
+   "date": "2018-11-30",
+   "url": "https://legiscan.com/IL/bill/HB3418/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HB3418-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB0034",
+   "title": "VICTIMS OF CRIMINAL ACTIVITY",
+   "role": "cosponsor",
+   "date": "2018-11-29",
+   "url": "https://legiscan.com/IL/bill/SB0034/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-30",
+     "motion": "Motion in House",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2018-05-30",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2018-11-28",
+     "motion": "Motion in House",
+     "option": "absent",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB0034-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th",
+   "year": "2018",
+   "identifier": "SB 2332",
+   "title": "TOBACCO PRODUCTS-UNDER 21",
+   "role": "cosponsor",
+   "date": "2018-11-29",
+   "url": "https://openstates.org/il/bills/100th/SB2332/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2018-05-30",
+     "motion": "Third Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2018-11-28",
+     "motion": "Motion",
+     "option": "absent",
+     "result": "fail"
+    }
+   ],
+   "key": "IL-SB2332-2018"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB0531",
+   "title": "CRIM CD-CRIMINAL BUILDING MGMT",
+   "role": "cosponsor",
+   "date": "2018-11-28",
+   "url": "https://legiscan.com/IL/bill/HB0531/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-28",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2018-11-28",
+     "motion": "Concurrence in House",
+     "option": "absent",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB0531-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB4096",
+   "title": "MEDICAID-MCO-PREFERRED RX LIST",
+   "role": "cosponsor",
+   "date": "2018-11-28",
+   "url": "https://legiscan.com/IL/bill/HB4096/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-26",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB4096-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB4165",
+   "title": "CMS-DHFS-ACA PROTECTIONS",
+   "role": "cosponsor",
+   "date": "2018-11-28",
+   "url": "https://legiscan.com/IL/bill/HB4165/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-29",
+     "motion": "Motion in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB4165-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB4290",
+   "title": "$PRIOR YEAR-PERSONAL SERVICES",
+   "role": "cosponsor",
+   "date": "2018-11-28",
+   "url": "https://legiscan.com/IL/bill/HB4290/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HB4290-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th",
+   "year": "2018",
+   "identifier": "HB 4469",
+   "title": "JAILS-PRISONS-VOTING",
+   "role": "cosponsor",
+   "date": "2018-11-28",
+   "url": "https://openstates.org/il/bills/100th/HB4469/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2018-04-24",
+     "motion": "Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB4469-2018"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB5481",
+   "title": "SCH CD-CLASS SIZE GOALS",
+   "role": "cosponsor",
+   "date": "2018-11-28",
+   "url": "https://legiscan.com/IL/bill/HB5481/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-25",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2018-11-27",
+     "motion": "Motion in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB5481-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th",
+   "year": "2018",
+   "identifier": "SB 2546",
+   "title": "EDU LABOR ACT-EMPLOYEE DEFN",
+   "role": "cosponsor",
+   "date": "2018-11-28",
+   "url": "https://openstates.org/il/bills/100th/SB2546/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2018-05-30",
+     "motion": "Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB2546-2018"
+  },
+  {
+   "state": "IL",
+   "session": "100th",
+   "year": "2018",
+   "identifier": "SB 2572",
+   "title": "SCH CD-PHYSICAL EDUCATION",
+   "role": "cosponsor",
+   "date": "2018-11-28",
+   "url": "https://openstates.org/il/bills/100th/SB2572/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2018-05-24",
+     "motion": "Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB2572-2018"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB3103",
+   "title": "IMMIGRANT TENANT PROTECTION",
+   "role": "cosponsor",
+   "date": "2018-11-28",
+   "url": "https://legiscan.com/IL/bill/SB3103/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-30",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB3103-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th",
+   "year": "2018",
+   "identifier": "SB 35",
+   "title": "IMMIGRATION SAFE ZONES ACT",
+   "role": "cosponsor",
+   "date": "2018-11-28",
+   "url": "https://openstates.org/il/bills/100th/SB35/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2018-05-30",
+     "motion": "Motion",
+     "option": "yes",
+     "result": "fail"
+    },
+    {
+     "date": "2018-05-30",
+     "motion": "Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB35-2018"
+  },
+  {
+   "state": "IL",
+   "session": "100th",
+   "year": "2018",
+   "identifier": "HR 1285",
+   "title": "RECOGNIZE-QUINN CHAPEL AME",
+   "role": "cosponsor",
+   "date": "2018-11-27",
+   "url": "https://openstates.org/il/bills/100th/HR1285/",
+   "source": "Open States",
+   "votes": [],
+   "key": "IL-HR1285-2018"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HR1017",
+   "title": "COLLEGE COMPLETION RATES",
+   "role": "cosponsor",
+   "date": "2018-11-15",
+   "url": "https://legiscan.com/IL/bill/HR1017/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HR1017-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 5698",
+   "title": "MUNI CD-MUNICIPAL TERM LIMITS",
+   "role": null,
+   "date": "2018-11-14",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=5698&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-11-14",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB5698-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HR1257",
+   "title": "MEMORIAL-SHIRLEY MCCOMBS",
+   "role": "cosponsor",
+   "date": "2018-11-13",
+   "url": "https://legiscan.com/IL/bill/HR1257/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HR1257-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HR1277",
+   "title": "MEMORIAL-PHILLIP JACKSON",
+   "role": "cosponsor",
+   "date": "2018-11-13",
+   "url": "https://legiscan.com/IL/bill/HR1277/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HR1277-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB4163",
+   "title": "EQUAL PAY ACT-WAGE HISTORY",
+   "role": "cosponsor",
+   "date": "2018-09-21",
+   "url": "https://legiscan.com/IL/bill/HB4163/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-02-28",
+     "motion": "Motion in House",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2018-02-28",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB4163-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th",
+   "year": "2018",
+   "identifier": "SB 336",
+   "title": "CANNABIS-MEDICAL CONDITIONS",
+   "role": "cosponsor",
+   "date": "2018-08-28",
+   "url": "https://openstates.org/il/bills/100th/SB336/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2018-05-31",
+     "motion": "Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB336-2018"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB4208",
+   "title": "SAFE SCHOOLS/HEALTHY LEARNING",
+   "role": "cosponsor",
+   "date": "2018-08-26",
+   "url": "https://legiscan.com/IL/bill/HB4208/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-27",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB4208-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB2428",
+   "title": "HUNGER-FREE STUDENTS",
+   "role": "cosponsor",
+   "date": "2018-08-26",
+   "url": "https://legiscan.com/IL/bill/SB2428/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-23",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB2428-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB4146",
+   "title": "PATIENT RIGHTS-TRANSITION",
+   "role": "cosponsor",
+   "date": "2018-08-24",
+   "url": "https://legiscan.com/IL/bill/HB4146/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-26",
+     "motion": "Motion in House",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2018-04-26",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB4146-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB4799",
+   "title": "SCH CD-PEDESTRIAN&BIKE SAFETY",
+   "role": "cosponsor",
+   "date": "2018-08-24",
+   "url": "https://legiscan.com/IL/bill/HB4799/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-25",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB4799-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB2808",
+   "title": "ALZHEIMERS SERVICES CURRICULUM",
+   "role": "cosponsor",
+   "date": "2018-08-24",
+   "url": "https://legiscan.com/IL/bill/SB2808/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-29",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB2808-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB3109",
+   "title": "DFPR LICENSE-IMMIGRATION",
+   "role": "cosponsor",
+   "date": "2018-08-24",
+   "url": "https://legiscan.com/IL/bill/SB3109/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-30",
+     "motion": "Motion in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB3109-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB4234",
+   "title": "SOCIALLY DISADVANTAGED FARMERS",
+   "role": "cosponsor",
+   "date": "2018-08-23",
+   "url": "https://legiscan.com/IL/bill/HB4234/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HB4234-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB4442",
+   "title": "SCH CD-PARENTING EDUCATION",
+   "role": "cosponsor",
+   "date": "2018-08-23",
+   "url": "https://legiscan.com/IL/bill/HB4442/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-24",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB4442-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB5122",
+   "title": "DCFS-TUITION & FEE WAIVERS",
+   "role": "cosponsor",
+   "date": "2018-08-23",
+   "url": "https://legiscan.com/IL/bill/HB5122/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HB5122-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th",
+   "year": "2018",
+   "identifier": "SB 1707",
+   "title": "MEDICAL CANNABIS PILOT PROGRAM",
+   "role": "cosponsor",
+   "date": "2018-08-22",
+   "url": "https://openstates.org/il/bills/100th/SB1707/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2018-05-30",
+     "motion": "Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB1707-2018"
+  },
+  {
+   "state": "IL",
+   "session": "100th",
+   "year": "2018",
+   "identifier": "SB 3023",
+   "title": "SUBSTANCE ABUSE DEFLECTION PRG",
+   "role": "cosponsor",
+   "date": "2018-08-22",
+   "url": "https://openstates.org/il/bills/100th/SB3023/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2018-05-25",
+     "motion": "Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB3023-2018"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB1042",
+   "title": "STATE GOVERNMENT-TECH",
+   "role": "cosponsor",
+   "date": "2018-08-21",
+   "url": "https://legiscan.com/IL/bill/HB1042/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-20",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB1042-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB5104",
+   "title": "CD CORR-INMATE CO-PAY",
+   "role": "cosponsor",
+   "date": "2018-08-21",
+   "url": "https://legiscan.com/IL/bill/HB5104/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-27",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2018-11-14",
+     "motion": "Motion in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB5104-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th",
+   "year": "2018",
+   "identifier": "SB 2868",
+   "title": "INC TX-HUNGER RELIEF FUND",
+   "role": "cosponsor",
+   "date": "2018-08-21",
+   "url": "https://openstates.org/il/bills/100th/SB2868/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2018-05-25",
+     "motion": "Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB2868-2018"
+  },
+  {
+   "state": "IL",
+   "session": "100th",
+   "year": "2018",
+   "identifier": "SB 2927",
+   "title": "HIGHER ED-VETERAN ACT-REPORT",
+   "role": "cosponsor",
+   "date": "2018-08-21",
+   "url": "https://openstates.org/il/bills/100th/SB2927/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2018-05-30",
+     "motion": "Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB2927-2018"
+  },
+  {
+   "state": "IL",
+   "session": "100th",
+   "year": "2018",
+   "identifier": "SB 2951",
+   "title": "EARLY MENTAL HEALTH ACT",
+   "role": "cosponsor",
+   "date": "2018-08-21",
+   "url": "https://openstates.org/il/bills/100th/SB2951/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2018-05-25",
+     "motion": "Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB2951-2018"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB3049",
+   "title": "MEDICAID-TELEHEALTH SERVICES",
+   "role": "cosponsor",
+   "date": "2018-08-21",
+   "url": "https://legiscan.com/IL/bill/SB3049/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-25",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB3049-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB4594",
+   "title": "FEES - FINES - ASSESSMENTS",
+   "role": "cosponsor",
+   "date": "2018-08-20",
+   "url": "https://legiscan.com/IL/bill/HB4594/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-27",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB4594-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB4790",
+   "title": "COMPOST SOIL CONSTRUCTION",
+   "role": "cosponsor",
+   "date": "2018-08-19",
+   "url": "https://legiscan.com/IL/bill/HB4790/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-26",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB4790-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB5721",
+   "title": "SCH CD-CHI SCHOOL ACTION",
+   "role": "cosponsor",
+   "date": "2018-08-19",
+   "url": "https://legiscan.com/IL/bill/HB5721/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-26",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB5721-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB2378",
+   "title": "POLICE AND COMMUNITY RELATIONS",
+   "role": "cosponsor",
+   "date": "2018-08-19",
+   "url": "https://legiscan.com/IL/bill/SB2378/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-24",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB2378-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th",
+   "year": "2018",
+   "identifier": "SB 2925",
+   "title": "ENFORCEMENT TRAINING-SCHOOL",
+   "role": "cosponsor",
+   "date": "2018-08-19",
+   "url": "https://openstates.org/il/bills/100th/SB2925/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2018-05-25",
+     "motion": "Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB2925-2018"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB4348",
+   "title": "UNIDENTIFIED HUMAN REMAINS",
+   "role": "cosponsor",
+   "date": "2018-08-17",
+   "url": "https://legiscan.com/IL/bill/HB4348/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-19",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB4348-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB4965",
+   "title": "CHILD CARE SERVICE-ELIGIBILITY",
+   "role": "cosponsor",
+   "date": "2018-08-17",
+   "url": "https://legiscan.com/IL/bill/HB4965/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-20",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB4965-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB5544",
+   "title": "IL COUNCIL ON WOMEN & GIRLS",
+   "role": "cosponsor",
+   "date": "2018-08-17",
+   "url": "https://legiscan.com/IL/bill/HB5544/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-24",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB5544-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB2559",
+   "title": "EDU LOAN INFO PILOT PROGRAM",
+   "role": "cosponsor",
+   "date": "2018-08-17",
+   "url": "https://legiscan.com/IL/bill/SB2559/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-21",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB2559-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB2579",
+   "title": "JUV CT-REPORT ON FISCAL IMPACT",
+   "role": "cosponsor",
+   "date": "2018-08-17",
+   "url": "https://legiscan.com/IL/bill/SB2579/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-30",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB2579-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB3489",
+   "title": "VIOLENT OFFENDER AGNST YOUTH",
+   "role": "cosponsor",
+   "date": "2018-08-17",
+   "url": "https://legiscan.com/IL/bill/SB3489/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-30",
+     "motion": "Motion in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB3489-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB4885",
+   "title": "CHILD CARE-INTACT FAMILIES",
+   "role": "cosponsor",
+   "date": "2018-08-14",
+   "url": "https://legiscan.com/IL/bill/HB4885/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-23",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB4885-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB4710",
+   "title": "HIGHER ED-CREDITCARD MARKETING",
+   "role": "cosponsor",
+   "date": "2018-08-13",
+   "url": "https://legiscan.com/IL/bill/HB4710/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-26",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB4710-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB5202",
+   "title": "GOMB-BUDGET COMMISSION",
+   "role": "cosponsor",
+   "date": "2018-08-13",
+   "url": "https://legiscan.com/IL/bill/HB5202/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-26",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB5202-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB5771",
+   "title": "SCH CD-PRE-K-CHRONIC ABSENCE",
+   "role": "cosponsor",
+   "date": "2018-08-13",
+   "url": "https://legiscan.com/IL/bill/HB5771/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-19",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB5771-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th",
+   "year": "2018",
+   "identifier": "SB 2225",
+   "title": "VEH CD-DESERT STORM PLATES",
+   "role": "cosponsor",
+   "date": "2018-08-13",
+   "url": "https://openstates.org/il/bills/100th/SB2225/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2018-05-22",
+     "motion": "Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB2225-2018"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB4226",
+   "title": "SCHOOLS-CONCUSSION PROTOCOL",
+   "role": "cosponsor",
+   "date": "2018-08-10",
+   "url": "https://legiscan.com/IL/bill/HB4226/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-24",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB4226-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB5245",
+   "title": "SEXUAL ASSAULT-TREATMENT",
+   "role": "cosponsor",
+   "date": "2018-08-10",
+   "url": "https://legiscan.com/IL/bill/HB5245/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-27",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB5245-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB5341",
+   "title": "CRIM ID-FINANCIAL OBLIGATIONS",
+   "role": "cosponsor",
+   "date": "2018-08-10",
+   "url": "https://legiscan.com/IL/bill/HB5341/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-24",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB5341-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th",
+   "year": "2018",
+   "identifier": "SB 2281",
+   "title": "DCEO-ENTREPRENEUR PERMIT",
+   "role": "cosponsor",
+   "date": "2018-08-10",
+   "url": "https://openstates.org/il/bills/100th/SB2281/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2018-05-18",
+     "motion": "Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB2281-2018"
+  },
+  {
+   "state": "IL",
+   "session": "100th",
+   "year": "2018",
+   "identifier": "SB 2330",
+   "title": "NAME CHANGE-DOMESTIC VIOLENCE",
+   "role": "cosponsor",
+   "date": "2018-08-10",
+   "url": "https://openstates.org/il/bills/100th/SB2330/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2018-05-18",
+     "motion": "Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB2330-2018"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB4927",
+   "title": "SCH CD-CHI-TEACHER EVALUATIONS",
+   "role": "cosponsor",
+   "date": "2018-08-03",
+   "url": "https://legiscan.com/IL/bill/HB4927/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-26",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB4927-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB5148",
+   "title": "SCH CD-SEX ED-SEXUAL CONSENT",
+   "role": "cosponsor",
+   "date": "2018-08-03",
+   "url": "https://legiscan.com/IL/bill/HB5148/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-24",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB5148-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th",
+   "year": "2018",
+   "identifier": "HB 5597",
+   "title": "CUSTODIAL SEXUAL MISCONDUCT",
+   "role": "cosponsor",
+   "date": "2018-08-03",
+   "url": "https://openstates.org/il/bills/100th/HB5597/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2018-04-20",
+     "motion": "Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB5597-2018"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB3004",
+   "title": "BIRTH RECORDS-DEPT JUV JUST",
+   "role": "cosponsor",
+   "date": "2018-08-03",
+   "url": "https://legiscan.com/IL/bill/SB3004/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-21",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB3004-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB0066",
+   "title": "ROUTE 66 CENTENNIAL COMMISSION",
+   "role": "cosponsor",
+   "date": "2018-07-31",
+   "url": "https://legiscan.com/IL/bill/HB0066/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-02-23",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB0066-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th",
+   "year": "2018",
+   "identifier": "SB 1851",
+   "title": "MEDICAID-MC/DD FACILITIES",
+   "role": "cosponsor",
+   "date": "2018-07-27",
+   "url": "https://openstates.org/il/bills/100th/SB1851/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2018-05-30",
+     "motion": "Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB1851-2018"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB0351",
+   "title": "SNAP-ELIGIBILITY-STUDENTS",
+   "role": "cosponsor",
+   "date": "2018-07-20",
+   "url": "https://legiscan.com/IL/bill/SB0351/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-27",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB0351-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB2354",
+   "title": "LETHAL ORDER OF PROTECTION",
+   "role": "cosponsor",
+   "date": "2018-07-16",
+   "url": "https://legiscan.com/IL/bill/HB2354/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-23",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB2354-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB4095",
+   "title": "CREDIT FREEZE-NO FEE ALLOWED",
+   "role": "cosponsor",
+   "date": "2018-06-08",
+   "url": "https://legiscan.com/IL/bill/HB4095/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-10-26",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB4095-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th",
+   "year": "2018",
+   "identifier": "SJR CA4",
+   "title": "US CONST EQUAL RIGHTS AMEND",
+   "role": "cosponsor",
+   "date": "2018-05-31",
+   "url": "https://openstates.org/il/bills/100th/SJRCA4/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2018-05-30",
+     "motion": "Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SJRCA4-2018"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 2350",
+   "title": "SCHOOL LAW ENFORCEMENT DRILL",
+   "role": null,
+   "date": "2018-05-30",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=2350&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-30",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB2350-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 2432",
+   "title": "SUMMONS/FORECLOSURE PROCEEDS",
+   "role": null,
+   "date": "2018-05-30",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=2432&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-30",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB2432-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 2773",
+   "title": "PROPERTY ASSESSED CLEAN ENERGY",
+   "role": null,
+   "date": "2018-05-30",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=2773&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-30",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB2773-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 3062",
+   "title": "IDPH-BONE MARROW REGISTRY",
+   "role": null,
+   "date": "2018-05-30",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=3062&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-30",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB3062-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 3488",
+   "title": "ANTI-REGISTRY PROGRAM ACT",
+   "role": null,
+   "date": "2018-05-30",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=3488&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-30",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB3488-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 3536",
+   "title": "SCH CD-PRE-K-CHRONIC ABSENCE",
+   "role": null,
+   "date": "2018-05-30",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=3536&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-30",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB3536-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HR1025",
+   "title": "PROGRESSIVE INCOME TAX-SUPPORT",
+   "role": "cosponsor",
+   "date": "2018-05-29",
+   "url": "https://legiscan.com/IL/bill/HR1025/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-29",
+     "motion": "Motion in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HR1025-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 3466",
+   "title": "SCH CD-TRUANT",
+   "role": null,
+   "date": "2018-05-29",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=3466&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-29",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB3466-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 3509",
+   "title": "MUNI CD-POLICE CITATION QUOTAS",
+   "role": null,
+   "date": "2018-05-29",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=3509&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-29",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB3509-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 2482",
+   "title": "VEH CD-SCHOOL BUS-TRANSPORT",
+   "role": null,
+   "date": "2018-05-28",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=2482&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-28",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB2482-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 3105",
+   "title": "DCFS-LAW ENFORCEMENT ASSIST",
+   "role": null,
+   "date": "2018-05-28",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=3105&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-28",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB3105-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 3119",
+   "title": "PEN CD-IMRF-POLICE CHIEFS",
+   "role": null,
+   "date": "2018-05-28",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=3119&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-28",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB3119-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 3136",
+   "title": "ZERO TOLERANCE-ST POLICE&DOC",
+   "role": null,
+   "date": "2018-05-28",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=3136&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-28",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB3136-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 3263",
+   "title": "STATE POLICE-AUXILIARY POLICE",
+   "role": null,
+   "date": "2018-05-28",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=3263&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-28",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB3263-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 3290",
+   "title": "MEDICAID-NURSING HOME RESIDENT",
+   "role": null,
+   "date": "2018-05-28",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=3290&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-28",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB3290-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 2907",
+   "title": "STATE POLICE-RAP BACK SERVICE",
+   "role": null,
+   "date": "2018-05-25",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=2907&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-25",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB2907-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 3041",
+   "title": "COMMUNITY CARE-DEVELOP DISABIL",
+   "role": null,
+   "date": "2018-05-25",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=3041&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-25",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB3041-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 3046",
+   "title": "STATE INSURANCE-ENROLLMENT",
+   "role": null,
+   "date": "2018-05-25",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=3046&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-25",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB3046-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HR1071",
+   "title": "RECOGNIZE-MEGAN BUGG",
+   "role": "cosponsor",
+   "date": "2018-05-24",
+   "url": "https://legiscan.com/IL/bill/HR1071/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HR1071-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 2585",
+   "title": "VEH CD-REG PLATES-IL ST POLICE",
+   "role": null,
+   "date": "2018-05-24",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=2585&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-24",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB2585-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 2640",
+   "title": "STATE POLICE-FIREARMS",
+   "role": null,
+   "date": "2018-05-24",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=2640&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-24",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB2640-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 2491",
+   "title": "MEDICAID-DENTAL HYGIENIST",
+   "role": null,
+   "date": "2018-05-23",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=2491&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-23",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB2491-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 2226",
+   "title": "EPINEPHRINE LIABILITY-POLICE",
+   "role": null,
+   "date": "2018-05-22",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=2226&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-22",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB2226-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 2543",
+   "title": "MOSQUITO DIST-CONSOLIDATION",
+   "role": null,
+   "date": "2018-05-21",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=2543&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-21",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB2543-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 2606",
+   "title": "PROCURE-FOOD DONATION POLICY",
+   "role": null,
+   "date": "2018-05-21",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=2606&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-21",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB2606-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 2433",
+   "title": "CURRENCY EXCHANGE - CHECKS",
+   "role": null,
+   "date": "2018-05-18",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=2433&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-18",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB2433-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 2446",
+   "title": "MEDICAID-TELEPSYCHIATRY",
+   "role": null,
+   "date": "2018-05-18",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=2446&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-18",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB2446-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HR0853",
+   "title": "COMPUTER SCIENCE AND CODING",
+   "role": "cosponsor",
+   "date": "2018-05-17",
+   "url": "https://legiscan.com/IL/bill/HR0853/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HR0853-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HR0885",
+   "title": "IDOC COMMITMENT TO PREA",
+   "role": "cosponsor",
+   "date": "2018-05-17",
+   "url": "https://legiscan.com/IL/bill/HR0885/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HR0885-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th",
+   "year": "2018",
+   "identifier": "HR 870",
+   "title": "US CONSTITUTION-14TH AMENDMENT",
+   "role": "cosponsor",
+   "date": "2018-05-17",
+   "url": "https://openstates.org/il/bills/100th/HR870/",
+   "source": "Open States",
+   "votes": [],
+   "key": "IL-HR870-2018"
+  },
+  {
+   "state": "IL",
+   "session": "100th",
+   "year": "2018",
+   "identifier": "HR 897",
+   "title": "SCREEN DISABLED FOR ABUSE",
+   "role": "cosponsor",
+   "date": "2018-05-17",
+   "url": "https://openstates.org/il/bills/100th/HR897/",
+   "source": "Open States",
+   "votes": [],
+   "key": "IL-HR897-2018"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 1008",
+   "title": "VEH CD-DIESEL EMISSIONS",
+   "role": null,
+   "date": "2018-05-17",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=1008&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-17",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB1008-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB1468",
+   "title": "CRIMINAL LAW-TECH",
+   "role": "cosponsor",
+   "date": "2018-05-14",
+   "url": "https://legiscan.com/IL/bill/HB1468/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-02-28",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB1468-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HR0755",
+   "title": "DELAY MEDICAID HLTH CHOICE",
+   "role": "cosponsor",
+   "date": "2018-05-10",
+   "url": "https://legiscan.com/IL/bill/HR0755/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HR0755-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HR0837",
+   "title": "US CENSUS-CITIZENSHIP QUESTION",
+   "role": "cosponsor",
+   "date": "2018-05-10",
+   "url": "https://legiscan.com/IL/bill/HR0837/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-10",
+     "motion": "Motion in House",
+     "option": "yes",
+     "result": "fail"
+    }
+   ],
+   "key": "IL-HR0837-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HR0841",
+   "title": "SCHOOL-BASED HEALTH CARE MONTH",
+   "role": "cosponsor",
+   "date": "2018-05-10",
+   "url": "https://legiscan.com/IL/bill/HR0841/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HR0841-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HR0849",
+   "title": "CHILD ABUSE PREVENTION MONTH",
+   "role": "cosponsor",
+   "date": "2018-05-10",
+   "url": "https://legiscan.com/IL/bill/HR0849/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HR0849-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HR1042",
+   "title": "RECOGNIZE-TOM VANDERPOEL",
+   "role": "cosponsor",
+   "date": "2018-05-09",
+   "url": "https://legiscan.com/IL/bill/HR1042/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HR1042-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HR1045",
+   "title": "CONGRATS-LOYOLA UNIVERSITY",
+   "role": "cosponsor",
+   "date": "2018-05-09",
+   "url": "https://legiscan.com/IL/bill/HR1045/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HR1045-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 4658",
+   "title": "SCH CD-MENTAL HEALTH AWARENESS",
+   "role": null,
+   "date": "2018-04-27",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=4658&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-27",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB4658-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 5203",
+   "title": "POLICE-VICTIM SENSITIVITY",
+   "role": null,
+   "date": "2018-04-27",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=5203&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-27",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB5203-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 5253",
+   "title": "SMALL BUS-ECON IMPACT ANALYSIS",
+   "role": null,
+   "date": "2018-04-27",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=5253&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-27",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB5253-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 5308",
+   "title": "MEDICAID-INMATES-NO CO-PAY",
+   "role": null,
+   "date": "2018-04-27",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=5308&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-27",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB5308-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 5572",
+   "title": "SCHOOL DISTRICT DEBT CONTROL",
+   "role": null,
+   "date": "2018-04-27",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=5572&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-27",
+     "motion": "Third Reading in House",
+     "option": "no",
+     "result": "fail"
+    }
+   ],
+   "key": "IL-HB5572-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 5777",
+   "title": "MUNI-UNION OF CONTIGUOUS MUNI",
+   "role": null,
+   "date": "2018-04-27",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=5777&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-27",
+     "motion": "Third Reading in House",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB5777-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 3479",
+   "title": "MEDICAID-MCCN-PHARMACY RATES",
+   "role": null,
+   "date": "2018-04-26",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=3479&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-26",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB3479-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 4771",
+   "title": "MEDICAID-LONG-TERM CARE-DOCS",
+   "role": null,
+   "date": "2018-04-26",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=4771&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-26",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB4771-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 5599",
+   "title": "CHILD CARE-INCOME THRESHOLD",
+   "role": null,
+   "date": "2018-04-26",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=5599&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-26",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB5599-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 5856",
+   "title": "PUBLIC TRANSIT TOLL EXEMPTION",
+   "role": null,
+   "date": "2018-04-26",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=5856&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-26",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB5856-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th",
+   "year": "2018",
+   "identifier": "SB 1657",
+   "title": "GUN DEALER LICENSING",
+   "role": "cosponsor",
+   "date": "2018-04-26",
+   "url": "https://openstates.org/il/bills/100th/SB1657/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2018-02-28",
+     "motion": "Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB1657-2018"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 5054",
+   "title": "VEH CD-TOLL HGHWY-SPEED LIMITS",
+   "role": null,
+   "date": "2018-04-25",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=5054&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-25",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB5054-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 5770",
+   "title": "SCH CD-MENTAL HEALTH SERVICES",
+   "role": null,
+   "date": "2018-04-25",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=5770&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-25",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB5770-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 4345",
+   "title": "FIREFIGHTER MENTAL HEALTH DAY",
+   "role": null,
+   "date": "2018-04-24",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=4345&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-24",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB4345-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 5141",
+   "title": "CURRENCY EXCHANGE-PROPERTY",
+   "role": null,
+   "date": "2018-04-24",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=5141&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-24",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB5141-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 5155",
+   "title": "ADOPTION ACT-CONSENT FORMS",
+   "role": null,
+   "date": "2018-04-24",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=5155&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-24",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB5155-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 5042",
+   "title": "VEH CD-COURT ORDER RESCISSION",
+   "role": null,
+   "date": "2018-04-23",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=5042&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-23",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB5042-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 5795",
+   "title": "SCH CD-TRUANT DEFN",
+   "role": null,
+   "date": "2018-04-20",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=5795&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-20",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB5795-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 4467",
+   "title": "HIGHER ED-POLICE/FIRE GRANT",
+   "role": null,
+   "date": "2018-04-19",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=4467&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-19",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB4467-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 5490",
+   "title": "PENCD-DNST POL-CHIEF OF POLICE",
+   "role": null,
+   "date": "2018-04-19",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=5490&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-19",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB5490-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 5553",
+   "title": "BLOCKCHAIN TECHNOLOGY ACT",
+   "role": null,
+   "date": "2018-04-19",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=5553&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-19",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB5553-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 4397",
+   "title": "STUDENT LOAN SERVICER-DEBT",
+   "role": null,
+   "date": "2018-04-13",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=4397&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-13",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB4397-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 5057",
+   "title": "STATE POLICE-TRUCK INSPECTION",
+   "role": null,
+   "date": "2018-04-12",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=5057&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-12",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB5057-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 4796",
+   "title": "ORDER PROTECT-ADOPTION/FOSTER",
+   "role": null,
+   "date": "2018-04-11",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=4796&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-11",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB4796-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th",
+   "year": "2018",
+   "identifier": "HB 5568",
+   "title": "SCH CD-ART EDU TEACH LICENSE",
+   "role": "cosponsor",
+   "date": "2018-04-11",
+   "url": "https://openstates.org/il/bills/100th/HB5568/",
+   "source": "Open States",
+   "votes": [],
+   "key": "IL-HB5568-2018"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HR0787",
+   "title": "PAY EQUITY DAY",
+   "role": "cosponsor",
+   "date": "2018-04-10",
+   "url": "https://legiscan.com/IL/bill/HR0787/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HR0787-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HR0796",
+   "title": "CPS BOARD-ELECTED",
+   "role": "cosponsor",
+   "date": "2018-04-10",
+   "url": "https://legiscan.com/IL/bill/HR0796/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HR0796-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB1573",
+   "title": "DHFS-CONTRACTS-MANAGED CARE",
+   "role": "cosponsor",
+   "date": "2018-03-12",
+   "url": "https://legiscan.com/IL/bill/SB1573/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-02-28",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB1573-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB1773",
+   "title": "DHFS-HOSPITALS-PAYMENTS",
+   "role": "cosponsor",
+   "date": "2018-03-12",
+   "url": "https://legiscan.com/IL/bill/SB1773/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-02-28",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB1773-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HR0809",
+   "title": "FENTANYL EXPOSURE",
+   "role": "cosponsor",
+   "date": "2018-03-08",
+   "url": "https://legiscan.com/IL/bill/HR0809/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HR0809-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 4743",
+   "title": "EQUAL PAY AFRICAN AMERICANS",
+   "role": null,
+   "date": "2018-03-07",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=4743&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-03-07",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB4743-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB1424",
+   "title": "PUBLIC AID-TECH",
+   "role": "cosponsor",
+   "date": "2018-02-15",
+   "url": "https://legiscan.com/IL/bill/HB1424/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-05-30",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB1424-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th",
+   "year": "2018",
+   "identifier": "HB 1479",
+   "title": "CRIMINAL LAW-TECH",
+   "role": "cosponsor",
+   "date": "2018-01-16",
+   "url": "https://openstates.org/il/bills/100th/HB1479/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2017-06-30",
+     "motion": "Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB1479-2018"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB2462",
+   "title": "EQUAL PAY ACT-WAGE HISTORY",
+   "role": "cosponsor",
+   "date": "2017-12-11",
+   "url": "https://legiscan.com/IL/bill/HB2462/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-26",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-10-25",
+     "motion": "Motion in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB2462-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th",
+   "year": "2017",
+   "identifier": "SB 402",
+   "title": "EMERGENCY TELEPHONE SYSTEM",
+   "role": "cosponsor",
+   "date": "2017-11-16",
+   "url": "https://openstates.org/il/bills/100th/SB402/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2017-11-07",
+     "motion": "Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB402-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB0302",
+   "title": "LIFE INS-UNCLAIMED BENEFITS",
+   "role": "cosponsor",
+   "date": "2017-11-09",
+   "url": "https://legiscan.com/IL/bill/HB0302/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-25",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-05-31",
+     "motion": "Concurrence in House",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-10-25",
+     "motion": "Motion in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB0302-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB2977",
+   "title": "SCH CD-CURSIVE WRITING",
+   "role": "cosponsor",
+   "date": "2017-11-09",
+   "url": "https://legiscan.com/IL/bill/HB2977/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-05",
+     "motion": "Motion in House",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-04-26",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-06-25",
+     "motion": "Concurrence in House",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-10-25",
+     "motion": "Motion in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB2977-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB3298",
+   "title": "SCH CD-BUDGET-CLASSRM TEACHING",
+   "role": "cosponsor",
+   "date": "2017-11-09",
+   "url": "https://legiscan.com/IL/bill/HB3298/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-28",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-10-25",
+     "motion": "Motion in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB3298-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB3649",
+   "title": "ST FINANCE-CURRENT LIABILITIES",
+   "role": "cosponsor",
+   "date": "2017-11-09",
+   "url": "https://legiscan.com/IL/bill/HB3649/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-28",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-10-25",
+     "motion": "Motion in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB3649-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th",
+   "year": "2017",
+   "identifier": "SB 1351",
+   "title": "STUDENT LOAN SERVICING RIGHTS",
+   "role": "cosponsor",
+   "date": "2017-11-08",
+   "url": "https://openstates.org/il/bills/100th/SB1351/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2017-05-31",
+     "motion": "Third Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-11-07",
+     "motion": "Motion",
+     "option": "yes",
+     "result": "fail"
+    }
+   ],
+   "key": "IL-SB1351-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th",
+   "year": "2017",
+   "identifier": "SB 81",
+   "title": "MINIMUM WAGE-EMPLOYEE",
+   "role": "cosponsor",
+   "date": "2017-11-08",
+   "url": "https://openstates.org/il/bills/100th/SB81/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2017-05-30",
+     "motion": "Third Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-05-30",
+     "motion": "Motion",
+     "option": "yes",
+     "result": "fail"
+    }
+   ],
+   "key": "IL-SB81-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th",
+   "year": "2017",
+   "identifier": "HB 3904",
+   "title": "CD CORR-WOMENS CORRECTION",
+   "role": "cosponsor",
+   "date": "2017-11-07",
+   "url": "https://openstates.org/il/bills/100th/HB3904/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2017-06-27",
+     "motion": "Concurrence, Amendment 1",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-04-26",
+     "motion": "Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB3904-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HJR0083",
+   "title": "SEXUAL HARASSMENT IN GOV.",
+   "role": "cosponsor",
+   "date": "2017-11-07",
+   "url": "https://legiscan.com/IL/bill/HJR0083/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-11-07",
+     "motion": "Motion in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HJR0083-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HJR0086",
+   "title": "RACISM IN STATE GOVERNMENT",
+   "role": "cosponsor",
+   "date": "2017-11-07",
+   "url": "https://legiscan.com/IL/bill/HJR0086/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-11-07",
+     "motion": "Motion in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HJR0086-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HR0687",
+   "title": "TASK FORCE-SEXUAL HARASSMENT",
+   "role": "cosponsor",
+   "date": "2017-11-07",
+   "url": "https://legiscan.com/IL/bill/HR0687/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-11-07",
+     "motion": "Motion in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HR0687-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 868",
+   "title": "ORGAN DONOR REGISTRY-AGE 16",
+   "role": null,
+   "date": "2017-11-07",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=868&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-11-07",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB868-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th",
+   "year": "2017",
+   "identifier": "HB 3167",
+   "title": "DHS-CHILDHOOD WORKFORCE STUDY",
+   "role": "cosponsor",
+   "date": "2017-10-27",
+   "url": "https://openstates.org/il/bills/100th/HB3167/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2017-04-24",
+     "motion": "Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB3167-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB3376",
+   "title": "DHS-HOME CARE CONSUMER RIGHTS",
+   "role": "cosponsor",
+   "date": "2017-10-27",
+   "url": "https://legiscan.com/IL/bill/HB3376/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-05-25",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB3376-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB3449",
+   "title": "GEOLOCATION PRIVACY PROTECTION",
+   "role": "cosponsor",
+   "date": "2017-10-27",
+   "url": "https://legiscan.com/IL/bill/HB3449/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-27",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-06-27",
+     "motion": "Concurrence in House",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-06-27",
+     "motion": "Concurrence in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB3449-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB0040",
+   "title": "ABORTION-VARIOUS",
+   "role": "cosponsor",
+   "date": "2017-09-28",
+   "url": "https://legiscan.com/IL/bill/HB0040/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-25",
+     "motion": "Motion in House",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-04-25",
+     "motion": "Motion in House",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-04-25",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB0040-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB0270",
+   "title": "INVESTIGATIONS OF POLICE",
+   "role": "cosponsor",
+   "date": "2017-09-22",
+   "url": "https://legiscan.com/IL/bill/HB0270/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-27",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-07-06",
+     "motion": "Concurrence in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB0270-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB0690",
+   "title": "DAY & TEMPORARY LABORERS",
+   "role": "cosponsor",
+   "date": "2017-09-22",
+   "url": "https://legiscan.com/IL/bill/HB0690/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-27",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-06-25",
+     "motion": "Concurrence in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB0690-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB2589",
+   "title": "CD CORR-DCFS-AFTERCARE-REV",
+   "role": "cosponsor",
+   "date": "2017-09-22",
+   "url": "https://legiscan.com/IL/bill/HB2589/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-28",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-06-27",
+     "motion": "Concurrence in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB2589-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB2993",
+   "title": "SCH CD-SCHOOL-GROWN PRODUCE",
+   "role": "cosponsor",
+   "date": "2017-09-15",
+   "url": "https://legiscan.com/IL/bill/HB2993/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-30",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-06-25",
+     "motion": "Concurrence in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB2993-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB3157",
+   "title": "AGRICULTURE-FOOD DESERTS",
+   "role": "cosponsor",
+   "date": "2017-09-08",
+   "url": "https://legiscan.com/IL/bill/HB3157/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-27",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-06-25",
+     "motion": "Concurrence in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB3157-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th",
+   "year": "2017",
+   "identifier": "SB 1933",
+   "title": "ELEC-AUTO VOTER REGISTRATION",
+   "role": "cosponsor",
+   "date": "2017-08-28",
+   "url": "https://openstates.org/il/bills/100th/SB1933/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2017-05-29",
+     "motion": "Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB1933-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th",
+   "year": "2017",
+   "identifier": "SB 31",
+   "title": "LAW ENFORCEMENT-IMMIGRATION",
+   "role": "cosponsor",
+   "date": "2017-08-28",
+   "url": "https://openstates.org/il/bills/100th/SB31/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2017-05-29",
+     "motion": "Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB31-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB0243",
+   "title": "SCH-POLICE JOB TRAINING PROG",
+   "role": "cosponsor",
+   "date": "2017-08-25",
+   "url": "https://legiscan.com/IL/bill/HB0243/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-28",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB0243-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB0736",
+   "title": "DHS-SMALL BUSINESS GRANT PGRAM",
+   "role": "cosponsor",
+   "date": "2017-08-25",
+   "url": "https://legiscan.com/IL/bill/HB0736/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-15",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB0736-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB1785",
+   "title": "BIRTH CERT-SEX DESIGNATION",
+   "role": "cosponsor",
+   "date": "2017-08-25",
+   "url": "https://legiscan.com/IL/bill/HB1785/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-05-25",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB1785-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB3213",
+   "title": "CHILD CARE-EDUCATION/TRAINING",
+   "role": "cosponsor",
+   "date": "2017-08-25",
+   "url": "https://legiscan.com/IL/bill/HB3213/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-30",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB3213-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB0057",
+   "title": "PROTECTION ORDER-PHONE SERVICE",
+   "role": "cosponsor",
+   "date": "2017-08-25",
+   "url": "https://legiscan.com/IL/bill/SB0057/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-05-30",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB0057-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB0058",
+   "title": "POLICE SHOOTING-DRUG TEST",
+   "role": "sponsor",
+   "date": "2017-08-25",
+   "url": "https://legiscan.com/IL/bill/SB0058/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-05-30",
+     "motion": "Third Reading in House",
+     "option": "nv",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB0058-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB0314",
+   "title": "REGULATION-TECH",
+   "role": "cosponsor",
+   "date": "2017-08-25",
+   "url": "https://legiscan.com/IL/bill/SB0314/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-05-30",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB0314-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th",
+   "year": "2017",
+   "identifier": "SB 1267",
+   "title": "RAILROAD SUPPLIER DIVERSITY",
+   "role": "cosponsor",
+   "date": "2017-08-25",
+   "url": "https://openstates.org/il/bills/100th/SB1267/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2017-05-29",
+     "motion": "Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB1267-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB1567",
+   "title": "EDGE-REPORTS",
+   "role": "cosponsor",
+   "date": "2017-08-25",
+   "url": "https://legiscan.com/IL/bill/SB1567/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-05-29",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB1567-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB1696",
+   "title": "MUSLIM ADVISORY COUNCIL",
+   "role": "cosponsor",
+   "date": "2017-08-25",
+   "url": "https://legiscan.com/IL/bill/SB1696/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-05-30",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB1696-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB1761",
+   "title": "CRIM CD-SEXUAL ORIENTATION",
+   "role": "cosponsor",
+   "date": "2017-08-25",
+   "url": "https://legiscan.com/IL/bill/SB1761/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-05-31",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB1761-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th",
+   "year": "2017",
+   "identifier": "SB 282",
+   "title": "ESTHER GOLAR DAY",
+   "role": "cosponsor",
+   "date": "2017-08-25",
+   "url": "https://openstates.org/il/bills/100th/SB282/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2017-05-30",
+     "motion": "Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB282-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th",
+   "year": "2017",
+   "identifier": "SB 473",
+   "title": "PROP TX-HOMESTEAD EXEMPTION",
+   "role": "cosponsor",
+   "date": "2017-08-25",
+   "url": "https://openstates.org/il/bills/100th/SB473/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2017-05-25",
+     "motion": "Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB473-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB0514",
+   "title": "CRIM ID-IMMEDIATE SEALING",
+   "role": "cosponsor",
+   "date": "2017-08-24",
+   "url": "https://legiscan.com/IL/bill/HB0514/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-05",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB0514-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB2373",
+   "title": "CRIM ID-SEALING ELIGIBILITY",
+   "role": "cosponsor",
+   "date": "2017-08-24",
+   "url": "https://legiscan.com/IL/bill/HB2373/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-27",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB2373-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB3817",
+   "title": "COURTS-TECH",
+   "role": "cosponsor",
+   "date": "2017-08-24",
+   "url": "https://legiscan.com/IL/bill/HB3817/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-27",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-05-31",
+     "motion": "Concurrence in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB3817-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th",
+   "year": "2017",
+   "identifier": "HB 3879",
+   "title": "CRIM JUSTICE INFO-PAPER SYSTEM",
+   "role": "cosponsor",
+   "date": "2017-08-24",
+   "url": "https://openstates.org/il/bills/100th/HB3879/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2017-03-15",
+     "motion": "Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB3879-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th",
+   "year": "2017",
+   "identifier": "SB 1688",
+   "title": "DFPR-CRIMINAL HISTORY",
+   "role": "cosponsor",
+   "date": "2017-08-24",
+   "url": "https://openstates.org/il/bills/100th/SB1688/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2017-05-29",
+     "motion": "Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB1688-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB1781",
+   "title": "CRIM ID-EXPUNGEMENT FEE WAIVER",
+   "role": "cosponsor",
+   "date": "2017-08-24",
+   "url": "https://legiscan.com/IL/bill/SB1781/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-05-30",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB1781-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th",
+   "year": "2017",
+   "identifier": "SB 1882",
+   "title": "ANIMAL WELFARE-MICROCHIPPING",
+   "role": "cosponsor",
+   "date": "2017-08-24",
+   "url": "https://openstates.org/il/bills/100th/SB1882/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2017-05-30",
+     "motion": "Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB1882-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB0155",
+   "title": "REVENUE-TECH",
+   "role": "cosponsor",
+   "date": "2017-08-22",
+   "url": "https://legiscan.com/IL/bill/HB0155/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-30",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-05-31",
+     "motion": "Concurrence in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB0155-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB0375",
+   "title": "POLICE TRAINING",
+   "role": "cosponsor",
+   "date": "2017-08-22",
+   "url": "https://legiscan.com/IL/bill/HB0375/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-24",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB0375-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB2390",
+   "title": "CRIM CD&CD CORR-HATE CRIME",
+   "role": "cosponsor",
+   "date": "2017-08-22",
+   "url": "https://legiscan.com/IL/bill/HB2390/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-28",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB2390-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB3131",
+   "title": "DHS-DEMOGRAPHIC DATA",
+   "role": "cosponsor",
+   "date": "2017-08-22",
+   "url": "https://legiscan.com/IL/bill/HB3131/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-07",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB3131-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB2976",
+   "title": "HIGHER ED SUPPLIER DIVERSITY",
+   "role": "cosponsor",
+   "date": "2017-08-18",
+   "url": "https://legiscan.com/IL/bill/HB2976/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-16",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB2976-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB3110",
+   "title": "SOCIAL SRVCS CONTRACT NOTICE",
+   "role": "cosponsor",
+   "date": "2017-08-18",
+   "url": "https://legiscan.com/IL/bill/HB3110/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-16",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB3110-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th",
+   "year": "2017",
+   "identifier": "HB 3165",
+   "title": "CD CORR-DJJ-RESTORATIVE JUSTIC",
+   "role": "cosponsor",
+   "date": "2017-08-18",
+   "url": "https://openstates.org/il/bills/100th/HB3165/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2017-03-16",
+     "motion": "Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB3165-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB3168",
+   "title": "DCFS-INTACT FAMILY SRVCS CASES",
+   "role": "cosponsor",
+   "date": "2017-08-18",
+   "url": "https://legiscan.com/IL/bill/HB3168/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-27",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB3168-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB3169",
+   "title": "DCFS-YOUTH IN CARE",
+   "role": "cosponsor",
+   "date": "2017-08-18",
+   "url": "https://legiscan.com/IL/bill/HB3169/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-15",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB3169-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB3211",
+   "title": "SNAP BENEFITS-COLLEGE STUDENTS",
+   "role": "cosponsor",
+   "date": "2017-08-18",
+   "url": "https://legiscan.com/IL/bill/HB3211/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-30",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB3211-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB3215",
+   "title": "SCH CD-FEMININE HYGIENE PRODCT",
+   "role": "cosponsor",
+   "date": "2017-08-18",
+   "url": "https://legiscan.com/IL/bill/HB3215/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-25",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB3215-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB3502",
+   "title": "HEALTH-TECH",
+   "role": "cosponsor",
+   "date": "2017-08-18",
+   "url": "https://legiscan.com/IL/bill/HB3502/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-27",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB3502-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB3701",
+   "title": "HIGHER ED-MILITARY EXP",
+   "role": "cosponsor",
+   "date": "2017-08-18",
+   "url": "https://legiscan.com/IL/bill/HB3701/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-05",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB3701-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB3709",
+   "title": "MHDDC-MINOR-OUTPATIENT-THERAPY",
+   "role": "cosponsor",
+   "date": "2017-08-18",
+   "url": "https://legiscan.com/IL/bill/HB3709/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-28",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB3709-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th",
+   "year": "2017",
+   "identifier": "HB 3903",
+   "title": "SCH CD-BOOKING STATIONS",
+   "role": "cosponsor",
+   "date": "2017-08-18",
+   "url": "https://openstates.org/il/bills/100th/HB3903/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2017-04-28",
+     "motion": "Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB3903-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB0751",
+   "title": "COUNTIES CD-ENFORCE JUDGMENTS",
+   "role": "sponsor",
+   "date": "2017-08-18",
+   "url": "https://legiscan.com/IL/bill/SB0751/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-05-26",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB0751-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB0889",
+   "title": "JURIES-UNLAWFUL DISCRIMINATION",
+   "role": "cosponsor",
+   "date": "2017-08-18",
+   "url": "https://legiscan.com/IL/bill/SB0889/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-05-28",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB0889-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB1670",
+   "title": "BD & COMM DEMOGRAPHIC INFO",
+   "role": "cosponsor",
+   "date": "2017-08-18",
+   "url": "https://legiscan.com/IL/bill/SB1670/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-05-24",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB1670-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th",
+   "year": "2017",
+   "identifier": "SB 1846",
+   "title": "SCH/HEALTH STATS-ASTHMA",
+   "role": "cosponsor",
+   "date": "2017-08-18",
+   "url": "https://openstates.org/il/bills/100th/SB1846/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2017-05-22",
+     "motion": "Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB1846-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th",
+   "year": "2017",
+   "identifier": "SB 838",
+   "title": "AWARENESS-CANCER IN VETERANS",
+   "role": "cosponsor",
+   "date": "2017-08-18",
+   "url": "https://openstates.org/il/bills/100th/SB838/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2017-05-28",
+     "motion": "Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB838-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th",
+   "year": "2017",
+   "identifier": "HB 2663",
+   "title": "EARLY CHILDHOOD PROGRAM-EXPEL",
+   "role": "cosponsor",
+   "date": "2017-08-14",
+   "url": "https://openstates.org/il/bills/100th/HB2663/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2017-03-29",
+     "motion": "Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB2663-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB1343",
+   "title": "PROBATION OFFICER-TRAINING",
+   "role": "cosponsor",
+   "date": "2017-08-11",
+   "url": "https://legiscan.com/IL/bill/SB1343/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-05-15",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB1343-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB1697",
+   "title": "HUMAN RTS-RELIG-HAIR-CLOTHING",
+   "role": "cosponsor",
+   "date": "2017-08-11",
+   "url": "https://legiscan.com/IL/bill/SB1697/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-05-22",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB1697-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th",
+   "year": "2017",
+   "identifier": "SB 189",
+   "title": "CRIM CD-LIMITATION-SEX OFFENSE",
+   "role": "cosponsor",
+   "date": "2017-08-11",
+   "url": "https://openstates.org/il/bills/100th/SB189/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2017-05-18",
+     "motion": "Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB189-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th",
+   "year": "2017",
+   "identifier": "SB 84",
+   "title": "DHS-TASK FORCE-SERVICE OPTIONS",
+   "role": "cosponsor",
+   "date": "2017-08-11",
+   "url": "https://openstates.org/il/bills/100th/SB84/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2017-05-18",
+     "motion": "Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB84-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB1805",
+   "title": "ORGAN DONOR REGISTRY-AGE 16",
+   "role": "cosponsor",
+   "date": "2017-08-08",
+   "url": "https://legiscan.com/IL/bill/HB1805/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-09",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB1805-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB2369",
+   "title": "SCH CD-BREASTFEEDING",
+   "role": "cosponsor",
+   "date": "2017-08-04",
+   "url": "https://legiscan.com/IL/bill/HB2369/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-24",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB2369-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th",
+   "year": "2017",
+   "identifier": "HB 3164",
+   "title": "LIQUOR-SALE NEAR CHURCH/SCHOOL",
+   "role": "cosponsor",
+   "date": "2017-08-04",
+   "url": "https://openstates.org/il/bills/100th/HB3164/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2017-04-27",
+     "motion": "Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB3164-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th",
+   "year": "2017",
+   "identifier": "SB 55",
+   "title": "BARACK OBAMA DAY",
+   "role": "cosponsor",
+   "date": "2017-08-04",
+   "url": "https://openstates.org/il/bills/100th/SB55/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2017-05-19",
+     "motion": "Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB55-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th",
+   "year": "2017",
+   "identifier": "SB 19",
+   "title": "CD CORR-NUMBER DEPT EMPLOYEES",
+   "role": "cosponsor",
+   "date": "2017-07-06",
+   "url": "https://openstates.org/il/bills/100th/SB19/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2017-04-06",
+     "motion": "Motion",
+     "option": "yes",
+     "result": "fail"
+    },
+    {
+     "date": "2017-04-06",
+     "motion": "Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB19-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB1519",
+   "title": "DJJ-PERSONNEL-QUALIFICATIONS",
+   "role": "cosponsor",
+   "date": "2017-06-30",
+   "url": "https://legiscan.com/IL/bill/SB1519/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-05-18",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB1519-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 1775",
+   "title": "MUNI-GREENHOUSE GAS TASK FORCE",
+   "role": null,
+   "date": "2017-06-29",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=1775&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-06-29",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB1775-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 1905",
+   "title": "COLLECTIVE BARGAINING FREEDOM",
+   "role": null,
+   "date": "2017-06-29",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=1905&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-06-29",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB1905-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HJR 25",
+   "title": "BLOCKCHAIN TASK FORCE",
+   "role": null,
+   "date": "2017-06-28",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=25&GAID=14&DocTypeID=HJR&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-06-28",
+     "motion": "Concurrence in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HJR25-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HR0445",
+   "title": "AM. HEALTH CARE ACT-OPPOSE",
+   "role": "cosponsor",
+   "date": "2017-06-28",
+   "url": "https://legiscan.com/IL/bill/HR0445/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HR0445-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HR0115",
+   "title": "U.S. REFUGEE BAN - CONDEMS",
+   "role": "cosponsor",
+   "date": "2017-06-26",
+   "url": "https://legiscan.com/IL/bill/HR0115/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HR0115-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HR0490",
+   "title": "U.S. CLIMATE ALLIANCE - JOIN",
+   "role": "cosponsor",
+   "date": "2017-06-26",
+   "url": "https://legiscan.com/IL/bill/HR0490/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HR0490-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 1290",
+   "title": "SCH CD-DEBT LIMIT EXCEPTION",
+   "role": null,
+   "date": "2017-06-26",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=1290&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-06-26",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB1290-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 2713",
+   "title": "SOS-BUS CORP-EXPEDITED SERVICE",
+   "role": null,
+   "date": "2017-06-25",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=2713&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-15",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-06-25",
+     "motion": "Concurrence in House",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-06-25",
+     "motion": "Concurrence in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB2713-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 3060",
+   "title": "BIRTH RECORDS-HOMELESS PERSONS",
+   "role": null,
+   "date": "2017-06-25",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=3060&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-15",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-06-25",
+     "motion": "Concurrence in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB3060-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HR0511",
+   "title": "MEMORIAL - COMMISSIONER STEELE",
+   "role": "cosponsor",
+   "date": "2017-06-24",
+   "url": "https://legiscan.com/IL/bill/HR0511/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HR0511-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 213",
+   "title": "SCHOOL CHOICE ACT",
+   "role": null,
+   "date": "2017-06-23",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=213&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-14",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-06-23",
+     "motion": "Concurrence in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB213-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HR0234",
+   "title": "ENVIRONMENTAL JUSTICE AGENDA",
+   "role": "cosponsor",
+   "date": "2017-06-22",
+   "url": "https://legiscan.com/IL/bill/HR0234/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HR0234-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 3",
+   "title": "LOCAL GOVERNMENT CONSOLIDATION",
+   "role": null,
+   "date": "2017-05-31",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=3&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-05-31",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB3-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 1400",
+   "title": "HEALTH CARE WORKER REGISTRY",
+   "role": null,
+   "date": "2017-05-30",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=1400&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-05-30",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB1400-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 1486",
+   "title": "SCH CD-COURSE REQ-BUSES-NURSE",
+   "role": null,
+   "date": "2017-05-30",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=1486&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-05-30",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB1486-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 1884",
+   "title": "RESEARCH DOGS & CATS ADOPTION",
+   "role": null,
+   "date": "2017-05-30",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=1884&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-05-30",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB1884-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB0453",
+   "title": "SAFE SCHOOLS/HEALTHY LEARNING",
+   "role": "cosponsor",
+   "date": "2017-05-29",
+   "url": "https://legiscan.com/IL/bill/SB0453/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-11-08",
+     "motion": "Motion in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB0453-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 567",
+   "title": "EMINENT DOMAIN-MACON/DECATUR",
+   "role": null,
+   "date": "2017-05-26",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=567&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-05-26",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB567-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HR0274",
+   "title": "MEALS ON WHEELS - NO CUTS",
+   "role": "cosponsor",
+   "date": "2017-05-24",
+   "url": "https://legiscan.com/IL/bill/HR0274/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HR0274-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 2028",
+   "title": "VEH CD-SCHOOL BUS-ACTIVITY",
+   "role": null,
+   "date": "2017-05-24",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=2028&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-05-24",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB2028-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 308",
+   "title": "PROFESSIONAL LIC-NONCITIZENS",
+   "role": null,
+   "date": "2017-05-19",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=308&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-05-19",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "fail"
+    }
+   ],
+   "key": "IL-SB308-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 731",
+   "title": "CIV PRO-ZONING BD OF APPEALS",
+   "role": null,
+   "date": "2017-05-19",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=731&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-05-19",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB731-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th",
+   "year": "2017",
+   "identifier": "HB 3180",
+   "title": "FINANCE-PENSION FUND/TREASURER",
+   "role": "cosponsor",
+   "date": "2017-05-15",
+   "url": "https://openstates.org/il/bills/100th/HB3180/",
+   "source": "Open States",
+   "votes": [],
+   "key": "IL-HB3180-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th",
+   "year": "2017",
+   "identifier": "HB 3645",
+   "title": "JUV-REPEAL ADULT CT TRANSFER",
+   "role": "cosponsor",
+   "date": "2017-05-15",
+   "url": "https://openstates.org/il/bills/100th/HB3645/",
+   "source": "Open States",
+   "votes": [],
+   "key": "IL-HB3645-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th",
+   "year": "2017",
+   "identifier": "HB 3646",
+   "title": "SEXUAL ASSAULT EVIDNC TRACKING",
+   "role": "cosponsor",
+   "date": "2017-05-15",
+   "url": "https://openstates.org/il/bills/100th/HB3646/",
+   "source": "Open States",
+   "votes": [],
+   "key": "IL-HB3646-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th",
+   "year": "2017",
+   "identifier": "HB 3756",
+   "title": "MINORITY BUSINESS-CREDIT PROG",
+   "role": "cosponsor",
+   "date": "2017-05-15",
+   "url": "https://openstates.org/il/bills/100th/HB3756/",
+   "source": "Open States",
+   "votes": [],
+   "key": "IL-HB3756-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th",
+   "year": "2017",
+   "identifier": "HB 3777",
+   "title": "PROCUREMENT-LOCAL PREFERENCE",
+   "role": "cosponsor",
+   "date": "2017-05-15",
+   "url": "https://openstates.org/il/bills/100th/HB3777/",
+   "source": "Open States",
+   "votes": [],
+   "key": "IL-HB3777-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th",
+   "year": "2017",
+   "identifier": "HB 3801",
+   "title": "CD CORR-DJJ-PREP AFTERCARE",
+   "role": "cosponsor",
+   "date": "2017-05-15",
+   "url": "https://openstates.org/il/bills/100th/HB3801/",
+   "source": "Open States",
+   "votes": [],
+   "key": "IL-HB3801-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th",
+   "year": "2017",
+   "identifier": "HB 3880",
+   "title": "PRO-SMALL BUSINESS INITIATIVE",
+   "role": "cosponsor",
+   "date": "2017-05-15",
+   "url": "https://openstates.org/il/bills/100th/HB3880/",
+   "source": "Open States",
+   "votes": [],
+   "key": "IL-HB3880-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 2545",
+   "title": "SCH CD-SUICIDE PREVENTION",
+   "role": null,
+   "date": "2017-04-28",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=2545&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-28",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB2545-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 2626",
+   "title": "PARENTAL RIGHTS FOR THE BLIND",
+   "role": null,
+   "date": "2017-04-28",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=2626&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-28",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB2626-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 263",
+   "title": "TANF-ELIGIBILITY-DRUG OFFENSE",
+   "role": null,
+   "date": "2017-04-28",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=263&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-28",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "fail"
+    }
+   ],
+   "key": "IL-HB263-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 2831",
+   "title": "PROPERTY-CLEAN ENERGY",
+   "role": null,
+   "date": "2017-04-28",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=2831&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-28",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB2831-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 3369",
+   "title": "SCH CD-HIGH-SKILLED MANUFACTUR",
+   "role": null,
+   "date": "2017-04-28",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=3369&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-28",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB3369-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 261",
+   "title": "EDUC-HOMELESS CHILD-ASSISTANCE",
+   "role": null,
+   "date": "2017-04-27",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=261&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-27",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB261-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 3095",
+   "title": "STATE POLICE-EDUCATION REQUIRE",
+   "role": null,
+   "date": "2017-04-27",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=3095&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-27",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB3095-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 3407",
+   "title": "FINANCE ACT-BONDS AND DEBT",
+   "role": null,
+   "date": "2017-04-27",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=3407&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-27",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB3407-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 418",
+   "title": "PENCD-POLICE-RETURN TO SERVICE",
+   "role": null,
+   "date": "2017-04-27",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=418&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-27",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB418-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 459",
+   "title": "DEBT CONTROL-TAXPYR PROTECTION",
+   "role": null,
+   "date": "2017-04-27",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=459&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-27",
+     "motion": "Third Reading in House",
+     "option": "no",
+     "result": "fail"
+    }
+   ],
+   "key": "IL-HB459-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HR0346",
+   "title": "RECOGNIZE - RON ORENT",
+   "role": "cosponsor",
+   "date": "2017-04-27",
+   "url": "https://legiscan.com/IL/bill/HR0346/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HR0346-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 3328",
+   "title": "POLICE CHIEF TRAINING-CHICAGO",
+   "role": null,
+   "date": "2017-04-25",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=3328&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-25",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB3328-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 3922",
+   "title": "MUNI-GREENHOUSE GAS TASK FORCE",
+   "role": null,
+   "date": "2017-04-25",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=3922&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-25",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB3922-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HR0334",
+   "title": "RECOGNIZE - SCOUTS-IROQUOIS",
+   "role": "cosponsor",
+   "date": "2017-04-25",
+   "url": "https://legiscan.com/IL/bill/HR0334/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HR0334-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th",
+   "year": "2017",
+   "identifier": "HR 294",
+   "title": "HONOR - CHANCE THE RAPPER",
+   "role": "cosponsor",
+   "date": "2017-04-24",
+   "url": "https://openstates.org/il/bills/100th/HR294/",
+   "source": "Open States",
+   "votes": [],
+   "key": "IL-HR294-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 2426",
+   "title": "SCH CD-PRESCHOOL GRANTS-CHI",
+   "role": null,
+   "date": "2017-04-05",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=2426&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-05",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB2426-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 2505",
+   "title": "SCH CD-DEBT LIMIT EXCEPTION",
+   "role": null,
+   "date": "2017-04-05",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=2505&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-05",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB2505-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 2805",
+   "title": "ELEC CD-VOTE BY MAIL APP",
+   "role": null,
+   "date": "2017-04-05",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=2805&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-05",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB2805-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 2938",
+   "title": "VEH CD-TOLL HGHWY-SPEED LIMITS",
+   "role": null,
+   "date": "2017-04-05",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=2938&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-05",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB2938-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 3907",
+   "title": "SCH-LAW ENFORCEMENT DRILLS",
+   "role": null,
+   "date": "2017-04-05",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=3907&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-05",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB3907-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 3869",
+   "title": "SCH CD-IMPLICIT BIAS TRAINING",
+   "role": null,
+   "date": "2017-04-04",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=3869&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-04",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB3869-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 3212",
+   "title": "HOMELESS MINOR-CONSENT;HOUSING",
+   "role": null,
+   "date": "2017-03-30",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=3212&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-30",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB3212-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 3469",
+   "title": "VEH CD-POLICE&FIRE VEHS-SIREN",
+   "role": null,
+   "date": "2017-03-30",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=3469&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-30",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB3469-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 3784",
+   "title": "SCH CD-DENY ENROLLMENT-TRUANT",
+   "role": null,
+   "date": "2017-03-30",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=3784&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-30",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB3784-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 3914",
+   "title": "VEH CD-PASSING SCHOOL BUS-FINE",
+   "role": null,
+   "date": "2017-03-30",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=3914&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-30",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB3914-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HR0124",
+   "title": "PAY EQUITY DAY",
+   "role": "cosponsor",
+   "date": "2017-03-30",
+   "url": "https://legiscan.com/IL/bill/HR0124/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HR0124-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 481",
+   "title": "NURSE AIDE REGISTRY-TRAINING",
+   "role": null,
+   "date": "2017-03-29",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=481&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-29",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB481-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 496",
+   "title": "TWP CD-TWP CONSOLIDATION",
+   "role": null,
+   "date": "2017-03-29",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=496&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-29",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB496-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 3631",
+   "title": "MINIMUM WAGE LAW BASEBALL",
+   "role": null,
+   "date": "2017-03-23",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=3631&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-23",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB3631-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th",
+   "year": "2017",
+   "identifier": "HR 113",
+   "title": "NO DON SCORE INCREASE",
+   "role": "cosponsor",
+   "date": "2017-03-21",
+   "url": "https://openstates.org/il/bills/100th/HR113/",
+   "source": "Open States",
+   "votes": [],
+   "key": "IL-HR113-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 2661",
+   "title": "EMS-TRANSPORTING POLICE DOGS",
+   "role": null,
+   "date": "2017-03-16",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=2661&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-16",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB2661-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 3106",
+   "title": "SUPREME COURT MARSHAL-POWERS",
+   "role": null,
+   "date": "2017-03-16",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=3106&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-16",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB3106-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 2909",
+   "title": "MEDICAID-EYEGLASSES-SURGERY",
+   "role": null,
+   "date": "2017-03-15",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=2909&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-15",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB2909-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HR0025",
+   "title": "IL ELDER ABUSE AWARENESS DAY",
+   "role": "cosponsor",
+   "date": "2017-03-07",
+   "url": "https://legiscan.com/IL/bill/HR0025/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "IL-HR0025-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HR0032",
+   "title": "ELIMINATE ELDERLY ABUSE",
+   "role": "cosponsor",
+   "date": "2017-03-07",
+   "url": "https://legiscan.com/IL/bill/HR0032/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-07",
+     "motion": "Motion in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HR0032-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 817",
+   "title": "GROUP INSUR-ADOPTION PLACEMENT",
+   "role": null,
+   "date": "2017-02-24",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=817&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-02-24",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB817-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 395",
+   "title": "REAL ID COMPLIANT CARDS",
+   "role": null,
+   "date": "2017-02-23",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=395&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-02-23",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB395-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB2394",
+   "title": "HIGHER ED-IN-STATE STUDENT AID",
+   "role": "cosponsor",
+   "date": "2017-02-03",
+   "url": "https://legiscan.com/IL/bill/HB2394/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-11-08",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "fail"
+    }
+   ],
+   "key": "IL-HB2394-2017"
+  }
+ ]
+}

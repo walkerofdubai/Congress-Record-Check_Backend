@@ -3,7 +3,7 @@ import config from '../data/config.json' with {type:'json'};
 import {getStatus,statement} from './refresh.mjs';
 import {mergeTrades} from './merge.mjs';
 import {SINCE} from './feeds.mjs';
-import {stockHoldings} from '../public/six-scores.js';
+import {stockHoldings,tradeCoverage} from '../public/six-scores.js';
 import {holdingsLead,assetKind} from '../public/holdings.js';
 import {LATE_DAYS} from '../public/grades.js';
 
@@ -59,7 +59,7 @@ export async function getFinanceOverview(env){
       netWorth:annuals.at(-1)||null,
       trades:merged.slice(0,1500),
       tradesUnread:official.flatMap(kind=>own[kind].unread||[]),
-      // For the Rankings page's Big Money Independence and Plays by the Rules: the donor sizes, and whether older trade
+      // For the Rankings page's Big Money Independence and Ethics Record: the donor sizes, and whether older trade
       // reports are still being read (as each profile's disclosure says).
       sizes:own['donor-sizes']||null,tradesMore:official.some(kind=>Number(own[kind].more)>0),
       checkedAt:ownChecked,
@@ -82,8 +82,11 @@ export async function getFinanceOverview(env){
 // reported more than LATE_DAYS after the trade.
 export function cardWealth(own,{cycle=config.cycle,officialFrom=null}={}){
   const annual=ANNUAL_KINDS.map(k=>own[k]).filter(Boolean).sort(newerAnnual).at(-1)||null;
-  const was=annual?(annual.history||[]).find(h=>h&&h.year!=null&&annual.year!=null&&Number(h.year)<Number(annual.year)&&h.low!=null):null;
-  const netWorth=annual&&annual.low!=null?{year:annual.year??null,low:annual.low,high:annual.high??null,url:annual.url||null,was:was?{year:was.year,low:was.low,high:was.high??null}:null}:null;
+  // A report that couldn't be read (filed on paper, or not readable as text) has no assets or debts, which add up to $0:
+  // it's marked unreadable instead, never shown as a $0 net worth (since Nov. 21, 2026), and isn't an earlier year's "was".
+  const was=annual?(annual.history||[]).find(h=>h&&!h.unreadable&&h.year!=null&&annual.year!=null&&Number(h.year)<Number(annual.year)&&h.low!=null):null;
+  const netWorth=annual?.unreadable?{year:annual.year??null,unreadable:true,url:annual.url||null}
+    :annual&&annual.low!=null?{year:annual.year??null,low:annual.low,high:annual.high??null,url:annual.url||null,was:was?{year:was.year,low:was.low,high:was.high??null}:null}:null;
   const lead=annual?holdingsLead(annual):null,held=annual?stockHoldings(annual,lead?.status==='blind-trust'?{status:'blind-trust'}:null):null;
   const stocks=annual?{value:held.value,count:held.count??lead?.stocks??null,year:annual.year??null,blindTrust:!!held.blindTrust,why:held.why||null}:null;
   const sources=TRADE_KINDS.map(k=>own[k]).filter(Boolean);
@@ -106,11 +109,10 @@ export function cardBmi(own,{chamber,job=null,cycle=config.cycle,officialFrom=nu
   const snapshot=snap?{year:snap.year??null,url:snap.url||null,unreadable:!!snap.unreadable,assets:Array.isArray(snap.assets)?snap.assets.filter(a=>assetKind(a)==='stock').map(a=>({name:a.name,type:a.type,value:a.value})):null}:null;
   const kind=chamber==='S'?'trades-senate':'trades-house',sec=own[kind]||null;
   const official=['trades-house','trades-senate'].filter(k=>own[k]),unread=official.flatMap(k=>own[k].unread||[]).length;
-  const ready=!!job&&job.status==='ready'&&!job.stale;
-  const why=!sec?'Their stock trade reports haven\'t been read yet':sec.more?'Their older trade reports are still being read':unread?`${unread} trade report${unread===1?' was':'s were'} filed on paper and can't be read automatically`:!ready?(job?.error||'The latest read of their trade reports hasn\'t finished'):null;
+  const {why,asOf}=tradeCoverage(sec,job,unread);
   const lists=TRADE_KINDS.map(k=>own[k]?.rows).filter(Boolean),since=`${Number(cycle)-1}-01-01`;
   const rows=lists.length?mergeTrades(lists,[],{},{officialFrom}).slice(0,1500).filter(t=>t.official&&String(t.traded||'')>=since).map(t=>[t.traded,t.low??null,t.high??null,t.amount??null]):[];
-  return {sizes,snapshot,trades:{rows,covered:!why,why}};
+  return {sizes,snapshot,trades:{rows,covered:!why,why,...(asOf?{asOf}:{})}};
 }
 export async function getCardWealth(env){
   const kinds=[...ANNUAL_KINDS,...TRADE_KINDS,'donor-sizes'];

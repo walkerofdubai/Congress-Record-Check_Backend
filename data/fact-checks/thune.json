@@ -1,0 +1,32 @@
+{
+ "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
+ "person": "thune",
+ "name": "John Thune",
+ "built": "2026-12-02",
+ "claims": [
+  {
+   "claim": "“Only about 6% of the president’s proposal actually goes\" to infrastructure, meaning \"water, wastewater ... highways, roads, bridges, perhaps broadband.”",
+   "claimant": "John Thune",
+   "date": "2021-04-11",
+   "publisher": "FactCheck.org",
+   "rating": "6% is too low",
+   "url": "https://www.factcheck.org/2021/04/underselling-the-infrastructure-in-infrastructure-plan/"
+  },
+  {
+   "claim": "“80 percent of the (individual mandate) tax falls on those who make $50,000 a year or less.”",
+   "claimant": "John Thune",
+   "date": "2017-11-17",
+   "publisher": "PolitiFact",
+   "rating": "Mostly True",
+   "url": "https://politifact.com/factchecks/2017/nov/17/john-thune/sen-thune-individual-mandate-fine-falls-mainly-peo/"
+  },
+  {
+   "claim": "Said there’s “never been a successful partisan filibuster of a Supreme Court nominee.”",
+   "claimant": "John Thune",
+   "date": "2017-03-31",
+   "publisher": "FactCheck.org",
+   "rating": "Not the Whole Story",
+   "url": "https://www.factcheck.org/2017/03/partisan-spin-gorsuch-vote/"
+  }
+ ]
+}

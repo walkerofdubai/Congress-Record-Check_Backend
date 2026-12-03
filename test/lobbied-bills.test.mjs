@@ -1,4 +1,4 @@
-// Lobbied Bills inside People First's Corporation Compromised (public/lobbied.js, scripts/build-lobbied-bills.mjs): the
+// Lobbied Bills inside Working Families First's Corporation Compromised (public/lobbied.js, scripts/build-lobbied-bills.mjs): the
 // scored bills a top business donor lobbied on, directly or through a coalition, and the side they took on each.
 import test from 'node:test';
 import assert from 'node:assert/strict';

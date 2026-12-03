@@ -1,0 +1,24 @@
+{
+ "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
+ "person": "kelly",
+ "name": "Mark Kelly",
+ "built": "2026-12-02",
+ "claims": [
+  {
+   "claim": "Says Martha McSally “voted to take away money from Fort Huachuca to pay for the border wall.”",
+   "claimant": "Mark Kelly",
+   "date": "2020-10-06",
+   "publisher": "PolitiFact",
+   "rating": "Half True",
+   "url": "https://politifact.com/factchecks/2020/oct/14/mark-kelly/kellys-claim-mcsally-voted-take-money-az-military/"
+  },
+  {
+   "claim": "Says Sen. Martha McSally “supported a plan to turn Medicare into a voucher program and ‘shift costs’ onto seniors” and “even supported raising the retirement age.”",
+   "claimant": "Mark Kelly",
+   "date": "2020-09-02",
+   "publisher": "PolitiFact",
+   "rating": "Mostly True",
+   "url": "https://politifact.com/factchecks/2020/sep/14/mark-kelly/fact-checking-mark-kelly-martha-mcsallys-stance-me/"
+  }
+ ]
+}

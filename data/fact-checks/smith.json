@@ -1,0 +1,32 @@
+{
+ "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
+ "person": "smith",
+ "name": "Tina Smith",
+ "built": "2026-12-02",
+ "claims": [
+  {
+   "claim": "“Taking into account inflation, the federal minimum wage is actually worth less than what it was worth 50 years ago.”",
+   "claimant": "Tina Smith",
+   "date": "2018-05-22",
+   "publisher": "PolitiFact",
+   "rating": "True",
+   "url": "https://politifact.com/factchecks/2018/may/22/tina-smith/minimum-wage-worth-less-now-50-years-ago/"
+  },
+  {
+   "claim": "“On average, American women only earn 80 cents for every dollar a man earns for doing the same job.”",
+   "claimant": "Tina Smith",
+   "date": "2018-04-13",
+   "publisher": "PolitiFact",
+   "rating": "Mostly False",
+   "url": "https://politifact.com/factchecks/2018/apr/13/tina-smith/do-women-get-only-80-percent-pay-men-do-same-job/"
+  },
+  {
+   "claim": "A Republican bill \"would ban abortion after 20 weeks, with no exception to protect a woman’s health and no exceptions for survivors of rape and incest.\"",
+   "claimant": "Tina Smith",
+   "date": "2018-02-05",
+   "publisher": "The Washington Post",
+   "rating": "Mostly false",
+   "url": "https://www.washingtonpost.com/news/fact-checker/wp/2018/02/05/do-republicans-want-to-ban-abortion-after-20-weeks-with-no-exceptions/"
+  }
+ ]
+}

@@ -1,0 +1,732 @@
+{
+ "about": "Tags for House members without a Trustworthy grade (batch 2: the next ten with the most campaign-site candidates), each a sentence from their campaign website that commits them, picked by hand from the candidates the promise builder reads as promises: {person: {question: [[side, quote, date, link, where, confidence]]}}. Waiting for approval.",
+ "status": "approved 2026-12-02: 71 tags moved into data/question-statements.json",
+ "people": {
+  "schrier": {
+   "climate-regulations": [
+    [
+     0,
+     "- I will champion responsible and effective action to reduce carbon emissions and mitigate climate change impacts.",
+     "2020-10-23",
+     "https://web.archive.org/web/20201023084155/https://www.drkimschrier.com/issues/",
+     "Campaign website, 2020: DR. KIM SCHRIER ON THE ISSUES | Kim Schrier",
+     "high"
+    ]
+   ],
+   "abortion": [
+    [
+     1,
+     "- I will oppose any effort that limits a women’s right to choose abortion or make any reproductive health decision.",
+     "2020-10-23",
+     "https://web.archive.org/web/20201023084155/https://www.drkimschrier.com/issues/",
+     "Campaign website, 2020: DR. KIM SCHRIER ON THE ISSUES | Kim Schrier",
+     "high"
+    ]
+   ],
+   "work-amnesty": [
+    [
+     0,
+     "- I will join with my Washington state colleagues in pursuing comprehensive immigration reform with a path to citizenship on a bipartisan basis.",
+     "2020-10-23",
+     "https://web.archive.org/web/20201023084155/https://www.drkimschrier.com/issues/",
+     "Campaign website, 2020: DR. KIM SCHRIER ON THE ISSUES | Kim Schrier",
+     "high"
+    ]
+   ],
+   "dreamers-citizenship": [
+    [
+     0,
+     "- I will immediately push to codify DACA and the DREAM Act as the law of the land.",
+     "2020-10-23",
+     "https://web.archive.org/web/20201023084155/https://www.drkimschrier.com/issues/",
+     "Campaign website, 2020: DR. KIM SCHRIER ON THE ISSUES | Kim Schrier",
+     "high"
+    ]
+   ],
+   "high-risk-entry-ban": [
+    [
+     1,
+     "- I will seek to overturn Donald Trump’s travel ban which was clearly crafted to deny entry to our country based on religion.",
+     "2020-10-23",
+     "https://web.archive.org/web/20201023084155/https://www.drkimschrier.com/issues/",
+     "Campaign website, 2020: DR. KIM SCHRIER ON THE ISSUES | Kim Schrier",
+     "high"
+    ]
+   ],
+   "affordable-care-act": [
+    [
+     0,
+     "That’s why I am committed to building on the ACA, and taking the next step to introduce a public option that makes affordable, high-quality care a reality for every American.",
+     "2020-10-23",
+     "https://web.archive.org/web/20201023091252/https://www.drkimschrier.com/issues/healthcare/",
+     "Campaign website, 2020: Healthcare | Kim Schrier",
+     "high"
+    ]
+   ],
+   "transit-spending": [
+    [
+     0,
+     "- I will prioritize investment in infrastructure, such as public transit in denser areas and access to high-speed broadband for all households and small businesses throughout the district.",
+     "2020-10-23",
+     "https://web.archive.org/web/20201023084155/https://www.drkimschrier.com/issues/",
+     "Campaign website, 2020: DR. KIM SCHRIER ON THE ISSUES | Kim Schrier",
+     "high"
+    ]
+   ]
+  },
+  "beyer": {
+   "assault-weapons": [
+    [
+     0,
+     "I also support measures to get weapons of war out of American communities, including the Assault Weapon Ban and measures to ban high capacity ammunition magazines.",
+     "2020-10-31",
+     "https://web.archive.org/web/20201031152638/https://friendsofdonbeyer.com/issues/",
+     "Campaign website, 2020: Issues &laquo; Friends of Don Beyer",
+     "high"
+    ]
+   ],
+   "climate-regulations": [
+    [
+     0,
+     "I strongly support climate provisions in President Biden’s infrastructure agenda and continue to work with my colleagues on ways we can make infrastructure investments that create green jobs, grow our economy, and fight climate change.",
+     "2024-11-05",
+     "https://web.archive.org/web/20241105080621/https://friendsofdonbeyer.com/issues/transportation/",
+     "Campaign website, 2024",
+     "high"
+    ]
+   ],
+   "gender-identity-protections": [
+    [
+     0,
+     "I support full equality for gay, lesbian, bisexual and transgender people.",
+     "2018-10-30",
+     "https://web.archive.org/web/20181030053328/http://friendsofdonbeyer.com:80/issues/",
+     "Campaign website, 2018: Issues &laquo; Friends of Don Beyer",
+     "high"
+    ]
+   ],
+   "dreamers-citizenship": [
+    [
+     0,
+     "I fully support the DREAM Act and would urge my colleagues in Congress to do the same.",
+     "2018-10-30",
+     "https://web.archive.org/web/20181030053328/http://friendsofdonbeyer.com:80/issues/",
+     "Campaign website, 2018: Issues &laquo; Friends of Don Beyer",
+     "high"
+    ]
+   ],
+   "equal-pay": [
+    [
+     0,
+     "That’s why I strongly support and am a cosponsor of the Paycheck Fairness Act, a bill that updates and strengthens the Equal Pay Act of 1963, which made it illegal for employers to pay unequal wages to men and women who perform equal work.",
+     "2018-10-30",
+     "https://web.archive.org/web/20181030053328/http://friendsofdonbeyer.com:80/issues/",
+     "Campaign website, 2018: Issues &laquo; Friends of Don Beyer",
+     "high"
+    ]
+   ],
+   "paid-leave": [
+    [
+     0,
+     "I will work to provide paid sick, maternity, and family leave for all American workers.",
+     "2018-10-30",
+     "https://web.archive.org/web/20181030053328/http://friendsofdonbeyer.com:80/issues/",
+     "Campaign website, 2018: Issues &laquo; Friends of Don Beyer",
+     "high"
+    ]
+   ],
+   "abortion": [
+    [
+     1,
+     "I strongly support a woman’s right to choose and also believe that access to affordable, reliable birth control is a fundamental component of health care.",
+     "2018-10-30",
+     "https://web.archive.org/web/20181030053328/http://friendsofdonbeyer.com:80/issues/",
+     "Campaign website, 2018: Issues &laquo; Friends of Don Beyer",
+     "high"
+    ]
+   ],
+   "contraception": [
+    [
+     0,
+     "I strongly support a woman’s right to choose and also believe that access to affordable, reliable birth control is a fundamental component of health care.",
+     "2018-10-30",
+     "https://web.archive.org/web/20181030053328/http://friendsofdonbeyer.com:80/issues/",
+     "Campaign website, 2018: Issues &laquo; Friends of Don Beyer",
+     "high"
+    ]
+   ],
+   "minimum-wage": [
+    [
+     0,
+     "I also strongly support the proposal to increase the minimum wage to $10.10.",
+     "2016-10-29",
+     "https://web.archive.org/web/20161029002125/http://friendsofdonbeyer.com/issues/",
+     "Campaign website, 2016: Issues &laquo; Friends of Don Beyer",
+     "high"
+    ]
+   ],
+   "planned-parenthood": [
+    [
+     0,
+     "And I’ll fight attempts by Tea Party Republicans to cut funding for Planned Parenthood.",
+     "2016-10-29",
+     "https://web.archive.org/web/20161029002125/http://friendsofdonbeyer.com/issues/",
+     "Campaign website, 2016: Issues &laquo; Friends of Don Beyer",
+     "high"
+    ]
+   ]
+  },
+  "speters": {
+   "gun-purchase-limits": [
+    [
+     0,
+     "I have become a nationally recognized leader in the fight to reduce gun violence, and I’ll keep fighting; too many Americans are dying as a result of gun violence.",
+     "2024-11-05",
+     "https://web.archive.org/web/20241105044239/https://scottpeters.com/issues/keeping-americans-safe/",
+     "Campaign website, 2024: Keeping Americans Safe - Scott Peters for Congress",
+     "high"
+    ],
+    [
+     0,
+     "As a nationally recognized leader in this fight, I won’t rest until the American people get the action from Congress they deserve to strengthen background check laws and make their communities safer.",
+     "2016-10-28",
+     "https://web.archive.org/web/20161028235125/http://www.scottpeters.com/issues-2/keeping-americans-safe",
+     "Campaign website, 2016: Keeping Americans Safe - Scott Peters for Congress",
+     "high"
+    ]
+   ],
+   "dreamers-citizenship": [
+    [
+     0,
+     "I will always support a pathway to citizenship for DREAMers and other undocumented immigrants.",
+     "2024-11-05",
+     "https://web.archive.org/web/20241105044238/https://scottpeters.com/issues/immigration/",
+     "Campaign website, 2024: Immigration - Scott Peters for Congress",
+     "high"
+    ]
+   ],
+   "abortion": [
+    [
+     1,
+     "In Congress, I am a forceful advocate for women’s access to reproductive healthcare and a woman’s right to choose, and I will continue as long as these battles persist.",
+     "2024-11-05",
+     "https://web.archive.org/web/20241105044232/https://scottpeters.com/issues/health-care/",
+     "Campaign website, 2024: Health Care - Scott Peters for Congress",
+     "high"
+    ],
+    [
+     1,
+     "In Congress, I am a forceful advocate for women’s access to contraception and a woman’s right to choose, and I will continue as long as these battles persist.",
+     "2020-08-16",
+     "https://web.archive.org/web/20200816205915/https://scottpeters.com/issues/health-care/",
+     "Campaign website, 2020: Health Care - Scott Peters for Congress",
+     "high"
+    ]
+   ],
+   "equal-pay": [
+    [
+     0,
+     "I am fighting to make it easier for women and their families to get ahead, and I’ve cosponsored the Paycheck Fairness Act to help end gender discrimination in pay by making wage data more accessible, empowering women to negotiate for equal pay, and strengthening enforcement.",
+     "2024-11-05",
+     "https://web.archive.org/web/20241105044245/https://scottpeters.com/issues/equal-rights/",
+     "Campaign website, 2024: Equal Rights - Scott Peters for Congress",
+     "high"
+    ]
+   ],
+   "contraception": [
+    [
+     0,
+     "In Congress, I am a forceful advocate for women’s access to contraception and a woman’s right to choose, and I will continue as long as these battles persist.",
+     "2020-08-16",
+     "https://web.archive.org/web/20200816205915/https://scottpeters.com/issues/health-care/",
+     "Campaign website, 2020: Health Care - Scott Peters for Congress",
+     "high"
+    ]
+   ]
+  },
+  "fischbach": {
+   "gun-purchase-limits": [
+    [
+     1,
+     "I will stand up to efforts by the radical left to abolish the Second Amendment and confiscate guns from law-abiding citizens.",
+     "2022-11-08",
+     "https://web.archive.org/web/20221108031919/https://www.fischbachforcongress.com/issues/",
+     "Campaign website, 2022: Issues – Fischbach for Congress",
+     "high"
+    ]
+   ],
+   "abortion": [
+    [
+     0,
+     "I will stand up to efforts by the radical left to promote infanticide and taxpayer-funded abortions for illegal immigrants.",
+     "2022-11-08",
+     "https://web.archive.org/web/20221108031919/https://www.fischbachforcongress.com/issues/",
+     "Campaign website, 2022: Issues – Fischbach for Congress",
+     "high"
+    ]
+   ],
+   "local-police-ice": [
+    [
+     0,
+     "Michelle will stand up to efforts by the radical left to abolish Immigrations and Customs Enforcement (ICE) and promote open borders and sanctuary cities.",
+     "2022-11-08",
+     "https://web.archive.org/web/20221108031919/https://www.fischbachforcongress.com/issues/",
+     "Campaign website, 2022: Issues – Fischbach for Congress",
+     "high"
+    ]
+   ],
+   "sanctuary-funding": [
+    [
+     1,
+     "Michelle will stand up to efforts by the radical left to abolish Immigrations and Customs Enforcement (ICE) and promote open borders and sanctuary cities.",
+     "2022-11-08",
+     "https://web.archive.org/web/20221108031919/https://www.fischbachforcongress.com/issues/",
+     "Campaign website, 2022: Issues – Fischbach for Congress",
+     "high"
+    ]
+   ],
+   "border-security": [
+    [
+     0,
+     "Michelle will stand up to efforts by the radical left to abolish Immigrations and Customs Enforcement (ICE) and promote open borders and sanctuary cities.",
+     "2022-11-08",
+     "https://web.archive.org/web/20221108031919/https://www.fischbachforcongress.com/issues/",
+     "Campaign website, 2022: Issues – Fischbach for Congress",
+     "high"
+    ]
+   ],
+   "deport-serious-crime": [
+    [
+     0,
+     "She will work with law enforcement officials to restore the rule law and order and is committed to finishing the southern border wall and supporting our ICE agents as they remove unlawful entrants and violent gang members from our county to keep America safe.",
+     "2022-11-08",
+     "https://web.archive.org/web/20221108031919/https://www.fischbachforcongress.com/issues/",
+     "Campaign website, 2022: Issues – Fischbach for Congress",
+     "high"
+    ]
+   ],
+   "climate-regulations": [
+    [
+     1,
+     "I will also oppose the Green New Deal initiatives, which are effectively an attack on rural America.",
+     "2022-11-08",
+     "https://web.archive.org/web/20221108031919/https://www.fischbachforcongress.com/issues/",
+     "Campaign website, 2022: Issues – Fischbach for Congress",
+     "high"
+    ]
+   ]
+  },
+  "khanna": {
+   "climate-regulations": [
+    [
+     0,
+     "As a member of Congress, I will be a strong advocate for green energy policies that combat climate change while spurring new industries and creating thousands of new jobs.",
+     "2020-10-09",
+     "https://web.archive.org/web/20201009023609/https://www.rokhanna.com/issues/preserving-environment",
+     "Campaign website, 2020: Preserving the Environment | Ro Khanna for Congress",
+     "high"
+    ]
+   ],
+   "single-payer": [
+    [
+     0,
+     "I support Medicare for All and remain committed to making it a reality.",
+     "2020-10-09",
+     "https://web.archive.org/web/20201009004941/https://www.rokhanna.com/issues/providing-healthcare-all",
+     "Campaign website, 2020: Providing Healthcare for All | Ro Khanna for Congress",
+     "high"
+    ]
+   ],
+   "drug-prices": [
+    [
+     0,
+     "I support legislation to allow Medicare to negotiate for more reasonable drug prices.",
+     "2020-10-09",
+     "https://web.archive.org/web/20201009004941/https://www.rokhanna.com/issues/providing-healthcare-all",
+     "Campaign website, 2020: Providing Healthcare for All | Ro Khanna for Congress",
+     "high"
+    ]
+   ],
+   "ev-support": [
+    [
+     0,
+     "I also support offering tax incentives and government support to auto manufacturers like Fremont-based Tesla that are committed to making electric cars here in America and bringing down the prices to allow them to be mass produced.",
+     "2020-10-09",
+     "https://web.archive.org/web/20201009023609/https://www.rokhanna.com/issues/preserving-environment",
+     "Campaign website, 2020: Preserving the Environment | Ro Khanna for Congress",
+     "high"
+    ]
+   ],
+   "gun-purchase-limits": [
+    [
+     0,
+     "I support strengthening background checks.",
+     "2018-10-23",
+     "https://web.archive.org/web/20181023215942/https://www.rokhanna.com/issues/gun-safety",
+     "Campaign website, 2018: Gun Safety | Ro Khanna for Congress",
+     "high"
+    ]
+   ],
+   "minimum-wage": [
+    [
+     0,
+     "I am encouraged to see that raising the minimum wage is gaining bipartisan support and I am committed to working with Members of Congress on both sides of the aisle to make sure people working full-time in minimum wage jobs can support their families.",
+     "2016-10-29",
+     "https://web.archive.org/web/20161029020347/http://www.rokhanna.com/issues/standing-working-families",
+     "Campaign website, 2016: Standing with Working Families | Ro Khanna for Congress",
+     "high"
+    ]
+   ]
+  },
+  "pressley": {
+   "single-payer": [
+    [
+     0,
+     "In Congress, I will support efforts to pass legislation ensuring universal, Medicare-for-all health care coverage, while also working in the interim to address gaps in coverage and care that occur within our existing health care and insurance framework.",
+     "2018-11-06",
+     "https://web.archive.org/web/20181106173827/https://ayannapressley.com/issues/equity-agenda/",
+     "Campaign website, 2018: Equity Agenda for the 7th District - Ayanna Pressley for Congress",
+     "high"
+    ]
+   ],
+   "abortion": [
+    [
+     1,
+     "I will support the Women’s Health Protection Act to prohibit restrictive state and federal laws that interfere with reproductive health care services for women, including laws that prevent crisis pregnancy centers operating as comprehensive health care clinics from offering comprehensive information on the full range of health care options available to expectant mothers.",
+     "2018-11-06",
+     "https://web.archive.org/web/20181106173827/https://ayannapressley.com/issues/equity-agenda/",
+     "Campaign website, 2018: Equity Agenda for the 7th District - Ayanna Pressley for Congress",
+     "high"
+    ]
+   ],
+   "gun-purchase-limits": [
+    [
+     0,
+     "I support federal legislation that would ban assault weapons, bump stocks, and high-capacity magazines, raise the legal age to purchase a gun to 21, and require comprehensive background checks for all gun sales.",
+     "2018-11-06",
+     "https://web.archive.org/web/20181106173827/https://ayannapressley.com/issues/equity-agenda/",
+     "Campaign website, 2018: Equity Agenda for the 7th District - Ayanna Pressley for Congress",
+     "high"
+    ]
+   ],
+   "assault-weapons": [
+    [
+     0,
+     "I support federal legislation that would ban assault weapons, bump stocks, and high-capacity magazines, raise the legal age to purchase a gun to 21, and require comprehensive background checks for all gun sales.",
+     "2018-11-06",
+     "https://web.archive.org/web/20181106173827/https://ayannapressley.com/issues/equity-agenda/",
+     "Campaign website, 2018: Equity Agenda for the 7th District - Ayanna Pressley for Congress",
+     "high"
+    ]
+   ],
+   "medicaid-funding": [
+    [
+     0,
+     "I will support legislation that would open Medicaid as a funding source for housing-related interventions shown to improve health outcomes.",
+     "2018-11-06",
+     "https://web.archive.org/web/20181106173827/https://ayannapressley.com/issues/equity-agenda/",
+     "Campaign website, 2018: Equity Agenda for the 7th District - Ayanna Pressley for Congress",
+     "high"
+    ]
+   ],
+   "transit-spending": [
+    [
+     0,
+     "At a time of rapid economic development, increasing income inequality, increasing transit ridership, and environmental degradation across the 7th Congressional District, I will champion regional multimodality by creating the Congressional Transportation Equity Caucus.",
+     "2018-11-06",
+     "https://web.archive.org/web/20181106173827/https://ayannapressley.com/issues/equity-agenda/",
+     "Campaign website, 2018: Equity Agenda for the 7th District - Ayanna Pressley for Congress",
+     "high"
+    ]
+   ]
+  },
+  "thanedar": {
+   "minimum-wage": [
+    [
+     0,
+     "I will fight to raise the minimum wage, support legislation like the PRO Act to protect and expand the right of workers to organize and collectively bargain, invest in infrastructure and sustainable energy to both protect the environment and create good paying jobs, fight for equal pay for equal work, and much more.",
+     "2024-11-05",
+     "https://web.archive.org/web/20241105042920/https://shriforcongress.com/issues/",
+     "Campaign website, 2024: Priorities – Shri For Congress",
+     "high"
+    ]
+   ],
+   "union-rights": [
+    [
+     0,
+     "I will fight to raise the minimum wage, support legislation like the PRO Act to protect and expand the right of workers to organize and collectively bargain, invest in infrastructure and sustainable energy to both protect the environment and create good paying jobs, fight for equal pay for equal work, and much more.",
+     "2024-11-05",
+     "https://web.archive.org/web/20241105042920/https://shriforcongress.com/issues/",
+     "Campaign website, 2024: Priorities – Shri For Congress",
+     "high"
+    ]
+   ],
+   "equal-pay": [
+    [
+     0,
+     "I will fight to raise the minimum wage, support legislation like the PRO Act to protect and expand the right of workers to organize and collectively bargain, invest in infrastructure and sustainable energy to both protect the environment and create good paying jobs, fight for equal pay for equal work, and much more.",
+     "2024-11-05",
+     "https://web.archive.org/web/20241105042920/https://shriforcongress.com/issues/",
+     "Campaign website, 2024: Priorities – Shri For Congress",
+     "high"
+    ]
+   ],
+   "gender-identity-protections": [
+    [
+     0,
+     "In Congress I’ll work to pass the Equality Act, the Every Child Deserves a Family Act, and work to ensure federal funding does not support any kind of discrimination basion on gender identity and expression or sexual orientation.",
+     "2024-11-05",
+     "https://web.archive.org/web/20241105042920/https://shriforcongress.com/issues/",
+     "Campaign website, 2024: Priorities – Shri For Congress",
+     "high"
+    ]
+   ],
+   "support-israel": [
+    [
+     0,
+     "As your next congressperson, I pledge to be a supportive voice for Israel in Washington, and will defend Israel’s right to exist and to thrive in the years and generations to come.",
+     "2024-11-05",
+     "https://web.archive.org/web/20241105042920/https://shriforcongress.com/issues/",
+     "Campaign website, 2024: Priorities – Shri For Congress",
+     "high"
+    ]
+   ],
+   "abortion": [
+    [
+     1,
+     "Being pro-choice means that I support women’s right to make decisions about their own bodies, without government intervention.",
+     "2024-11-05",
+     "https://web.archive.org/web/20241105042920/https://shriforcongress.com/issues/",
+     "Campaign website, 2024: Priorities – Shri For Congress",
+     "high"
+    ]
+   ],
+   "mental-health-funding": [
+    [
+     0,
+     "Congress I am fighting for legislation to increase funding for mental health and substance treatment and require and fund treatment centers in every count.",
+     "2024-11-05",
+     "https://web.archive.org/web/20241105042920/https://shriforcongress.com/issues/",
+     "Campaign website, 2024: Priorities – Shri For Congress",
+     "high"
+    ]
+   ],
+   "universal-preschool": [
+    [
+     0,
+     "I will fund pre-k and early education and work to ensure public universities are free for students whose families earn less than $200,000 per year.",
+     "2022-11-04",
+     "https://web.archive.org/web/20221104214601/https://shriforcongress.com/issues/",
+     "Campaign website, 2022: Priorities – Shri For Congress",
+     "high"
+    ]
+   ]
+  },
+  "foushee": {
+   "gun-purchase-limits": [
+    [
+     0,
+     "Valerie supports local gun buy-back programs, bans on high-capacity magazines, increased funding for mental health services, community violence intervention programs, hunter and gun safety education, and funding for more research.",
+     "2024-11-05",
+     "https://web.archive.org/web/20241105122930/https://valeriefoushee.com/issues",
+     "Campaign website, 2024: Issues | Valerie Foushee for Congress",
+     "high"
+    ]
+   ],
+   "mental-health-funding": [
+    [
+     0,
+     "Valerie supports local gun buy-back programs, bans on high-capacity magazines, increased funding for mental health services, community violence intervention programs, hunter and gun safety education, and funding for more research.",
+     "2024-11-05",
+     "https://web.archive.org/web/20241105122930/https://valeriefoushee.com/issues",
+     "Campaign website, 2024: Issues | Valerie Foushee for Congress",
+     "high"
+    ]
+   ],
+   "marijuana": [
+    [
+     0,
+     "Valerie supports a comprehensive reform of our criminal justice system, which would include decriminalizing the possession and use of marijuana 3 for people over 21, ending cash bail 4 , and strengthening anti-discrimination laws in our court systems in an effort to root out systemic racism in our criminal justice system.",
+     "2022-06-16",
+     "https://web.archive.org/web/20220616024342/https://valeriefoushee.com/issues/",
+     "Campaign website, 2022: Issues | Valerie Foushee for Congress",
+     "high"
+    ]
+   ],
+   "qualified-immunity": [
+    [
+     1,
+     "She will continue this work in Congress by pushing for the passage of the George Floyd Justice in Policing Act.",
+     "2022-06-16",
+     "https://web.archive.org/web/20220616024342/https://valeriefoushee.com/issues/",
+     "Campaign website, 2022: Issues | Valerie Foushee for Congress",
+     "high"
+    ]
+   ],
+   "body-cameras": [
+    [
+     0,
+     "She will continue this work in Congress by pushing for the passage of the George Floyd Justice in Policing Act.",
+     "2022-06-16",
+     "https://web.archive.org/web/20220616024342/https://valeriefoushee.com/issues/",
+     "Campaign website, 2022: Issues | Valerie Foushee for Congress",
+     "high"
+    ]
+   ],
+   "military-equipment-police": [
+    [
+     1,
+     "She will continue this work in Congress by pushing for the passage of the George Floyd Justice in Policing Act.",
+     "2022-06-16",
+     "https://web.archive.org/web/20220616024342/https://valeriefoushee.com/issues/",
+     "Campaign website, 2022: Issues | Valerie Foushee for Congress",
+     "high"
+    ]
+   ],
+   "affordable-care-act": [
+    [
+     0,
+     "She will fight to continue to strengthen the Affordable Care Act and advocate for policies that would require pharmaceutical companies to negotiate with the Federal Government to lower prescription drug prices for everyone.",
+     "2022-06-16",
+     "https://web.archive.org/web/20220616024342/https://valeriefoushee.com/issues/",
+     "Campaign website, 2022: Issues | Valerie Foushee for Congress",
+     "high"
+    ]
+   ],
+   "transit-spending": [
+    [
+     0,
+     "She supports increased environmental regulations and funding for the EPA and increased investments into green transit.",
+     "2022-06-16",
+     "https://web.archive.org/web/20220616024342/https://valeriefoushee.com/issues/",
+     "Campaign website, 2022: Issues | Valerie Foushee for Congress",
+     "high"
+    ]
+   ]
+  },
+  "craig": {
+   "abortion": [
+    [
+     1,
+     "I will not stop fighting until every woman's fundamental right to control her own body is protected and Roe is restored.",
+     "2024-11-05",
+     "https://web.archive.org/web/20241105200344/https://www.angiecraig.com/issues/",
+     "Campaign website, 2024: Issues - Angie Craig",
+     "high"
+    ]
+   ],
+   "dreamers-citizenship": [
+    [
+     0,
+     "I support bipartisan immigration reform that invests in smart border security, provides a path to citizenship for DREAMERS and law-abiding immigrants and keeps families together.",
+     "2020-10-27",
+     "https://web.archive.org/web/20201027225756/https://angiecraig.com/issues/nationalsecurity/",
+     "Campaign website, 2020",
+     "high"
+    ]
+   ],
+   "work-amnesty": [
+    [
+     0,
+     "I support bipartisan immigration reform that invests in smart border security, provides a path to citizenship for DREAMERS and law-abiding immigrants and keeps families together.",
+     "2020-10-27",
+     "https://web.archive.org/web/20201027225756/https://angiecraig.com/issues/nationalsecurity/",
+     "Campaign website, 2020",
+     "high"
+    ]
+   ],
+   "contraception": [
+    [
+     0,
+     "The dangerous proposals that seek to eliminate contraceptive and family planning services coverage from the ACA guarantee must be stopped, and I will stand against them.",
+     "2020-10-04",
+     "https://web.archive.org/web/20201004114644/https://angiecraig.com/issues/womenandfamilies/",
+     "Campaign website, 2020",
+     "high"
+    ]
+   ],
+   "affordable-care-act": [
+    [
+     0,
+     "The dangerous proposals that seek to eliminate contraceptive and family planning services coverage from the ACA guarantee must be stopped, and I will stand against them.",
+     "2020-10-04",
+     "https://web.archive.org/web/20201004114644/https://angiecraig.com/issues/womenandfamilies/",
+     "Campaign website, 2020",
+     "high"
+    ]
+   ],
+   "gun-purchase-limits": [
+    [
+     0,
+     "I support universal background checks for every gun purchase, including guns sold online and through private sales.",
+     "2020-10-04",
+     "https://web.archive.org/web/20201004171656/https://angiecraig.com/issues/gunviolence/",
+     "Campaign website, 2020",
+     "high"
+    ]
+   ],
+   "tariffs": [
+    [
+     1,
+     "It’s important to elevate these stories, and I’ll always fight for sound farm policy whether that’s pushing back against the reckless trade war with China or advocating for year-round sales of E-15.",
+     "2020-08-09",
+     "https://web.archive.org/web/20200809145407/https://angiecraig.com/issues/agriculture/",
+     "Campaign website, 2020",
+     "high"
+    ]
+   ]
+  },
+  "mcbride": {
+   "paid-leave": [
+    [
+     0,
+     "No one should have to choose between their job and getting the care they need, which is why in Congress I will fight for guaranteed paid sick time and paid family and medical leave.",
+     "2024-11-05",
+     "https://web.archive.org/web/20241105043249/https://www.sarahmcbride.com/priorities",
+     "Campaign website, 2024: Priorities — Sarah McBride",
+     "high"
+    ]
+   ],
+   "abortion": [
+    [
+     1,
+     "As MAGA extremists continue to criminalize abortion, I will fight to protect the private relationship between a patient and their physician.",
+     "2024-11-05",
+     "https://web.archive.org/web/20241105043249/https://www.sarahmcbride.com/priorities",
+     "Campaign website, 2024: Priorities — Sarah McBride",
+     "high"
+    ]
+   ],
+   "union-rights": [
+    [
+     0,
+     "In Congress, I will sponsor and support the PRO Act.",
+     "2024-11-05",
+     "https://web.archive.org/web/20241105043249/https://www.sarahmcbride.com/priorities",
+     "Campaign website, 2024: Priorities — Sarah McBride",
+     "high"
+    ]
+   ],
+   "gun-purchase-limits": [
+    [
+     0,
+     "When elected to Congress, I will vote to strengthen background checks, ban assault weapons, and institute safeguards to prevent dangerous individuals from getting guns.",
+     "2024-11-05",
+     "https://web.archive.org/web/20241105043249/https://www.sarahmcbride.com/priorities",
+     "Campaign website, 2024: Priorities — Sarah McBride",
+     "high"
+    ]
+   ],
+   "assault-weapons": [
+    [
+     0,
+     "When elected to Congress, I will vote to strengthen background checks, ban assault weapons, and institute safeguards to prevent dangerous individuals from getting guns.",
+     "2024-11-05",
+     "https://web.archive.org/web/20241105043249/https://www.sarahmcbride.com/priorities",
+     "Campaign website, 2024: Priorities — Sarah McBride",
+     "high"
+    ]
+   ]
+  }
+ }
+}

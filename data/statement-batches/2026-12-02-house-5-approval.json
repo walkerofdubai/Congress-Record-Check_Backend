@@ -1,0 +1,382 @@
+{
+ "about": "Tags for House members without a Trustworthy grade (batch 5: the next nine with the most campaign-site candidates), each a sentence from their campaign website that commits them, picked by hand from the candidates the promise builder reads as promises: {person: {question: [[side, quote, date, link, where, confidence]]}}. Waiting for approval.",
+ "status": "approved 2026-12-02: 36 tags moved into data/question-statements.json",
+ "people": {
+  "rose": {
+   "gun-purchase-limits": [
+    [
+     1,
+     "In Washington, I will be a reliable voice and vote for protection of 2nd amendment rights.",
+     "2020-10-30",
+     "https://web.archive.org/web/20201030131424/https://johnrose.com/the-issues/",
+     "Campaign website, 2020: The Issues - John Rose - Congress",
+     "high"
+    ]
+   ],
+   "planned-parenthood": [
+    [
+     1,
+     "I will vote to defund Planned Parenthood.",
+     "2020-10-30",
+     "https://web.archive.org/web/20201030131424/https://johnrose.com/the-issues/",
+     "Campaign website, 2020: The Issues - John Rose - Congress",
+     "high"
+    ]
+   ],
+   "abortion": [
+    [
+     0,
+     "I support the life of the unborn and always have.",
+     "2020-10-30",
+     "https://web.archive.org/web/20201030131424/https://johnrose.com/the-issues/",
+     "Campaign website, 2020: The Issues - John Rose - Congress",
+     "high"
+    ],
+    [
+     0,
+     "He supports the life of the unborn and always will.",
+     "2025-03-20",
+     "https://web.archive.org/web/20250320144019/https://www.johnrose.com/the-issues/",
+     "Campaign website, 2026: The Issues - John Rose - Congress",
+     "high"
+    ]
+   ]
+  },
+  "frost": {
+   "affordable-housing": [
+    [
+     0,
+     "I will support legislation like the “Homes For All Act,” which would direct investment for 12 million new affordable housing units over ten years, with a requirement that these homes remain permanently affordable.",
+     "2024-11-05",
+     "https://web.archive.org/web/20241105201545/https://www.frostforcongress.com/issues",
+     "Campaign website, 2024: Issues & Solutions — Maxwell Frost for Congress",
+     "high"
+    ]
+   ],
+   "transit-spending": [
+    [
+     0,
+     "I will push for federal transportation investments to be made for transit operations, and not just capital and maintenance costs.",
+     "2024-11-05",
+     "https://web.archive.org/web/20241105201545/https://www.frostforcongress.com/issues",
+     "Campaign website, 2024: Issues & Solutions — Maxwell Frost for Congress",
+     "high"
+    ]
+   ],
+   "gun-purchase-limits": [
+    [
+     0,
+     "That’s why I support a holistic approach to gun violence, developed and championed by the Gun Violence Prevention movement.",
+     "2024-11-05",
+     "https://web.archive.org/web/20241105201545/https://www.frostforcongress.com/issues",
+     "Campaign website, 2024: Issues & Solutions — Maxwell Frost for Congress",
+     "high"
+    ]
+   ]
+  },
+  "dean": {
+   "gun-purchase-limits": [
+    [
+     0,
+     "Madeleine will continue to help pass common sense legislation to make sure weapons of war cannot be used to kill innocent people, increase background checks, and repeal federal laws that bar funding for research on gun violence as a public health issue.",
+     "2024-11-03",
+     "https://web.archive.org/web/20241103054115/https://mad4pa.com/issues/gun-violence/",
+     "Campaign website, 2024: ADDRESSING THE GUN VIOLENCE EPIDEMIC - Madeleine Dean for Congress",
+     "high"
+    ]
+   ],
+   "tax-the-rich": [
+    [
+     0,
+     "She will work to protect and expand Social Security and Medicare and defend against attacks to these programs in the name of more tax cuts for the wealthy.",
+     "2024-11-03",
+     "https://web.archive.org/web/20241103001634/https://mad4pa.com/issues/healthcare/",
+     "Campaign website, 2024: Healthcare - Madeleine Dean for Congress",
+     "high"
+    ]
+   ],
+   "abortion": [
+    [
+     1,
+     "I will always stand with women and their right to choose.",
+     "2018-10-13",
+     "https://web.archive.org/web/20181013160408/https://www.mad4pa.com/",
+     "Campaign website, 2018: Madeleine Dean for United States Congress",
+     "high"
+    ]
+   ]
+  },
+  "harder": {
+   "drug-prices": [
+    [
+     0,
+     "I’ll stand up to protect access to affordable care, lower the cost of prescription drugs, and keep my promises to the Central Valley.” - Josh Harder",
+     "2018-10-29",
+     "https://web.archive.org/web/20181029183753/https://www.harderforcongress.com/priorities/",
+     "Campaign website, 2018: Priorities — Josh Harder for Congress",
+     "high"
+    ]
+   ],
+   "abortion": [
+    [
+     1,
+     "I will be a fierce advocate for women’s rights, including supporting their economic security and reproductive rights.",
+     "2018-10-29",
+     "https://web.archive.org/web/20181029183753/https://www.harderforcongress.com/priorities/",
+     "Campaign website, 2018: Priorities — Josh Harder for Congress",
+     "high"
+    ]
+   ],
+   "climate-regulations": [
+    [
+     0,
+     "I will fight back against the Trump Administration’s dangerous attempts to undermine the Environmental Protection Agency and undo international agreements on climate change.",
+     "2018-10-29",
+     "https://web.archive.org/web/20181029183753/https://www.harderforcongress.com/priorities/",
+     "Campaign website, 2018: Priorities — Josh Harder for Congress",
+     "high"
+    ]
+   ],
+   "affordable-housing": [
+    [
+     0,
+     "I will tackle the housing crisis and increase support for housing affordability at the federal level.",
+     "2018-10-29",
+     "https://web.archive.org/web/20181029183753/https://www.harderforcongress.com/priorities/",
+     "Campaign website, 2018: Priorities — Josh Harder for Congress",
+     "high"
+    ]
+   ],
+   "dreamers-citizenship": [
+    [
+     0,
+     "I’ll be different and put everything I have into delivering solutions that protect health care coverage and reduce costs, fix our broken immigration system and protect Dreamers, and bring jobs back to the Valley.",
+     "2018-10-29",
+     "https://web.archive.org/web/20181029183753/https://www.harderforcongress.com/priorities/",
+     "Campaign website, 2018: Priorities — Josh Harder for Congress",
+     "high"
+    ]
+   ]
+  },
+  "hayes": {
+   "gun-purchase-limits": [
+    [
+     0,
+     "I will continue to support reforms like assault weapon and ghost gun bans, safe storage requirements, and universal background checks.",
+     "2024-11-05",
+     "https://web.archive.org/web/20241105074707/https://jahanahayes.com/issues/gun-violence/",
+     "Campaign website, 2024: Gun Violence | Jahana Hayes for Congress",
+     "high"
+    ]
+   ],
+   "assault-weapons": [
+    [
+     0,
+     "I will continue to support reforms like assault weapon and ghost gun bans, safe storage requirements, and universal background checks.",
+     "2024-11-05",
+     "https://web.archive.org/web/20241105074707/https://jahanahayes.com/issues/gun-violence/",
+     "Campaign website, 2024: Gun Violence | Jahana Hayes for Congress",
+     "high"
+    ]
+   ],
+   "contraception": [
+    [
+     0,
+     "I will continue to support proposals that expand access to contraception and sex education so that more women have greater control over their reproductive choices.",
+     "2020-10-25",
+     "https://web.archive.org/web/20201025080442/https://jahanahayes.com/issues/health-care/",
+     "Campaign website, 2020: Health Care | Jahana Hayes for Congress",
+     "high"
+    ]
+   ],
+   "climate-regulations": [
+    [
+     0,
+     "I will continue to advocate for policies that stop and reverse climate change, protect our public lands, and defend our air and water.",
+     "2020-09-21",
+     "https://web.archive.org/web/20200921133816/https://jahanahayes.com/issues/environment/",
+     "Campaign website, 2020: Environment | Jahana Hayes for Congress",
+     "high"
+    ]
+   ]
+  },
+  "cammack": {
+   "work-amnesty": [
+    [
+     1,
+     "You can also be certain that I will never support amnesty of any kind for those who illegally enter our country.",
+     "2023-03-27",
+     "https://web.archive.org/web/20230327011949/https://www.katforcongress.com/policy",
+     "Campaign website, 2024: ISSUES | Kat for Congress",
+     "high"
+    ]
+   ],
+   "border-security": [
+    [
+     0,
+     "I will be your voice on Capitol Hill to fight for a physical barrier, new technologies, and increased personnel to accomplish the goal of keeping our country safe and stemming the flow of illegal immigration.",
+     "2023-03-27",
+     "https://web.archive.org/web/20230327011949/https://www.katforcongress.com/policy",
+     "Campaign website, 2024: ISSUES | Kat for Congress",
+     "high"
+    ]
+   ],
+   "abortion": [
+    [
+     0,
+     "I am pro-life and I will fight to protect the unborn at all costs.",
+     "2023-03-27",
+     "https://web.archive.org/web/20230327011949/https://www.katforcongress.com/policy",
+     "Campaign website, 2024: ISSUES | Kat for Congress",
+     "high"
+    ]
+   ],
+   "gun-purchase-limits": [
+    [
+     1,
+     "I will always uphold and defend our Second Amendment Rights.",
+     "2023-03-27",
+     "https://web.archive.org/web/20230327011949/https://www.katforcongress.com/policy",
+     "Campaign website, 2024: ISSUES | Kat for Congress",
+     "high"
+    ]
+   ],
+   "school-vouchers": [
+    [
+     0,
+     "As a strong supporter of School Choice, I will fight to ensure that every student has access to education options that best suit their needs throughout the entirety of their education.",
+     "2023-03-27",
+     "https://web.archive.org/web/20230327011949/https://www.katforcongress.com/policy",
+     "Campaign website, 2024: ISSUES | Kat for Congress",
+     "high"
+    ]
+   ]
+  },
+  "moolenaar": {
+   "voter-id": [
+    [
+     0,
+     "- I support a Voter ID requirement for all elections.",
+     "2024-11-05",
+     "https://web.archive.org/web/20241105142550/https://www.johnmoolenaarforcongress.com/issues-election-integrity",
+     "Campaign website, 2024: Issues - Election Integrity — John Moolenaar for Congress",
+     "high"
+    ]
+   ],
+   "school-vouchers": [
+    [
+     0,
+     "That's why I will continue to be a champion of school choice in education so that a child’s education is in the hands of their parents and not merely a product of their zip code.",
+     "2024-11-05",
+     "https://web.archive.org/web/20241105142603/https://www.johnmoolenaarforcongress.com/issues-education",
+     "Campaign website, 2024: Issues - Education — John Moolenaar for Congress",
+     "high"
+    ]
+   ],
+   "cut-spending-debt": [
+    [
+     0,
+     "I will continue to oppose reckless government spending, including Joe Biden’s $5 trillion “Build Back Broke” socialist spending bill, reject raising taxes on Michigan families and small businesses and support policies that promote America’s energy independence.",
+     "2024-11-05",
+     "https://web.archive.org/web/20241105142602/https://www.johnmoolenaarforcongress.com/issues-economy",
+     "Campaign website, 2024: Issues - Economy — John Moolenaar for Congress",
+     "high"
+    ]
+   ],
+   "gun-purchase-limits": [
+    [
+     1,
+     "In Congress, I will defend our Constitution, protect your Second Amendment rights, fight to rein in inflation, preserve American values, bring confidence back to our elections, secure the border and support our troops.",
+     "2022-10-17",
+     "https://web.archive.org/web/20221017190322/https://www.johnmoolenaarforcongress.com/jm-fighting-bidens-failed-policies-oped",
+     "Campaign website, 2022: JM - Fighting Biden's Failed Policies OpEd — John Moolenaar for Congress",
+     "high"
+    ]
+   ],
+   "border-security": [
+    [
+     0,
+     "In Congress, I will defend our Constitution, protect your Second Amendment rights, fight to rein in inflation, preserve American values, bring confidence back to our elections, secure the border and support our troops.",
+     "2022-10-17",
+     "https://web.archive.org/web/20221017190322/https://www.johnmoolenaarforcongress.com/jm-fighting-bidens-failed-policies-oped",
+     "Campaign website, 2022: JM - Fighting Biden's Failed Policies OpEd — John Moolenaar for Congress",
+     "high"
+    ]
+   ]
+  },
+  "mcdonaldrivet": {
+   "abortion": [
+    [
+     1,
+     "In Congress, I will stand up to anybody seeking to restrict reproductive freedom, and will not stop fighting until we pass federal legislation restoring Roe v. Wade as the law of our nation once again.",
+     "2024-10-31",
+     "https://web.archive.org/web/20241031110607/https://kristenmcdonaldrivet.com/priority/protecting-abortion-rights/",
+     "Campaign website, 2024: Protecting Abortion Rights - Kristen McDonald Rivet for Michigan",
+     "high"
+    ]
+   ],
+   "affordable-care-act": [
+    [
+     0,
+     "I will expand the Affordable Care Act, allowing more Americans to buy into Medicare and increasing access and affordability.",
+     "2024-10-31",
+     "https://web.archive.org/web/20241031110848/https://kristenmcdonaldrivet.com/priority/making-healthcare-accessible-affordable/",
+     "Campaign website, 2024: Making Healthcare Accessible & Affordable - Kristen McDonald Rivet for Michigan",
+     "high"
+    ]
+   ],
+   "gun-purchase-limits": [
+    [
+     0,
+     "I will stand up for common-sense reforms that address gun violence while protecting our second amendment rights, and make sure we make proper investments in housing, education, mental health services, and addiction counseling to address the root causes of crime.",
+     "2024-10-31",
+     "https://web.archive.org/web/20241031111111/https://kristenmcdonaldrivet.com/priority/keeping-mid-michigan-families-safe/",
+     "Campaign website, 2024: Keeping Mid-Michigan Families Safe - Kristen McDonald Rivet for Michigan",
+     "high"
+    ]
+   ]
+  },
+  "escobar": {
+   "climate-regulations": [
+    [
+     0,
+     "I support the Green New Deal and other policies that will address our climate crisis.",
+     "2024-11-05",
+     "https://web.archive.org/web/20241105044726/https://veronicaescobar.com/issues/",
+     "Campaign website, 2024: Issues - Veronica Escobar | Democrat for Congress | El Paso, Texas",
+     "high"
+    ]
+   ],
+   "dreamers-citizenship": [
+    [
+     0,
+     "I will push for comprehensive immigration reform – applying sensible public policy that acknowledges the realities of undocumented immigration and the injustices of our outdated laws, protects our DREAMERs, and recognizes the benefits of an educated workforce.",
+     "2021-09-21",
+     "https://web.archive.org/web/20210921165209/https://veronicaescobar.com/my-platform",
+     "Campaign website, 2022: My Platform - Veronica Escobar | Democrat for Congress | El Paso, Texas",
+     "high"
+    ]
+   ],
+   "single-payer": [
+    [
+     0,
+     "The only way to care for everyone is to have a single payer healthcare system, and I will work tirelessly at the federal level as I did at the local level to ensure you have access to quality healthcare.",
+     "2021-09-21",
+     "https://web.archive.org/web/20210921165209/https://veronicaescobar.com/my-platform",
+     "Campaign website, 2022: My Platform - Veronica Escobar | Democrat for Congress | El Paso, Texas",
+     "high"
+    ]
+   ],
+   "tariffs": [
+    [
+     1,
+     "I will work hard to defeat efforts to implement border tariffs , I will defend the gains made through trade, and if NAFTA is re-negotiated, I will work to ensure that we expand protections for workers, local businesses and the environment .",
+     "2021-09-21",
+     "https://web.archive.org/web/20210921165209/https://veronicaescobar.com/my-platform",
+     "Campaign website, 2022: My Platform - Veronica Escobar | Democrat for Congress | El Paso, Texas",
+     "high"
+    ]
+   ]
+  }
+ }
+}

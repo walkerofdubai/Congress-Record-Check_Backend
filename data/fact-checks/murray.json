@@ -1,0 +1,24 @@
+{
+ "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
+ "person": "murray",
+ "name": "Patty Murray",
+ "built": "2026-12-02",
+ "claims": [
+  {
+   "claim": "“Republicans plan to end Social Security and Medicare if they take back the Senate.”",
+   "claimant": "Patty Murray",
+   "date": "2022-09-25",
+   "publisher": "The Washington Post",
+   "rating": "Four Pinocchios",
+   "url": "https://www.washingtonpost.com/politics/2022/09/27/false-claim-that-senate-republicans-plan-end-social-security-medicare/"
+  },
+  {
+   "claim": "\"Each year ICE detains someone, it costs taxpayers over $50,000. For comparison, by the way, that's four times the amount the federal government spends on each child in our public schools.\"",
+   "claimant": "Patty Murray",
+   "date": "2018-05-11",
+   "publisher": "PolitiFact",
+   "rating": "Half True",
+   "url": "https://politifact.com/factchecks/2018/may/11/patty-murray/does-detaining-immigrant-year-cost-4-times-federal/"
+  }
+ ]
+}

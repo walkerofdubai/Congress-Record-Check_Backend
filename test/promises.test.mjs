@@ -3,7 +3,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import {promiseWords,fullSentence,officeWindow,judge,buildPromises,addMonths,activityIndex,chamberOfRef,GRACE_MONTHS,STATUSES} from '../scripts/build-promises.mjs';
+import {promiseWords,fullSentence,officeWindow,judge,buildPromises,addMonths,activityIndex,chamberOfRef,GRACE_MONTHS,STATUSES,compactPromise} from '../scripts/build-promises.mjs';
 import {promiseScore,promiseStatus,PROMISE_WEIGHT} from '../public/grades.js';
 
 const read=f=>JSON.parse(fs.readFileSync(new URL(`../${f}`,import.meta.url),'utf8'));
@@ -104,13 +104,19 @@ test('office window: sitting members from the directory, former members from the
   assert.deepEqual([act(['q'],'S','2025-01-01','2026-01-01'),act(['q'],'S','2025-01-01','2026-01-01','A'),act(['q'],'H','2025-01-01','2026-01-01'),act(['q'],'S','2025-03-15','2026-01-01')],[2,1,1,1]);
 });
 
-test('the grade, four verdicts: kept 1, partially kept 1/2, broken and allegedly broken 0; waiting promises aren\'t counted; a passed deadline is allegedly broken',()=>{
+test('the grade, four verdicts: kept 1, partially kept 1/2, broken and allegedly broken 0; waiting promises aren\'t counted; an automatic allegedly broken waits for review',()=>{
   assert.deepEqual(PROMISE_WEIGHT,{kept:1,partly:0.5,broken:0,alleged:0});
   const P=(status,extra={})=>({status,qs:[['q',0]],...extra});
   const s=promiseScore([],[],[P('kept'),P('kept'),P('partly'),P('compromise'),P('broken'),P('alleged'),P('unclear'),P('not-tested'),P('no-action',{deadline:'2027-01-01'})],today);
-  assert.deepEqual([s.kept,s.partly,s.broken,s.alleged,s.clear,s.open,s.pct],[2,2,1,1,6,3,Math.round((2+0.5+0.5)/6*100)],'an older compromise counts as partially kept');
+  // Since Nov. 20, 2026 an automatic "allegedly broken" (no action while others acted) is shown but not counted until a
+  // reviewer confirms it.
+  assert.deepEqual([s.kept,s.partly,s.broken,s.alleged,s.clear,s.open,s.review,s.pct],[2,2,1,0,5,4,1,60],'an older compromise counts as partially kept');
+  const r=promiseScore([],[],[P('alleged',{reviewed:'2026-11-13'}),P('kept'),P('kept')],today);
+  assert.deepEqual([r.alleged,r.clear,r.review,r.pct],[1,3,0,66.7],'a reviewed one counts as broken');
+  assert.equal(promiseStatus(P('alleged'),today),'alleged-review');
   assert.equal(promiseStatus(P('step'),today),'partly');
-  assert.equal(promiseStatus(P('no-action',{deadline:'2026-11-01'}),today),'alleged');
+  assert.equal(promiseStatus(P('no-action',{deadline:'2026-11-01'}),today),'alleged-review','a passed deadline is allegedly broken, waiting for review');
+  assert.equal(promiseStatus(P('no-action',{deadline:'2026-11-01',reviewed:'2026-11-13'}),today),'alleged');
   // A reviewed check left unacted at the end of the term is allegedly broken; a plain contradiction is broken; a partly
   // supported check or a changed position is partially kept (1/2).
   const c=promiseScore([{assessment:'contradiction',unacted:{reason:'x'}},{assessment:'contradiction'},{assessment:'changed'},{assessment:'partial'}]);
@@ -124,9 +130,14 @@ test('the grade, four verdicts: kept 1, partially kept 1/2, broken and allegedly
 test('public/promises.json: every promise has a known status, a reason, a dated source and its questions',()=>{
   const P=read('public/promises.json'),Q=new Set(read('public/questions.json').questions.map(q=>q.id));
   const R=read('public/research.json'),ids=new Set([...R.members,...R.cands,...(R.featured||[])].map(p=>p.id));
+  // Since Nov. 26, 2026 every sitting senator and House member too: in short here, in full in public/promises/<id>.json.
+  const seats=new Set([...read('public/senate.json').senators,...read('public/house.json').members].map(p=>p.id));
   assert.equal(P.graceMonths,GRACE_MONTHS);
-  for(const [id,list] of Object.entries(P.people)){
-    assert.ok(ids.has(id),`${id} has a profile`);
+  for(const [id,short] of Object.entries(P.people)){
+    assert.ok(ids.has(id)||seats.has(id),`${id} has a profile or a seat`);
+    let list=short;
+    if(!ids.has(id)){list=read(`public/promises/${id}.json`).promises;
+      assert.deepEqual(short,list.map(compactPromise),`${id}: the short list matches the full one`);}
     for(const p of list){
       assert.ok(STATUSES.includes(p.status),`${id} ${p.key}: ${p.status}`);
       assert.ok(p.why&&/^\d{4}-\d{2}-\d{2}$/.test(p.date)&&p.quote&&p.where,`${id} ${p.key}`);
@@ -149,4 +160,10 @@ test('buildPromises: one promise per quote and date, tagged to several questions
     evidence:()=>({'minimum-wage':[['117-s-53','c','2021-01-26',0],['118-s-2','c','2023-05-01',0]]}),campaign:()=>null,elect:()=>null,reviews:{x:{'tariffs@2020-11-03':{status:'not-a-promise',why:'x'}}}});
   const l=out.people.x;
   assert.equal(l.length,1);assert.deepEqual(l[0].qs,[['minimum-wage',0],['paid-leave',0]]);assert.equal(l[0].status,'kept');assert.equal(l[0].kind,'campaign');
+});
+
+test('a basic profile\'s promise in short keeps what the grade needs and nothing else',()=>{
+  const p={key:'tariffs@2026-02-23',qs:[['tariffs',1]],quote:'we will do everything we can to stop these odious tariffs',date:'2026-02-23',kind:'statement',status:'no-action',deadline:'2026-08-23',why:'x',acts:[[1]],before:[],url:'u'};
+  assert.deepEqual(compactPromise(p),{key:'tariffs@2026-02-23',qs:[['tariffs',1]],status:'no-action',date:'2026-02-23',kind:'statement',deadline:'2026-08-23'});
+  assert.equal(promiseStatus(compactPromise(p),'2026-11-26'),promiseStatus(p,'2026-11-26'));
 });

@@ -20,11 +20,20 @@ export const WEIGHT={action:1,statement:0.5};
 export const ACTION_TYPES=new Set(['senate_vote','house_vote','vote','state_vote','sponsored','cosponsored','official_act']);
 
 export function letter(pct){return pct>=90?'A':pct>=80?'B':pct>=70?'C':pct>=60?'D':'F';}
+// The grade as shown, with a plus or minus (since Nov. 29, 2026): A+ 97% and up, A 93, A− 90, B+ 87, B 83, B− 80, C+ 77,
+// C 73, C− 70, D+ 67, D 63, D− 60, F below 60. The colors (and everything else) still go by letter() alone.
+export const GRADE_SCALE=[[97,'A+'],[93,'A'],[90,'A−'],[87,'B+'],[83,'B'],[80,'B−'],[77,'C+'],[73,'C'],[70,'C−'],[67,'D+'],[63,'D'],[60,'D−'],[0,'F']];
+export function gradeMark(pct){const v=Math.min(100,Number(pct));for(const [min,m] of GRADE_SCALE)if(v>=min)return m;return 'F';}
+// Each step's own color (Nov. 29, 2026): teal-green for A+ through yellow and orange to red for F. A step's key names its
+// classes (gr-Ap, gr-bg-Am …) and its entry here: + is p, − is m (A+ → Ap, A− → Am).
+export const markKey=m=>String(m||'').replace('+','p').replace(/[−-]/,'m');
+export const gradeKey=pct=>markKey(gradeMark(pct));
+export const GRADE_COLOR={Ap:'var(--g-ap)',A:'var(--good)',Am:'var(--g-am)',Bp:'var(--g-bp)',B:'var(--grade-b)',Bm:'var(--g-bm)',Cp:'var(--g-cp)',C:'var(--warn)',Cm:'var(--g-cm)',Dp:'var(--g-dp)',D:'var(--grade-d)',Dm:'var(--g-dm)',F:'var(--g-f)'};
 // Every score and every part of one is a percentage to one decimal (84.3%): round1 keeps the value, pct1 shows it.
 export const round1=v=>Math.round(v*10)/10;
 export const num1=v=>round1(v).toFixed(1);
 export const pct1=v=>v==null||!Number.isFinite(+v)?'—':`${num1(+v)}%`;
-// A measure from 0 to 100 that isn't a share of anything (the parts of Plays by the Rules, Corporation Compromised): one
+// A measure from 0 to 100 that isn't a share of anything (the parts of Ethics Record, Corporation Compromised): one
 // decimal, no % sign.
 export const ix1=v=>v==null||!Number.isFinite(+v)?'—':num1(+v);
 
@@ -81,7 +90,7 @@ export function matchScore(choices,evidence){
   return {score:enough?round1(num/effW*100):null,covW,totW,effW,nCov,nChosen:choices.length,need,rows,num};
 }
 
-// Keeps Their Word: four verdicts (approved 2026-11-13).
+// Trustworthy: four verdicts (approved 2026-11-13).
 //   kept 1             they voted for, introduced or (co)sponsored a bill that does what they promised, and nothing they
 //                      did afterward went against it
 //   partly 1/2         partially kept: they acted on part of it (a bill that goes only partway, like $12 when they
@@ -107,7 +116,9 @@ const MERGED={step:'partly',compromise:'partly'};
 const PLEDGE_QUESTION={'stock-trading':'congress-stock-trading'};
 // A promise's status on a day: "no action yet" past its deadline is allegedly broken; an earlier first step or compromise
 // is partially kept.
-export const promiseStatus=(p,today)=>p?.status==='no-action'&&p.deadline&&today&&p.deadline<=today?'alleged':MERGED[p?.status]||p?.status;
+// An automatic "allegedly broken" (no action while others acted) counts only once a reviewer confirms it (p.reviewed);
+// until then it is 'alleged-review': shown, not counted (since Nov. 20, 2026: it rests on a topic match, not a vote).
+export const promiseStatus=(p,today)=>{const st=p?.status==='no-action'&&p.deadline&&today&&p.deadline<=today?'alleged':MERGED[p?.status]||p?.status;return st==='alleged'&&!p?.reviewed?'alleged-review':st;};
 // A reviewed check's status: an unacted contradiction is allegedly broken.
 export const checkStatus=x=>x?.assessment==='contradiction'&&x.unacted?'alleged':CHECK_STATUS[x?.assessment];
 export function promiseScore(statements,trackers,promises=[],today=null){
@@ -118,9 +129,10 @@ export function promiseScore(statements,trackers,promises=[],today=null){
     const w=(c.stalled||0)+(c.inTheWorks||0);waiting+=w;rated+=(c.kept||0)+(c.compromise||0)+(c.broken||0)+w;}
   const pledged=new Set(list.map(x=>PLEDGE_QUESTION[x.pledge?.kind]).filter(Boolean));
   const own=(promises||[]).filter(p=>!(p.qs||[]).some(([q])=>pledged.has(q)));let open=0;
-  for(const p of own){const st=promiseStatus(p,today);if(st in n)n[st]++;else open++;}
+  let review=0;
+  for(const p of own){const st=promiseStatus(p,today);if(st in n)n[st]++;else{open++;if(st==='alleged-review')review++;}}
   const clear=n.kept+n.partly+n.broken+n.alleged,points=n.kept+PROMISE_WEIGHT.partly*n.partly;
-  return {pct:clear>=MIN_CHECKS?round1(points/clear*100):null,...n,half:n.partly,points,clear,total:list.length+rated+own.length,
+  return {pct:clear>=MIN_CHECKS?round1(points/clear*100):null,...n,half:n.partly,points,clear,review,total:list.length+rated+own.length,
     notCounted:list.filter(x=>!CHECK_STATUS[x.assessment]).length+waiting+open,open,vague:(statements||[]).filter(x=>x.vague).length,debate:(statements||[]).filter(x=>x.debate&&!x.vague).length,
     unacted:list.filter(x=>x.assessment==='contradiction'&&x.unacted).length,promises:list.filter(x=>x.promise).length+rated+own.length};
 }
@@ -243,10 +255,10 @@ export function ethicsScore(ethics,trading={},{asOfYear=null}={}){
 //   businessVotes (35%)  on votes where a business funder that gave to the campaign took a public side, how much more often
 //                        they voted its way than their party did (Donor Loyalty's method, PAC and bundled money only); 25
 //                        points above the party scores 100. Needs 5 compared votes.
-//   lobbiedBills (20%)   of the People First bills a top donor organization lobbied on, the share where they took the
+//   lobbiedBills (20%)   of the Working Families First bills a top donor organization lobbied on, the share where they took the
 //                        Profit side; needs 3. Not in the reviewed research yet, so it drops out.
 // Outside spending is left out: candidates can't control it.
-// In the People First grade: 75% the bills + 25% (100 − this index), once both exist.
+// In the Working Families First grade: 75% the bills + 25% (100 − this index), once both exist.
 export const CORP_COMPROMISED={weights:{pacShare:0.35,employees:0.10,businessVotes:0.35,lobbiedBills:0.20},pacCeiling:20,employeeCeiling:10,voteCeiling:25,minLobbied:3,inGrade:0.25};
 // businessPac and receipts: dollars over the same period; employees: dollars or null; businessVotes: Donor Loyalty's
 // result for the business funders ({index, diff, n}); lobbied: {profit, n} or null.
@@ -262,7 +274,7 @@ export function corporationCompromised({businessPac=null,receipts=null,employees
   const raw=used.reduce((t,k)=>t+C.weights[k]*parts[k],0)/w;
   return {index:Math.round(raw),raw,why:null,parts,used,weights:Object.fromEntries(used.map(k=>[k,C.weights[k]/w])),share:Math.round(share*100)/100};
 }
-// The People First grade: the bills' score (pvpScore) blended with the index when both exist; otherwise the bills
+// The Working Families First grade: the bills' score (pvpScore) blended with the index when both exist; otherwise the bills
 // alone (an index without data costs nothing, as on Ethics). billsPct keeps the bills' own score.
 export function workersOverProfit(v,cci){
   const C=CORP_COMPROMISED,bills=v?.pct??null,on=bills!=null&&cci?.index!=null;
@@ -270,7 +282,7 @@ export function workersOverProfit(v,cci){
   return Object.assign({},v,{billsPct:bills,cci:cci||null,blended:on,raw,pct:raw==null?null:Math.round(raw)});
 }
 
-// ---------- People First bill scores ----------
+// ---------- Working Families First bill scores ----------
 // Each bill is scored from −100 (fully corporate-backed) to +100 (fully worker-backed), from two equal parts:
 //   Who gains (50%): a cited nonpartisan analysis (CBO, JCT, the Tax Policy Center or the Penn Wharton Budget Model),
 //     placed on one of five steps by a fixed rule. Two kinds count: money (who comes out ahead, GAINS_STEPS) and access
@@ -291,7 +303,11 @@ export const BILL_GROUPS={
   chamber:{org:'U.S. Chamber of Commerce',side:'business'},nfib:{org:'NFIB',side:'business'},nam:{org:'National Association of Manufacturers',side:'business'},
   taxfoundation:{org:'Tax Foundation',side:'business',tax:true},
   // Construction pay and prevailing-wage measures (bills marked "construction"), one from each side.
-  nabtu:{org:"North America's Building Trades Unions",side:'worker',construction:true},abc:{org:'Associated Builders and Contractors',side:'business',construction:true}};
+  nabtu:{org:"North America's Building Trades Unions",side:'worker',construction:true},abc:{org:'Associated Builders and Contractors',side:'business',construction:true},
+  // Added Nov. 21, 2026: two more unions, a free-market group that scores key votes, and a consumer group that counts on
+  // consumer-finance measures only (bills marked "consumer").
+  teamsters:{org:'Teamsters',side:'worker'},cwa:{org:'Communications Workers of America (CWA)',side:'worker'},
+  cfg:{org:'Club for Growth',side:'business'},cfa:{org:'Consumer Federation of America',side:'worker',consumer:true}};
 export const GAINS_STEPS={
   '100':'Lower-income households come out ahead while the top pays more',
   '50':'Tilts toward lower-income households: they gain more, or pay less, as a share of income than the top',
@@ -308,7 +324,7 @@ const SIDE_SIGN={worker:1,business:-1},STEP=x=>[100,50,0,-50,-100].includes(x?.s
 export function billScore(b){
   const money=STEP(b?.gains),access=STEP(b?.access),halves=[money,access].filter(v=>v!=null);
   const gains=halves.length?halves.reduce((t,v)=>t+v,0)/halves.length:null;
-  const stance=side=>{const ps=(b?.sides||[]).filter(p=>BILL_GROUPS[p.group]?.side===side&&(p.pos==='support'||p.pos==='oppose')&&(!BILL_GROUPS[p.group].tax||b.tax)&&(!BILL_GROUPS[p.group].construction||b.construction));
+  const stance=side=>{const ps=(b?.sides||[]).filter(p=>BILL_GROUPS[p.group]?.side===side&&(p.pos==='support'||p.pos==='oppose')&&(!BILL_GROUPS[p.group].tax||b.tax)&&(!BILL_GROUPS[p.group].construction||b.construction)&&(!BILL_GROUPS[p.group].consumer||b.consumer));
     return ps.length?ps.reduce((t,p)=>t+(p.pos==='support'?100:-100)*SIDE_SIGN[side],0)/ps.length:null;};
   const worker=stance('worker'),business=stance('business'),both=[worker,business].filter(v=>v!=null);
   const sides=both.length?both.reduce((t,v)=>t+v,0)/both.length:null;
@@ -327,7 +343,7 @@ export function billScore(b){
 export const BILL_STATUS={disputed:'Disputed: who gains and who took a side point opposite ways',even:'Even: no clear side',
   'one-side':'Needs a position from the other side, or a who-gains study',none:'No evidence on file yet'};
 
-// People First: actions on scored bills. actions: [{bill, kind: 'vote'|'sponsored'|'cosponsored'|'statement'|...,
+// Working Families First: actions on scored bills. actions: [{bill, kind: 'vote'|'sponsored'|'cosponsored'|'statement'|...,
 // pos?, mark: 'people'|'profit', weight, credit?}]. A Yea, a sponsorship or a statement of support takes the bill's side;
 // a Nay or a statement of opposition the other; missed votes count for nothing. One credit per bill, across all its
 // versions (credit is the bill on file): a vote wins over a sponsorship, which wins over a statement. Each action counts

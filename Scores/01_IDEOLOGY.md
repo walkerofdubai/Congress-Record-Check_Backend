@@ -20,6 +20,7 @@
    - **A group rating:** up to 3.
    - **A statement:** 3 when they have no record on the question, 1 when they do.
    - **Limits:** each bill counts once. A statement is cancelled by a later vote the other way.
+   - **State legislators** (since Dec. 2, 2026): bills from their state legislature count the same way once tagged by hand to the question they decide. Only votes that decide a bill count (passage, third reading, enactment, concurring, a veto override); a "no" on a motion to table or postpone, amendments and committee votes don't. Their state record is listed on the profile, with each bill that counts marked.
    - **Stance** = (points for one side − points for the other) ÷ all points. It needs at least 3 points.
 2. **Category lean** = the average of its questions' leans.
 3. **Overall lean** = the average of the categories. It needs at least 3 categories.

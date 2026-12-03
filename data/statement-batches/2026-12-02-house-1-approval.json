@@ -1,0 +1,656 @@
+{
+ "about": "Tags for House members without a Trustworthy grade (batch 1: the ten with the most campaign-site candidates), each a sentence from their campaign website that commits them, picked by hand from the candidates the promise builder reads as promises: {person: {question: [[side, quote, date, link, where, confidence]]}}. Waiting for approval.",
+ "status": "approved 2026-12-02: all 63 tags moved into data/question-statements.json",
+ "people": {
+  "larsen": {
+   "abortion": [
+    [
+     1,
+     "As a member of Congress with a 100% voting record on choice, endorsed many times by Planned Parenthood, I will fight hard to codify abortion rights nationwide in federal law.",
+     "2024-11-04",
+     "https://web.archive.org/web/20241104223923/https://www.ricklarsen.org/priorities/",
+     "Campaign website, 2024: Issues - Rick Larsen for Congress",
+     "high"
+    ]
+   ],
+   "climate-regulations": [
+    [
+     0,
+     "And after voting for the Build Back Better plan, which passed the House, I will continue working to advance key elements of the bill, such as the largest effort to combat climate change in American history, which includes landmark investments in the green jobs that will complete the transition to renewable energy.",
+     "2022-11-08",
+     "https://web.archive.org/web/20221108001256/https://www.ricklarsen.org/priorities/",
+     "Campaign website, 2022: Issues - Rick Larsen for Congress",
+     "high"
+    ]
+   ],
+   "minimum-wage": [
+    [
+     0,
+     "I support the Raise the Wage Act to increase the federal minimum wage to $15 an hour by 2025.",
+     "2020-10-03",
+     "https://web.archive.org/web/20201003184248/https://www.ricklarsen.org/priorities/",
+     "Campaign website, 2020: Issues - Rick Larsen for Congress",
+     "high"
+    ]
+   ],
+   "paid-leave": [
+    [
+     0,
+     "That is why I support the Family and Medical Insurance Leave Act.",
+     "2016-11-03",
+     "https://web.archive.org/web/20161103133411/http://www.ricklarsen.org:80/priorities/women",
+     "Campaign website, 2016: Women & Families - Rick Larsen for Congress",
+     "high"
+    ]
+   ],
+   "equal-pay": [
+    [
+     0,
+     "Finally, our economy will be stronger when women get equal pay for equal work , which is why I support efforts to make pay disparities based on gender illegal, and increase opportunities to provide equal pay for equal work.",
+     "2016-10-30",
+     "https://web.archive.org/web/20161030074851/http://www.ricklarsen.org/priorities/jobs/",
+     "Campaign website, 2016: Opportunities & Jobs for the Middle Class - Rick Larsen for Congress",
+     "high"
+    ]
+   ]
+  },
+  "strickland": {
+   "equal-pay": [
+    [
+     0,
+     "She will fight to secure equal pay for women and historically underrepresented communities.",
+     "2024-11-05",
+     "https://web.archive.org/web/20241105000115/https://stricklandforwashington.com/priorities/inclusive-economy/",
+     "Campaign website, 2024: Building A More Inclusive Economy - Marilyn Strickland For Congress",
+     "high"
+    ]
+   ],
+   "union-rights": [
+    [
+     0,
+     "Marilyn supports a national paid family leave policy and will continue to work with labor to protect the right to organize and collectively bargain.",
+     "2024-11-05",
+     "https://web.archive.org/web/20241105000115/https://stricklandforwashington.com/priorities/inclusive-economy/",
+     "Campaign website, 2024: Building A More Inclusive Economy - Marilyn Strickland For Congress",
+     "high"
+    ]
+   ],
+   "paid-leave": [
+    [
+     0,
+     "Marilyn supports a national paid family leave policy and will continue to work with labor to protect the right to organize and collectively bargain.",
+     "2024-11-05",
+     "https://web.archive.org/web/20241105000115/https://stricklandforwashington.com/priorities/inclusive-economy/",
+     "Campaign website, 2024: Building A More Inclusive Economy - Marilyn Strickland For Congress",
+     "high"
+    ]
+   ],
+   "climate-regulations": [
+    [
+     0,
+     "She will work to reinstate regulations on emissions and protections for our public lands and will advocate for rebuilding the EPA, especially offices and programs designed to track the health and environmental impacts of pollution in under-served communities.",
+     "2020-10-25",
+     "https://web.archive.org/web/20201025050017/https://stricklandforwashington.com/priorities/climate-change/",
+     "Campaign website, 2020: Climate Change, Clean Air, and Clean Water - Marilyn Strickland For Congress",
+     "high"
+    ]
+   ],
+   "offshore-drilling": [
+    [
+     1,
+     "In Congress, Marilyn will work with her colleagues to pass the recommendations put forward by the House Select Committee on the Climate Crisis, fight to stop Trump’s plan to expand offshore drilling, and work to increase funding for Puget Sound restoration.",
+     "2020-10-25",
+     "https://web.archive.org/web/20201025050017/https://stricklandforwashington.com/priorities/climate-change/",
+     "Campaign website, 2020: Climate Change, Clean Air, and Clean Water - Marilyn Strickland For Congress",
+     "high"
+    ]
+   ],
+   "gun-purchase-limits": [
+    [
+     0,
+     "In Congress, Marilyn will stand up for common sense gun safety laws such as universal background checks for gun purchases and restoration of the ban on military style assault weapons and high capacity magazines.",
+     "2020-10-25",
+     "https://web.archive.org/web/20201025054213/https://stricklandforwashington.com/priorities/gun-safety/",
+     "Campaign website, 2020: Commonsense Gun Safety Laws - Marilyn Strickland For Congress",
+     "high"
+    ]
+   ],
+   "assault-weapons": [
+    [
+     0,
+     "In Congress, Marilyn will stand up for common sense gun safety laws such as universal background checks for gun purchases and restoration of the ban on military style assault weapons and high capacity magazines.",
+     "2020-10-25",
+     "https://web.archive.org/web/20201025054213/https://stricklandforwashington.com/priorities/gun-safety/",
+     "Campaign website, 2020: Commonsense Gun Safety Laws - Marilyn Strickland For Congress",
+     "high"
+    ]
+   ],
+   "abortion": [
+    [
+     1,
+     "Marilyn strongly supports a woman’s right to choose and will fight attempts to restrict access to birth control and women’s healthcare.",
+     "2020-10-25",
+     "https://web.archive.org/web/20201025053215/https://stricklandforwashington.com/priorities/womens-health/",
+     "Campaign website, 2020: Protecting Women’s Health - Marilyn Strickland For Congress",
+     "high"
+    ]
+   ],
+   "contraception": [
+    [
+     0,
+     "Marilyn strongly supports a woman’s right to choose and will fight attempts to restrict access to birth control and women’s healthcare.",
+     "2020-10-25",
+     "https://web.archive.org/web/20201025053215/https://stricklandforwashington.com/priorities/womens-health/",
+     "Campaign website, 2020: Protecting Women’s Health - Marilyn Strickland For Congress",
+     "high"
+    ]
+   ],
+   "universal-preschool": [
+    [
+     0,
+     "She will push for universal pre-K and free lunch for all public school students, regardless of family income.",
+     "2020-10-25",
+     "https://web.archive.org/web/20201025044926/https://stricklandforwashington.com/priorities/education-opportunity/",
+     "Campaign website, 2020: Education & Opportunity - Marilyn Strickland For Congress",
+     "high"
+    ]
+   ],
+   "marijuana": [
+    [
+     0,
+     "She supports legalizing marijuana and banning cash bail for non-violent offenses, and will seek to end the school-to-prison pipeline through supporting focused interventions and funding for programs which combat disproportionate discipline.",
+     "2020-10-25",
+     "https://web.archive.org/web/20201025043042/https://stricklandforwashington.com/priorities/criminal-justice-reform/",
+     "Campaign website, 2020: Criminal Justice Reform - Marilyn Strickland For Congress",
+     "high"
+    ]
+   ]
+  },
+  "stevens": {
+   "abortion": [
+    [
+     1,
+     "I will continue fighting for women’s reproductive freedom and will oppose attempts to defund Planned Parenthood and deny women insurance for birth control.",
+     "2020-09-22",
+     "https://web.archive.org/web/20200922085951/https://haleystevensforcongress.com/issues/women/",
+     "Campaign website, 2020: A Voice for Women - Haley Stevens for Congress",
+     "high"
+    ]
+   ],
+   "contraception": [
+    [
+     0,
+     "I will continue fighting for women’s reproductive freedom and will oppose attempts to defund Planned Parenthood and deny women insurance for birth control.",
+     "2020-09-22",
+     "https://web.archive.org/web/20200922085951/https://haleystevensforcongress.com/issues/women/",
+     "Campaign website, 2020: A Voice for Women - Haley Stevens for Congress",
+     "high"
+    ]
+   ],
+   "gender-identity-protections": [
+    [
+     0,
+     "In Congress, I will continue to support the LGBTQ+ community and be a voice for equality under the law.",
+     "2020-09-22",
+     "https://web.archive.org/web/20200922070718/https://haleystevensforcongress.com/issues/equality/",
+     "Campaign website, 2020: Advocating for Equality - Haley Stevens for Congress",
+     "high"
+    ]
+   ],
+   "drug-prices": [
+    [
+     0,
+     "In Congress, I voted for bipartisan legislation to lower the cost of prescription drugs and finally allow Medicare to negotiate with the big drug companies, and I will continue working hard to lower premiums, reign in prescription drug costs, safeguard essential health protections, grow our healthcare workforce, and promote research and innovation to improve the health and wellbeing of all Americans",
+     "2020-09-22",
+     "https://web.archive.org/web/20200922064841/https://haleystevensforcongress.com/issues/healthcare/",
+     "Campaign website, 2020: Affordable Healthcare for Every American - Haley Stevens for Congress",
+     "high"
+    ]
+   ],
+   "affordable-care-act": [
+    [
+     0,
+     "I support protections for pre-existing conditions and will continue fighting against any rollbacks of these essential protections.",
+     "2024-10-31",
+     "https://web.archive.org/web/20241031105925/https://haleystevensforcongress.com/issues/healthcare/",
+     "Campaign website, 2024: Healthcare - Haley Stevens for Congress",
+     "high"
+    ]
+   ],
+   "equal-pay": [
+    [
+     0,
+     "In Congress, I will be a strong advocate for equal pay for women.",
+     "2018-10-08",
+     "https://web.archive.org/web/20181008015634/https://haleystevensforcongress.com/priorities/women/",
+     "Campaign website, 2018: A Voice for Women | Haley Stevens for Congress",
+     "high"
+    ]
+   ],
+   "minimum-wage": [
+    [
+     0,
+     "I support increasing the minimum wage and encouraging larger businesses to support the $15 minimum wage.",
+     "2018-10-08",
+     "https://web.archive.org/web/20181008013709/https://haleystevensforcongress.com/priorities/workforce/",
+     "Campaign website, 2018: Growing a New Economy | Haley Stevens for Congress",
+     "high"
+    ]
+   ],
+   "union-rights": [
+    [
+     0,
+     "I support collective bargaining rights and value the service labor unions provide to our workers.",
+     "2018-10-08",
+     "https://web.archive.org/web/20181008013709/https://haleystevensforcongress.com/priorities/workforce/",
+     "Campaign website, 2018: Growing a New Economy | Haley Stevens for Congress",
+     "high"
+    ]
+   ]
+  },
+  "liccardo": {
+   "climate-regulations": [
+    [
+     0,
+     "In Congress, I will support the clean energy transition by imposing a carbon dividend, restricting drilling and fracking, and eliminating subsidies for oil and gas production.",
+     "2024-11-05",
+     "https://web.archive.org/web/20241105193537/https://samliccardo.com/",
+     "Campaign website, 2024: Sam Liccardo For Congress - Sam Liccardo for Congress",
+     "high"
+    ]
+   ],
+   "fracking": [
+    [
+     1,
+     "In Congress, I will support the clean energy transition by imposing a carbon dividend, restricting drilling and fracking, and eliminating subsidies for oil and gas production.",
+     "2024-11-05",
+     "https://web.archive.org/web/20241105193537/https://samliccardo.com/",
+     "Campaign website, 2024: Sam Liccardo For Congress - Sam Liccardo for Congress",
+     "high"
+    ]
+   ],
+   "abortion": [
+    [
+     1,
+     "In Congress, I will continue to fight to defend and expand reproductive freedom.",
+     "2024-11-05",
+     "https://web.archive.org/web/20241105193537/https://samliccardo.com/",
+     "Campaign website, 2024: Sam Liccardo For Congress - Sam Liccardo for Congress",
+     "high"
+    ]
+   ],
+   "tariffs": [
+    [
+     1,
+     "I support preventing industry consolidation and eliminating agricultural subsidies and tariffs to cut grocery costs.",
+     "2024-11-05",
+     "https://web.archive.org/web/20241105193537/https://samliccardo.com/",
+     "Campaign website, 2024: Sam Liccardo For Congress - Sam Liccardo for Congress",
+     "high"
+    ]
+   ]
+  },
+  "krishnamoorthi": {
+   "gun-purchase-limits": [
+    [
+     0,
+     "He supports closing the “gun-show loophole” by extending background checks for gun purchases at gun shows; reinstating the expired federal ban on the sale of assault weapons; and improving the reporting system to help keep guns […]",
+     "2024-11-05",
+     "https://web.archive.org/web/20241105121617/https://rajaforcongress.com/issue/",
+     "Campaign website, 2024: Raja For Congress",
+     "high"
+    ]
+   ],
+   "assault-weapons": [
+    [
+     0,
+     "He supports closing the “gun-show loophole” by extending background checks for gun purchases at gun shows; reinstating the expired federal ban on the sale of assault weapons; and improving the reporting system to help keep guns […]",
+     "2024-11-05",
+     "https://web.archive.org/web/20241105121617/https://rajaforcongress.com/issue/",
+     "Campaign website, 2024: Raja For Congress",
+     "high"
+    ]
+   ],
+   "affordable-care-act": [
+    [
+     0,
+     "Raja strongly supports the Affordable Care Act and has voted consistently against Republican attempts to cripple or repeal it.",
+     "2024-11-05",
+     "https://web.archive.org/web/20241105121617/https://rajaforcongress.com/issue/",
+     "Campaign website, 2024: Raja For Congress",
+     "high"
+    ]
+   ],
+   "planned-parenthood": [
+    [
+     0,
+     "Raja will stand up in Congress against efforts to defund Planned Parenthood, which is the largest provider of health services to poor women across the country.",
+     "2016-10-29",
+     "https://web.archive.org/web/20161029004559/http://rajaforcongress.com/issue/the-right-to-choose/",
+     "Campaign website, 2016: Raja For Congress",
+     "high"
+    ]
+   ],
+   "climate-regulations": [
+    [
+     0,
+     "As someone who understands both the science and economics of climate change, Raja will go to Congress to help lead this critical fight for our future.",
+     "2016-10-29",
+     "https://web.archive.org/web/20161029004513/http://rajaforcongress.com/issue/climate-change/",
+     "Campaign website, 2016: Raja For Congress",
+     "high"
+    ]
+   ]
+  },
+  "trahan": {
+   "dreamers-citizenship": [
+    [
+     0,
+     "I will support a comprehensive DREAM Act, I will fight to defend the sanctuary cities that are under attack by this administration, and I will work to ensure that the root causes of mass illegal immigration are addressed in our foreign policy.",
+     "2024-11-05",
+     "https://web.archive.org/web/20241105184038/https://loritrahan.com/immigration-policy/",
+     "Campaign website, 2024: Representative Lori Trahan Congresswoman Lori Trahan was born and raised in a working-class family in Lowell, Massachusetts. She is the mom of two young girls and proudly represents Massachusetts' 3rd Congressional District.",
+     "high"
+    ]
+   ],
+   "local-police-ice": [
+    [
+     1,
+     "I will support a comprehensive DREAM Act, I will fight to defend the sanctuary cities that are under attack by this administration, and I will work to ensure that the root causes of mass illegal immigration are addressed in our foreign policy.",
+     "2024-11-05",
+     "https://web.archive.org/web/20241105184038/https://loritrahan.com/immigration-policy/",
+     "Campaign website, 2024: Representative Lori Trahan Congresswoman Lori Trahan was born and raised in a working-class family in Lowell, Massachusetts. She is the mom of two young girls and proudly represents Massachusetts' 3rd Congressional District.",
+     "high"
+    ]
+   ],
+   "paid-leave": [
+    [
+     0,
+     "I will reject a status quo that often forces women to choose between being a mother and having a career by increasing access to paid family leave and affordable, high-quality childcare.",
+     "2024-11-05",
+     "https://web.archive.org/web/20241105184008/https://loritrahan.com/fighting-for-women/",
+     "Campaign website, 2024: Representative Lori Trahan Congresswoman Lori Trahan was born and raised in a working-class family in Lowell, Massachusetts. She is the mom of two young girls and proudly represents Massachusetts' 3rd Congressional District.",
+     "high"
+    ]
+   ],
+   "abortion": [
+    [
+     1,
+     "I will fight to ensure every woman has access to the reproductive health care services she needs and protect a woman’s right to choose.",
+     "2024-11-05",
+     "https://web.archive.org/web/20241105184008/https://loritrahan.com/fighting-for-women/",
+     "Campaign website, 2024: Representative Lori Trahan Congresswoman Lori Trahan was born and raised in a working-class family in Lowell, Massachusetts. She is the mom of two young girls and proudly represents Massachusetts' 3rd Congressional District.",
+     "high"
+    ]
+   ],
+   "gun-purchase-limits": [
+    [
+     0,
+     "I will push for comprehensive background checks at every point of sale.",
+     "2024-11-05",
+     "https://web.archive.org/web/20241105184008/https://loritrahan.com/fighting-for-women/",
+     "Campaign website, 2024: Representative Lori Trahan Congresswoman Lori Trahan was born and raised in a working-class family in Lowell, Massachusetts. She is the mom of two young girls and proudly represents Massachusetts' 3rd Congressional District.",
+     "high"
+    ]
+   ],
+   "affordable-care-act": [
+    [
+     0,
+     "I’m committed to improving and strengthening the ACA first and foremost, and to stopping Republicans in Washington from dismantling it.",
+     "2024-11-05",
+     "https://web.archive.org/web/20241105184027/https://loritrahan.com/policy-priorities/",
+     "Campaign website, 2024: Representative Lori Trahan Congresswoman Lori Trahan was born and raised in a working-class family in Lowell, Massachusetts. She is the mom of two young girls and proudly represents Massachusetts' 3rd Congressional District.",
+     "high"
+    ]
+   ],
+   "climate-regulations": [
+    [
+     0,
+     "- I will work towards aligning the United States with international consensus and impose strict regulations on greenhouse gas emissions.",
+     "2024-11-05",
+     "https://web.archive.org/web/20241105184027/https://loritrahan.com/policy-priorities/",
+     "Campaign website, 2024: Representative Lori Trahan Congresswoman Lori Trahan was born and raised in a working-class family in Lowell, Massachusetts. She is the mom of two young girls and proudly represents Massachusetts' 3rd Congressional District.",
+     "high"
+    ]
+   ]
+  },
+  "ross": {
+   "gun-purchase-limits": [
+    [
+     0,
+     "I will never stop fighting to pass legislation in Congress that will reduce senseless gun violence and create a safer future for our children.",
+     "2024-11-05",
+     "https://web.archive.org/web/20241105053608/https://deborahross.com/",
+     "Campaign website, 2024: Deborah Ross | United States Congress - Deborah K. Ross",
+     "high"
+    ]
+   ],
+   "work-amnesty": [
+    [
+     0,
+     "In Congress, I am committed to passing comprehensive immigration reform to keep families together, provide a fair pathway to citizenship, and meet our nation’s economic needs.",
+     "2022-11-04",
+     "https://web.archive.org/web/20221104215637/https://deborahross.com/priorities/",
+     "Campaign website, 2022: Priorities - Deborah K. Ross",
+     "high"
+    ]
+   ],
+   "medicaid-funding": [
+    [
+     0,
+     "That’s why I support creating a comprehensive public option for health insurance, expanding Medicaid in North Carolina, taking steps to reduce the high cost of prescription drugs, and implementing other reforms to ensure affordable and equitable access to care for every American.",
+     "2022-11-04",
+     "https://web.archive.org/web/20221104215637/https://deborahross.com/priorities/",
+     "Campaign website, 2022: Priorities - Deborah K. Ross",
+     "high"
+    ]
+   ],
+   "affordable-care-act": [
+    [
+     0,
+     "In Congress, I will continue to prioritize health care by protecting coverage for people with pre-existing conditions, expand access to care, and lower the cost of prescription drugs.",
+     "2020-10-25",
+     "https://web.archive.org/web/20201025220709/https://deborahross.com/priorities/",
+     "Campaign website, 2020: Priorities - Deborah K. Ross",
+     "high"
+    ]
+   ],
+   "drug-prices": [
+    [
+     0,
+     "In Congress, I will continue to prioritize health care by protecting coverage for people with pre-existing conditions, expand access to care, and lower the cost of prescription drugs.",
+     "2020-10-25",
+     "https://web.archive.org/web/20201025220709/https://deborahross.com/priorities/",
+     "Campaign website, 2020: Priorities - Deborah K. Ross",
+     "high"
+    ]
+   ],
+   "abortion": [
+    [
+     1,
+     "That’s why I have worked for decades to protect access to abortion, as a lawyer and a legislator, and in Congress, I will prioritize fighting for access to quality health and reproductive care.",
+     "2020-10-25",
+     "https://web.archive.org/web/20201025220709/https://deborahross.com/priorities/",
+     "Campaign website, 2020: Priorities - Deborah K. Ross",
+     "high"
+    ]
+   ],
+   "climate-regulations": [
+    [
+     0,
+     "In Congress, I will work to help drive investment in the transportation and infrastructure projects of the future and increase renewable energy options in pursuit of a more carbon-free future.",
+     "2020-10-25",
+     "https://web.archive.org/web/20201025220709/https://deborahross.com/priorities/",
+     "Campaign website, 2020: Priorities - Deborah K. Ross",
+     "high"
+    ]
+   ]
+  },
+  "meuser": {
+   "local-police-ice": [
+    [
+     0,
+     "“I support the construction of a border wall, defunding sanctuary cities, a robust economy, lower taxes and fewer regulations, job creation, increasing our national security and repealing and replacing Obamacare while ensuring those with pre-existing conditions are protected.",
+     "2024-05-25",
+     "https://web.archive.org/web/20240525202526/https://www.meuserforcongress.com/dan_meuser_delivers_clear_contrasts_with_opponent_supports_america_first_agenda",
+     "Campaign website, 2024: Dan Meuser Delivers Clear Contrasts With Opponent, Supports America First Agenda - Meuser for Congress",
+     "high"
+    ]
+   ],
+   "cut-spending-debt": [
+    [
+     0,
+     "I strongly support term limits, a balanced budget amendment and a five-year ban on elected officials and cabinet appointees from lobbying.",
+     "2024-05-25",
+     "https://web.archive.org/web/20240525200642/https://www.meuserforcongress.com/meuser_for_congress_releases_first_tv_ad_of_fall_campaign_our_values",
+     "Campaign website, 2024: Meuser for Congress Releases First TV Ad of Fall Campaign, “Our Values” - Meuser for Congress",
+     "high"
+    ]
+   ],
+   "abortion": [
+    [
+     0,
+     "He supports restoring legal protection for human life and opposes any effort to increase or expand the protections for abortion, euthanasia and human cloning and supports a ban of human embryonic stem-cell research.",
+     "2022-11-08",
+     "https://web.archive.org/web/20221108212734/https://www.meuserforcongress.com/policy_prolife",
+     "Campaign website, 2022: POLICY Pro-Life - Meuser for Congress",
+     "high"
+    ]
+   ]
+  },
+  "balint": {
+   "single-payer": [
+    [
+     0,
+     "That’s why, in Congress, Becca will champion a national single-payer healthcare system like Medicare for All.",
+     "2022-11-08",
+     "https://web.archive.org/web/20221108204039/https://www.beccabalint.com/issues",
+     "Campaign website, 2022: Issues — Becca Balint for U.S. Congress",
+     "high"
+    ]
+   ],
+   "gun-purchase-limits": [
+    [
+     0,
+     "In D.C., Becca will stand up to the gun lobby and advocate for gun safety measures including expanding background checks, investing in gun violence research and prevention programs, and Extreme Risk laws.",
+     "2022-11-08",
+     "https://web.archive.org/web/20221108204039/https://www.beccabalint.com/issues",
+     "Campaign website, 2022: Issues — Becca Balint for U.S. Congress",
+     "high"
+    ]
+   ],
+   "paid-leave": [
+    [
+     0,
+     "In Congress, Becca will fight for a robust, permanent national paid family and medical leave program - for our workers, our small businesses, and our communities.",
+     "2022-11-08",
+     "https://web.archive.org/web/20221108204039/https://www.beccabalint.com/issues",
+     "Campaign website, 2022: Issues — Becca Balint for U.S. Congress",
+     "high"
+    ]
+   ],
+   "qualified-immunity": [
+    [
+     1,
+     "If elected, Becca will support the George Floyd Justice in Policing Act , which will help prevent and remedy racial profiling, increase accountability for law enforcement misconduct, enhance transparency, and establish police training requirements, among other critical reforms.",
+     "2022-11-08",
+     "https://web.archive.org/web/20221108204039/https://www.beccabalint.com/issues",
+     "Campaign website, 2022: Issues — Becca Balint for U.S. Congress",
+     "high"
+    ]
+   ],
+   "body-cameras": [
+    [
+     0,
+     "If elected, Becca will support the George Floyd Justice in Policing Act , which will help prevent and remedy racial profiling, increase accountability for law enforcement misconduct, enhance transparency, and establish police training requirements, among other critical reforms.",
+     "2022-11-08",
+     "https://web.archive.org/web/20221108204039/https://www.beccabalint.com/issues",
+     "Campaign website, 2022: Issues — Becca Balint for U.S. Congress",
+     "high"
+    ]
+   ],
+   "military-equipment-police": [
+    [
+     1,
+     "If elected, Becca will support the George Floyd Justice in Policing Act , which will help prevent and remedy racial profiling, increase accountability for law enforcement misconduct, enhance transparency, and establish police training requirements, among other critical reforms.",
+     "2022-11-08",
+     "https://web.archive.org/web/20221108204039/https://www.beccabalint.com/issues",
+     "Campaign website, 2022: Issues — Becca Balint for U.S. Congress",
+     "high"
+    ]
+   ],
+   "abortion": [
+    [
+     1,
+     "Becca will advocate for fully funding Planned Parenthood and Title X and repealing the Hyde Amendment, so all Americans can access the family services they need regardless of income.",
+     "2022-11-08",
+     "https://web.archive.org/web/20221108204039/https://www.beccabalint.com/issues",
+     "Campaign website, 2022: Issues — Becca Balint for U.S. Congress",
+     "high"
+    ]
+   ],
+   "climate-regulations": [
+    [
+     0,
+     "In Congress, Becca will support a Green New Deal to provide Vermont with the funding we need to create and sustain good-paying green jobs, combat the climate crisis, fight environmental injustice, and transition our state and our country to a clean energy economy.",
+     "2022-11-08",
+     "https://web.archive.org/web/20221108204039/https://www.beccabalint.com/issues",
+     "Campaign website, 2022: Issues — Becca Balint for U.S. Congress",
+     "high"
+    ]
+   ]
+  },
+  "auchincloss": {
+   "gun-purchase-limits": [
+    [
+     0,
+     "In Congress, Jake will take on the NRA and will fight to make common-sense gun legislation a reality, including: assault-weapon buybacks, mandatory liability insurance for all weapons, Red Flag laws, and universal background checks.",
+     "2020-11-03",
+     "https://web.archive.org/web/20201103101559/https://www.jakeforma.com/",
+     "Campaign website, 2020: Jake Auchincloss For Congress",
+     "high"
+    ]
+   ],
+   "assault-weapons": [
+    [
+     0,
+     "In Congress, Jake will take on the NRA and will fight to make common-sense gun legislation a reality, including: assault-weapon buybacks, mandatory liability insurance for all weapons, Red Flag laws, and universal background checks.",
+     "2020-11-03",
+     "https://web.archive.org/web/20201103101559/https://www.jakeforma.com/",
+     "Campaign website, 2020: Jake Auchincloss For Congress",
+     "high"
+    ]
+   ],
+   "abortion": [
+    [
+     1,
+     "From strengthening the ACA birth control mandate to eliminating the Global Gag Rule, Jake will be a strong advocate for pro-choice policy, including codifying the ROE Act at the state and federal level.",
+     "2020-11-03",
+     "https://web.archive.org/web/20201103101559/https://www.jakeforma.com/",
+     "Campaign website, 2020: Jake Auchincloss For Congress",
+     "high"
+    ]
+   ],
+   "contraception": [
+    [
+     0,
+     "From strengthening the ACA birth control mandate to eliminating the Global Gag Rule, Jake will be a strong advocate for pro-choice policy, including codifying the ROE Act at the state and federal level.",
+     "2020-11-03",
+     "https://web.archive.org/web/20201103101559/https://www.jakeforma.com/",
+     "Campaign website, 2020: Jake Auchincloss For Congress",
+     "high"
+    ]
+   ],
+   "climate-regulations": [
+    [
+     0,
+     "In Congress, Jake will ensure that federal investments in a carbon-neutral future, including any form of a Green New Deal, bring funding for Massachusetts to re-invent its transportation system.",
+     "2020-11-03",
+     "https://web.archive.org/web/20201103101559/https://www.jakeforma.com/",
+     "Campaign website, 2020: Jake Auchincloss For Congress",
+     "high"
+    ]
+   ]
+  }
+ }
+}

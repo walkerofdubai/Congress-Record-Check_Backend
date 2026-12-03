@@ -12,6 +12,7 @@ import fs from 'node:fs/promises';
 import {pathToFileURL} from 'node:url';
 import {loadFiles,buildIds,writeIds} from './build-ids.mjs';
 import {assignIds,nextElectionOf,STATE_NAMES} from './build-senate.mjs';
+import {removedList,lostSeatOf} from './remove-people.mjs';
 
 const root=new URL('../',import.meta.url);
 const PARTY={Democrat:'D',Republican:'R',Independent:'I'};
@@ -31,34 +32,46 @@ export function memberEntry(x,id,profiled){
 }
 
 // Adds the members without a profile to config.people, takes out the basic members who have left, and returns the
-// directory.
-export function addMembers(current,config,research){
-  const members=current.filter(x=>x.terms.at(-1).type==='rep').sort((a,b)=>a.terms.at(-1).state.localeCompare(b.terms.at(-1).state)||(Number(a.terms.at(-1).district)||0)-(Number(b.terms.at(-1).district)||0));
+// directory. removed: Bioguide IDs taken off the site (data/removed.json: they lost in 2026), left out though the
+// roster still lists them until they leave office.
+export function addMembers(current,config,research,removed=new Set()){
+  const members=current.filter(x=>x.terms.at(-1).type==='rep'&&!removed.has(x.id.bioguide)).sort((a,b)=>a.terms.at(-1).state.localeCompare(b.terms.at(-1).state)||(Number(a.terms.at(-1).district)||0)-(Number(b.terms.at(-1).district)||0));
   const now=new Set(members.map(x=>x.id.bioguide));
   const leaving=config.people.filter(p=>p.basic&&p.chamber==='H'&&!now.has(p.bioguide));
   config.people=config.people.filter(p=>!leaving.includes(p));
   const profiles=new Map([...research.members,...research.cands,...(research.featured||[])].filter(s=>s.bioguide).map(s=>[s.bioguide,s.id]));
   const inConfig=new Map(config.people.filter(p=>p.bioguide).map(p=>[p.bioguide,p]));
   const fresh=members.filter(x=>!profiles.has(x.id.bioguide)&&!inConfig.has(x.id.bioguide));
-  const ids=assignIds(fresh,config.people.map(p=>p.id));
+  // A member-elect with an entry of their own (elect: true, scripts/build-members-elect.mjs: those who served in a state
+  // legislature) is the new member in that seat with that last name: their basic profile keeps the entry's ID and state
+  // record, and the entry goes.
+  const key=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z]/g,'');
+  const elect=new Map(fresh.map(x=>{const t=x.terms.at(-1);return [x.id.bioguide,config.people.find(p=>p.elect&&p.state===t.state&&p.district===(Number(t.district)||0)&&key(p.name).includes(key(x.name.last)))];}).filter(([,p])=>p));
+  config.people=config.people.filter(p=>![...elect.values()].includes(p));
+  const ids=assignIds(fresh.filter(x=>!elect.has(x.id.bioguide)),[...config.people,...elect.values()].map(p=>p.id));
+  for(const [b,p] of elect)ids.set(b,p.id);
   for(const x of fresh){
-    const t=x.terms.at(-1);
+    const t=x.terms.at(-1),e=elect.get(x.id.bioguide);
     config.people.push({id:ids.get(x.id.bioguide),name:x.name.official_full||`${x.name.first} ${x.name.last}`,short:x.name.last,bioguide:x.id.bioguide,lis:null,
-      fecCand:houseFecId(x),fecCmte:null,chamber:'H',state:t.state,district:Number(t.district)||0,race:null,basic:true,light:true});
+      fecCand:houseFecId(x),fecCmte:null,chamber:'H',state:t.state,district:Number(t.district)||0,race:null,basic:true,light:true,
+      ...(e?{stateLeg:e.stateLeg,stateLegYears:e.stateLegYears,openstates:e.openstates||null,legiscan:e.legiscan||null,...(e.nicknames?{nicknames:e.nicknames}:{})}:{})});
   }
   const idOf=x=>profiles.get(x.id.bioguide)||inConfig.get(x.id.bioguide)?.id||ids.get(x.id.bioguide);
-  return {added:fresh.length,removed:leaving.map(p=>p.name),members:members.map(x=>memberEntry(x,idOf(x),profiles.has(x.id.bioguide)))};
+  // The removed members still in office: their seats only (state, district, party, the term's end), for the seating chart.
+  const lostSeats=current.filter(x=>x.terms.at(-1).type==='rep'&&removed.has(x.id.bioguide)).map(x=>lostSeatOf(memberEntry(x,null,false)))
+    .sort((a,b)=>a.state.localeCompare(b.state)||a.district-b.district);
+  return {added:fresh.length,removed:leaving.map(p=>p.name),members:members.map(x=>memberEntry(x,idOf(x),profiles.has(x.id.bioguide))),lostSeats};
 }
 
 if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
   const arg=process.argv.indexOf('--dir'),files=await loadFiles(arg>0?process.argv[arg+1]:null);
   const config=JSON.parse(await fs.readFile(new URL('data/config.json',root),'utf8'));
   const research=JSON.parse(await fs.readFile(new URL('public/research.json',root),'utf8'));
-  const {added,removed,members}=addMembers(files[0],config,research);
+  const {added,removed,members,lostSeats}=addMembers(files[0],config,research,removedList().bioguides);
   const {committees,summary}=await buildIds(files,config,research);
   await writeIds(config,committees);
   const out={congress:config.congress,checked:new Date().toISOString().slice(0,10),source:'https://github.com/unitedstates/congress-legislators',
-    note:'Every member of the House, with the six non-voting delegates marked. Those with a reviewed profile link to it; the rest have a basic profile with their records from the refresh.',members};
+    note:'Every member of the House, with the six non-voting delegates marked. Those with a reviewed profile link to it; the rest have a basic profile with their records from the refresh. lostSeats: the seats of members who lost in 2026 and were taken off the site (data/removed.json), who serve until their term ends.',members,lostSeats};
   await fs.writeFile(new URL('public/house.json',root),JSON.stringify(out,null,1)+'\n');
   console.log(`${members.length} members in public/house.json (${members.filter(m=>m.delegate).length} delegates); ${added} added to data/config.json${removed.length?`; ${removed.length} who left taken out: ${removed.join(', ')}`:''}. ${summary}`);
 }

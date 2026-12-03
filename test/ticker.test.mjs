@@ -1,15 +1,22 @@
 // The ticker under the top bar and the Latest updates page (public/ticker.js), and the refresh's newest trades and
 // disclosures for them (tickerRecent, tickerMerge in src/refresh.mjs).
+import {withRemovedHouse,withRemovedResearch,withRemovedSenate} from './fixtures/with-removed.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import research from '../public/research.json' with {type:'json'};
+import researchFile from '../public/research.json' with {type:'json'};
+const research=withRemovedResearch(researchFile);
+// The races as the site had them on Nov. 13: Alaska still counting (called Nov. 17), the tests' race still counting.
+import akCounting from './fixtures/alaska-counting-2026-11-11.json' with {type:'json'};
+const akRace=research.races.find(r=>r.id==='S-AK'),AK_CALLED=akRace.result,ASOF=research.election.asof;akRace.result=akCounting.result;research.election.asof='2026-11-13';
 import log from '../public/score-presentation-log.json' with {type:'json'};
-import house from '../public/house.json' with {type:'json'};
-import senate from '../public/senate.json' with {type:'json'};
-import {TICKER,raceItems,siteItems,ratingItems,liveItems,newsItems,fecItems,legalItems,allItems,mixKinds,stripData,stripHTML,cardItems,cardHTML,cardsHTML,amountShort,assetShort,pacShort,latestHTML,shortDate,mountTicker,mountCards,isFresh,seatLabel,pagePeople} from '../public/ticker.js';
+import houseFile from '../public/house.json' with {type:'json'};
+const house=withRemovedHouse(houseFile);
+import senateFile from '../public/senate.json' with {type:'json'};
+const senate=withRemovedSenate(senateFile);
+import {TICKER,raceItems,siteItems,ratingItems,liveItems,newsItems,fecItems,legalItems,allItems,stripData,stripHTML,cardItems,cardHTML,cardsHTML,amountShort,assetShort,pacShort,latestHTML,shortDate,mountTicker,mountCards,isFresh,seatLabel,pagePeople} from '../public/ticker.js';
 import {tickerRecent,tickerMerge,tickerList,getTicker,feedSignature,statement,TICKER_KINDS,TICKER_DAYS,TICKER_VERSION} from '../src/refresh.mjs';
-import {promiseTopic} from '../public/ticker.js';
+import {promiseTopic,conflictWhy} from '../public/ticker.js';
 import {openDatabase} from '../scripts/sqlite.mjs';
 
 const people=new Map();for(const p of [...house.members,...senate.senators,...research.cands,...research.members])people.set(p.id,p);
@@ -39,6 +46,11 @@ test('races: a race still counting stays on, pinned; a call within the window of
   assert.deepEqual([ga.tag,text(ga),ga.href],['Race called','Georgia Senate: Ossoff (D) wins · called by NBC News and CBS News','#ossoff']);
   assert.ok(night.some(x=>/^Arizona AZ-06: Mendoza \(D\) wins/.test(text(x))),'a House toss-up names its winner as the race lists them');
   assert.deepEqual(raceItems(research,{now:Date.parse('2027-01-15'),people}),[],'gone once the results are weeks old, even still counting');
+  // Alaska once it was called, Nov. 17: a call like the others, no longer pinned.
+  akRace.result=AK_CALLED;research.election.asof=ASOF;
+  const called=raceItems(research,{now:Date.parse('2026-11-19T15:00:00Z'),people}).find(x=>x.key==='race:S-AK');
+  assert.deepEqual([called.tag,text(called),called.href,!!called.pinned],['Race called','Alaska Senate: Peltola (D) wins · called by the AP on Nov. 17; Peltola won a majority outright','#peltola',false]);
+  akRace.result=akCounting.result;research.election.asof='2026-11-13';
 });
 
 test('site updates and ratings: within the window; rule changes and entries without a headline left out',()=>{
@@ -82,8 +94,8 @@ test('the news build\'s items: grade changes, promise checks, the trackers\' PAC
     {key:'old',kind:'promise',id:'booker',promise:'x@2020-01-01',status:'kept',date:'2026-08-01'}]};
   const items=newsItems(news,{now:NOV14,people});
   assert.deepEqual(items.map(text),[
-    'Marshall (R) Keeps Their Word D → B (67.0% → 85.0%): 10 more promises checked, 1 broken','Ossoff (D) Keeps Their Word: C (74.0%), 23 promises decided',
-    'Collins (R) Shows Up: no longer graded (their record changed)','Booker (D): drug decriminalization promise (Apr 2021), partially kept',
+    'Marshall (R) Trustworthy D → B (67.0% → 85.0%): 10 more promises checked, 1 broken','Ossoff (D) Trustworthy: C (74.0%), 23 promises decided',
+    'Collins (R) Effectiveness: no longer graded (their record changed)','Booker (D): drug decriminalization promise (Apr 2021), partially kept',
     'Big Defense 🪖 · The Boeing Company PAC gave $5,000 each to Clyburn (D), Moolenaar (R), Meng (D), Hagerty (R) and 1 more',
     'Big Pharma 💊 · Peraton Corp. PAC gave $1,000 to Clark (D)',
     'Crypto 🤑 · Defend American Jobs spent $2.65M against Osborn (I), Nebraska Senate',
@@ -108,10 +120,7 @@ test('FEC reports: one item a report date, with how many campaigns and who raise
   assert.deepEqual([items[0].tag,items[0].href,items[0].date],['FEC reports','#rankings','2026-10-14']);
 });
 
-test('the strip: the newest stock trades and PAC checks in 45 days, newest first; mixing kinds in turn',()=>{
-  const n=(key,kind,date,extra={})=>({key,kind,tag:kind,date,order:2,parts:[key],...extra});
-  assert.deepEqual(mixKinds([n('g1','grade','2026-11-13'),n('g2','grade','2026-11-12'),n('g3','grade','2026-11-11'),n('p1','promise','2026-11-10'),n('t1','trade','2026-11-09'),n('p2','promise','2026-11-08')]).map(x=>x.key),
-    ['g1','p1','t1','g2','p2','g3'],'one of each kind in turn, the newest kind first');
+test('the strip: the newest stock trades and PAC checks in 45 days, newest first',()=>{
   const live={items:[{kind:'trade',subject:'ossoff',id:'t1',disclosed:'2026-11-12',type:'sale',ticker:'AAPL',amount:'$1,001 - $15,000'},{kind:'trade',subject:'ossoff',id:'t2',disclosed:'2026-10-20',type:'purchase',ticker:'MSFT'},
     {kind:'trade',subject:'ossoff',id:'t3',disclosed:'2026-08-01',type:'purchase',ticker:'OLD'}]};
   const news={items:[{key:'l1',kind:'lobby',tracker:'defense',pac:'THE BOEING COMPANY PAC',amount:1000,date:'2026-10-12',ids:['tonko','kamlagerdove']},{key:'g',kind:'grade',id:'marshall',grade:'word',from:67,to:85,fromLetter:'D',toLetter:'B',why:'x',date:'2026-11-14'}]};
@@ -145,7 +154,7 @@ test('legal cases dated in 45 days, with their Legal Trouble points',()=>{
   assert.equal(text(items[0]),'Peltola (D): An open case (open investigation, 15 points in Legal Trouble)');
 });
 
-test('the cards: races still counting first, then each kind in turn, at most 16; each card\'s markup',()=>{
+test('the cards: races still counting first, then newest first as on the page, at most 16; each card\'s markup',()=>{
   const news={items:[...[1,2,3].map(i=>({key:`g${i}`,kind:'grade',id:'marshall',grade:'word',from:60,to:85,fromLetter:'D',toLetter:'B',why:'8 more promises checked',date:'2026-11-1'+i})),
     {key:'p',kind:'promise',id:'booker',promise:'decriminalize-drugs@2021-04-21',topic:'decriminalize-drugs',status:'partly',date:'2026-11-13'},
     {key:'l1',kind:'lobby',tracker:'defense',pac:'THE BOEING COMPANY PAC',amount:1000,date:'2026-10-12',ids:['tonko','kamlagerdove']},
@@ -153,10 +162,12 @@ test('the cards: races still counting first, then each kind in turn, at most 16;
   const live={items:[{kind:'filing',subject:'begich',filed:'2026-11-09',year:2025,worth:[1100000,3600000],was:[900000,2400000],wasYear:2024},{kind:'trade',subject:'ossoff',disclosed:'2026-11-12',type:'sale',ticker:'AAPL'}]};
   const all=allItems({research,log:log.entries,ratings:null,people,live,news},{now:NOV14}),cards=cardItems(all);
   assert.equal(cards[0].kind,'warn','the race still counting first');assert.ok(cards.length<=TICKER.cards);
-  assert.ok(!cards.some(x=>['trade','site','new'].includes(x.kind)),'trades stay on the strip; site updates on the page');
-  const kinds=cards.slice(1,8).map(x=>x.kind==='call'?'race':x.kind);assert.equal(new Set(kinds).size,kinds.length,'each kind in turn');
+  assert.ok(!cards.some(x=>['trade','new'].includes(x.kind)),'trades stay on the strip; the ratings read on the page');
+  assert.ok(cards.some(x=>x.kind==='site'),'site updates are cards too (since Nov. 25, 2026)');
+  const page=all.filter(x=>!['trade','new'].includes(x.kind));
+  assert.deepEqual(cards.map(x=>x.key),[...page.filter(x=>x.pinned),...page.filter(x=>!x.pinned)].slice(0,TICKER.cards).map(x=>x.key),'the page\'s order, newest first; no taking turns by kind (Dec. 1, 2026)');
   const portraits={booker:{file:'portraits/booker.webp'}};
-  const html=k=>cardHTML(cards.find(x=>x.kind===k),{people,portraits});
+  const html=k=>cardHTML(all.find(x=>x.kind===k),{people,portraits});
   assert.match(html('warn'),/Race · still counting · Nov \d+.*Alaska Senate.*%<\/b>/s);
   assert.match(html('grade'),/<b class="gr-D">D<\/b> <span class="upd-arrow">→<\/span> <b class="gr-B">B<\/b> <small>85%<\/small>/);
   assert.match(html('promise'),/<img src="\/portraits\/booker.webp".*Partly kept.*Drug decriminalization promise \(Apr 2021\)/s);
@@ -254,4 +265,22 @@ test('Eulerpool\'s daily list adds the trades it matched to members; one their o
   const own=tickerRecent('trades-house','begich',{rows:[{id:'h1',traded:'2026-10-20',disclosed:'2026-11-05',type:'purchase',ticker:'NVDA'}]},{now});
   const merged=tickerMerge([own,eu],{now});
   assert.deepEqual(merged.map(x=>[x.subject,x.ticker,x.src||'own']),[['begich','AAPL','eulerpool'],['begich','NVDA','own'],['ossoff','NVDA','eulerpool']],'the copy of their own report\'s trade is dropped');
+});
+
+test('Conflicts of Interest scores and README site updates from news.json become cards',()=>{
+  const now=Date.parse('2026-11-25T18:00:00Z'),people=new Map([['hickenlooper',{id:'hickenlooper',name:'John W. Hickenlooper',short:'Hickenlooper',party:'D',state:'CO',chamber:'S'}],['barr',{id:'barr',name:'Andy Barr',party:'R',state:'KY'}]]);
+  const news={items:[{key:'conflict:hickenlooper:76',kind:'conflict',id:'hickenlooper',from:null,to:76,why:'2 interested organizations: Liberty Media, Chipotle Mexican Grill',date:'2026-11-25',seen:'2026-11-25T12:00:00Z'},
+    {key:'conflict:barr:100',kind:'conflict',id:'barr',from:null,to:100,why:'nothing on their report',date:'2026-11-25',seen:'2026-11-25T12:00:00Z'},
+    {key:'site:2026-11-19:x',kind:'site',date:'2026-11-19',headline:'Alaska is called',seen:'2026-11-25T12:00:00Z'}]};
+  const items=newsItems(news,{now,people});
+  const c=items.find(x=>x.kind==='conflict'&&x.id==='hickenlooper');
+  assert.equal(c.href,'#hickenlooper-aboveboard');assert.equal(c.order,1,'a score with interested organizations before a clean 100');
+  assert.match(cardHTML(c,{people}),/Ethics Record · Nov 25.*<div>Conflicts of Interest<\/div>.*Newly scored.*76 <small>of 100<\/small>.*Ties to 2 groups with business before their committees: Liberty Media, Chipotle Mexican Grill/s,'labeled with the score it\'s part of (Dec. 2, 2026); older wording rewritten');
+  assert.match(cardHTML(items.find(x=>x.id==='barr'),{people}),/No ties to groups with business before their committees/);
+  assert.match(c.parts[1],/^ Ethics Record: Conflicts of Interest 76 of 100 — Ties to 2 groups/);
+  assert.equal(conflictWhy('1 interested organization: Acme'),'Ties to 1 group with business before their committees: Acme');
+  assert.equal(conflictWhy('Ties to 3 groups with business before their committees: A, B, C'),'Ties to 3 groups with business before their committees: A, B, C','new wording kept');
+  const s=items.find(x=>x.kind==='site');assert.equal(s.at,null,'a site update goes by its own date');
+  assert.match(cardHTML(s,{people}),/Site update · Nov 19.*Alaska is called/s);
+  assert.ok(cardItems(items).some(x=>x.kind==='site')&&cardItems(items).some(x=>x.kind==='conflict'));
 });

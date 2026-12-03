@@ -1,0 +1,28 @@
+{
+ "about": "Tags from the Congressional Record for House members without a Trustworthy grade (batch 9: the next ten with the most campaign-site candidates), each a sentence that commits them, picked by hand: {person: {question: [[side, quote, date, link, where, confidence]]}}. Checked automatically and moved in by npm run statements:accept.",
+ "status": "accepted automatically 2026-12-02: 2 tags moved into data/question-statements.json",
+ "people": {
+  "green": {
+   "medicaid-funding": [
+    [
+     0,
+     "I am going to fight the cutting of Medicaid.",
+     "2025-03-06",
+     "https://www.govinfo.gov/content/pkg/CREC-2025-03-06/html/CREC-2025-03-06-pt1-PgH1029.htm",
+     "Floor speech, Congressional Record: INCIVILITY IN CHAMBER",
+     "high"
+    ]
+   ],
+   "support-israel": [
+    [
+     1,
+     "I will not vote to send another dime to Israel.",
+     "2025-02-07",
+     "https://www.govinfo.gov/content/pkg/CREC-2025-02-07/html/CREC-2025-02-07-pt1-PgH573-4.htm",
+     "Floor speech, Congressional Record: PALESTINE BELONGS TO THE PALESTINIANS",
+     "high"
+    ]
+   ]
+  }
+ }
+}

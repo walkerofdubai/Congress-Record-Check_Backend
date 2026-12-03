@@ -1,0 +1,32 @@
+{
+ "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
+ "person": "schmitt",
+ "name": "Eric Schmitt",
+ "built": "2026-12-02",
+ "claims": [
+  {
+   "claim": "Jack Smith attended a February 2024 Atlanta Hawks game",
+   "claimant": "Eric Schmitt",
+   "date": "2026-10-01",
+   "publisher": "AFP Fact Check",
+   "rating": "False",
+   "url": "https://factcheck.afp.com/doc.afp.com.C9UK69F"
+  },
+  {
+   "claim": "“The rule of law has disintegrated” under President Joe Biden and “crime is rampant.”",
+   "claimant": "Eric Schmitt",
+   "date": "2024-07-16",
+   "publisher": "FactCheck.org",
+   "rating": "False",
+   "url": "https://www.factcheck.org/2024/07/second-night-of-the-gop-convention/"
+  },
+  {
+   "claim": "“Trudy Busch Valentine supports their anti-cop agenda.”",
+   "claimant": "Eric Schmitt",
+   "date": "2022-10-25",
+   "publisher": "The Washington Post",
+   "rating": "Four Pinocchios",
+   "url": "https://www.washingtonpost.com/politics/2022/10/28/gop-ad-falsely-tags-democratic-candidate-with-defund-police-label/"
+  }
+ ]
+}

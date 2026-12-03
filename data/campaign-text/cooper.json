@@ -2,7 +2,7 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "cooper",
  "name": "Roy Cooper",
- "built": "2026-11-06",
+ "built": "2026-12-02",
  "sites": [
   "https://roycooper.com/"
  ],
@@ -14,9 +14,23 @@
    "year": 2026,
    "electionDay": "2026-11-03",
    "site": "https://roycooper.com/",
-   "saved": false,
-   "error": "web.archive.org returned HTTP 503",
-   "pages": [],
+   "saved": true,
+   "capture": {
+    "date": "2026-11-03",
+    "url": "https://web.archive.org/web/20261103142323/https://roycooper.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20261103142323/https://roycooper.com/",
+     "original": "https://roycooper.com/",
+     "date": "2026-11-03",
+     "title": "Roy Cooper for North Carolina",
+     "text": "## Fighting for\nSMS Terms: By providing your phone number and opting-in, you agree to receive periodic automated text messages about donating and voter contact. Msg Frequency varies. Msg & Data rates may apply. Text STOP to opt-out. For questions, please reach out to contact@roycooper.com. Your mobile information will not be shared with third parties/affiliates for marketing/promotional purposes. To learn more about Cooper for North Carolina's personal information handling practices, review here.\n## Fighting for\nSMS Terms: By providing your phone number and opting-in, you agree to receive periodic automated text messages about donating and voter contact. Msg Frequency varies. Msg & Data rates may apply. Text STOP to opt-out. For questions, please reach out to contact@roycooper.com. Your mobile information will not be shared with third parties/affiliates for marketing/promotional purposes. To learn more about Cooper for North Carolina's personal information handling practices, review here.\n## \"For too many Americans, the middle class feels like a distant dream.\nMeanwhile, the biggest corporations and the richest Americans have grabbed unimaginable wealth at your expense. I’m running for Senate because it’s time for that to change.”\n## \"For too many Americans, the middle class feels like a distant dream.\nMeanwhile, the biggest corporations and the richest Americans have grabbed unimaginable wealth at your expense. I’m running for Senate because it’s time for that to change.”\n## Meet Roy Cooper\nto Support Roy cooper\nWhat’s good for North Carolina is good for America\nRoy Cooper for U.S. Senate:\nContinue to Website"
+    }
+   ],
+   "unread": [
+    "the list of roycooper.com's saved pages"
+   ],
    "posts": []
   }
  ]

@@ -1,0 +1,75 @@
+{
+ "about": "The fact-checkers Trustworthy's Truthful Statements may count (scripts/build-truth.mjs, since Dec. 2, 2026). A fact-check is kept only when its publisher (matched by \"match\", a pattern for the name Google's Fact Check Tools gives) is \"allowed\": its terms were checked and allow showing its rating, the claim as it quoted it and a link to the fact-check. \"pending\": not checked yet, so nothing from it is counted or shown. When one is cleared, set status to \"allowed\", note what the terms say in \"terms\" and the day in \"checked\", then run npm run truth:build.",
+ "publishers": {
+  "politifact": {
+   "name": "PolitiFact",
+   "match": "politifact",
+   "status": "pending",
+   "terms": "Terms (politifact.com/copyright, read Dec. 2, 2026): content is for personal, non-commercial use; any other use needs the specific written consent of The Poynter Institute (editor@politifact.com). Linking is allowed. Permission requested by the owner.",
+   "checked": "2026-12-02"
+  },
+  "factcheck-org": {
+   "name": "FactCheck.org",
+   "match": "factcheck\\.org",
+   "status": "allowed",
+   "terms": "Copyright policy (factcheck.org/copyright-policy, read Dec. 2, 2026): original articles may be reprinted or distributed without charge online, and excerpts distributed, if the meaning isn't changed, credit is given to the author and FactCheck.org, a link to FactCheck.org is shown prominently, and they are notified (the owner sends the notice). The author isn't in Google's fact-check records, so FactCheck.org is credited.",
+   "checked": "2026-12-02"
+  },
+  "washington-post": {
+   "name": "The Washington Post",
+   "match": "washington ?post",
+   "status": "pending",
+   "terms": "Its terms pages refuse automated reading (403); not checked. Ask its permissions office.",
+   "checked": "2026-12-02"
+  },
+  "ap": {
+   "name": "Associated Press",
+   "match": "associated press|^ap\\b|ap fact check|apnews",
+   "status": "pending",
+   "terms": "Its terms pages refuse automated reading; not checked.",
+   "checked": "2026-12-02"
+  },
+  "reuters": {
+   "name": "Reuters",
+   "match": "reuters",
+   "status": "pending",
+   "terms": "Its terms page refuses automated reading; not checked.",
+   "checked": "2026-12-02"
+  },
+  "usa-today": {
+   "name": "USA Today",
+   "match": "usa ?today",
+   "status": "pending",
+   "terms": "Its terms pages refuse automated reading; not checked.",
+   "checked": "2026-12-02"
+  },
+  "snopes": {
+   "name": "Snopes",
+   "match": "snopes",
+   "status": "pending",
+   "terms": "Its terms pages answer 402 to automated reading; not checked.",
+   "checked": "2026-12-02"
+  },
+  "afp": {
+   "name": "AFP Fact Check",
+   "match": "\\bafp\\b|agence france",
+   "status": "pending",
+   "terms": "Its terms pages refuse automated reading; not checked.",
+   "checked": "2026-12-02"
+  },
+  "lead-stories": {
+   "name": "Lead Stories",
+   "match": "lead stories|leadstories",
+   "status": "pending",
+   "terms": "No reuse terms found (its terms page is gone; the site says all rights reserved): no permission.",
+   "checked": "2026-12-02"
+  },
+  "check-your-fact": {
+   "name": "Check Your Fact",
+   "match": "check ?your ?fact",
+   "status": "pending",
+   "terms": "Terms of service (checkyourfact.com/terms-of-service, read Dec. 2, 2026): reproduction needs prior written permission from The Daily Caller; linking is allowed.",
+   "checked": "2026-12-02"
+  }
+ }
+}

@@ -1,0 +1,462 @@
+{
+ "about": "State legislature bills tagged to the alignment questions, for approval: {person: {question: [[the side passing the bill takes, bill key from data/state-records/<id>.json, the bill, what they did]]}}. Once approved, the side and key go in data/question-state-acts.json and npm run state:acts writes public/question-state.json.",
+ "status": "approved 2026-12-02: 63 tags moved into data/question-state-acts.json",
+ "people": {
+  "flanagan": {
+   "marijuana": [
+    [
+     0,
+     "MN-HF4541-2018",
+     "HF 4541 (2018): Marijuana use and possession authorized, commercial regulation provided, and sales tax imposed.",
+     "Cosponsored it."
+    ],
+    [
+     0,
+     "MN-HF926-2017",
+     "HF 926 (2017): Marijuana; individuals 21 years of age allowed to consume and use marijuana for personal use, regulation provided, marijuana establishment activities permitted, rulemaking authorized, criminal penalties provided, fee schedule and tax development required, and constitutional amendment proposed.",
+     "Cosponsored it."
+    ]
+   ],
+   "gun-purchase-limits": [
+    [
+     0,
+     "MN-HF1669-2018",
+     "HF 1669 (2018): Firearm transfer criminal background check required, and transfers excepted.",
+     "Cosponsored it."
+    ],
+    [
+     0,
+     "MN-HF2897-2015",
+     "HF2897 (2015): Firearm transfer criminal background check required, and transfers excepted.",
+     "Cosponsored it."
+    ],
+    [
+     0,
+     "MN-HF1678-2018",
+     "HF 1678 (2018): Taylor Hayden Gun Violence Prevention Act established, and money appropriated.",
+     "Cosponsored it."
+    ]
+   ],
+   "assault-weapons": [
+    [
+     0,
+     "MN-HF3954-2018",
+     "HF 3954 (2018): Transfer of semiautomatic military-style assault weapons prohibited, semiautomatic military-style assault weapon buyback program established, criminal penalties provided, and money appropriated.",
+     "Cosponsored it."
+    ]
+   ],
+   "paid-leave": [
+    [
+     0,
+     "MN-HF1013-2018",
+     "HF 1013 (2018): Paid family, pregnancy, bonding, and applicant's serious medical condition benefits provided; unpaid leaves regulated and required; data classified; rulemaking authorized; and money appropriated.",
+     "Cosponsored it."
+    ],
+    [
+     0,
+     "MN-HF2963-2015",
+     "HF2963 (2015): Family and medical leave benefit insurance program established, wage tax imposed, rulemaking authorized, account created, and money appropriated.",
+     "Cosponsored it."
+    ]
+   ],
+   "minimum-wage": [
+    [
+     0,
+     "MN-HF1965-2017",
+     "HF 1965 (2017): Minimum wage phased-in increase provided, low-income workers enabled to meet basic needs, working family credit increased, low-income worker increased child care assistance and reimbursement rates provided, Minnesota Family Investment Program (MFIP) grants increased, tax loophole for high-income in…",
+     "Sponsored it."
+    ],
+    [
+     0,
+     "MN-HF4005-2015",
+     "HF4005 (2015): Minimum wage increase phase-in provided, low income workers enabled to meet basic needs, working family tax credit increased, increased child care assistance provided to all low income workers, Minnesota emergency employment development program reestablished, welfare costs to taxpayers reduced, rulemaking authorized, and money appropriated.",
+     "Cosponsored it."
+    ]
+   ],
+   "union-rights": [
+    [
+     0,
+     "MN-HF3031-2018",
+     "HF 3031 (2018): Public employee collective bargaining agreements ratified.",
+     "Cosponsored it."
+    ],
+    [
+     0,
+     "MN-HF8-2017",
+     "HF 8 (2017): Collective bargaining agreements ratified.",
+     "Cosponsored it."
+    ]
+   ],
+   "automatic-registration": [
+    [
+     0,
+     "MN-HF245-2017",
+     "HF 245 (2017): Automatic voter registration for driver's license, instruction permit, or identification card applicants provided.",
+     "Cosponsored it."
+    ]
+   ],
+   "contraception": [
+    [
+     0,
+     "MN-HF3453-2018",
+     "HF 3453 (2018): Health plans required to cover contraceptive methods, sterilization, related medical services, patient education, and counseling; and religious exemptions provided.",
+     "Cosponsored it."
+    ],
+    [
+     0,
+     "MN-HF795-2017",
+     "HF 795 (2017): Health plans and public health care programs required to cover a 12-month supply of prescription contraceptives; religious exemptions provided; and health plans required to cover contraceptive methods, sterilization, related medical services, patient education, and counseling.",
+     "Cosponsored it."
+    ]
+   ],
+   "electoral-college": [
+    [
+     0,
+     "MN-HF845-2017",
+     "HF 845 (2017): Agreement Among the States to Elect the President by National Popular Vote enacted.",
+     "Cosponsored it."
+    ]
+   ],
+   "local-police-ice": [
+    [
+     1,
+     "MN-HF1576-2017",
+     "HF 1576 (2017): Minnesota made a sanctuary state for immigration enforcement purposes.",
+     "Cosponsored it."
+    ]
+   ],
+   "private-prisons": [
+    [
+     1,
+     "MN-HF1692-2018",
+     "HF 1692 (2018): State and local prison inmates required to be housed in publicly owned and operated jails and prisons, and state and counties prohibited from contracting with private prisons.",
+     "Cosponsored it."
+    ],
+    [
+     1,
+     "MN-HF2895-2015",
+     "HF2895 (2015): State and local jail and prison inmates required to be housed in publicly owned and operated jails and prisons, and state and county contracting with private prisons prohibited.",
+     "Cosponsored it."
+    ]
+   ],
+   "drug-prices": [
+    [
+     0,
+     "MN-HF3131-2018",
+     "HF 3131 (2018): Drug manufacturer or wholesale distributor prohibited from price gouging; Board of Pharmacy, human services commissioner, and health plan companies allowed to notify the attorney general of prescription drug price increases; attorney general authorized to obtain drug pricing information and take ac…",
+     "Cosponsored it."
+    ]
+   ],
+   "universal-preschool": [
+    [
+     0,
+     "MN-HF3452-2015",
+     "HF3452 (2015): MinneK voluntary prekindergarten program created, age range for early learning scholarships expanded, Head Start waiting list eliminated, education grants and loan forgiveness for prospective early education teachers created, early childhood learning and child protection facilities funding provided, report required, bonds issued, and money appropriated.",
+     "Cosponsored it."
+    ]
+   ],
+   "minors-transition-care": [
+    [
+     0,
+     "MN-HF1446-2017",
+     "HF 1446 (2017): Medical assistance required to cover medically necessary gender dysphoria and prescribed drugs for treatment of gender dysphoria.",
+     "Cosponsored it."
+    ],
+    [
+     0,
+     "MN-HF2672-2015",
+     "HF2672 (2015): Medically necessary gender dysphoria and prescribed drugs for treatment of gender dysphoria medical assistance coverage required.",
+     "Cosponsored it."
+    ]
+   ]
+  },
+  "rutinel": {
+   "union-rights": [
+    [
+     0,
+     "CO-HB1005-2026",
+     "HB1005 (2026): Worker Protection Collective Bargaining",
+     "Cosponsored it. Voted yes on: House: Third Reading Bill."
+    ],
+    [
+     0,
+     "CO-SB005-2025",
+     "SB005 (2025): Worker Protection Collective Bargaining",
+     "Sponsored it. Voted yes on: House: Third Reading Bill."
+    ]
+   ],
+   "climate-regulations": [
+    [
+     0,
+     "CO-HB1226-2026",
+     "HB1226 (2026): Manage Emissions from Electric Generating Units",
+     "Cosponsored it. Voted yes on: House: Third Reading Bill. Voted yes on: House: Senate Amendments Concur. Voted yes on: House: Senate Amendments Repass."
+    ],
+    [
+     0,
+     "CO-HB1119-2025",
+     "HB1119 (2025): Require Disclosures of Climate Emissions",
+     "Sponsored it."
+    ],
+    [
+     0,
+     "CO-SB214-2024",
+     "SB214 (2024): Implement State Climate Goals",
+     "Cosponsored it. Voted yes on: House: Third Reading Amd (l.029). Voted yes on: House: Third Reading Bill. Voted yes on: House: Third Reading Perm."
+    ],
+    [
+     0,
+     "CO-SB101-2026",
+     "SB101 (2026): Local Government Landfill Methane Emission Reduction Regulations",
+     "Cosponsored it. Voted yes on: House: Third Reading Bill."
+    ]
+   ],
+   "free-school-meals": [
+    [
+     0,
+     "CO-HB1274-2025",
+     "HB1274 (2025): Healthy School Meals for All Program",
+     "Cosponsored it. Voted yes on: House: Third Reading Bill. Voted yes on: House: Senate Amendments Concur. Voted yes on: House: Senate Amendments Repass."
+    ],
+    [
+     0,
+     "CO-SB214-2025",
+     "SB214 (2025): Healthy School Meals for All Program",
+     "Cosponsored it. Voted yes on: House: Third Reading Bill. Voted yes on: House: Conference Committee Report Repass."
+    ]
+   ],
+   "drug-prices": [
+    [
+     0,
+     "CO-HB1438-2024",
+     "HB1438 (2024): Implement Prescription Drug Affordability Programs",
+     "Cosponsored it. Voted yes on: House: Third Reading Bill. Voted yes on: House: Senate Amendments Concur. Voted yes on: House: Senate Amendments Repass."
+    ]
+   ],
+   "abortion": [
+    [
+     1,
+     "CO-HB1335-2026",
+     "HB1335 (2026): Abortion Medication Access on College Campuses",
+     "Cosponsored it. Voted yes on: House: Third Reading Bill."
+    ],
+    [
+     1,
+     "CO-SJR003-2024",
+     "SJR003 (2024): Roe v. Wade Anniversary Day",
+     "Sponsored it."
+    ]
+   ],
+   "minors-transition-care": [
+    [
+     0,
+     "CO-HB1309-2025",
+     "HB1309 (2025): Protect Access to Gender-Affirming Health Care",
+     "Sponsored it. Voted yes on: House: Third Reading Bill. Voted no on: House: Third Reading Lo. Voted yes on: House: Third Reading Prev ?. Voted yes on: House: Third Reading Prev ?. Voted yes on: House: Senate Amendments Concur. Voted yes on: House: Senate Amendments Repass."
+    ]
+   ],
+   "affordable-housing": [
+    [
+     0,
+     "CO-HB1434-2024",
+     "HB1434 (2024): Expand Affordable Housing Tax Credit",
+     "Cosponsored it. Voted yes on: House: Third Reading Amd (l.002). Voted yes on: House: Third Reading Bill. Voted yes on: House: Third Reading Perm. Voted yes on: House: Senate Amendments Concur. Voted yes on: House: Senate Amendments Repass."
+    ],
+    [
+     0,
+     "CO-SB006-2025",
+     "SB006 (2025): Investment Authority of State Treasurer for Affordable Housing",
+     "Sponsored it. Voted yes on: House: Third Reading Bill."
+    ],
+    [
+     0,
+     "CO-HB1175-2024",
+     "HB1175 (2024): Local Goverments Rights to Property for Affordable Housing",
+     "Cosponsored it. Voted yes on: House: Third Reading Bill. Voted yes on: House: Senate Amendments Concur. Voted yes on: House: Senate Amendments Repass."
+    ]
+   ],
+   "right-to-repair": [
+    [
+     0,
+     "CO-HB1121-2024",
+     "HB1121 (2024): Consumer Right to Repair Digital Electronic Equipment",
+     "Cosponsored it. Voted yes on: House: Third Reading Bill. Voted yes on: House: Senate Amendments Concur. Voted yes on: House: Senate Amendments Repass."
+    ]
+   ],
+   "planned-parenthood": [
+    [
+     0,
+     "CO-SJR008-2024",
+     "SJR008 (2024): Title X Funding",
+     "Cosponsored it."
+    ]
+   ],
+   "backyard-cottages": [
+    [
+     0,
+     "CO-HB1152-2024",
+     "HB1152 (2024): Accessory Dwelling Units",
+     "Cosponsored it. Voted yes on: House: Third Reading Bill. Voted yes on: House: Senate Amendments Concur. Voted yes on: House: Senate Amendments Repass."
+    ]
+   ],
+   "dense-housing": [
+    [
+     0,
+     "CO-HB1093-2025",
+     "HB1093 (2025): Limitations on Local Anti-Growth Land Use Policies",
+     "Cosponsored it. Voted yes on: House: Third Reading Bill. Voted yes on: House: Senate Amendments Concur. Voted yes on: House: Senate Amendments Repass."
+    ]
+   ]
+  },
+  "tronegarriott": {
+   "school-vouchers": [
+    [
+     1,
+     "IA-SF2321-2026",
+     "SF 2321 (2026): A bill for an act repealing the education savings account program.",
+     "Sponsored it."
+    ]
+   ],
+   "drug-prices": [
+    [
+     0,
+     "IA-SF264-2025",
+     "SF 264 (2025): A bill for an act relating to prescription drug affordability, including the creation of a prescription drug affordability board.",
+     "Sponsored it."
+    ],
+    [
+     0,
+     "IA-SF2238-2024",
+     "SF 2238 (2024): A bill for an act relating to prescription drug affordability, including the creation of a prescription drug affordability board.",
+     "Sponsored it."
+    ]
+   ],
+   "paid-leave": [
+    [
+     0,
+     "IA-SF2239-2026",
+     "SF 2239 (2026): A bill for an act relating to a family leave and medical leave insurance program that provides for paid, job-protected leave for certain family leave and medical leave reasons for eligible employees of specified employers.",
+     "Sponsored it."
+    ],
+    [
+     0,
+     "IA-SF109-2025",
+     "SF 109 (2025): A bill for an act relating to a family leave and medical leave insurance program that provides for paid, job-protected leave for certain family leave and medical leave reasons for eligible employees of specified employers.",
+     "Sponsored it."
+    ]
+   ],
+   "union-rights": [
+    [
+     0,
+     "IA-SF452-2025",
+     "SF 452 (2025): A bill for an act relating to employment matters involving public employees including collective bargaining, educator employment matters, personnel records and settlement agreements, city civil service requirements, and health insurance matters, and including effective date, applicability, and tran…",
+     "Sponsored it."
+    ],
+    [
+     0,
+     "IA-SF263-2025",
+     "SF 263 (2025): A bill for an act relating to employment matters involving public employees including collective bargaining, educator employment matters, and city civil service requirements, and including effective date, applicability, and transition provisions.",
+     "Sponsored it."
+    ],
+    [
+     0,
+     "IA-SF458-2023",
+     "SF 458 (2023): A bill for an act concerning employment matters involving public employees including collective bargaining, educator employment matters, personnel records and settlement agreements, city civil service requirements, and health insurance matters, and including effective date, applicability, and trans…",
+     "Sponsored it."
+    ]
+   ],
+   "contraception": [
+    [
+     0,
+     "IA-SF2135-2024",
+     "SF 2135 (2024): A bill for an act relating to the right to contraception.",
+     "Sponsored it."
+    ],
+    [
+     0,
+     "IA-SF188-2025",
+     "SF 188 (2025): A bill for an act relating to health insurance coverage for contraceptive devices, drugs, and services.",
+     "Sponsored it."
+    ],
+    [
+     0,
+     "IA-SF336-2025",
+     "SF 336 (2025): A bill for an act relating to the ordering and dispensing of self-administered hormonal contraceptives by a pharmacist pursuant to statewide protocols.",
+     "Sponsored it."
+    ],
+    [
+     0,
+     "IA-SF2141-2024",
+     "SF 2141 (2024): A bill for an act relating to the ordering and dispensing of self-administered hormonal contraceptives by a pharmacist pursuant to statewide protocols.",
+     "Sponsored it."
+    ]
+   ],
+   "equal-pay": [
+    [
+     0,
+     "IA-SF187-2025",
+     "SF 187 (2025): A bill for an act relating to wage discrimination under the Iowa civil rights Act of 1965 and making penalties applicable.",
+     "Sponsored it."
+    ],
+    [
+     0,
+     "IA-SF396-2023",
+     "SF 396 (2023): A bill for an act relating to wage discrimination under the Iowa civil rights Act of 1965, making penalties applicable, and establishing an equal pay task force.",
+     "Sponsored it."
+    ]
+   ],
+   "medicaid-funding": [
+    [
+     0,
+     "IA-SF339-2025",
+     "SF 339 (2025): A bill for an act relating to eligibility of pregnant women and infants for the Medicaid program.",
+     "Sponsored it."
+    ],
+    [
+     0,
+     "IA-SF2142-2024",
+     "SF 2142 (2024): A bill for an act relating to multiyear continuous eligibility and enrollment for children under Medicaid and the children’s health insurance program.",
+     "Sponsored it."
+    ]
+   ],
+   "minimum-wage": [
+    [
+     0,
+     "IA-SF2045-2026",
+     "SF 2045 (2026): A bill for an act increasing the state minimum hourly wage and providing for subsequent increases by the same percentage as the increase in federal social security benefits.",
+     "Sponsored it."
+    ]
+   ],
+   "universal-preschool": [
+    [
+     0,
+     "IA-SF467-2023",
+     "SF 467 (2023): A bill for an act relating to criteria for and funding of approved local preschool programs and including applicability provisions.",
+     "Sponsored it."
+    ],
+    [
+     0,
+     "IA-SF310-2023",
+     "SF 310 (2023): A bill for an act relating to funding of approved local preschool programs and including applicability provisions.",
+     "Sponsored it."
+    ]
+   ],
+   "gun-purchase-limits": [
+    [
+     0,
+     "IA-SF2080-2024",
+     "SF 2080 (2024): A bill for an act prohibiting the sale or transfer of large capacity ammunition feeding devices, providing penalties, and including effective date and applicability provisions.",
+     "Sponsored it."
+    ]
+   ],
+   "ranked-choice": [
+    [
+     0,
+     "IA-SF561-2025",
+     "SF 561 (2025): A bill for an act allowing the use of ranked choice and instant runoff voting in local government elections in this state.",
+     "Sponsored it."
+    ]
+   ]
+  }
+ }
+}

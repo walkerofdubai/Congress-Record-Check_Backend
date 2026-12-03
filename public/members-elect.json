@@ -1,9 +1,9 @@
 {
  "about": "The House members-elect of the November 3, 2026 election with no profile on the site yet, each with a basic profile and the race they won, and the races of winners profiled after the election. From scripts/build-members-elect.mjs (npm run house:elect): who won from Wikipedia's list of new members of the 120th Congress and the news report of each win it cites, the count from Wikipedia's state pages, and the money from the FEC's bulk files. Unofficial until each state certifies.",
- "built": "2026-11-13",
+ "built": "2026-11-19",
  "source": {
   "list": "https://en.wikipedia.org/wiki/List_of_new_members_of_the_120th_United_States_Congress",
-  "fec": "https://www.fec.gov/files/bulk-downloads/2026"
+  "fec": "https://www.fec.gov/data/browse-data/?tab=bulk-data"
  },
  "members": [
   {
@@ -52,7 +52,7 @@
    "cycleLabel": "Jan 2025 – Oct 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-09-30",
+    "end": "2026-11-30",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -167,41 +167,41 @@
    "cycleLabel": "Jan 2025 – Oct 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-09-30",
+    "end": "2026-11-30",
     "multi": false,
     "incomplete": [],
     "for": {
-     "super_pac": 2434921.52,
-     "other": 0,
+     "super_pac": 11344678.57,
+     "other": 408774.87,
      "party": 0,
-     "total": 2434921.52
+     "total": 11753453.44
     },
     "against": {
-     "super_pac": 1599486.48,
-     "other": 2801.22,
-     "party": 0,
-     "total": 1602287.7
+     "super_pac": 12591736.29,
+     "other": 47614.87,
+     "party": 5000,
+     "total": 12644351.16
     },
     "parts": {
      "S": {
-      "super_pac": 193069.79,
-      "other": 0,
+      "super_pac": 1349281.31,
+      "other": 350605.11,
       "party": 0
      },
      "O": {
-      "super_pac": 1290687.24,
+      "super_pac": 8654842.17,
       "other": 2801.22,
       "party": 0
      },
      "OO": {
-      "super_pac": 2241851.73,
-      "other": 0,
+      "super_pac": 9995397.26,
+      "other": 58169.76,
       "party": 0
      },
      "SO": {
-      "super_pac": 308799.24,
-      "other": 0,
-      "party": 0
+      "super_pac": 3936894.12,
+      "other": 44813.65,
+      "party": 5000
      },
      "X": {
       "super_pac": 0,
@@ -215,7 +215,7 @@
      "n": 3,
      "amount": 10722.85
     },
-    "n": 63,
+    "n": 314,
     "uncertain": 0,
     "cms": [],
     "same": null,
@@ -234,7 +234,18 @@
     "t": "Wikipedia: List of new members of the 120th United States Congress",
     "u": "https://en.wikipedia.org/wiki/List_of_new_members_of_the_120th_United_States_Congress"
    },
-   "race": "H-AZ-01"
+   "race": "H-AZ-01",
+   "stateLeg": [
+    "Arizona House of Representatives, 2019–2024"
+   ],
+   "stateLegYears": [
+    2019,
+    2024
+   ],
+   "stateLegSrc": {
+    "t": "Wikipedia: Amish Shah",
+    "u": "https://en.wikipedia.org/wiki/Amish_Shah"
+   }
   },
   {
    "id": "lamb",
@@ -282,7 +293,7 @@
    "cycleLabel": "Oct 2025 – Oct 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-09-30",
+    "end": "2026-11-30",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -292,10 +303,10 @@
      "total": 124.75
     },
     "against": {
-     "super_pac": 0,
+     "super_pac": 135677.18,
      "other": 0,
      "party": 0,
-     "total": 0
+     "total": 135677.18
     },
     "parts": {
      "S": {
@@ -304,7 +315,7 @@
       "party": 0
      },
      "O": {
-      "super_pac": 0,
+      "super_pac": 73177.18,
       "other": 0,
       "party": 0
      },
@@ -314,7 +325,7 @@
       "party": 0
      },
      "SO": {
-      "super_pac": 0,
+      "super_pac": 62500,
       "other": 0,
       "party": 0
      },
@@ -330,7 +341,7 @@
      "n": 0,
      "amount": 0
     },
-    "n": 1,
+    "n": 5,
     "uncertain": 0,
     "cms": [],
     "same": null,
@@ -397,14 +408,14 @@
    "cycleLabel": "Nov 2025 – Oct 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-09-30",
+    "end": "2026-11-30",
     "multi": false,
     "incomplete": [],
     "for": {
-     "super_pac": 0,
+     "super_pac": 52443.28,
      "other": 0,
      "party": 0,
-     "total": 0
+     "total": 52443.28
     },
     "against": {
      "super_pac": 0,
@@ -414,7 +425,7 @@
     },
     "parts": {
      "S": {
-      "super_pac": 0,
+      "super_pac": 52443.28,
       "other": 0,
       "party": 0
      },
@@ -445,7 +456,7 @@
      "n": 0,
      "amount": 0
     },
-    "n": 0,
+    "n": 2,
     "uncertain": 0,
     "cms": [],
     "same": null,
@@ -464,7 +475,133 @@
     "t": "Wikipedia: List of new members of the 120th United States Congress",
     "u": "https://en.wikipedia.org/wiki/List_of_new_members_of_the_120th_United_States_Congress"
    },
-   "race": "H-CA-01"
+   "race": "H-CA-01",
+   "stateLeg": [
+    "California State Senate, 2014–present"
+   ],
+   "stateLegYears": [
+    2014,
+    2026
+   ],
+   "stateLegSrc": {
+    "t": "Wikipedia: Mike McGuire (politician)",
+    "u": "https://en.wikipedia.org/wiki/Mike_McGuire_(politician)"
+   }
+  },
+  {
+   "id": "jones",
+   "name": "Eric Jones",
+   "short": "Jones",
+   "party": "D",
+   "state": "CA",
+   "stateName": "California",
+   "district": 4,
+   "seat": "CA-4",
+   "elect": true,
+   "takesOffice": "2027-01-03",
+   "how": "Defeated Mike Thompson (D)",
+   "switched": false,
+   "background": "Venture capitalist",
+   "born": "1990",
+   "fecCand": "H6CA04222",
+   "fecCmte": "C00919100",
+   "cmteName": "Eric Jones For Congress",
+   "camp": {
+    "receipts": 18058057.13,
+    "indiv": 3185820.63,
+    "itemized": 3172675.39,
+    "unitemized": 13145.24,
+    "party": 0,
+    "pac": 0,
+    "transfers": 0,
+    "candidate": 10064133.1,
+    "loans": 4800000,
+    "disbursements": 16516978.44,
+    "cash": 1541078.69,
+    "debts": 5881889.74,
+    "cmte": "Eric Jones For Congress",
+    "cmteId": "C00919100",
+    "start": "2025-07-01",
+    "end": "2026-10-14",
+    "missing": false,
+    "src": "https://www.fec.gov/data/committee/C00919100/?cycle=2026",
+    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14.",
+    "other": 8103.4,
+    "loansKnown": true,
+    "self": 14864133.1,
+    "selfShare": 82.3
+   },
+   "cycleLabel": "Jul 2025 – Oct 2026",
+   "out": {
+    "start": "2025-01-01",
+    "end": "2026-11-30",
+    "multi": false,
+    "incomplete": [],
+    "for": {
+     "super_pac": 2732639.96,
+     "other": 0,
+     "party": 0,
+     "total": 2732639.96
+    },
+    "against": {
+     "super_pac": 3625230.22,
+     "other": 63864,
+     "party": 0,
+     "total": 3689094.22
+    },
+    "parts": {
+     "S": {
+      "super_pac": 0,
+      "other": 0,
+      "party": 0
+     },
+     "O": {
+      "super_pac": 2018000,
+      "other": 0,
+      "party": 0
+     },
+     "OO": {
+      "super_pac": 2732639.96,
+      "other": 0,
+      "party": 0
+     },
+     "SO": {
+      "super_pac": 1607230.22,
+      "other": 63864,
+      "party": 0
+     },
+     "X": {
+      "super_pac": 0,
+      "other": 0,
+      "party": 0
+     }
+    },
+    "rivals": [],
+    "others": [],
+    "excludedPre": {
+     "n": 0,
+     "amount": 0
+    },
+    "n": 66,
+    "uncertain": 0,
+    "cms": [],
+    "same": null,
+    "dupRemoved": {
+     "n": 0,
+     "amount": 0
+    },
+    "possibleRepeat": 0,
+    "pinned": 0
+   },
+   "call": {
+    "t": "Jones ousts House Democrat in California, The Hill (newspaper), 12 November 2026",
+    "u": "https://thehill.com/homenews/campaign/6217945-jones-wins-california-house-race/"
+   },
+   "list": {
+    "t": "Wikipedia: List of new members of the 120th United States Congress",
+    "u": "https://en.wikipedia.org/wiki/List_of_new_members_of_the_120th_United_States_Congress"
+   },
+   "race": "H-CA-04"
   },
   {
    "id": "pan",
@@ -512,39 +649,39 @@
    "cycleLabel": "Oct 2025 – Oct 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-09-30",
+    "end": "2026-11-30",
     "multi": false,
     "incomplete": [],
     "for": {
-     "super_pac": 1312530.89,
-     "other": 109434.87,
+     "super_pac": 4065097.66,
+     "other": 346517.65,
      "party": 0,
-     "total": 1421965.76
+     "total": 4411615.31
     },
     "against": {
-     "super_pac": 291758,
+     "super_pac": 2608291.05,
      "other": 0,
      "party": 0,
-     "total": 291758
+     "total": 2608291.05
     },
     "parts": {
      "S": {
-      "super_pac": 46200,
-      "other": 50427.98,
+      "super_pac": 880592.69,
+      "other": 147406.04,
       "party": 0
      },
      "O": {
-      "super_pac": 0,
+      "super_pac": 619099.25,
       "other": 0,
       "party": 0
      },
      "OO": {
-      "super_pac": 1266330.89,
-      "other": 59006.89,
+      "super_pac": 3184504.97,
+      "other": 199111.61,
       "party": 0
      },
      "SO": {
-      "super_pac": 291758,
+      "super_pac": 1989191.8,
       "other": 0,
       "party": 0
      },
@@ -560,7 +697,7 @@
      "n": 0,
      "amount": 0
     },
-    "n": 33,
+    "n": 103,
     "uncertain": 0,
     "cms": [],
     "same": null,
@@ -579,7 +716,19 @@
     "t": "Wikipedia: List of new members of the 120th United States Congress",
     "u": "https://en.wikipedia.org/wiki/List_of_new_members_of_the_120th_United_States_Congress"
    },
-   "race": "H-CA-06"
+   "race": "H-CA-06",
+   "stateLeg": [
+    "California State Senate, 2014–2022",
+    "California State Assembly, 2010–2014"
+   ],
+   "stateLegYears": [
+    2010,
+    2022
+   ],
+   "stateLegSrc": {
+    "t": "Wikipedia: Richard Pan",
+    "u": "https://en.wikipedia.org/wiki/Richard_Pan"
+   }
   },
   {
    "id": "wiener",
@@ -627,30 +776,30 @@
    "cycleLabel": "Jan 2023 – Oct 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-09-30",
+    "end": "2026-11-30",
     "multi": false,
     "incomplete": [],
     "for": {
-     "super_pac": 0,
+     "super_pac": 2218296.42,
      "other": 0,
      "party": 0,
-     "total": 0
+     "total": 2218296.42
     },
     "against": {
-     "super_pac": 527222.35,
-     "other": 100000,
+     "super_pac": 650345.47,
+     "other": 170000,
      "party": 0,
-     "total": 627222.35
+     "total": 820345.47
     },
     "parts": {
      "S": {
-      "super_pac": 0,
+      "super_pac": 2218296.42,
       "other": 0,
       "party": 0
      },
      "O": {
-      "super_pac": 51111.18,
-      "other": 100000,
+      "super_pac": 56111.18,
+      "other": 145000,
       "party": 0
      },
      "OO": {
@@ -659,8 +808,8 @@
       "party": 0
      },
      "SO": {
-      "super_pac": 476111.17,
-      "other": 0,
+      "super_pac": 594234.29,
+      "other": 25000,
       "party": 0
      },
      "X": {
@@ -675,7 +824,7 @@
      "n": 0,
      "amount": 0
     },
-    "n": 6,
+    "n": 42,
     "uncertain": 0,
     "cms": [],
     "same": null,
@@ -694,7 +843,18 @@
     "t": "Wikipedia: List of new members of the 120th United States Congress",
     "u": "https://en.wikipedia.org/wiki/List_of_new_members_of_the_120th_United_States_Congress"
    },
-   "race": "H-CA-11"
+   "race": "H-CA-11",
+   "stateLeg": [
+    "California Senate, 2016–present"
+   ],
+   "stateLegYears": [
+    2016,
+    2026
+   ],
+   "stateLegSrc": {
+    "t": "Wikipedia: Scott Wiener",
+    "u": "https://en.wikipedia.org/wiki/Scott_Wiener"
+   }
   },
   {
    "id": "irwin",
@@ -742,7 +902,7 @@
    "cycleLabel": "Jan 2026 – Oct 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-09-30",
+    "end": "2026-11-30",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -809,7 +969,18 @@
     "t": "Wikipedia: List of new members of the 120th United States Congress",
     "u": "https://en.wikipedia.org/wiki/List_of_new_members_of_the_120th_United_States_Congress"
    },
-   "race": "H-CA-26"
+   "race": "H-CA-26",
+   "stateLeg": [
+    "California State Assembly, 2014–present"
+   ],
+   "stateLegYears": [
+    2014,
+    2026
+   ],
+   "stateLegSrc": {
+    "t": "Wikipedia: Jacqui Irwin",
+    "u": "https://en.wikipedia.org/wiki/Jacqui_Irwin"
+   }
   },
   {
    "id": "gonzalestorres",
@@ -857,39 +1028,39 @@
    "cycleLabel": "Apr 2025 – Oct 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-09-30",
+    "end": "2026-11-30",
     "multi": false,
     "incomplete": [],
     "for": {
-     "super_pac": 0,
+     "super_pac": 1287630.83,
      "other": 0,
      "party": 0,
-     "total": 0
+     "total": 1287630.83
     },
     "against": {
-     "super_pac": 0,
+     "super_pac": 697796.72,
      "other": 0,
      "party": 0,
-     "total": 0
+     "total": 697796.72
     },
     "parts": {
      "S": {
-      "super_pac": 0,
+      "super_pac": 438914.6,
       "other": 0,
       "party": 0
      },
      "O": {
-      "super_pac": 0,
+      "super_pac": 450000,
       "other": 0,
       "party": 0
      },
      "OO": {
-      "super_pac": 0,
+      "super_pac": 848716.23,
       "other": 0,
       "party": 0
      },
      "SO": {
-      "super_pac": 0,
+      "super_pac": 247796.72,
       "other": 0,
       "party": 0
      },
@@ -905,7 +1076,7 @@
      "n": 0,
      "amount": 0
     },
-    "n": 0,
+    "n": 38,
     "uncertain": 0,
     "cms": [],
     "same": null,
@@ -972,7 +1143,7 @@
    "cycleLabel": "Jul 2025 – Oct 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-09-30",
+    "end": "2026-11-30",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -1039,7 +1210,19 @@
     "t": "Wikipedia: List of new members of the 120th United States Congress",
     "u": "https://en.wikipedia.org/wiki/List_of_new_members_of_the_120th_United_States_Congress"
    },
-   "race": "H-CA-38"
+   "race": "H-CA-38",
+   "stateLeg": [
+    "California State Senate, 1994–2000",
+    "California State Assembly, 1992–1994"
+   ],
+   "stateLegYears": [
+    1992,
+    2000
+   ],
+   "stateLegSrc": {
+    "t": "Wikipedia: Hilda Solis",
+    "u": "https://en.wikipedia.org/wiki/Hilda_Solis"
+   }
   },
   {
    "id": "vonwilpert",
@@ -1087,39 +1270,39 @@
    "cycleLabel": "Jul 2025 – Oct 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-09-30",
+    "end": "2026-11-30",
     "multi": false,
     "incomplete": [],
     "for": {
-     "super_pac": 2744988.43,
-     "other": 0,
+     "super_pac": 6235022.84,
+     "other": 114180.56,
      "party": 0,
-     "total": 2744988.43
+     "total": 6349203.4
     },
     "against": {
-     "super_pac": 175721.84,
+     "super_pac": 524672.57,
      "other": 0,
      "party": 0,
-     "total": 175721.84
+     "total": 524672.57
     },
     "parts": {
      "S": {
-      "super_pac": 8988.27,
+      "super_pac": 822202.89,
       "other": 0,
       "party": 0
      },
      "O": {
-      "super_pac": 118018.56,
+      "super_pac": 280299.92,
       "other": 0,
       "party": 0
      },
      "OO": {
-      "super_pac": 2736000.16,
-      "other": 0,
+      "super_pac": 5412819.95,
+      "other": 114180.56,
       "party": 0
      },
      "SO": {
-      "super_pac": 57703.28,
+      "super_pac": 244372.65,
       "other": 0,
       "party": 0
      },
@@ -1135,7 +1318,7 @@
      "n": 0,
      "amount": 0
     },
-    "n": 31,
+    "n": 147,
     "uncertain": 0,
     "cms": [],
     "same": null,
@@ -1202,7 +1385,7 @@
    "cycleLabel": "Jul 2025 – Oct 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-09-30",
+    "end": "2026-11-30",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -1272,6 +1455,121 @@
    "race": "H-CO-01"
   },
   {
+   "id": "laubacher",
+   "name": "Eileen Laubacher",
+   "short": "Laubacher",
+   "party": "D",
+   "state": "CO",
+   "stateName": "Colorado",
+   "district": 4,
+   "seat": "CO-4",
+   "elect": true,
+   "takesOffice": "2027-01-03",
+   "how": "Defeated Lauren Boebert (R)",
+   "switched": true,
+   "background": "United States Navy rear admiral ; United States National Security Council",
+   "born": "1968/1969",
+   "fecCand": "H6CO04202",
+   "fecCmte": "C00904284",
+   "cmteName": "Eileen For Colorado",
+   "camp": {
+    "receipts": 13700426.19,
+    "indiv": 13638017.3,
+    "itemized": 4403318.75,
+    "unitemized": 9234698.55,
+    "party": 0,
+    "pac": 37944.04,
+    "transfers": 19046.22,
+    "candidate": 0,
+    "loans": 0,
+    "disbursements": 11854137.8,
+    "cash": 1846288.39,
+    "debts": 0,
+    "cmte": "Eileen For Colorado",
+    "cmteId": "C00904284",
+    "start": "2025-05-05",
+    "end": "2026-10-14",
+    "missing": false,
+    "src": "https://www.fec.gov/data/committee/C00904284/?cycle=2026",
+    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14.",
+    "other": 5418.63,
+    "loansKnown": true,
+    "self": 0,
+    "selfShare": 0
+   },
+   "cycleLabel": "May 2025 – Oct 2026",
+   "out": {
+    "start": "2025-01-01",
+    "end": "2026-11-30",
+    "multi": false,
+    "incomplete": [],
+    "for": {
+     "super_pac": 1625979.83,
+     "other": 35444,
+     "party": 0,
+     "total": 1661423.83
+    },
+    "against": {
+     "super_pac": 1084055.17,
+     "other": 0,
+     "party": 0,
+     "total": 1084055.17
+    },
+    "parts": {
+     "S": {
+      "super_pac": 96135.83,
+      "other": 35351,
+      "party": 0
+     },
+     "O": {
+      "super_pac": 233055.46,
+      "other": 0,
+      "party": 0
+     },
+     "OO": {
+      "super_pac": 1529844,
+      "other": 93,
+      "party": 0
+     },
+     "SO": {
+      "super_pac": 850999.71,
+      "other": 0,
+      "party": 0
+     },
+     "X": {
+      "super_pac": 0,
+      "other": 0,
+      "party": 0
+     }
+    },
+    "rivals": [],
+    "others": [],
+    "excludedPre": {
+     "n": 0,
+     "amount": 0
+    },
+    "n": 62,
+    "uncertain": 0,
+    "cms": [],
+    "same": null,
+    "dupRemoved": {
+     "n": 0,
+     "amount": 0
+    },
+    "possibleRepeat": 0,
+    "pinned": 0
+   },
+   "call": {
+    "t": "GOP Rep. Lauren Boebert will lose reelection to Democrat Eileen Laubacher in Colorado, CNN projects, CNN, 9 November 2026",
+    "u": "https://edition.cnn.com/2026/11/09/politics/lauren-boebert-lose-reelection-eileen-laubacher"
+   },
+   "list": {
+    "t": "Wikipedia: List of new members of the 120th United States Congress",
+    "u": "https://en.wikipedia.org/wiki/List_of_new_members_of_the_120th_United_States_Congress"
+   },
+   "race": "H-CO-04"
+  },
+  {
    "id": "killin",
    "name": "Jessica Killin",
    "short": "Killin",
@@ -1317,40 +1615,40 @@
    "cycleLabel": "Jul 2025 – Oct 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-09-30",
+    "end": "2026-11-30",
     "multi": false,
     "incomplete": [],
     "for": {
-     "super_pac": 499177.34,
-     "other": 0,
+     "super_pac": 2657182.41,
+     "other": 47103,
      "party": 0,
-     "total": 499177.34
+     "total": 2704285.41
     },
     "against": {
-     "super_pac": 2346886.08,
-     "other": 0,
+     "super_pac": 5726295.17,
+     "other": 11064.69,
      "party": 0,
-     "total": 2346886.08
+     "total": 5737359.86
     },
     "parts": {
      "S": {
-      "super_pac": 0,
-      "other": 0,
+      "super_pac": 159278.27,
+      "other": 33384,
       "party": 0
      },
      "O": {
-      "super_pac": 1981985.5,
+      "super_pac": 4181173.54,
       "other": 0,
       "party": 0
      },
      "OO": {
-      "super_pac": 499177.34,
-      "other": 0,
+      "super_pac": 2497904.14,
+      "other": 13719,
       "party": 0
      },
      "SO": {
-      "super_pac": 364900.58,
-      "other": 0,
+      "super_pac": 1545121.63,
+      "other": 11064.69,
       "party": 0
      },
      "X": {
@@ -1365,7 +1663,7 @@
      "n": 0,
      "amount": 0
     },
-    "n": 47,
+    "n": 226,
     "uncertain": 0,
     "cms": [],
     "same": null,
@@ -1432,7 +1730,7 @@
    "cycleLabel": "Jul 2025 – Oct 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-09-30",
+    "end": "2026-11-30",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -1547,14 +1845,14 @@
    "cycleLabel": "Jan 2026 – Oct 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-09-30",
+    "end": "2026-11-30",
     "multi": false,
     "incomplete": [],
     "for": {
-     "super_pac": 0,
+     "super_pac": 82642.42,
      "other": 0,
      "party": 0,
-     "total": 0
+     "total": 82642.42
     },
     "against": {
      "super_pac": 0,
@@ -1564,7 +1862,7 @@
     },
     "parts": {
      "S": {
-      "super_pac": 0,
+      "super_pac": 82642.42,
       "other": 0,
       "party": 0
      },
@@ -1595,7 +1893,7 @@
      "n": 0,
      "amount": 0
     },
-    "n": 0,
+    "n": 4,
     "uncertain": 0,
     "cms": [],
     "same": null,
@@ -1662,40 +1960,40 @@
    "cycleLabel": "Apr 2026 – Oct 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-09-30",
+    "end": "2026-11-30",
     "multi": false,
     "incomplete": [],
     "for": {
-     "super_pac": 97417.24,
+     "super_pac": 1173245.09,
      "other": 0,
      "party": 0,
-     "total": 97417.24
+     "total": 1173245.09
     },
     "against": {
-     "super_pac": 1900,
-     "other": 0,
+     "super_pac": 2326011.44,
+     "other": 7896.27,
      "party": 0,
-     "total": 1900
+     "total": 2333907.71
     },
     "parts": {
      "S": {
-      "super_pac": 54125.62,
+      "super_pac": 783127.77,
       "other": 0,
       "party": 0
      },
      "O": {
-      "super_pac": 0,
+      "super_pac": 1660469.08,
       "other": 0,
       "party": 0
      },
      "OO": {
-      "super_pac": 43291.62,
+      "super_pac": 390117.32,
       "other": 0,
       "party": 0
      },
      "SO": {
-      "super_pac": 1900,
-      "other": 0,
+      "super_pac": 665542.36,
+      "other": 7896.27,
       "party": 0
      },
      "X": {
@@ -1710,7 +2008,7 @@
      "n": 0,
      "amount": 0
     },
-    "n": 10,
+    "n": 71,
     "uncertain": 0,
     "cms": [],
     "same": null,
@@ -1777,14 +2075,14 @@
    "cycleLabel": "Apr 2026 – Oct 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-09-30",
+    "end": "2026-11-30",
     "multi": false,
     "incomplete": [],
     "for": {
-     "super_pac": 10833,
+     "super_pac": 39009.54,
      "other": 0,
      "party": 0,
-     "total": 10833
+     "total": 39009.54
     },
     "against": {
      "super_pac": 0,
@@ -1794,7 +2092,7 @@
     },
     "parts": {
      "S": {
-      "super_pac": 10833,
+      "super_pac": 39009.54,
       "other": 0,
       "party": 0
      },
@@ -1825,7 +2123,7 @@
      "n": 0,
      "amount": 0
     },
-    "n": 1,
+    "n": 2,
     "uncertain": 0,
     "cms": [],
     "same": null,
@@ -1892,39 +2190,39 @@
    "cycleLabel": "Apr 2026 – Oct 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-09-30",
+    "end": "2026-11-30",
     "multi": false,
     "incomplete": [],
     "for": {
-     "super_pac": 10833,
-     "other": 0,
+     "super_pac": 1770223.1,
+     "other": 13874,
      "party": 0,
-     "total": 10833
+     "total": 1784097.1
     },
     "against": {
-     "super_pac": 0,
+     "super_pac": 204805,
      "other": 0,
      "party": 0,
-     "total": 0
+     "total": 204805
     },
     "parts": {
      "S": {
-      "super_pac": 10833,
-      "other": 0,
+      "super_pac": 145983.82,
+      "other": 13874,
       "party": 0
      },
      "O": {
-      "super_pac": 0,
+      "super_pac": 203031,
       "other": 0,
       "party": 0
      },
      "OO": {
-      "super_pac": 0,
+      "super_pac": 1624239.28,
       "other": 0,
       "party": 0
      },
      "SO": {
-      "super_pac": 0,
+      "super_pac": 1774,
       "other": 0,
       "party": 0
      },
@@ -1940,7 +2238,7 @@
      "n": 0,
      "amount": 0
     },
-    "n": 1,
+    "n": 29,
     "uncertain": 0,
     "cms": [],
     "same": null,
@@ -2007,7 +2305,7 @@
    "cycleLabel": "Apr 2025 – Oct 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-09-30",
+    "end": "2026-11-30",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -2122,7 +2420,7 @@
    "cycleLabel": "Apr 2026 – Oct 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-09-30",
+    "end": "2026-11-30",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -2237,24 +2535,24 @@
    "cycleLabel": "Apr 2025 – Oct 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-09-30",
+    "end": "2026-11-30",
     "multi": false,
     "incomplete": [],
     "for": {
-     "super_pac": 0,
+     "super_pac": 36932.47,
      "other": 0,
      "party": 0,
-     "total": 0
+     "total": 36932.47
     },
     "against": {
-     "super_pac": 0,
+     "super_pac": 43430.16,
      "other": 0,
      "party": 0,
-     "total": 0
+     "total": 43430.16
     },
     "parts": {
      "S": {
-      "super_pac": 0,
+      "super_pac": 36932.47,
       "other": 0,
       "party": 0
      },
@@ -2269,7 +2567,7 @@
       "party": 0
      },
      "SO": {
-      "super_pac": 0,
+      "super_pac": 43430.16,
       "other": 0,
       "party": 0
      },
@@ -2285,7 +2583,7 @@
      "n": 0,
      "amount": 0
     },
-    "n": 0,
+    "n": 8,
     "uncertain": 0,
     "cms": [],
     "same": null,
@@ -2352,14 +2650,14 @@
    "cycleLabel": "Jul 2025 – Oct 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-09-30",
+    "end": "2026-11-30",
     "multi": false,
     "incomplete": [],
     "for": {
-     "super_pac": 0,
+     "super_pac": 34409,
      "other": 0,
      "party": 0,
-     "total": 0
+     "total": 34409
     },
     "against": {
      "super_pac": 0,
@@ -2369,7 +2667,7 @@
     },
     "parts": {
      "S": {
-      "super_pac": 0,
+      "super_pac": 34409,
       "other": 0,
       "party": 0
      },
@@ -2400,7 +2698,7 @@
      "n": 0,
      "amount": 0
     },
-    "n": 0,
+    "n": 1,
     "uncertain": 0,
     "cms": [],
     "same": null,
@@ -2419,7 +2717,18 @@
     "t": "Wikipedia: List of new members of the 120th United States Congress",
     "u": "https://en.wikipedia.org/wiki/List_of_new_members_of_the_120th_United_States_Congress"
    },
-   "race": "H-GA-10"
+   "race": "H-GA-10",
+   "stateLeg": [
+    "Georgia House of Representatives, 2019–present"
+   ],
+   "stateLegYears": [
+    2019,
+    2026
+   ],
+   "stateLegSrc": {
+    "t": "Wikipedia: Houston Gaines",
+    "u": "https://en.wikipedia.org/wiki/Houston_Gaines"
+   }
   },
   {
    "id": "cowan",
@@ -2467,14 +2776,14 @@
    "cycleLabel": "Jan 2026 – Oct 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-09-30",
+    "end": "2026-11-30",
     "multi": false,
     "incomplete": [],
     "for": {
-     "super_pac": 0,
+     "super_pac": 256736,
      "other": 0,
      "party": 0,
-     "total": 0
+     "total": 256736
     },
     "against": {
      "super_pac": 0,
@@ -2484,7 +2793,7 @@
     },
     "parts": {
      "S": {
-      "super_pac": 0,
+      "super_pac": 256736,
       "other": 0,
       "party": 0
      },
@@ -2515,7 +2824,7 @@
      "n": 0,
      "amount": 0
     },
-    "n": 0,
+    "n": 2,
     "uncertain": 0,
     "cms": [],
     "same": null,
@@ -2582,14 +2891,14 @@
    "cycleLabel": "Jun 2025 – Oct 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-09-30",
+    "end": "2026-11-30",
     "multi": false,
     "incomplete": [],
     "for": {
-     "super_pac": 0,
+     "super_pac": 14.9,
      "other": 0,
      "party": 0,
-     "total": 0
+     "total": 14.9
     },
     "against": {
      "super_pac": 0,
@@ -2599,7 +2908,7 @@
     },
     "parts": {
      "S": {
-      "super_pac": 0,
+      "super_pac": 14.9,
       "other": 0,
       "party": 0
      },
@@ -2630,7 +2939,7 @@
      "n": 0,
      "amount": 0
     },
-    "n": 0,
+    "n": 1,
     "uncertain": 0,
     "cms": [],
     "same": null,
@@ -2649,7 +2958,18 @@
     "t": "Wikipedia: List of new members of the 120th United States Congress",
     "u": "https://en.wikipedia.org/wiki/List_of_new_members_of_the_120th_United_States_Congress"
    },
-   "race": "H-GA-13"
+   "race": "H-GA-13",
+   "stateLeg": [
+    "Georgia House of Representatives, 2019–present"
+   ],
+   "stateLegYears": [
+    2019,
+    2026
+   ],
+   "stateLegSrc": {
+    "t": "Wikipedia: Jasmine Clark",
+    "u": "https://en.wikipedia.org/wiki/Jasmine_Clark"
+   }
   },
   {
    "id": "miller",
@@ -2697,7 +3017,7 @@
    "cycleLabel": "Jul 2025 – Oct 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-09-30",
+    "end": "2026-11-30",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -2812,7 +3132,7 @@
    "cycleLabel": "Oct 2025 – Oct 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-09-30",
+    "end": "2026-11-30",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -2927,7 +3247,7 @@
    "cycleLabel": "Apr 2025 – Oct 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-09-30",
+    "end": "2026-11-30",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -2994,7 +3314,18 @@
     "t": "Wikipedia: List of new members of the 120th United States Congress",
     "u": "https://en.wikipedia.org/wiki/List_of_new_members_of_the_120th_United_States_Congress"
    },
-   "race": "H-IL-07"
+   "race": "H-IL-07",
+   "stateLeg": [
+    "Illinois House of Representatives, 2007–present"
+   ],
+   "stateLegYears": [
+    2007,
+    2026
+   ],
+   "stateLegSrc": {
+    "t": "Wikipedia: La Shawn Ford",
+    "u": "https://en.wikipedia.org/wiki/La_Shawn_Ford"
+   }
   },
   {
    "id": "beanil",
@@ -3042,7 +3373,7 @@
    "cycleLabel": "Jul 2025 – Oct 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-09-30",
+    "end": "2026-11-30",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -3052,10 +3383,10 @@
      "total": 0
     },
     "against": {
-     "super_pac": 0,
+     "super_pac": 131700,
      "other": 0,
      "party": 0,
-     "total": 0
+     "total": 131700
     },
     "parts": {
      "S": {
@@ -3064,7 +3395,7 @@
       "party": 0
      },
      "O": {
-      "super_pac": 0,
+      "super_pac": 131700,
       "other": 0,
       "party": 0
      },
@@ -3090,7 +3421,7 @@
      "n": 0,
      "amount": 0
     },
-    "n": 0,
+    "n": 4,
     "uncertain": 0,
     "cms": [],
     "same": null,
@@ -3157,7 +3488,7 @@
    "cycleLabel": "Apr 2025 – Oct 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-09-30",
+    "end": "2026-11-30",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -3224,7 +3555,19 @@
     "t": "Wikipedia: List of new members of the 120th United States Congress",
     "u": "https://en.wikipedia.org/wiki/List_of_new_members_of_the_120th_United_States_Congress"
    },
-   "race": "H-IL-09"
+   "race": "H-IL-09",
+   "stateLeg": [
+    "Illinois Senate, 2013–2019",
+    "Illinois House of Representatives, 2011–2013"
+   ],
+   "stateLegYears": [
+    2011,
+    2019
+   ],
+   "stateLegSrc": {
+    "t": "Wikipedia: Daniel Biss",
+    "u": "https://en.wikipedia.org/wiki/Daniel_Biss"
+   }
   },
   {
    "id": "fordin",
@@ -3272,39 +3615,39 @@
    "cycleLabel": "Jan 2026 – Oct 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-09-30",
+    "end": "2026-11-30",
     "multi": false,
     "incomplete": [],
     "for": {
-     "super_pac": 213487,
-     "other": 0,
+     "super_pac": 4161446.17,
+     "other": 43694.13,
      "party": 0,
-     "total": 213487
+     "total": 4205140.3
     },
     "against": {
-     "super_pac": 0,
+     "super_pac": 1334329.13,
      "other": 0,
      "party": 0,
-     "total": 0
+     "total": 1334329.13
     },
     "parts": {
      "S": {
-      "super_pac": 0,
-      "other": 0,
+      "super_pac": 173072.75,
+      "other": 32237.13,
       "party": 0
      },
      "O": {
-      "super_pac": 0,
+      "super_pac": 1211216.58,
       "other": 0,
       "party": 0
      },
      "OO": {
-      "super_pac": 213487,
-      "other": 0,
+      "super_pac": 3988373.42,
+      "other": 11457,
       "party": 0
      },
      "SO": {
-      "super_pac": 0,
+      "super_pac": 123112.55,
       "other": 0,
       "party": 0
      },
@@ -3320,7 +3663,7 @@
      "n": 0,
      "amount": 0
     },
-    "n": 3,
+    "n": 65,
     "uncertain": 0,
     "cms": [],
     "same": null,
@@ -3339,7 +3682,18 @@
     "t": "Wikipedia: List of new members of the 120th United States Congress",
     "u": "https://en.wikipedia.org/wiki/List_of_new_members_of_the_120th_United_States_Congress"
    },
-   "race": "H-IN-05"
+   "race": "H-IN-05",
+   "stateLeg": [
+    "Indiana Senate, 2018–2026"
+   ],
+   "stateLegYears": [
+    2018,
+    2026
+   ],
+   "stateLegSrc": {
+    "t": "Wikipedia: J. D. Ford",
+    "u": "https://en.wikipedia.org/wiki/J._D._Ford"
+   }
   },
   {
    "id": "jamesia",
@@ -3387,40 +3741,40 @@
    "cycleLabel": "Jul 2025 – Oct 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-09-30",
+    "end": "2026-11-30",
     "multi": false,
     "incomplete": [],
     "for": {
-     "super_pac": 4397986.36,
-     "other": 57187.07,
+     "super_pac": 10263863.26,
+     "other": 751720.48,
      "party": 0,
-     "total": 4455173.43
+     "total": 11015583.74
     },
     "against": {
-     "super_pac": 2779991.31,
-     "other": 0,
+     "super_pac": 5819272.96,
+     "other": 41863.69,
      "party": 0,
-     "total": 2779991.31
+     "total": 5861136.65
     },
     "parts": {
      "S": {
-      "super_pac": 388105.63,
-      "other": 0,
+      "super_pac": 3429844.1,
+      "other": 16798.39,
       "party": 0
      },
      "O": {
-      "super_pac": 2644674.87,
+      "super_pac": 5158556.5,
       "other": 0,
       "party": 0
      },
      "OO": {
-      "super_pac": 4009880.73,
-      "other": 57187.07,
+      "super_pac": 6834019.16,
+      "other": 734922.09,
       "party": 0
      },
      "SO": {
-      "super_pac": 135316.44,
-      "other": 0,
+      "super_pac": 660716.46,
+      "other": 41863.69,
       "party": 0
      },
      "X": {
@@ -3435,7 +3789,7 @@
      "n": 0,
      "amount": 0
     },
-    "n": 109,
+    "n": 346,
     "uncertain": 0,
     "cms": [],
     "same": null,
@@ -3454,7 +3808,18 @@
     "t": "Wikipedia: List of new members of the 120th United States Congress",
     "u": "https://en.wikipedia.org/wiki/List_of_new_members_of_the_120th_United_States_Congress"
    },
-   "race": "H-IA-02"
+   "race": "H-IA-02",
+   "stateLeg": [
+    "Iowa House of Representatives, 2019–present"
+   ],
+   "stateLegYears": [
+    2019,
+    2026
+   ],
+   "stateLegSrc": {
+    "t": "Wikipedia: Lindsay James (politician)",
+    "u": "https://en.wikipedia.org/wiki/Lindsay_James_(politician)"
+   }
   },
   {
    "id": "mcgowan",
@@ -3502,14 +3867,14 @@
    "cycleLabel": "Jul 2025 – Oct 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-09-30",
+    "end": "2026-11-30",
     "multi": false,
     "incomplete": [],
     "for": {
-     "super_pac": 0,
+     "super_pac": 43817.74,
      "other": 0,
      "party": 0,
-     "total": 0
+     "total": 43817.74
     },
     "against": {
      "super_pac": 0,
@@ -3519,7 +3884,7 @@
     },
     "parts": {
      "S": {
-      "super_pac": 0,
+      "super_pac": 43817.74,
       "other": 0,
       "party": 0
      },
@@ -3550,7 +3915,7 @@
      "n": 0,
      "amount": 0
     },
-    "n": 0,
+    "n": 5,
     "uncertain": 0,
     "cms": [],
     "same": null,
@@ -3617,14 +3982,14 @@
    "cycleLabel": "Oct 2025 – Oct 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-09-30",
+    "end": "2026-11-30",
     "multi": false,
     "incomplete": [],
     "for": {
-     "super_pac": 0,
+     "super_pac": 34886,
      "other": 0,
      "party": 0,
-     "total": 0
+     "total": 34886
     },
     "against": {
      "super_pac": 0,
@@ -3634,7 +3999,7 @@
     },
     "parts": {
      "S": {
-      "super_pac": 0,
+      "super_pac": 34886,
       "other": 0,
       "party": 0
      },
@@ -3665,7 +4030,7 @@
      "n": 0,
      "amount": 0
     },
-    "n": 0,
+    "n": 1,
     "uncertain": 0,
     "cms": [],
     "same": null,
@@ -3732,40 +4097,40 @@
    "cycleLabel": "Jun 2025 – Oct 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-09-30",
+    "end": "2026-11-30",
     "multi": false,
     "incomplete": [],
     "for": {
-     "super_pac": 861956.13,
-     "other": 0,
+     "super_pac": 5999566.89,
+     "other": 139874,
      "party": 0,
-     "total": 861956.13
+     "total": 6139440.89
     },
     "against": {
-     "super_pac": 1097155.1,
-     "other": 0,
+     "super_pac": 6816751.21,
+     "other": 406323.47,
      "party": 0,
-     "total": 1097155.1
+     "total": 7223074.68
     },
     "parts": {
      "S": {
-      "super_pac": 611956.13,
-      "other": 0,
+      "super_pac": 1548320.92,
+      "other": 34046,
       "party": 0
      },
      "O": {
-      "super_pac": 560944.03,
+      "super_pac": 3352712.99,
       "other": 0,
       "party": 0
      },
      "OO": {
-      "super_pac": 250000,
-      "other": 0,
+      "super_pac": 4451245.97,
+      "other": 105828,
       "party": 0
      },
      "SO": {
-      "super_pac": 536211.07,
-      "other": 0,
+      "super_pac": 3464038.22,
+      "other": 406323.47,
       "party": 0
      },
      "X": {
@@ -3780,7 +4145,7 @@
      "n": 0,
      "amount": 0
     },
-    "n": 31,
+    "n": 217,
     "uncertain": 0,
     "cms": [],
     "same": null,
@@ -3800,6 +4165,121 @@
     "u": "https://en.wikipedia.org/wiki/List_of_new_members_of_the_120th_United_States_Congress"
    },
    "race": "H-KY-06"
+  },
+  {
+   "id": "lepage",
+   "name": "Paul LePage",
+   "short": "LePage",
+   "party": "R",
+   "state": "ME",
+   "stateName": "Maine",
+   "district": 2,
+   "seat": "ME-2",
+   "elect": true,
+   "takesOffice": "2027-01-03",
+   "how": "Open seat; replacing Jared Golden (D)",
+   "switched": true,
+   "background": "Governor of Maine; Mayor of Waterville",
+   "born": "1948",
+   "fecCand": "H6ME02148",
+   "fecCmte": "C00904094",
+   "cmteName": "Paul Lepage For Congress",
+   "camp": {
+    "receipts": 3177401.07,
+    "indiv": 1689499.2,
+    "itemized": 1483966.88,
+    "unitemized": 205532.32,
+    "party": 5000,
+    "pac": 618812.26,
+    "transfers": 779557.12,
+    "candidate": 0,
+    "loans": 0,
+    "disbursements": 2329177.43,
+    "cash": 848223.64,
+    "debts": 0,
+    "cmte": "Paul Lepage For Congress",
+    "cmteId": "C00904094",
+    "start": "2025-04-01",
+    "end": "2026-10-14",
+    "missing": false,
+    "src": "https://www.fec.gov/data/committee/C00904094/?cycle=2026",
+    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14.",
+    "other": 84532.49,
+    "loansKnown": true,
+    "self": 0,
+    "selfShare": 0
+   },
+   "cycleLabel": "Apr 2025 – Oct 2026",
+   "out": {
+    "start": "2025-01-01",
+    "end": "2026-11-30",
+    "multi": false,
+    "incomplete": [],
+    "for": {
+     "super_pac": 6917913.44,
+     "other": 75496.17,
+     "party": 0,
+     "total": 6993409.61
+    },
+    "against": {
+     "super_pac": 10602200.35,
+     "other": 26995,
+     "party": 0,
+     "total": 10629195.35
+    },
+    "parts": {
+     "S": {
+      "super_pac": 718816.49,
+      "other": 71920.84,
+      "party": 0
+     },
+     "O": {
+      "super_pac": 8984486.49,
+      "other": 75,
+      "party": 0
+     },
+     "OO": {
+      "super_pac": 6199096.95,
+      "other": 3575.33,
+      "party": 0
+     },
+     "SO": {
+      "super_pac": 1617713.86,
+      "other": 26920,
+      "party": 0
+     },
+     "X": {
+      "super_pac": 0,
+      "other": 0,
+      "party": 0
+     }
+    },
+    "rivals": [],
+    "others": [],
+    "excludedPre": {
+     "n": 0,
+     "amount": 0
+    },
+    "n": 190,
+    "uncertain": 0,
+    "cms": [],
+    "same": null,
+    "dupRemoved": {
+     "n": 0,
+     "amount": 0
+    },
+    "possibleRepeat": 0,
+    "pinned": 0
+   },
+   "call": {
+    "t": "Ex-Maine Governor Flips House Seat in a Rare Midterm Win for Republicans, The New York Times, November 12, 2026",
+    "u": "https://www.nytimes.com/2026/11/12/sports/paul-lepage-maine-house-race.html"
+   },
+   "list": {
+    "t": "Wikipedia: List of new members of the 120th United States Congress",
+    "u": "https://en.wikipedia.org/wiki/List_of_new_members_of_the_120th_United_States_Congress"
+   },
+   "race": "H-ME-02"
   },
   {
    "id": "boafo",
@@ -3847,7 +4327,7 @@
    "cycleLabel": "Jan 2026 – Oct 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-09-30",
+    "end": "2026-11-30",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -3914,7 +4394,18 @@
     "t": "Wikipedia: List of new members of the 120th United States Congress",
     "u": "https://en.wikipedia.org/wiki/List_of_new_members_of_the_120th_United_States_Congress"
    },
-   "race": "H-MD-05"
+   "race": "H-MD-05",
+   "stateLeg": [
+    "Maryland House of Delegates, 2019–present"
+   ],
+   "stateLegYears": [
+    2019,
+    2026
+   ],
+   "stateLegSrc": {
+    "t": "Wikipedia: Adrian Boafo",
+    "u": "https://en.wikipedia.org/wiki/Adrian_Boafo"
+   }
   },
   {
    "id": "koh",
@@ -3962,7 +4453,7 @@
    "cycleLabel": "Jan 2025 – Oct 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-09-30",
+    "end": "2026-11-30",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -3972,10 +4463,10 @@
      "total": 0
     },
     "against": {
-     "super_pac": 0,
+     "super_pac": 46907.36,
      "other": 0,
      "party": 0,
-     "total": 0
+     "total": 46907.36
     },
     "parts": {
      "S": {
@@ -3984,7 +4475,7 @@
       "party": 0
      },
      "O": {
-      "super_pac": 0,
+      "super_pac": 46907.36,
       "other": 0,
       "party": 0
      },
@@ -4010,7 +4501,7 @@
      "n": 0,
      "amount": 0
     },
-    "n": 0,
+    "n": 4,
     "uncertain": 0,
     "cms": [],
     "same": null,
@@ -4077,40 +4568,40 @@
    "cycleLabel": "Jul 2025 – Oct 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-09-30",
+    "end": "2026-11-30",
     "multi": false,
     "incomplete": [],
     "for": {
-     "super_pac": 5031643.81,
-     "other": 12196.67,
+     "super_pac": 11378360.65,
+     "other": 594695.42,
      "party": 0,
-     "total": 5043840.48
+     "total": 11973056.07
     },
     "against": {
-     "super_pac": 4472275.91,
-     "other": 0,
+     "super_pac": 9346807.46,
+     "other": 66360,
      "party": 0,
-     "total": 4472275.91
+     "total": 9413167.46
     },
     "parts": {
      "S": {
-      "super_pac": 365933.5,
-      "other": 7065.65,
+      "super_pac": 991440.47,
+      "other": 57429.21,
       "party": 0
      },
      "O": {
-      "super_pac": 4200158.68,
+      "super_pac": 7593496.95,
       "other": 0,
       "party": 0
      },
      "OO": {
-      "super_pac": 4665710.31,
-      "other": 5131.02,
+      "super_pac": 10386920.18,
+      "other": 537266.21,
       "party": 0
      },
      "SO": {
-      "super_pac": 272117.23,
-      "other": 0,
+      "super_pac": 1753310.51,
+      "other": 66360,
       "party": 0
      },
      "X": {
@@ -4125,7 +4616,7 @@
      "n": 0,
      "amount": 0
     },
-    "n": 180,
+    "n": 458,
     "uncertain": 0,
     "cms": [],
     "same": null,
@@ -4144,7 +4635,19 @@
     "t": "Wikipedia: List of new members of the 120th United States Congress",
     "u": "https://en.wikipedia.org/wiki/List_of_new_members_of_the_120th_United_States_Congress"
    },
-   "race": "H-MI-04"
+   "race": "H-MI-04",
+   "stateLeg": [
+    "Michigan Senate, 2019–present",
+    "Michigan House of Representatives, 2011–2014"
+   ],
+   "stateLegYears": [
+    2011,
+    2026
+   ],
+   "stateLegSrc": {
+    "t": "Wikipedia: Sean McCann (politician)",
+    "u": "https://en.wikipedia.org/wiki/Sean_McCann_(politician)"
+   }
   },
   {
    "id": "moss",
@@ -4192,7 +4695,7 @@
    "cycleLabel": "May 2025 – Oct 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-09-30",
+    "end": "2026-11-30",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -4259,7 +4762,19 @@
     "t": "Wikipedia: List of new members of the 120th United States Congress",
     "u": "https://en.wikipedia.org/wiki/List_of_new_members_of_the_120th_United_States_Congress"
    },
-   "race": "H-MI-11"
+   "race": "H-MI-11",
+   "stateLeg": [
+    "Michigan Senate, 2019–present",
+    "Michigan House of Representatives, 2015–2019"
+   ],
+   "stateLegYears": [
+    2015,
+    2026
+   ],
+   "stateLegSrc": {
+    "t": "Wikipedia: Jeremy Moss",
+    "u": "https://en.wikipedia.org/wiki/Jeremy_Moss"
+   }
   },
   {
    "id": "mckinney",
@@ -4307,14 +4822,14 @@
    "cycleLabel": "Apr 2025 – Oct 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-09-30",
+    "end": "2026-11-30",
     "multi": false,
     "incomplete": [],
     "for": {
-     "super_pac": 0,
+     "super_pac": 1500,
      "other": 0,
      "party": 0,
-     "total": 0
+     "total": 1500
     },
     "against": {
      "super_pac": 0,
@@ -4324,7 +4839,7 @@
     },
     "parts": {
      "S": {
-      "super_pac": 0,
+      "super_pac": 1500,
       "other": 0,
       "party": 0
      },
@@ -4355,7 +4870,7 @@
      "n": 0,
      "amount": 0
     },
-    "n": 0,
+    "n": 1,
     "uncertain": 0,
     "cms": [],
     "same": null,
@@ -4374,7 +4889,18 @@
     "t": "Wikipedia: List of new members of the 120th United States Congress",
     "u": "https://en.wikipedia.org/wiki/List_of_new_members_of_the_120th_United_States_Congress"
    },
-   "race": "H-MI-13"
+   "race": "H-MI-13",
+   "stateLeg": [
+    "Michigan House of Representatives, 2023–present"
+   ],
+   "stateLegYears": [
+    2023,
+    2026
+   ],
+   "stateLegSrc": {
+    "t": "Wikipedia: Donavan McKinney",
+    "u": "https://en.wikipedia.org/wiki/Donavan_McKinney"
+   }
   },
   {
    "id": "little",
@@ -4422,25 +4948,25 @@
    "cycleLabel": "Apr 2025 – Oct 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-09-30",
+    "end": "2026-11-30",
     "multi": false,
     "incomplete": [],
     "for": {
-     "super_pac": 0,
-     "other": 0,
+     "super_pac": 296066.27,
+     "other": 4031.9,
      "party": 0,
-     "total": 0
+     "total": 300098.17
     },
     "against": {
-     "super_pac": 4710.31,
+     "super_pac": 225656.9,
      "other": 0,
      "party": 0,
-     "total": 4710.31
+     "total": 225656.9
     },
     "parts": {
      "S": {
-      "super_pac": 0,
-      "other": 0,
+      "super_pac": 283893.4,
+      "other": 4031.9,
       "party": 0
      },
      "O": {
@@ -4449,12 +4975,12 @@
       "party": 0
      },
      "OO": {
-      "super_pac": 0,
+      "super_pac": 12172.87,
       "other": 0,
       "party": 0
      },
      "SO": {
-      "super_pac": 4710.31,
+      "super_pac": 225656.9,
       "other": 0,
       "party": 0
      },
@@ -4470,7 +4996,7 @@
      "n": 0,
      "amount": 0
     },
-    "n": 4,
+    "n": 37,
     "uncertain": 0,
     "cms": [],
     "same": null,
@@ -4489,7 +5015,18 @@
     "t": "Wikipedia: List of new members of the 120th United States Congress",
     "u": "https://en.wikipedia.org/wiki/List_of_new_members_of_the_120th_United_States_Congress"
    },
-   "race": "H-MN-02"
+   "race": "H-MN-02",
+   "stateLeg": [
+    "Minnesota Senate, 2017–2021"
+   ],
+   "stateLegYears": [
+    2017,
+    2021
+   ],
+   "stateLegSrc": {
+    "t": "Wikipedia: Matt Little",
+    "u": "https://en.wikipedia.org/wiki/Matt_Little"
+   }
   },
   {
    "id": "wellman",
@@ -4537,39 +5074,39 @@
    "cycleLabel": "Sep 2025 – Oct 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-09-30",
+    "end": "2026-11-30",
     "multi": false,
     "incomplete": [],
     "for": {
-     "super_pac": 0,
+     "super_pac": 384869.64,
      "other": 0,
      "party": 0,
-     "total": 0
+     "total": 384869.64
     },
     "against": {
-     "super_pac": 0,
+     "super_pac": 238119.03,
      "other": 0,
      "party": 0,
-     "total": 0
+     "total": 238119.03
     },
     "parts": {
      "S": {
-      "super_pac": 0,
+      "super_pac": 229869.64,
       "other": 0,
       "party": 0
      },
      "O": {
-      "super_pac": 0,
+      "super_pac": 220070,
       "other": 0,
       "party": 0
      },
      "OO": {
-      "super_pac": 0,
+      "super_pac": 155000,
       "other": 0,
       "party": 0
      },
      "SO": {
-      "super_pac": 0,
+      "super_pac": 18049.03,
       "other": 0,
       "party": 0
      },
@@ -4585,7 +5122,7 @@
      "n": 0,
      "amount": 0
     },
-    "n": 0,
+    "n": 18,
     "uncertain": 0,
     "cms": [],
     "same": null,
@@ -4652,14 +5189,14 @@
    "cycleLabel": "Apr 2026 – Oct 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-09-30",
+    "end": "2026-11-30",
     "multi": false,
     "incomplete": [],
     "for": {
-     "super_pac": 0,
+     "super_pac": 33751,
      "other": 0,
      "party": 0,
-     "total": 0
+     "total": 33751
     },
     "against": {
      "super_pac": 0,
@@ -4669,7 +5206,7 @@
     },
     "parts": {
      "S": {
-      "super_pac": 0,
+      "super_pac": 33751,
       "other": 0,
       "party": 0
      },
@@ -4700,7 +5237,7 @@
      "n": 0,
      "amount": 0
     },
-    "n": 0,
+    "n": 1,
     "uncertain": 0,
     "cms": [],
     "same": null,
@@ -4767,41 +5304,41 @@
    "cycleLabel": "Jan 2026 – Oct 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-09-30",
+    "end": "2026-11-30",
     "multi": false,
     "incomplete": [],
     "for": {
-     "super_pac": 653320.63,
-     "other": 8048.51,
+     "super_pac": 8272899.27,
+     "other": 434991.28,
      "party": 0,
-     "total": 661369.14
+     "total": 8707890.55
     },
     "against": {
-     "super_pac": 2108759.92,
-     "other": 0,
-     "party": 37134,
-     "total": 2145893.92
+     "super_pac": 10937589.78,
+     "other": 1153.86,
+     "party": 88228.68,
+     "total": 11026972.32
     },
     "parts": {
      "S": {
-      "super_pac": 293617.78,
-      "other": 8048.51,
+      "super_pac": 1391008.16,
+      "other": 237448.99,
       "party": 0
      },
      "O": {
-      "super_pac": 1501603.34,
+      "super_pac": 7997861.22,
       "other": 0,
       "party": 0
      },
      "OO": {
-      "super_pac": 359702.85,
-      "other": 0,
+      "super_pac": 6881891.11,
+      "other": 197542.29,
       "party": 0
      },
      "SO": {
-      "super_pac": 607156.58,
-      "other": 0,
-      "party": 37134
+      "super_pac": 2939728.56,
+      "other": 1153.86,
+      "party": 88228.68
      },
      "X": {
       "super_pac": 0,
@@ -4815,7 +5352,7 @@
      "n": 0,
      "amount": 0
     },
-    "n": 180,
+    "n": 621,
     "uncertain": 0,
     "cms": [],
     "same": null,
@@ -4882,40 +5419,40 @@
    "cycleLabel": "May 2025 – Oct 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-09-30",
+    "end": "2026-11-30",
     "multi": false,
     "incomplete": [],
     "for": {
-     "super_pac": 1430616.74,
-     "other": 0,
+     "super_pac": 2436004.95,
+     "other": 98575.44,
      "party": 0,
-     "total": 1430616.74
+     "total": 2534580.39
     },
     "against": {
-     "super_pac": 170408.11,
-     "other": 0,
+     "super_pac": 577180.07,
+     "other": 2343.89,
      "party": 0,
-     "total": 170408.11
+     "total": 579523.96
     },
     "parts": {
      "S": {
-      "super_pac": 64738.69,
-      "other": 0,
+      "super_pac": 732742.02,
+      "other": 94824.44,
       "party": 0
      },
      "O": {
-      "super_pac": 126791.19,
+      "super_pac": 211912.37,
       "other": 0,
       "party": 0
      },
      "OO": {
-      "super_pac": 1365878.05,
-      "other": 0,
+      "super_pac": 1703262.93,
+      "other": 3751,
       "party": 0
      },
      "SO": {
-      "super_pac": 43616.92,
-      "other": 0,
+      "super_pac": 365267.7,
+      "other": 2343.89,
       "party": 0
      },
      "X": {
@@ -4930,7 +5467,7 @@
      "n": 0,
      "amount": 0
     },
-    "n": 37,
+    "n": 151,
     "uncertain": 0,
     "cms": [],
     "same": null,
@@ -4997,39 +5534,39 @@
    "cycleLabel": "Feb 2026 – Oct 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-09-30",
+    "end": "2026-11-30",
     "multi": false,
     "incomplete": [],
     "for": {
-     "super_pac": 9573.3,
-     "other": 612.75,
+     "super_pac": 2259862.8,
+     "other": 199514.99,
      "party": 0,
-     "total": 10186.05
+     "total": 2459377.79
     },
     "against": {
-     "super_pac": 1206990,
+     "super_pac": 3985700.01,
      "other": 0,
      "party": 0,
-     "total": 1206990
+     "total": 3985700.01
     },
     "parts": {
      "S": {
-      "super_pac": 9573.3,
-      "other": 612.75,
+      "super_pac": 103250.41,
+      "other": 137239.99,
       "party": 0
      },
      "O": {
-      "super_pac": 694758.86,
+      "super_pac": 2282675.55,
       "other": 0,
       "party": 0
      },
      "OO": {
-      "super_pac": 0,
-      "other": 0,
+      "super_pac": 2156612.39,
+      "other": 62275,
       "party": 0
      },
      "SO": {
-      "super_pac": 512231.14,
+      "super_pac": 1703024.46,
       "other": 0,
       "party": 0
      },
@@ -5045,7 +5582,7 @@
      "n": 0,
      "amount": 0
     },
-    "n": 23,
+    "n": 121,
     "uncertain": 0,
     "cms": [],
     "same": null,
@@ -5064,7 +5601,18 @@
     "t": "Wikipedia: List of new members of the 120th United States Congress",
     "u": "https://en.wikipedia.org/wiki/List_of_new_members_of_the_120th_United_States_Congress"
    },
-   "race": "H-NV-02"
+   "race": "H-NV-02",
+   "stateLeg": [
+    "Nevada State Assembly, 2010–2022"
+   ],
+   "stateLegYears": [
+    2010,
+    2022
+   ],
+   "stateLegSrc": {
+    "t": "Wikipedia: Teresa Benitez-Thompson",
+    "u": "https://en.wikipedia.org/wiki/Teresa_Benitez-Thompson"
+   }
   },
   {
    "id": "shaheennh",
@@ -5112,39 +5660,39 @@
    "cycleLabel": "Apr 2025 – Oct 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-09-30",
+    "end": "2026-11-30",
     "multi": false,
     "incomplete": [],
     "for": {
-     "super_pac": 534600,
-     "other": 1629.65,
+     "super_pac": 2715282.51,
+     "other": 9494.87,
      "party": 0,
-     "total": 536229.65
+     "total": 2724777.38
     },
     "against": {
-     "super_pac": 162930.93,
+     "super_pac": 579981.76,
      "other": 0,
      "party": 0,
-     "total": 162930.93
+     "total": 579981.76
     },
     "parts": {
      "S": {
-      "super_pac": 133650,
-      "other": 1629.65,
+      "super_pac": 180876.25,
+      "other": 9494.87,
       "party": 0
      },
      "O": {
-      "super_pac": 98245.3,
+      "super_pac": 328434.77,
       "other": 0,
       "party": 0
      },
      "OO": {
-      "super_pac": 400950,
+      "super_pac": 2534406.26,
       "other": 0,
       "party": 0
      },
      "SO": {
-      "super_pac": 64685.63,
+      "super_pac": 251546.99,
       "other": 0,
       "party": 0
      },
@@ -5160,7 +5708,7 @@
      "n": 0,
      "amount": 0
     },
-    "n": 45,
+    "n": 143,
     "uncertain": 0,
     "cms": [],
     "same": null,
@@ -5227,25 +5775,25 @@
    "cycleLabel": "Jan 2026 – Oct 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-09-30",
+    "end": "2026-11-30",
     "multi": false,
     "incomplete": [],
     "for": {
-     "super_pac": 0,
-     "other": 0,
+     "super_pac": 1859549.62,
+     "other": 63725.55,
      "party": 0,
-     "total": 0
+     "total": 1923275.17
     },
     "against": {
-     "super_pac": 0,
-     "other": 0,
+     "super_pac": 485000,
+     "other": 1059.61,
      "party": 0,
-     "total": 0
+     "total": 486059.61
     },
     "parts": {
      "S": {
-      "super_pac": 0,
-      "other": 0,
+      "super_pac": 407299.62,
+      "other": 30632.58,
       "party": 0
      },
      "O": {
@@ -5254,13 +5802,13 @@
       "party": 0
      },
      "OO": {
-      "super_pac": 0,
-      "other": 0,
+      "super_pac": 1452250,
+      "other": 33092.97,
       "party": 0
      },
      "SO": {
-      "super_pac": 0,
-      "other": 0,
+      "super_pac": 485000,
+      "other": 1059.61,
       "party": 0
      },
      "X": {
@@ -5275,7 +5823,7 @@
      "n": 0,
      "amount": 0
     },
-    "n": 0,
+    "n": 29,
     "uncertain": 0,
     "cms": [],
     "same": null,
@@ -5342,39 +5890,39 @@
    "cycleLabel": "Jan 2025 – Oct 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-09-30",
+    "end": "2026-11-30",
     "multi": false,
     "incomplete": [],
     "for": {
-     "super_pac": 1374950.89,
-     "other": 0,
+     "super_pac": 2896386.11,
+     "other": 163635.34,
      "party": 0,
-     "total": 1374950.89
+     "total": 3060021.45
     },
     "against": {
-     "super_pac": 4375794.75,
+     "super_pac": 4840205.68,
      "other": 82911.98,
      "party": 0,
-     "total": 4458706.73
+     "total": 4923117.66
     },
     "parts": {
      "S": {
-      "super_pac": 424868.61,
-      "other": 0,
+      "super_pac": 1039980.67,
+      "other": 163542.34,
       "party": 0
      },
      "O": {
-      "super_pac": 4247826.03,
+      "super_pac": 4549422.38,
       "other": 12160.98,
       "party": 0
      },
      "OO": {
-      "super_pac": 950082.28,
-      "other": 0,
+      "super_pac": 1856405.44,
+      "other": 93,
       "party": 0
      },
      "SO": {
-      "super_pac": 127968.72,
+      "super_pac": 290783.3,
       "other": 70751,
       "party": 0
      },
@@ -5390,7 +5938,7 @@
      "n": 0,
      "amount": 0
     },
-    "n": 37,
+    "n": 795,
     "uncertain": 0,
     "cms": [],
     "same": null,
@@ -5457,7 +6005,7 @@
    "cycleLabel": "Jan 2026 – Oct 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-09-30",
+    "end": "2026-11-30",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -5572,14 +6120,14 @@
    "cycleLabel": "Jan 2026 – Oct 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-09-30",
+    "end": "2026-11-30",
     "multi": false,
     "incomplete": [],
     "for": {
-     "super_pac": 0,
+     "super_pac": 2500,
      "other": 0,
      "party": 0,
-     "total": 0
+     "total": 2500
     },
     "against": {
      "super_pac": 0,
@@ -5589,7 +6137,7 @@
     },
     "parts": {
      "S": {
-      "super_pac": 0,
+      "super_pac": 2500,
       "other": 0,
       "party": 0
      },
@@ -5620,7 +6168,7 @@
      "n": 0,
      "amount": 0
     },
-    "n": 0,
+    "n": 1,
     "uncertain": 0,
     "cms": [],
     "same": null,
@@ -5639,7 +6187,18 @@
     "t": "Wikipedia: List of new members of the 120th United States Congress",
     "u": "https://en.wikipedia.org/wiki/List_of_new_members_of_the_120th_United_States_Congress"
    },
-   "race": "H-NY-07"
+   "race": "H-NY-07",
+   "stateLeg": [
+    "New York State Assembly, 2025–present"
+   ],
+   "stateLegYears": [
+    2025,
+    2026
+   ],
+   "stateLegSrc": {
+    "t": "Wikipedia: Claire Valdez",
+    "u": "https://en.wikipedia.org/wiki/Claire_Valdez"
+   }
   },
   {
    "id": "lander",
@@ -5687,7 +6246,7 @@
    "cycleLabel": "Dec 2025 – Oct 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-09-30",
+    "end": "2026-11-30",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -5802,7 +6361,7 @@
    "cycleLabel": "Jul 2025 – Oct 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-09-30",
+    "end": "2026-11-30",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -5869,7 +6428,18 @@
     "t": "Wikipedia: List of new members of the 120th United States Congress",
     "u": "https://en.wikipedia.org/wiki/List_of_new_members_of_the_120th_United_States_Congress"
    },
-   "race": "H-NY-12"
+   "race": "H-NY-12",
+   "stateLeg": [
+    "New York State Assembly, 2025–present"
+   ],
+   "stateLegYears": [
+    2025,
+    2026
+   ],
+   "stateLegSrc": {
+    "t": "Wikipedia: Micah Lasher",
+    "u": "https://en.wikipedia.org/wiki/Micah_Lasher"
+   }
   },
   {
    "id": "avilachevalier",
@@ -5917,7 +6487,7 @@
    "cycleLabel": "Oct 2025 – Oct 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-09-30",
+    "end": "2026-11-30",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -6032,39 +6602,39 @@
    "cycleLabel": "Jan 2025 – Oct 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-09-30",
+    "end": "2026-11-30",
     "multi": false,
     "incomplete": [],
     "for": {
-     "super_pac": 40000,
-     "other": 0,
+     "super_pac": 1352192.25,
+     "other": 14303,
      "party": 0,
-     "total": 40000
+     "total": 1366495.25
     },
     "against": {
-     "super_pac": 27201.05,
+     "super_pac": 4380496.32,
      "other": 0,
      "party": 0,
-     "total": 27201.05
+     "total": 4380496.32
     },
     "parts": {
      "S": {
-      "super_pac": 0,
-      "other": 0,
+      "super_pac": 472911.94,
+      "other": 14303,
       "party": 0
      },
      "O": {
-      "super_pac": 5275,
+      "super_pac": 3638727.82,
       "other": 0,
       "party": 0
      },
      "OO": {
-      "super_pac": 40000,
+      "super_pac": 879280.31,
       "other": 0,
       "party": 0
      },
      "SO": {
-      "super_pac": 21926.05,
+      "super_pac": 741768.5,
       "other": 0,
       "party": 0
      },
@@ -6080,7 +6650,7 @@
      "n": 0,
      "amount": 0
     },
-    "n": 13,
+    "n": 52,
     "uncertain": 0,
     "cms": [],
     "same": null,
@@ -6100,6 +6670,132 @@
     "u": "https://en.wikipedia.org/wiki/List_of_new_members_of_the_120th_United_States_Congress"
    },
    "race": "H-NY-21"
+  },
+  {
+   "id": "smithjr",
+   "name": "Raymond Smith Jr.",
+   "short": "Smith Jr.",
+   "party": "D",
+   "state": "NC",
+   "stateName": "North Carolina",
+   "district": 3,
+   "seat": "NC-3",
+   "elect": true,
+   "takesOffice": "2027-01-03",
+   "how": "Defeated Greg Murphy (R)",
+   "switched": true,
+   "background": "North Carolina House of Representatives",
+   "born": "1961",
+   "fecCand": "H6NC03229",
+   "fecCmte": "C00930784",
+   "cmteName": "Raymond Smith For North Carolina",
+   "camp": {
+    "receipts": 366580.83,
+    "indiv": 319614.84,
+    "itemized": 198613.85,
+    "unitemized": 121000.99,
+    "party": 1000,
+    "pac": 36250,
+    "transfers": 9508,
+    "candidate": 100,
+    "loans": 0,
+    "disbursements": 321978.57,
+    "cash": 44282.09,
+    "debts": 0,
+    "cmte": "Raymond Smith For North Carolina",
+    "cmteId": "C00930784",
+    "start": "2026-01-01",
+    "end": "2026-10-14",
+    "missing": false,
+    "src": "https://www.fec.gov/data/committee/C00930784/?cycle=2026",
+    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14.",
+    "other": 107.99,
+    "loansKnown": true,
+    "self": 100,
+    "selfShare": 0
+   },
+   "cycleLabel": "Jan 2026 – Oct 2026",
+   "out": {
+    "start": "2025-01-01",
+    "end": "2026-11-30",
+    "multi": false,
+    "incomplete": [],
+    "for": {
+     "super_pac": 358209.34,
+     "other": 0,
+     "party": 0,
+     "total": 358209.34
+    },
+    "against": {
+     "super_pac": 919709.97,
+     "other": 0,
+     "party": 0,
+     "total": 919709.97
+    },
+    "parts": {
+     "S": {
+      "super_pac": 21116.03,
+      "other": 0,
+      "party": 0
+     },
+     "O": {
+      "super_pac": 0,
+      "other": 0,
+      "party": 0
+     },
+     "OO": {
+      "super_pac": 337093.31,
+      "other": 0,
+      "party": 0
+     },
+     "SO": {
+      "super_pac": 919709.97,
+      "other": 0,
+      "party": 0
+     },
+     "X": {
+      "super_pac": 0,
+      "other": 0,
+      "party": 0
+     }
+    },
+    "rivals": [],
+    "others": [],
+    "excludedPre": {
+     "n": 0,
+     "amount": 0
+    },
+    "n": 63,
+    "uncertain": 0,
+    "cms": [],
+    "same": null,
+    "dupRemoved": {
+     "n": 0,
+     "amount": 0
+    },
+    "possibleRepeat": 0,
+    "pinned": 0
+   },
+   "call": {
+    "t": "Rep. Greg Murphy concedes NC election loss to Democrat Raymond Smith, WRAL-TV, 11 November 2026",
+    "u": "https://www.wral.com/news/nccapitol/greg-murphy-concede-raymond-smith-us-house-virginia-foxx-chuck-hubbard-midterms-november-2026/"
+   },
+   "list": {
+    "t": "Wikipedia: List of new members of the 120th United States Congress",
+    "u": "https://en.wikipedia.org/wiki/List_of_new_members_of_the_120th_United_States_Congress"
+   },
+   "race": "H-NC-03",
+   "stateLeg": [
+    "North Carolina House of Representatives, 2019–2023"
+   ],
+   "stateLegYears": [
+    2019,
+    2023
+   ],
+   "stateLegSrc": {
+    "t": "Wikipedia: Raymond Smith Jr.",
+    "u": "https://en.wikipedia.org/wiki/Raymond_Smith_Jr."
+   }
   },
   {
    "id": "jefferson",
@@ -6147,7 +6843,7 @@
    "cycleLabel": "Jul 2025 – Oct 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-09-30",
+    "end": "2026-11-30",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -6157,10 +6853,10 @@
      "total": 0
     },
     "against": {
-     "super_pac": 0,
+     "super_pac": 35632,
      "other": 0,
      "party": 0,
-     "total": 0
+     "total": 35632
     },
     "parts": {
      "S": {
@@ -6179,7 +6875,7 @@
       "party": 0
      },
      "SO": {
-      "super_pac": 0,
+      "super_pac": 35632,
       "other": 0,
       "party": 0
      },
@@ -6195,7 +6891,7 @@
      "n": 0,
      "amount": 0
     },
-    "n": 0,
+    "n": 1,
     "uncertain": 0,
     "cms": [],
     "same": null,
@@ -6262,7 +6958,7 @@
    "cycleLabel": "May 2025 – Oct 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-09-30",
+    "end": "2026-11-30",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -6377,7 +7073,7 @@
    "cycleLabel": "Dec 2025 – Oct 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-09-30",
+    "end": "2026-11-30",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -6387,10 +7083,10 @@
      "total": 0
     },
     "against": {
-     "super_pac": 0,
+     "super_pac": 182500,
      "other": 0,
      "party": 0,
-     "total": 0
+     "total": 182500
     },
     "parts": {
      "S": {
@@ -6409,7 +7105,7 @@
       "party": 0
      },
      "SO": {
-      "super_pac": 0,
+      "super_pac": 182500,
       "other": 0,
       "party": 0
      },
@@ -6425,7 +7121,7 @@
      "n": 0,
      "amount": 0
     },
-    "n": 0,
+    "n": 2,
     "uncertain": 0,
     "cms": [],
     "same": null,
@@ -6492,39 +7188,39 @@
    "cycleLabel": "Jan 2026 – Oct 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-09-30",
+    "end": "2026-11-30",
     "multi": false,
     "incomplete": [],
     "for": {
-     "super_pac": 1371422.21,
-     "other": 0,
+     "super_pac": 7519211.86,
+     "other": 50193,
      "party": 0,
-     "total": 1371422.21
+     "total": 7569404.86
     },
     "against": {
-     "super_pac": 225974,
+     "super_pac": 4307274.39,
      "other": 0,
      "party": 0,
-     "total": 225974
+     "total": 4307274.39
     },
     "parts": {
      "S": {
-      "super_pac": 0,
-      "other": 0,
+      "super_pac": 1625596.16,
+      "other": 46245,
       "party": 0
      },
      "O": {
-      "super_pac": 19440.5,
+      "super_pac": 3645211.07,
       "other": 0,
       "party": 0
      },
      "OO": {
-      "super_pac": 1371422.21,
-      "other": 0,
+      "super_pac": 5893615.7,
+      "other": 3948,
       "party": 0
      },
      "SO": {
-      "super_pac": 206533.5,
+      "super_pac": 662063.32,
       "other": 0,
       "party": 0
      },
@@ -6540,7 +7236,7 @@
      "n": 0,
      "amount": 0
     },
-    "n": 18,
+    "n": 147,
     "uncertain": 0,
     "cms": [],
     "same": null,
@@ -6607,40 +7303,40 @@
    "cycleLabel": "Apr 2025 – Oct 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-09-30",
+    "end": "2026-11-30",
     "multi": false,
     "incomplete": [],
     "for": {
-     "super_pac": 1010495.12,
-     "other": 4957.16,
+     "super_pac": 6390402.86,
+     "other": 12962.29,
      "party": 0,
-     "total": 1015452.28
+     "total": 6403365.15
     },
     "against": {
-     "super_pac": 181653.2,
-     "other": 0,
+     "super_pac": 3949893.96,
+     "other": 112646,
      "party": 0,
-     "total": 181653.2
+     "total": 4062539.96
     },
     "parts": {
      "S": {
-      "super_pac": 837025.23,
-      "other": 4957.16,
+      "super_pac": 2434946.88,
+      "other": 10562.29,
       "party": 0
      },
      "O": {
-      "super_pac": 44496.66,
+      "super_pac": 2264694.32,
       "other": 0,
       "party": 0
      },
      "OO": {
-      "super_pac": 173469.89,
-      "other": 0,
+      "super_pac": 3955455.98,
+      "other": 2400,
       "party": 0
      },
      "SO": {
-      "super_pac": 137156.54,
-      "other": 0,
+      "super_pac": 1685199.64,
+      "other": 112646,
       "party": 0
      },
      "X": {
@@ -6655,7 +7351,7 @@
      "n": 0,
      "amount": 0
     },
-    "n": 27,
+    "n": 179,
     "uncertain": 0,
     "cms": [],
     "same": null,
@@ -6722,14 +7418,14 @@
    "cycleLabel": "Jan 2026 – Oct 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-09-30",
+    "end": "2026-11-30",
     "multi": false,
     "incomplete": [],
     "for": {
-     "super_pac": 0,
+     "super_pac": 34112,
      "other": 0,
      "party": 0,
-     "total": 0
+     "total": 34112
     },
     "against": {
      "super_pac": 0,
@@ -6739,7 +7435,7 @@
     },
     "parts": {
      "S": {
-      "super_pac": 0,
+      "super_pac": 34112,
       "other": 0,
       "party": 0
      },
@@ -6770,7 +7466,7 @@
      "n": 0,
      "amount": 0
     },
-    "n": 0,
+    "n": 1,
     "uncertain": 0,
     "cms": [],
     "same": null,
@@ -6789,7 +7485,18 @@
     "t": "Wikipedia: List of new members of the 120th United States Congress",
     "u": "https://en.wikipedia.org/wiki/List_of_new_members_of_the_120th_United_States_Congress"
    },
-   "race": "H-OK-01"
+   "race": "H-OK-01",
+   "stateLeg": [
+    "Oklahoma House of Representatives, 2022–present"
+   ],
+   "stateLegYears": [
+    2022,
+    2026
+   ],
+   "stateLegSrc": {
+    "t": "Wikipedia: Mark Tedford",
+    "u": "https://en.wikipedia.org/wiki/Mark_Tedford"
+   }
   },
   {
    "id": "harvie",
@@ -6837,40 +7544,40 @@
    "cycleLabel": "Apr 2025 – Oct 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-09-30",
+    "end": "2026-11-30",
     "multi": false,
     "incomplete": [],
     "for": {
-     "super_pac": 975639.46,
-     "other": 46638.53,
+     "super_pac": 10213522.93,
+     "other": 67291.6,
      "party": 0,
-     "total": 1022277.99
+     "total": 10280814.53
     },
     "against": {
-     "super_pac": 1258104.8,
-     "other": 0,
+     "super_pac": 3858391.29,
+     "other": 40622.42,
      "party": 0,
-     "total": 1258104.8
+     "total": 3899013.71
     },
     "parts": {
      "S": {
-      "super_pac": 34437.5,
-      "other": 11861.01,
+      "super_pac": 749149.77,
+      "other": 32302.97,
       "party": 0
      },
      "O": {
-      "super_pac": 807459.35,
+      "super_pac": 2433531.38,
       "other": 0,
       "party": 0
      },
      "OO": {
-      "super_pac": 941201.96,
-      "other": 34777.52,
+      "super_pac": 9464373.16,
+      "other": 34988.63,
       "party": 0
      },
      "SO": {
-      "super_pac": 450645.45,
-      "other": 0,
+      "super_pac": 1424859.91,
+      "other": 40622.42,
       "party": 0
      },
      "X": {
@@ -6885,7 +7592,7 @@
      "n": 1,
      "amount": 5500
     },
-    "n": 89,
+    "n": 312,
     "uncertain": 0,
     "cms": [],
     "same": null,
@@ -6952,7 +7659,7 @@
    "cycleLabel": "Oct 2023 – Oct 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-09-30",
+    "end": "2026-11-30",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -7019,7 +7726,18 @@
     "t": "Wikipedia: List of new members of the 120th United States Congress",
     "u": "https://en.wikipedia.org/wiki/List_of_new_members_of_the_120th_United_States_Congress"
    },
-   "race": "H-PA-03"
+   "race": "H-PA-03",
+   "stateLeg": [
+    "Pennsylvania House of Representatives, 2017–present"
+   ],
+   "stateLegYears": [
+    2017,
+    2026
+   ],
+   "stateLegSrc": {
+    "t": "Wikipedia: Chris Rabb",
+    "u": "https://en.wikipedia.org/wiki/Chris_Rabb"
+   }
   },
   {
    "id": "lacore",
@@ -7067,40 +7785,40 @@
    "cycleLabel": "Jan 2026 – Oct 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-09-30",
+    "end": "2026-11-30",
     "multi": false,
     "incomplete": [],
     "for": {
-     "super_pac": 0,
-     "other": 0,
+     "super_pac": 3846691.95,
+     "other": 249259.2,
      "party": 0,
-     "total": 0
+     "total": 4095951.15
     },
     "against": {
-     "super_pac": 1093454.38,
-     "other": 0,
+     "super_pac": 5494670.44,
+     "other": 671.52,
      "party": 0,
-     "total": 1093454.38
+     "total": 5495341.96
     },
     "parts": {
      "S": {
-      "super_pac": 0,
+      "super_pac": 504215.39,
       "other": 0,
       "party": 0
      },
      "O": {
-      "super_pac": 516540.51,
+      "super_pac": 3336263.97,
       "other": 0,
       "party": 0
      },
      "OO": {
-      "super_pac": 0,
-      "other": 0,
+      "super_pac": 3342476.56,
+      "other": 249259.2,
       "party": 0
      },
      "SO": {
-      "super_pac": 576913.87,
-      "other": 0,
+      "super_pac": 2158406.47,
+      "other": 671.52,
       "party": 0
      },
      "X": {
@@ -7115,7 +7833,7 @@
      "n": 0,
      "amount": 0
     },
-    "n": 20,
+    "n": 130,
     "uncertain": 0,
     "cms": [],
     "same": null,
@@ -7182,7 +7900,7 @@
    "cycleLabel": "Jul 2025 – Oct 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-09-30",
+    "end": "2026-11-30",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -7249,7 +7967,18 @@
     "t": "Wikipedia: List of new members of the 120th United States Congress",
     "u": "https://en.wikipedia.org/wiki/List_of_new_members_of_the_120th_United_States_Congress"
    },
-   "race": "H-SC-05"
+   "race": "H-SC-05",
+   "stateLeg": [
+    "South Carolina Senate, 2016–2026"
+   ],
+   "stateLegYears": [
+    2016,
+    2026
+   ],
+   "stateLegSrc": {
+    "t": "Wikipedia: Wes Climer",
+    "u": "https://en.wikipedia.org/wiki/Wes_Climer"
+   }
   },
   {
    "id": "jackley",
@@ -7297,14 +8026,14 @@
    "cycleLabel": "Jul 2025 – Oct 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-09-30",
+    "end": "2026-11-30",
     "multi": false,
     "incomplete": [],
     "for": {
-     "super_pac": 82059.06,
+     "super_pac": 118493.06,
      "other": 0,
      "party": 0,
-     "total": 82059.06
+     "total": 118493.06
     },
     "against": {
      "super_pac": 0,
@@ -7314,7 +8043,7 @@
     },
     "parts": {
      "S": {
-      "super_pac": 82059.06,
+      "super_pac": 118493.06,
       "other": 0,
       "party": 0
      },
@@ -7345,7 +8074,7 @@
      "n": 0,
      "amount": 0
     },
-    "n": 4,
+    "n": 5,
     "uncertain": 0,
     "cms": [],
     "same": null,
@@ -7365,6 +8094,95 @@
     "u": "https://en.wikipedia.org/wiki/List_of_new_members_of_the_120th_United_States_Congress"
    },
    "race": "H-SD-AL"
+  },
+  {
+   "id": "broderick",
+   "name": "Victoria Broderick",
+   "short": "Broderick",
+   "party": "D",
+   "state": "TN",
+   "stateName": "Tennessee",
+   "district": 4,
+   "seat": "TN-4",
+   "elect": true,
+   "takesOffice": "2027-01-03",
+   "how": "Defeated Scott DesJarlais (R)",
+   "switched": true,
+   "background": "Tennessee Democratic Party Executive Committee ; County chair of Lincoln County",
+   "born": "1991/1992",
+   "fecCand": "H4TN04270",
+   "fecCmte": null,
+   "cmteName": null,
+   "out": {
+    "start": "2025-01-01",
+    "end": "2026-11-30",
+    "multi": false,
+    "incomplete": [],
+    "for": {
+     "super_pac": 0,
+     "other": 0,
+     "party": 0,
+     "total": 0
+    },
+    "against": {
+     "super_pac": 0,
+     "other": 0,
+     "party": 0,
+     "total": 0
+    },
+    "parts": {
+     "S": {
+      "super_pac": 0,
+      "other": 0,
+      "party": 0
+     },
+     "O": {
+      "super_pac": 0,
+      "other": 0,
+      "party": 0
+     },
+     "OO": {
+      "super_pac": 0,
+      "other": 0,
+      "party": 0
+     },
+     "SO": {
+      "super_pac": 0,
+      "other": 0,
+      "party": 0
+     },
+     "X": {
+      "super_pac": 0,
+      "other": 0,
+      "party": 0
+     }
+    },
+    "rivals": [],
+    "others": [],
+    "excludedPre": {
+     "n": 0,
+     "amount": 0
+    },
+    "n": 0,
+    "uncertain": 0,
+    "cms": [],
+    "same": null,
+    "dupRemoved": {
+     "n": 0,
+     "amount": 0
+    },
+    "possibleRepeat": 0,
+    "pinned": 0
+   },
+   "call": {
+    "t": "Victoria Broderick defeats Scott DesJarlais in Tennessee's 4th Congressional District, WKRN, November 4, 2026",
+    "u": "https://www.wkrn.com/news/broderick-defeats-scott-desjarlais-tn-4th-congressional-district"
+   },
+   "list": {
+    "t": "Wikipedia: List of new members of the 120th United States Congress",
+    "u": "https://en.wikipedia.org/wiki/List_of_new_members_of_the_120th_United_States_Congress"
+   },
+   "race": "H-TN-04"
   },
   {
    "id": "hatcher",
@@ -7412,39 +8230,39 @@
    "cycleLabel": "Aug 2025 – Oct 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-09-30",
+    "end": "2026-11-30",
     "multi": false,
     "incomplete": [],
     "for": {
-     "super_pac": 0,
+     "super_pac": 544082.14,
      "other": 0,
      "party": 0,
-     "total": 0
+     "total": 544082.14
     },
     "against": {
-     "super_pac": 0,
+     "super_pac": 217250,
      "other": 1600,
      "party": 0,
-     "total": 1600
+     "total": 218850
     },
     "parts": {
      "S": {
-      "super_pac": 0,
+      "super_pac": 393761.06,
       "other": 0,
       "party": 0
      },
      "O": {
-      "super_pac": 0,
+      "super_pac": 52500,
       "other": 0,
       "party": 0
      },
      "OO": {
-      "super_pac": 0,
+      "super_pac": 150321.08,
       "other": 0,
       "party": 0
      },
      "SO": {
-      "super_pac": 0,
+      "super_pac": 164750,
       "other": 1600,
       "party": 0
      },
@@ -7460,7 +8278,7 @@
      "n": 0,
      "amount": 0
     },
-    "n": 1,
+    "n": 23,
     "uncertain": 0,
     "cms": [],
     "same": null,
@@ -7527,7 +8345,7 @@
    "cycleLabel": "Jul 2025 – Oct 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-09-30",
+    "end": "2026-11-30",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -7594,7 +8412,18 @@
     "t": "Wikipedia: List of new members of the 120th United States Congress",
     "u": "https://en.wikipedia.org/wiki/List_of_new_members_of_the_120th_United_States_Congress"
    },
-   "race": "H-TN-06"
+   "race": "H-TN-06",
+   "stateLeg": [
+    "Tennessee House of Representatives, 2019–present"
+   ],
+   "stateLegYears": [
+    2019,
+    2026
+   ],
+   "stateLegSrc": {
+    "t": "Wikipedia: Johnny Garrett (politician)",
+    "u": "https://en.wikipedia.org/wiki/Johnny_Garrett_(politician)"
+   }
   },
   {
    "id": "taylortn",
@@ -7642,39 +8471,39 @@
    "cycleLabel": "Apr 2026 – Oct 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-09-30",
+    "end": "2026-11-30",
     "multi": false,
     "incomplete": [],
     "for": {
-     "super_pac": 0,
+     "super_pac": 1582629.08,
      "other": 0,
      "party": 0,
-     "total": 0
+     "total": 1582629.08
     },
     "against": {
-     "super_pac": 22678.5,
+     "super_pac": 3592852.24,
      "other": 0,
      "party": 0,
-     "total": 22678.5
+     "total": 3592852.24
     },
     "parts": {
      "S": {
-      "super_pac": 0,
+      "super_pac": 497285.58,
       "other": 0,
       "party": 0
      },
      "O": {
-      "super_pac": 0,
+      "super_pac": 1882350.25,
       "other": 0,
       "party": 0
      },
      "OO": {
-      "super_pac": 0,
+      "super_pac": 1085343.5,
       "other": 0,
       "party": 0
      },
      "SO": {
-      "super_pac": 22678.5,
+      "super_pac": 1710501.99,
       "other": 0,
       "party": 0
      },
@@ -7690,7 +8519,7 @@
      "n": 0,
      "amount": 0
     },
-    "n": 2,
+    "n": 82,
     "uncertain": 0,
     "cms": [],
     "same": null,
@@ -7709,7 +8538,18 @@
     "t": "Wikipedia: List of new members of the 120th United States Congress",
     "u": "https://en.wikipedia.org/wiki/List_of_new_members_of_the_120th_United_States_Congress"
    },
-   "race": "H-TN-09"
+   "race": "H-TN-09",
+   "stateLeg": [
+    "Tennessee Senate, 2023–present"
+   ],
+   "stateLegYears": [
+    2023,
+    2026
+   ],
+   "stateLegSrc": {
+    "t": "Wikipedia: Brent Taylor (Tennessee politician)",
+    "u": "https://en.wikipedia.org/wiki/Brent_Taylor_(Tennessee_politician)"
+   }
   },
   {
    "id": "toth",
@@ -7757,14 +8597,14 @@
    "cycleLabel": "Jul 2025 – Oct 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-09-30",
+    "end": "2026-11-30",
     "multi": false,
     "incomplete": [],
     "for": {
-     "super_pac": 28089.92,
+     "super_pac": 97024.5,
      "other": 0,
      "party": 0,
-     "total": 28089.92
+     "total": 97024.5
     },
     "against": {
      "super_pac": 0,
@@ -7774,7 +8614,7 @@
     },
     "parts": {
      "S": {
-      "super_pac": 5589.92,
+      "super_pac": 74524.5,
       "other": 0,
       "party": 0
      },
@@ -7805,7 +8645,7 @@
      "n": 0,
      "amount": 0
     },
-    "n": 41,
+    "n": 48,
     "uncertain": 0,
     "cms": [],
     "same": null,
@@ -7824,7 +8664,18 @@
     "t": "Wikipedia: List of new members of the 120th United States Congress",
     "u": "https://en.wikipedia.org/wiki/List_of_new_members_of_the_120th_United_States_Congress"
    },
-   "race": "H-TX-02"
+   "race": "H-TX-02",
+   "stateLeg": [
+    "Texas House of Representatives, 2013–2015, 2019–present"
+   ],
+   "stateLegYears": [
+    2013,
+    2026
+   ],
+   "stateLegSrc": {
+    "t": "Wikipedia: Steve Toth",
+    "u": "https://en.wikipedia.org/wiki/Steve_Toth"
+   }
   },
   {
    "id": "steinmann",
@@ -7872,14 +8723,14 @@
    "cycleLabel": "Jul 2025 – Oct 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-09-30",
+    "end": "2026-11-30",
     "multi": false,
     "incomplete": [],
     "for": {
-     "super_pac": 0,
+     "super_pac": 8197.05,
      "other": 0,
      "party": 0,
-     "total": 0
+     "total": 8197.05
     },
     "against": {
      "super_pac": 0,
@@ -7889,7 +8740,7 @@
     },
     "parts": {
      "S": {
-      "super_pac": 0,
+      "super_pac": 8197.05,
       "other": 0,
       "party": 0
      },
@@ -7920,7 +8771,7 @@
      "n": 0,
      "amount": 0
     },
-    "n": 0,
+    "n": 1,
     "uncertain": 0,
     "cms": [],
     "same": null,
@@ -7987,29 +8838,29 @@
    "cycleLabel": "Oct 2025 – Oct 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-09-30",
+    "end": "2026-11-30",
     "multi": false,
     "incomplete": [],
     "for": {
-     "super_pac": 74262.87,
-     "other": 0,
+     "super_pac": 319172.64,
+     "other": 662.49,
      "party": 0,
-     "total": 74262.87
+     "total": 319835.13
     },
     "against": {
-     "super_pac": 291177.76,
+     "super_pac": 2964871.88,
      "other": 0,
      "party": 0,
-     "total": 291177.76
+     "total": 2964871.88
     },
     "parts": {
      "S": {
-      "super_pac": 74262.87,
-      "other": 0,
+      "super_pac": 319172.64,
+      "other": 662.49,
       "party": 0
      },
      "O": {
-      "super_pac": 147005.35,
+      "super_pac": 1346034.03,
       "other": 0,
       "party": 0
      },
@@ -8019,7 +8870,7 @@
       "party": 0
      },
      "SO": {
-      "super_pac": 144172.41,
+      "super_pac": 1618837.85,
       "other": 0,
       "party": 0
      },
@@ -8035,7 +8886,7 @@
      "n": 0,
      "amount": 0
     },
-    "n": 37,
+    "n": 125,
     "uncertain": 0,
     "cms": [],
     "same": null,
@@ -8102,14 +8953,14 @@
    "cycleLabel": "Oct 2025 – Oct 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-09-30",
+    "end": "2026-11-30",
     "multi": false,
     "incomplete": [],
     "for": {
-     "super_pac": 0,
+     "super_pac": 9842.29,
      "other": 0,
      "party": 0,
-     "total": 0
+     "total": 9842.29
     },
     "against": {
      "super_pac": 0,
@@ -8119,7 +8970,7 @@
     },
     "parts": {
      "S": {
-      "super_pac": 0,
+      "super_pac": 9842.29,
       "other": 0,
       "party": 0
      },
@@ -8150,7 +9001,7 @@
      "n": 0,
      "amount": 0
     },
-    "n": 0,
+    "n": 1,
     "uncertain": 0,
     "cms": [],
     "same": null,
@@ -8217,14 +9068,14 @@
    "cycleLabel": "Oct 2025 – Oct 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-09-30",
+    "end": "2026-11-30",
     "multi": false,
     "incomplete": [],
     "for": {
-     "super_pac": 0,
+     "super_pac": 45849.63,
      "other": 0,
      "party": 0,
-     "total": 0
+     "total": 45849.63
     },
     "against": {
      "super_pac": 0,
@@ -8234,7 +9085,7 @@
     },
     "parts": {
      "S": {
-      "super_pac": 0,
+      "super_pac": 45849.63,
       "other": 0,
       "party": 0
      },
@@ -8265,7 +9116,7 @@
      "n": 0,
      "amount": 0
     },
-    "n": 0,
+    "n": 2,
     "uncertain": 0,
     "cms": [],
     "same": null,
@@ -8332,14 +9183,14 @@
    "cycleLabel": "Jul 2025 – Oct 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-09-30",
+    "end": "2026-11-30",
     "multi": false,
     "incomplete": [],
     "for": {
-     "super_pac": 0,
+     "super_pac": 8815.99,
      "other": 0,
      "party": 0,
-     "total": 0
+     "total": 8815.99
     },
     "against": {
      "super_pac": 0,
@@ -8349,7 +9200,7 @@
     },
     "parts": {
      "S": {
-      "super_pac": 0,
+      "super_pac": 8815.99,
       "other": 0,
       "party": 0
      },
@@ -8380,7 +9231,7 @@
      "n": 0,
      "amount": 0
     },
-    "n": 0,
+    "n": 1,
     "uncertain": 0,
     "cms": [],
     "same": null,
@@ -8416,45 +9267,45 @@
    "switched": false,
    "background": "Fort Bend County constable ; United States Army Reserve",
    "born": "1968",
-   "fecCand": "H0TX22302",
-   "fecCmte": "C00730150",
-   "cmteName": "Nehls For Congress",
+   "fecCand": "H6TX22283",
+   "fecCmte": "C00930065",
+   "cmteName": "Trever Nehls For Congress",
    "camp": {
-    "receipts": 429606.26,
-    "indiv": 159208.08,
-    "itemized": 157689.52,
-    "unitemized": 1518.56,
+    "receipts": 327410.4,
+    "indiv": 136107.89,
+    "itemized": 133174.62,
+    "unitemized": 2933.27,
     "party": 0,
-    "pac": 211650,
-    "transfers": 18584.76,
+    "pac": 188550,
+    "transfers": 1681.36,
     "candidate": 0,
     "loans": 0,
-    "disbursements": 607157.12,
-    "cash": 111527.84,
-    "debts": 126.73,
-    "cmte": "Nehls For Congress",
-    "cmteId": "C00730150",
-    "start": "2025-01-01",
-    "end": "2026-09-30",
+    "disbursements": 252643.4,
+    "cash": 74767,
+    "debts": 0,
+    "cmte": "Trever Nehls For Congress",
+    "cmteId": "C00930065",
+    "start": "2025-10-01",
+    "end": "2026-10-14",
     "missing": false,
-    "src": "https://www.fec.gov/data/committee/C00730150/?cycle=2026",
-    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-09-30.",
-    "other": 40163.42,
+    "src": "https://www.fec.gov/data/committee/C00930065/?cycle=2026",
+    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14.",
+    "other": 1071.15,
     "loansKnown": true,
     "self": 0,
     "selfShare": 0
    },
-   "cycleLabel": "Jan 2025 – Sep 2026",
+   "cycleLabel": "Oct 2025 – Oct 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-09-30",
+    "end": "2026-11-30",
     "multi": false,
     "incomplete": [],
     "for": {
-     "super_pac": 0,
+     "super_pac": 4856.46,
      "other": 0,
      "party": 0,
-     "total": 0
+     "total": 4856.46
     },
     "against": {
      "super_pac": 0,
@@ -8464,7 +9315,7 @@
     },
     "parts": {
      "S": {
-      "super_pac": 0,
+      "super_pac": 4856.46,
       "other": 0,
       "party": 0
      },
@@ -8495,7 +9346,7 @@
      "n": 0,
      "amount": 0
     },
-    "n": 0,
+    "n": 1,
     "uncertain": 0,
     "cms": [],
     "same": null,
@@ -8562,39 +9413,39 @@
    "cycleLabel": "Nov 2025 – Oct 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-09-30",
+    "end": "2026-11-30",
     "multi": false,
     "incomplete": [],
     "for": {
-     "super_pac": 370960.3,
-     "other": 0,
+     "super_pac": 4807337.72,
+     "other": 385.72,
      "party": 0,
-     "total": 370960.3
+     "total": 4807723.44
     },
     "against": {
-     "super_pac": 1029112.37,
+     "super_pac": 3450820.69,
      "other": 0,
      "party": 0,
-     "total": 1029112.37
+     "total": 3450820.69
     },
     "parts": {
      "S": {
-      "super_pac": 102960.3,
-      "other": 0,
+      "super_pac": 436122.43,
+      "other": 385.72,
       "party": 0
      },
      "O": {
-      "super_pac": 303149.49,
+      "super_pac": 1514661,
       "other": 0,
       "party": 0
      },
      "OO": {
-      "super_pac": 268000,
+      "super_pac": 4371215.29,
       "other": 0,
       "party": 0
      },
      "SO": {
-      "super_pac": 725962.88,
+      "super_pac": 1936159.69,
       "other": 0,
       "party": 0
      },
@@ -8610,7 +9461,7 @@
      "n": 0,
      "amount": 0
     },
-    "n": 50,
+    "n": 196,
     "uncertain": 0,
     "cms": [],
     "same": null,
@@ -8677,14 +9528,14 @@
    "cycleLabel": "Dec 2025 – Oct 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-09-30",
+    "end": "2026-11-30",
     "multi": false,
     "incomplete": [],
     "for": {
-     "super_pac": 0,
+     "super_pac": 1000,
      "other": 0,
      "party": 0,
-     "total": 0
+     "total": 1000
     },
     "against": {
      "super_pac": 0,
@@ -8694,7 +9545,7 @@
     },
     "parts": {
      "S": {
-      "super_pac": 0,
+      "super_pac": 1000,
       "other": 0,
       "party": 0
      },
@@ -8725,7 +9576,7 @@
      "n": 0,
      "amount": 0
     },
-    "n": 0,
+    "n": 1,
     "uncertain": 0,
     "cms": [],
     "same": null,
@@ -8792,24 +9643,24 @@
    "cycleLabel": "Oct 2025 – Oct 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-09-30",
+    "end": "2026-11-30",
     "multi": false,
     "incomplete": [],
     "for": {
-     "super_pac": 0,
+     "super_pac": 894853.97,
      "other": 0,
      "party": 0,
-     "total": 0
+     "total": 894853.97
     },
     "against": {
-     "super_pac": 0,
+     "super_pac": 86.59,
      "other": 0,
      "party": 0,
-     "total": 0
+     "total": 86.59
     },
     "parts": {
      "S": {
-      "super_pac": 0,
+      "super_pac": 259505.56,
       "other": 0,
       "party": 0
      },
@@ -8819,12 +9670,12 @@
       "party": 0
      },
      "OO": {
-      "super_pac": 0,
+      "super_pac": 635348.41,
       "other": 0,
       "party": 0
      },
      "SO": {
-      "super_pac": 0,
+      "super_pac": 86.59,
       "other": 0,
       "party": 0
      },
@@ -8840,7 +9691,7 @@
      "n": 0,
      "amount": 0
     },
-    "n": 0,
+    "n": 47,
     "uncertain": 0,
     "cms": [],
     "same": null,
@@ -8907,7 +9758,7 @@
    "cycleLabel": "Dec 2025 – Oct 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-09-30",
+    "end": "2026-11-30",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -9022,39 +9873,39 @@
    "cycleLabel": "Oct 2025 – Oct 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-09-30",
+    "end": "2026-11-30",
     "multi": false,
     "incomplete": [],
     "for": {
-     "super_pac": 224389.41,
-     "other": 0,
+     "super_pac": 9458225.74,
+     "other": 125000,
      "party": 0,
-     "total": 224389.41
+     "total": 9583225.74
     },
     "against": {
-     "super_pac": 3368669.6,
+     "super_pac": 10749981.17,
      "other": 0,
      "party": 0,
-     "total": 3368669.6
+     "total": 10749981.17
     },
     "parts": {
      "S": {
-      "super_pac": 155212.41,
-      "other": 0,
+      "super_pac": 4128610.03,
+      "other": 125000,
       "party": 0
      },
      "O": {
-      "super_pac": 2157866.82,
+      "super_pac": 8681079.78,
       "other": 0,
       "party": 0
      },
      "OO": {
-      "super_pac": 69177,
+      "super_pac": 5329615.71,
       "other": 0,
       "party": 0
      },
      "SO": {
-      "super_pac": 1210802.78,
+      "super_pac": 2068901.39,
       "other": 0,
       "party": 0
      },
@@ -9070,7 +9921,7 @@
      "n": 0,
      "amount": 0
     },
-    "n": 39,
+    "n": 188,
     "uncertain": 0,
     "cms": [],
     "same": null,
@@ -9137,7 +9988,7 @@
    "cycleLabel": "Jan 2025 – Oct 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-09-30",
+    "end": "2026-11-30",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -9204,7 +10055,18 @@
     "t": "Wikipedia: List of new members of the 120th United States Congress",
     "u": "https://en.wikipedia.org/wiki/List_of_new_members_of_the_120th_United_States_Congress"
    },
-   "race": "H-UT-01"
+   "race": "H-UT-01",
+   "stateLeg": [
+    "Utah State Senate, 2009–2012"
+   ],
+   "stateLegYears": [
+    2009,
+    2012
+   ],
+   "stateLegSrc": {
+    "t": "Wikipedia: Ben McAdams",
+    "u": "https://en.wikipedia.org/wiki/Ben_McAdams"
+   }
   },
   {
    "id": "taylorva",
@@ -9252,40 +10114,40 @@
    "cycleLabel": "Jul 2025 – Oct 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-09-30",
+    "end": "2026-11-30",
     "multi": false,
     "incomplete": [],
     "for": {
-     "super_pac": 4154060.8,
-     "other": 0,
+     "super_pac": 13174408.67,
+     "other": 18726.09,
      "party": 0,
-     "total": 4154060.8
+     "total": 13193134.76
     },
     "against": {
-     "super_pac": 152330.59,
-     "other": 0,
+     "super_pac": 1746730.43,
+     "other": 78437.83,
      "party": 0,
-     "total": 152330.59
+     "total": 1825168.26
     },
     "parts": {
      "S": {
-      "super_pac": 152732.19,
-      "other": 0,
+      "super_pac": 2323981.5,
+      "other": 18726.09,
       "party": 0
      },
      "O": {
-      "super_pac": 76697.62,
+      "super_pac": 635035.27,
       "other": 0,
       "party": 0
      },
      "OO": {
-      "super_pac": 4001328.61,
+      "super_pac": 10850427.17,
       "other": 0,
       "party": 0
      },
      "SO": {
-      "super_pac": 75632.97,
-      "other": 0,
+      "super_pac": 1111695.16,
+      "other": 78437.83,
       "party": 0
      },
      "X": {
@@ -9300,7 +10162,7 @@
      "n": 0,
      "amount": 0
     },
-    "n": 45,
+    "n": 262,
     "uncertain": 0,
     "cms": [],
     "same": null,
@@ -9367,14 +10229,14 @@
    "cycleLabel": "Jan 2026 – Oct 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-09-30",
+    "end": "2026-11-30",
     "multi": false,
     "incomplete": [],
     "for": {
-     "super_pac": 0,
-     "other": 0,
+     "super_pac": 89562.21,
+     "other": 8237.44,
      "party": 0,
-     "total": 0
+     "total": 97799.65
     },
     "against": {
      "super_pac": 0,
@@ -9384,8 +10246,8 @@
     },
     "parts": {
      "S": {
-      "super_pac": 0,
-      "other": 0,
+      "super_pac": 89562.21,
+      "other": 8237.44,
       "party": 0
      },
      "O": {
@@ -9415,7 +10277,7 @@
      "n": 0,
      "amount": 0
     },
-    "n": 0,
+    "n": 5,
     "uncertain": 0,
     "cms": [],
     "same": null,
@@ -9482,40 +10344,40 @@
    "cycleLabel": "Jul 2025 – Oct 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-09-30",
+    "end": "2026-11-30",
     "multi": false,
     "incomplete": [],
     "for": {
-     "super_pac": 332644.63,
-     "other": 0,
+     "super_pac": 7453829.95,
+     "other": 145645.65,
      "party": 0,
-     "total": 332644.63
+     "total": 7599475.6
     },
     "against": {
-     "super_pac": 1087728.87,
-     "other": 0,
+     "super_pac": 6017092.16,
+     "other": 100000,
      "party": 0,
-     "total": 1087728.87
+     "total": 6117092.16
     },
     "parts": {
      "S": {
-      "super_pac": 258026.53,
-      "other": 0,
+      "super_pac": 1541517.72,
+      "other": 45570.65,
       "party": 0
      },
      "O": {
-      "super_pac": 197963.49,
+      "super_pac": 2089945.08,
       "other": 0,
       "party": 0
      },
      "OO": {
-      "super_pac": 74618.1,
-      "other": 0,
+      "super_pac": 5912312.23,
+      "other": 100075,
       "party": 0
      },
      "SO": {
-      "super_pac": 889765.38,
-      "other": 0,
+      "super_pac": 3927147.08,
+      "other": 100000,
       "party": 0
      },
      "X": {
@@ -9530,7 +10392,7 @@
      "n": 0,
      "amount": 0
     },
-    "n": 39,
+    "n": 223,
     "uncertain": 0,
     "cms": [],
     "same": null,
@@ -9597,14 +10459,14 @@
    "cycleLabel": "Oct 2025 – Oct 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-09-30",
+    "end": "2026-11-30",
     "multi": false,
     "incomplete": [],
     "for": {
-     "super_pac": 30000,
-     "other": 0,
+     "super_pac": 35000,
+     "other": 7602.67,
      "party": 0,
-     "total": 30000
+     "total": 42602.67
     },
     "against": {
      "super_pac": 0,
@@ -9614,8 +10476,8 @@
     },
     "parts": {
      "S": {
-      "super_pac": 30000,
-      "other": 0,
+      "super_pac": 35000,
+      "other": 7602.67,
       "party": 0
      },
      "O": {
@@ -9645,7 +10507,7 @@
      "n": 0,
      "amount": 0
     },
-    "n": 1,
+    "n": 20,
     "uncertain": 0,
     "cms": [],
     "same": null,
@@ -9712,14 +10574,14 @@
    "cycleLabel": "Dec 2025 – Oct 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-09-30",
+    "end": "2026-11-30",
     "multi": false,
     "incomplete": [],
     "for": {
-     "super_pac": 0,
+     "super_pac": 290632.99,
      "other": 0,
      "party": 0,
-     "total": 0
+     "total": 290632.99
     },
     "against": {
      "super_pac": 0,
@@ -9729,7 +10591,7 @@
     },
     "parts": {
      "S": {
-      "super_pac": 0,
+      "super_pac": 290632.99,
       "other": 0,
       "party": 0
      },
@@ -9760,7 +10622,7 @@
      "n": 0,
      "amount": 0
     },
-    "n": 0,
+    "n": 9,
     "uncertain": 0,
     "cms": [],
     "same": null,
@@ -9951,9 +10813,6 @@
      "fecCand": "H6CA01269"
     },
     {
-     "id": "gallagher",
-     "bioguide": "G000607",
-     "incumbent": true,
      "name": "James Gallagher",
      "party": "R",
      "fecCand": "H6CA01285"
@@ -9970,11 +10829,11 @@
     "tally": {
      "shares": {
       "mcguireca": 56.4,
-      "gallagher": 43.6
+      "H6CA01285": 43.6
      },
      "votes": {
       "mcguireca": 114640,
-      "gallagher": 88475
+      "H6CA01285": 88475
      },
      "others": [],
      "counted": "69% of the expected vote counted (as of Nov 10 at 10:12 AM)",
@@ -9988,6 +10847,60 @@
    "held": {
     "party": "R",
     "by": "James Gallagher"
+   }
+  },
+  {
+   "id": "H-CA-04",
+   "chamber": "H",
+   "state": "California",
+   "district": "CA-04",
+   "label": "California CA-04",
+   "elect": true,
+   "nominees": [
+    {
+     "id": "jones",
+     "name": "Eric Jones",
+     "party": "D",
+     "fecCand": "H6CA04222"
+    },
+    {
+     "id": "mthompson",
+     "bioguide": "T000460",
+     "incumbent": true,
+     "name": "Mike Thompson",
+     "party": "D",
+     "fecCand": "H8CA01109"
+    }
+   ],
+   "result": {
+    "winner": "jones",
+    "date": "2026-11-12",
+    "how": "Defeated Mike Thompson (D)",
+    "src": {
+     "t": "Jones ousts House Democrat in California, The Hill (newspaper), 12 November 2026",
+     "u": "https://thehill.com/homenews/campaign/6217945-jones-wins-california-house-race/"
+    },
+    "tally": {
+     "shares": {
+      "jones": 52.5,
+      "mthompson": 47.5
+     },
+     "votes": {
+      "jones": 133179,
+      "mthompson": 120361
+     },
+     "others": [],
+     "counted": "98% of the expected vote counted (as of Nov 16 at 7:54 PM)",
+     "src": {
+      "t": "Wikipedia: 2026 United States House of Representatives elections in California (districts 1–26), California CA-04",
+      "u": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California_(districts_1–26)#District_4"
+     },
+     "asof": null
+    }
+   },
+   "held": {
+    "party": "D",
+    "by": "Mike Thompson"
    }
   },
   {
@@ -10005,9 +10918,6 @@
      "fecCand": "H6CA03158"
     },
     {
-     "id": "kiley",
-     "bioguide": "K000401",
-     "incumbent": true,
      "name": "Kevin Kiley",
      "party": "I",
      "fecCand": "H2CA03157"
@@ -10024,11 +10934,11 @@
     "tally": {
      "shares": {
       "pan": 58.6,
-      "kiley": 41.4
+      "H2CA03157": 41.4
      },
      "votes": {
       "pan": 108065,
-      "kiley": 76313
+      "H2CA03157": 76313
      },
      "others": [],
      "counted": "63% of the expected vote counted (as of Nov 9 at 2:44 PM)",
@@ -10161,9 +11071,6 @@
      "fecCand": "H6CA34286"
     },
     {
-     "id": "gomez",
-     "bioguide": "G000585",
-     "incumbent": true,
      "name": "Jimmy Gomez",
      "party": "D",
      "fecCand": "H8CA34266"
@@ -10180,11 +11087,11 @@
     "tally": {
      "shares": {
       "gonzalestorres": 62,
-      "gomez": 38
+      "H8CA34266": 38
      },
      "votes": {
       "gonzalestorres": 106298,
-      "gomez": 65061
+      "H8CA34266": 65061
      },
      "others": [],
      "counted": "98% of the expected vote counted (as of Nov 10 at 10:12 AM)",
@@ -10330,22 +11237,22 @@
     },
     "tally": {
      "shares": {
-      "kiros": 78.3,
+      "kiros": 78.4,
       "H6CO01331": 14.1
      },
      "votes": {
-      "kiros": 238022,
-      "H6CO01331": 42914
+      "kiros": 239082,
+      "H6CO01331": 43070
      },
      "others": [
       {
        "name": "Shimon Blau",
        "party": "I",
        "pct": 5.5,
-       "votes": 16606
+       "votes": 16650
       }
      ],
-     "counted": "99% of the expected vote counted (as of Nov 9 at 10:32 AM)",
+     "counted": "99% of the expected vote counted (as of Nov 16 at 1:00 AM)",
      "src": {
       "t": "Wikipedia: 2026 United States House of Representatives elections in Colorado, Colorado CO-01",
       "u": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Colorado#District_1"
@@ -10356,6 +11263,60 @@
    "held": {
     "party": "D",
     "by": "Diana DeGette"
+   }
+  },
+  {
+   "id": "H-CO-04",
+   "chamber": "H",
+   "state": "Colorado",
+   "district": "CO-04",
+   "label": "Colorado CO-04",
+   "elect": true,
+   "nominees": [
+    {
+     "id": "laubacher",
+     "name": "Eileen Laubacher",
+     "party": "D",
+     "fecCand": "H6CO04202"
+    },
+    {
+     "id": "boebert",
+     "bioguide": "B000825",
+     "incumbent": true,
+     "name": "Lauren Boebert",
+     "party": "R",
+     "fecCand": "H0CO03165"
+    }
+   ],
+   "result": {
+    "winner": "laubacher",
+    "date": "2026-11-09",
+    "how": "Defeated Lauren Boebert (R)",
+    "src": {
+     "t": "GOP Rep. Lauren Boebert will lose reelection to Democrat Eileen Laubacher in Colorado, CNN projects, CNN, 9 November 2026",
+     "u": "https://edition.cnn.com/2026/11/09/politics/lauren-boebert-lose-reelection-eileen-laubacher"
+    },
+    "tally": {
+     "shares": {
+      "laubacher": 48.8,
+      "boebert": 47.9
+     },
+     "votes": {
+      "laubacher": 185923,
+      "boebert": 182686
+     },
+     "others": [],
+     "counted": "98% of the expected vote counted (as of Nov 9 at 11:03 AM)",
+     "src": {
+      "t": "Wikipedia: 2026 United States House of Representatives elections in Colorado, Colorado CO-04",
+      "u": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Colorado#District_4"
+     },
+     "asof": null
+    }
+   },
+   "held": {
+    "party": "R",
+    "by": "Lauren Boebert"
    }
   },
   {
@@ -10373,9 +11334,6 @@
      "fecCand": "H6CO05324"
     },
     {
-     "id": "crank",
-     "bioguide": "C001137",
-     "incumbent": true,
      "name": "Jeff Crank",
      "party": "R",
      "fecCand": "H6CO05142"
@@ -10392,11 +11350,11 @@
     "tally": {
      "shares": {
       "killin": 50.5,
-      "crank": 45.8
+      "H6CO05142": 45.8
      },
      "votes": {
       "killin": 155598,
-      "crank": 141074
+      "H6CO05142": 141074
      },
      "others": [],
      "counted": "95% of the expected vote counted (as of Nov 9 at 7:37 AM)",
@@ -10440,7 +11398,23 @@
      "t": "Former Hartford mayor Luke Bronin becomes CT's newest member of Congress, Hartford Courant, 2026-11-04",
      "u": "https://www.courant.com/2026/11/03/former-hartford-mayor-luke-bronin-becomes-cts-newest-member-of-congress/"
     },
-    "tally": null
+    "tally": {
+     "shares": {
+      "bronin": 67.28,
+      "H2CT03102": 30.96
+     },
+     "votes": {
+      "bronin": 170479,
+      "H2CT03102": 78461
+     },
+     "others": [],
+     "counted": "",
+     "src": {
+      "t": "Wikipedia: 2026 United States House of Representatives elections in Connecticut, Connecticut CT-01",
+      "u": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Connecticut#District_1"
+     },
+     "asof": null
+    }
    },
    "held": {
     "party": "D",
@@ -10477,15 +11451,15 @@
     },
     "tally": {
      "shares": {
-      "rogersfl": 52.1,
-      "H6FL02299": 47.9
+      "rogersfl": 52.08,
+      "H6FL02299": 47.92
      },
      "votes": {
-      "rogersfl": 161177,
-      "H6FL02299": 148263
+      "rogersfl": 161199,
+      "H6FL02299": 148306
      },
      "others": [],
-     "counted": "99% of the expected vote counted (as of Nov 9 at 5:51 PM)",
+     "counted": "",
      "src": {
       "t": "Wikipedia: 2026 United States House of Representatives elections in Florida, Florida FL-02",
       "u": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida#District_2"
@@ -11166,9 +12140,6 @@
      "fecCand": "H6IN05307"
     },
     {
-     "id": "spartz",
-     "bioguide": "S000929",
-     "incumbent": true,
      "name": "Victoria Spartz",
      "party": "R",
      "fecCand": "H0IN05326"
@@ -11185,11 +12156,11 @@
     "tally": {
      "shares": {
       "fordin": 51.7,
-      "spartz": 48.3
+      "H0IN05326": 48.3
      },
      "votes": {
       "fordin": 134476,
-      "spartz": 125851
+      "H0IN05326": 125851
      },
      "others": [],
      "counted": "",
@@ -11239,8 +12210,8 @@
       "H6IA02237": 45.6
      },
      "votes": {
-      "jamesia": 171512,
-      "H6IA02237": 157722
+      "jamesia": 171604,
+      "H6IA02237": 157773
      },
      "others": [],
      "counted": "",
@@ -11410,6 +12381,41 @@
    }
   },
   {
+   "id": "H-ME-02",
+   "chamber": "H",
+   "state": "Maine",
+   "district": "ME-02",
+   "label": "Maine ME-02",
+   "elect": true,
+   "nominees": [
+    {
+     "id": "lepage",
+     "name": "Paul LePage",
+     "party": "R",
+     "fecCand": "H6ME02148"
+    },
+    {
+     "name": "Matthew Dunlap",
+     "party": "D",
+     "fecCand": "H6ME02171"
+    }
+   ],
+   "result": {
+    "winner": "lepage",
+    "date": "2026-11-12",
+    "how": "Open seat; replacing Jared Golden (D)",
+    "src": {
+     "t": "Ex-Maine Governor Flips House Seat in a Rare Midterm Win for Republicans, The New York Times, November 12, 2026",
+     "u": "https://www.nytimes.com/2026/11/12/sports/paul-lepage-maine-house-race.html"
+    },
+    "tally": null
+   },
+   "held": {
+    "party": "D",
+    "by": "Jared Golden"
+   }
+  },
+  {
    "id": "H-MD-05",
    "chamber": "H",
    "state": "Maryland",
@@ -11440,12 +12446,12 @@
     },
     "tally": {
      "shares": {
-      "boafo": 69.1,
-      "md05-chaffee": 30.2
+      "boafo": 70.3,
+      "md05-chaffee": 28.9
      },
      "votes": {
-      "boafo": 201324,
-      "md05-chaffee": 87938
+      "boafo": 224047,
+      "md05-chaffee": 92154
      },
      "others": [],
      "counted": "",
@@ -11511,9 +12517,6 @@
      "fecCand": "H6MI04204"
     },
     {
-     "id": "huizenga",
-     "bioguide": "H001058",
-     "incumbent": true,
      "name": "Bill Huizenga",
      "party": "R",
      "fecCand": "H0MI02094"
@@ -11530,11 +12533,11 @@
     "tally": {
      "shares": {
       "mccann": 50.1,
-      "huizenga": 48.3
+      "H0MI02094": 48.3
      },
      "votes": {
       "mccann": 185440,
-      "huizenga": 178741
+      "H0MI02094": 178741
      },
      "others": [],
      "counted": "",
@@ -11719,9 +12722,6 @@
      "fecCand": "H6MO02343"
     },
     {
-     "id": "wagner",
-     "bioguide": "W000812",
-     "incumbent": true,
      "name": "Ann Wagner",
      "party": "R",
      "fecCand": "H2MO02102"
@@ -11738,11 +12738,11 @@
     "tally": {
      "shares": {
       "wellman": 51.14,
-      "wagner": 46.21
+      "H2MO02102": 46.21
      },
      "votes": {
       "wellman": 169477,
-      "wagner": 153132
+      "H2MO02102": 153132
      },
      "others": [],
      "counted": "",
@@ -11839,12 +12839,12 @@
     },
     "tally": {
      "shares": {
-      "forstag": 50.3,
-      "H6MT01152": 46.8
+      "forstag": 50.5,
+      "H6MT01152": 46.6
      },
      "votes": {
-      "forstag": 132003,
-      "H6MT01152": 122694
+      "forstag": 135132,
+      "H6MT01152": 124854
      },
      "others": [],
      "counted": "",
@@ -11894,8 +12894,8 @@
       "H6NE02208": 40.77
      },
      "votes": {
-      "powell": 143785,
-      "H6NE02208": 103494
+      "powell": 145402,
+      "H6NE02208": 104498
      },
      "others": [],
      "counted": "",
@@ -12019,9 +13019,6 @@
      "fecCand": "H6NJ02251"
     },
     {
-     "id": "vandrew",
-     "bioguide": "V000133",
-     "incumbent": true,
      "name": "Jeff Van Drew",
      "party": "R",
      "fecCand": "H8NJ02166"
@@ -12038,11 +13035,11 @@
     "tally": {
      "shares": {
       "mullock": 50.87,
-      "vandrew": 48.08
+      "H8NJ02166": 48.08
      },
      "votes": {
       "mullock": 138683,
-      "vandrew": 131086
+      "H8NJ02166": 131086
      },
      "others": [],
      "counted": "",
@@ -12088,12 +13085,12 @@
     },
     "tally": {
      "shares": {
-      "bennett": 57.41,
-      "H0NJ07261": 41.04
+      "bennett": 57.54,
+      "H0NJ07261": 40.91
      },
      "votes": {
-      "bennett": 191316,
-      "H0NJ07261": 94388
+      "bennett": 193473,
+      "H0NJ07261": 137562
      },
      "others": [],
      "counted": "",
@@ -12418,6 +13415,60 @@
    }
   },
   {
+   "id": "H-NC-03",
+   "chamber": "H",
+   "state": "North Carolina",
+   "district": "NC-03",
+   "label": "North Carolina NC-03",
+   "elect": true,
+   "nominees": [
+    {
+     "id": "smithjr",
+     "name": "Raymond Smith Jr.",
+     "party": "D",
+     "fecCand": "H6NC03229"
+    },
+    {
+     "id": "gmurphy",
+     "bioguide": "M001210",
+     "incumbent": true,
+     "name": "Greg Murphy",
+     "party": "R",
+     "fecCand": "H0NC03172"
+    }
+   ],
+   "result": {
+    "winner": "smithjr",
+    "date": "2026-11-11",
+    "how": "Defeated Greg Murphy (R)",
+    "src": {
+     "t": "Rep. Greg Murphy concedes NC election loss to Democrat Raymond Smith, WRAL-TV, 11 November 2026",
+     "u": "https://www.wral.com/news/nccapitol/greg-murphy-concede-raymond-smith-us-house-virginia-foxx-chuck-hubbard-midterms-november-2026/"
+    },
+    "tally": {
+     "shares": {
+      "smithjr": 49.4,
+      "gmurphy": 49.3
+     },
+     "votes": {
+      "smithjr": 118434,
+      "gmurphy": 118176
+     },
+     "others": [],
+     "counted": "",
+     "src": {
+      "t": "Wikipedia: 2026 United States House of Representatives elections in North Carolina, North Carolina NC-03",
+      "u": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_North_Carolina#District_3"
+     },
+     "asof": null
+    }
+   },
+   "held": {
+    "party": "R",
+    "by": "Greg Murphy"
+   }
+  },
+  {
    "id": "H-NC-06",
    "chamber": "H",
    "state": "North Carolina",
@@ -12432,9 +13483,6 @@
      "fecCand": "H6NC06164"
     },
     {
-     "id": "mcdowell",
-     "bioguide": "M001240",
-     "incumbent": true,
      "name": "Addison McDowell",
      "party": "R",
      "fecCand": "H4NC06177"
@@ -12450,12 +13498,12 @@
     },
     "tally": {
      "shares": {
-      "jefferson": 51.1,
-      "mcdowell": 48.9
+      "jefferson": 51.2,
+      "H4NC06177": 48.8
      },
      "votes": {
-      "jefferson": 140001,
-      "mcdowell": 133737
+      "jefferson": 140707,
+      "H4NC06177": 134103
      },
      "others": [],
      "counted": "",
@@ -12486,9 +13534,6 @@
      "fecCand": "H6NC09218"
     },
     {
-     "id": "hudson",
-     "bioguide": "H001067",
-     "incumbent": true,
      "name": "Richard Hudson",
      "party": "R",
      "fecCand": "H2NC08185"
@@ -12505,11 +13550,11 @@
     "tally": {
      "shares": {
       "H6NC09218": 51.1,
-      "hudson": 48.9
+      "H2NC08185": 48.8
      },
      "votes": {
-      "H6NC09218": 138707,
-      "hudson": 132692
+      "H6NC09218": 139456,
+      "H2NC08185": 133196
      },
      "others": [],
      "counted": "",
@@ -12540,9 +13585,6 @@
      "fecCand": "H6NC13228"
     },
     {
-     "id": "knott",
-     "bioguide": "K000405",
-     "incumbent": true,
      "name": "Brad Knott",
      "party": "R",
      "fecCand": "H4NC13116"
@@ -12559,11 +13601,11 @@
     "tally": {
      "shares": {
       "barringer": 50.5,
-      "knott": 48.1
+      "H4NC13116": 48
      },
      "votes": {
-      "barringer": 159981,
-      "knott": 152329
+      "barringer": 160860,
+      "H4NC13116": 152864
      },
      "others": [],
      "counted": "",
@@ -12594,9 +13636,6 @@
      "fecCand": "H6NC14069"
     },
     {
-     "id": "tmoore",
-     "bioguide": "M001236",
-     "incumbent": true,
      "name": "Tim Moore",
      "party": "R",
      "fecCand": "H4NC14015"
@@ -12613,11 +13652,11 @@
     "tally": {
      "shares": {
       "womacknc": 51.1,
-      "tmoore": 48.9
+      "H4NC14015": 48.8
      },
      "votes": {
-      "womacknc": 147388,
-      "tmoore": 140973
+      "womacknc": 147920,
+      "H4NC14015": 141353
      },
      "others": [],
      "counted": "",
@@ -12648,9 +13687,6 @@
      "fecCand": "H6OH10121"
     },
     {
-     "id": "turner",
-     "bioguide": "T000463",
-     "incumbent": true,
      "name": "Mike Turner",
      "party": "R",
      "fecCand": "H2OH03067"
@@ -12667,11 +13703,11 @@
     "tally": {
      "shares": {
       "knickerbocker": 49.3,
-      "turner": 47.7
+      "H2OH03067": 47.7
      },
      "votes": {
       "knickerbocker": 149024,
-      "turner": 144086
+      "H2OH03067": 144086
      },
      "others": [],
      "counted": "",
@@ -12702,9 +13738,6 @@
      "fecCand": "H6OH15112"
     },
     {
-     "id": "carey",
-     "bioguide": "C001126",
-     "incumbent": true,
      "name": "Mike Carey",
      "party": "R",
      "fecCand": "H2OH15228"
@@ -12721,11 +13754,11 @@
     "tally": {
      "shares": {
       "leonard": 51.9,
-      "carey": 45.3
+      "H2OH15228": 45.3
      },
      "votes": {
       "leonard": 149287,
-      "carey": 130225
+      "H2OH15228": 130225
      },
      "others": [],
      "counted": "",
@@ -12771,12 +13804,12 @@
     },
     "tally": {
      "shares": {
-      "tedford": 52.32,
-      "H6OK01201": 47.68
+      "tedford": 52.3,
+      "H6OK01201": 47.7
      },
      "votes": {
-      "tedford": 121260,
-      "H6OK01201": 110521
+      "tedford": 121397,
+      "H6OK01201": 110707
      },
      "others": [],
      "counted": "",
@@ -12807,9 +13840,6 @@
      "fecCand": "H6PA01181"
     },
     {
-     "id": "fitzpatrick",
-     "bioguide": "F000466",
-     "incumbent": true,
      "name": "Brian Fitzpatrick",
      "party": "R",
      "fecCand": "H6PA08277"
@@ -12826,11 +13856,11 @@
     "tally": {
      "shares": {
       "harvie": 52.7,
-      "fitzpatrick": 47.3
+      "H6PA08277": 47.3
      },
      "votes": {
       "harvie": 188087,
-      "fitzpatrick": 168531
+      "H6PA08277": 168531
      },
      "others": [],
      "counted": "",
@@ -13033,11 +14063,11 @@
       "H6SD01141": 36
      },
      "votes": {
-      "jackley": 195587,
-      "H6SD01141": 109993
+      "jackley": 195589,
+      "H6SD01141": 109997
      },
      "others": [],
-     "counted": "98% of the expected vote counted (as of Nov. 5, 3:56 PM)",
+     "counted": "",
      "src": {
       "t": "Wikipedia: 2026 United States House of Representatives elections in South Dakota, South Dakota at-large",
       "u": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_South_Dakota"
@@ -13048,6 +14078,60 @@
    "held": {
     "party": "R",
     "by": "Dusty Johnson"
+   }
+  },
+  {
+   "id": "H-TN-04",
+   "chamber": "H",
+   "state": "Tennessee",
+   "district": "TN-04",
+   "label": "Tennessee TN-04",
+   "elect": true,
+   "nominees": [
+    {
+     "id": "broderick",
+     "name": "Victoria Broderick",
+     "party": "D",
+     "fecCand": "H4TN04270"
+    },
+    {
+     "id": "desjarlais",
+     "bioguide": "D000616",
+     "incumbent": true,
+     "name": "Scott DesJarlais",
+     "party": "R",
+     "fecCand": "H0TN04195"
+    }
+   ],
+   "result": {
+    "winner": "broderick",
+    "date": "2026-11-04",
+    "how": "Defeated Scott DesJarlais (R)",
+    "src": {
+     "t": "Victoria Broderick defeats Scott DesJarlais in Tennessee's 4th Congressional District, WKRN, November 4, 2026",
+     "u": "https://www.wkrn.com/news/broderick-defeats-scott-desjarlais-tn-4th-congressional-district"
+    },
+    "tally": {
+     "shares": {
+      "broderick": 48.87,
+      "desjarlais": 48.73
+     },
+     "votes": {
+      "broderick": 95585,
+      "desjarlais": 95308
+     },
+     "others": [],
+     "counted": "",
+     "src": {
+      "t": "Wikipedia: 2026 United States House of Representatives elections in Tennessee, Tennessee TN-04",
+      "u": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Tennessee#District_4"
+     },
+     "asof": null
+    }
+   },
+   "held": {
+    "party": "R",
+    "by": "Scott DesJarlais"
    }
   },
   {
@@ -13078,7 +14162,23 @@
      "t": "Charlie Hatcher Beats Chaz Molder, Retaining Tennessee's 5th District Seat for Republicans, Nashville Banner, November 3, 2026",
      "u": "https://nashvillebanner.com/2026/11/03/tennessee-district-5-charlie-hatcher-wins/"
     },
-    "tally": null
+    "tally": {
+     "shares": {
+      "hatcher": 51.66,
+      "H6TN05397": 46.72
+     },
+     "votes": {
+      "hatcher": 110408,
+      "H6TN05397": 99841
+     },
+     "others": [],
+     "counted": "",
+     "src": {
+      "t": "Wikipedia: 2026 United States House of Representatives elections in Tennessee, Tennessee TN-05",
+      "u": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Tennessee#District_5"
+     },
+     "asof": null
+    }
    },
    "held": {
     "party": "R",
@@ -13113,7 +14213,23 @@
      "t": "Johnny Garrett Wins Tennessee's 6th District, Nashville Banner, November 3, 2026",
      "u": "https://nashvillebanner.com/2026/11/03/tennessee-6th-district-johnny-garrett-wins/"
     },
-    "tally": null
+    "tally": {
+     "shares": {
+      "garrett": 50.77,
+      "H6TN06171": 47.51
+     },
+     "votes": {
+      "garrett": 120950,
+      "H6TN06171": 113177
+     },
+     "others": [],
+     "counted": "",
+     "src": {
+      "t": "Wikipedia: 2026 United States House of Representatives elections in Tennessee, Tennessee TN-06",
+      "u": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Tennessee#District_6"
+     },
+     "asof": null
+    }
    },
    "held": {
     "party": "R",
@@ -13150,7 +14266,7 @@
     },
     "tally": {
      "shares": {
-      "taylortn": 49.6,
+      "taylortn": 49.63,
       "H6TN09449": 48.5
      },
      "votes": {
@@ -13402,8 +14518,8 @@
     },
     "tally": {
      "shares": {
-      "sell": 69.48,
-      "H6TX19198": 30.52
+      "sell": 69.4,
+      "H6TX19198": 30.5
      },
      "votes": {
       "sell": 154079,
@@ -13457,8 +14573,8 @@
       "H4TX21108": 45.5
      },
      "votes": {
-      "teixeira": 194302,
-      "H4TX21108": 162088
+      "teixeira": 194394,
+      "H4TX21108": 162119
      },
      "others": [],
      "counted": "",
@@ -13486,7 +14602,7 @@
      "id": "nehlstx",
      "name": "Trever Nehls",
      "party": "R",
-     "fecCand": "H0TX22302"
+     "fecCand": "H6TX22283"
     },
     {
      "name": "Marquette Greene-Scott",
@@ -13559,8 +14675,8 @@
       "H4TX23120": 44
      },
      "votes": {
-      "padillastout": 142032,
-      "H4TX23120": 119795
+      "padillastout": 142116,
+      "H4TX23120": 119822
      },
      "others": [],
      "counted": "",
@@ -13604,7 +14720,23 @@
      "t": "Frederick Haynes III will succeed Jasmine Crockett in the U.S. House, The Dallas Morning News, November 3, 2026",
      "u": "https://www.dallasnews.com/news/elections/article/us-house-30th-district-early-voting-results-22506658.php"
     },
-    "tally": null
+    "tally": {
+     "shares": {
+      "haynesiii": 82.6,
+      "H6TX30211": 17.4
+     },
+     "votes": {
+      "haynesiii": 186871,
+      "H6TX30211": 39247
+     },
+     "others": [],
+     "counted": "",
+     "src": {
+      "t": "Wikipedia: 2026 United States House of Representatives elections in Texas, Texas TX-30",
+      "u": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Texas#District_30"
+     },
+     "asof": null
+    }
    },
    "held": null
   },
@@ -13636,7 +14768,23 @@
      "t": "Yarbrough wins Texas House election for redistricted Julie Johnson seat, The Hill (newspaper), November 4, 2026",
      "u": "https://thehill.com/homenews/campaign/6134970-yarbrough-wins-texas-house-election/"
     },
-    "tally": null
+    "tally": {
+     "shares": {
+      "yarbrough": 51.5,
+      "H6TX32217": 48.5
+     },
+     "votes": {
+      "yarbrough": 142877,
+      "H6TX32217": 134792
+     },
+     "others": [],
+     "counted": "",
+     "src": {
+      "t": "Wikipedia: 2026 United States House of Representatives elections in Texas, Texas TX-32",
+      "u": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Texas#District_32"
+     },
+     "asof": null
+    }
    },
    "held": null
   },
@@ -13669,7 +14817,23 @@
      "t": "Democrat Colin Allred wins Texas' 33rd Congressional District race, defeating Patrick Gillespie, CBS News, November 3, 2026",
      "u": "https://www.cbsnews.com/texas/news/texas-district-33-election-results-2026/"
     },
-    "tally": null
+    "tally": {
+     "shares": {
+      "allred": 78.6,
+      "tx33-gillespie": 21.4
+     },
+     "votes": {
+      "allred": 150891,
+      "tx33-gillespie": 41157
+     },
+     "others": [],
+     "counted": "",
+     "src": {
+      "t": "Wikipedia: 2026 United States House of Representatives elections in Texas, Texas TX-33",
+      "u": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Texas#District_33"
+     },
+     "asof": null
+    }
    },
    "held": {
     "party": "D",
@@ -13704,7 +14868,23 @@
      "t": "Bexar County Sheriff's Deputy Johnny Garcia captures San Antonio's new 'whole enchilada' district, San Antonio Report, November 3, 2026",
      "u": "https://sanantonioreport.org/election-results-texas-35th-congressional-district-johnny-garcia/"
     },
-    "tally": null
+    "tally": {
+     "shares": {
+      "garciatx": 55.4,
+      "H6TX35087": 44.6
+     },
+     "votes": {
+      "garciatx": 139984,
+      "H6TX35087": 112574
+     },
+     "others": [],
+     "counted": "",
+     "src": {
+      "t": "Wikipedia: 2026 United States House of Representatives elections in Texas, Texas TX-35",
+      "u": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Texas#District_35"
+     },
+     "asof": null
+    }
    },
    "held": null
   },
@@ -13771,9 +14951,6 @@
      "fecCand": "H6VA01299"
     },
     {
-     "id": "wittman",
-     "bioguide": "W000804",
-     "incumbent": true,
      "name": "Rob Wittman",
      "party": "R",
      "fecCand": "H8VA01147"
@@ -13789,12 +14966,12 @@
     },
     "tally": {
      "shares": {
-      "taylorva": 51.16,
-      "wittman": 48.6
+      "taylorva": 51.31,
+      "H8VA01147": 48.44
      },
      "votes": {
-      "taylorva": 209482,
-      "wittman": 199014
+      "taylorva": 211717,
+      "H8VA01147": 199871
      },
      "others": [],
      "counted": "",
@@ -13876,9 +15053,6 @@
      "fecCand": "H6WI01283"
     },
     {
-     "id": "steil",
-     "bioguide": "S001213",
-     "incumbent": true,
      "name": "Bryan Steil",
      "party": "R",
      "fecCand": "H8WI01156"
@@ -13895,11 +15069,11 @@
     "tally": {
      "shares": {
       "berman": 52,
-      "steil": 48
+      "H8WI01156": 48
      },
      "votes": {
       "berman": 158839,
-      "steil": 146885
+      "H8WI01156": 146885
      },
      "others": [],
      "counted": "",

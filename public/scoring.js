@@ -1,11 +1,11 @@
-// Each person's grades from the reviewed research (the six scores, and the retired Promises delivered, Ethics and People First), the
+// Each person's grades from the reviewed research (the six scores, and the retired Promises delivered, Ethics and Working Families First), the
 // committee lists, the committee sectors and the roll calls' party totals. The page and the monthly recalculation (scripts/scores-monthly.mjs) both
 // use this, so they always agree. Your match is not here: it depends on each visitor's own choices.
 import {billKey,billKeyFromText,promiseScore,tradeChecks,ethicsScore,pvpScore,pvpActions,billScore,ownTrades,corporationCompromised,workersOverProfit} from './grades.js';
 import {tradesInDonors,businessLoyalty,BUSINESS_FUNDERS} from './influence.js';
 import {topBusinessDonors,lobbiedBills} from './lobbied.js';
 import {pacTypeOf} from './pac-types.js';
-import {ideology,keepsTheirWord,showsUp,aboveBoard,peopleFirst,behaviorCci} from './six-scores.js';
+import {ideology,trustworthy,showsUp,aboveBoard,peopleFirst,behaviorCci} from './six-scores.js';
 
 export const voteBill=v=>billKeyFromText((v.bill||{}).measure);
 // A president's record entries on bills and orders ({bill: "119-hr-1" or "eo-14251", position: "Signed" or "Vetoed"}).
@@ -15,9 +15,11 @@ export function executiveActions(s){
 // Business PACs for the Corporation Compromised Index: the FEC's sponsor type when matched, otherwise this app's sector.
 const BUSINESS_KINDS=new Set(['corporate','trade','cooperative']),NOT_BUSINESS_SECTOR=new Set(['lead','labor','ideo','tribal','other']);
 // tallies: each saved roll call's party totals (public/vote-party.json "votes"), for the business-funder votes part.
-export function makeScorer(data,committees={committees:{},people:{}},sectors={},tallies=null){
+// statePvp (since Dec. 2, 2026): public/state-pvp.json, the scored state bills and each state legislator's actions on them,
+// counted for someone with no actions on scored bills in Congress.
+export function makeScorer(data,committees={committees:{},people:{}},sectors={},tallies=null,{statePvp=null}={}){
   const votes=data.votes.concat(data.hvotes);
-  // People First: every bill on file (research.json "bills") with its score, and the scored ones (marks), which each
+  // Working Families First: every bill on file (research.json "bills") with its score, and the scored ones (marks), which each
   // person's votes and sponsorships count on.
   const bills=(data.bills||[]).map(b=>Object.assign({},b,billScore(b)));
   // Each scored bill under its own key and every version's (the same bill in other Congresses, or its Senate companion).
@@ -62,7 +64,15 @@ export function makeScorer(data,committees={committees:{},people:{}},sectors={},
   };
   // Their actions on scored bills: votes (newest first, so when two versions of a bill were voted on, the latest vote is
   // the one counted), sponsorships, cosponsorships, a president's signatures, vetoes and orders, and cited statements.
+  const stateMarks=new Map(Object.entries(statePvp?.bills||{}).filter(([,b])=>b.side).map(([k,b])=>[`state:${k}`,{id:`state:${k}`,side:b.side,weight:b.weight,score:b.score}]));
+  const stateActionsOf=s=>{const v=[],sp=[];for(const [k,kind,pos] of statePvp?.people?.[s.id]||[]){if(kind==='vote')v.push({bill:`state:${k}`,pos});else sp.push({bill:`state:${k}`,kind});}
+    return pvpActions(stateMarks,v,sp,[]);};
   const actionsOf=s=>{
+    const fed=federalActionsOf(s);
+    // Someone with nothing on scored bills in Congress: their state legislature's scored bills instead.
+    return fed.length?fed:stateActionsOf(s);
+  };
+  const federalActionsOf=s=>{
     const v=votes.filter(v=>v.pos&&s.id in v.pos).sort((x,y)=>String(y.date).localeCompare(String(x.date))).map(v=>({bill:voteBill(v),pos:v.pos[s.id],ref:v.id}));
     const spons=(s.bills||[]).map((b,i)=>({bill:billKey(b.congress,b.num),kind:'sponsored',ref:`${s.id}:bill:${i}`}))
       .concat((s.cosponsored||[]).map(b=>({bill:b.bill||billKey(b.congress,b.num),kind:'cosponsored'})))
@@ -83,7 +93,7 @@ export function makeScorer(data,committees={committees:{},people:{}},sectors={},
       // The grade: 75% these actions on scored bills + 25% (100 − the Corporation Compromised Index), once both exist.
       return workersOverProfit(pvpScore(actionsOf(s)),cci(s));
     },
-    // The six scores (public/six-scores.js) that need no refreshed records. Big Money Independence, and Plays by the Rules's trading indexes,
+    // The six scores (public/six-scores.js) that need no refreshed records. Big Money Independence, and Ethics Record's trading indexes,
     // also use the official reports read by the refresh, so the page adds those (ctx.trades, ctx.snapshot …).
     // ctx: {attendance, getItDone, conflicts, trades, promises, lobbying, today}.
     six(s,ctx={}){
@@ -91,8 +101,8 @@ export function makeScorer(data,committees={committees:{},people:{}},sectors={},
       const lobbied=s.office?null:lobbiedBills(v.scored,businessDonors(s),ctx.lobbying);
       return {
         ideology:ideology(s,data.issues,{ratings:ctx.ratings?.[s.id]||null,questions:ctx.questions||null}),
-        word:keepsTheirWord(s,{promises:ctx.promises?.[s.id]||null,today:ctx.today||null}),
-        showsup:showsUp(s,{attendance:ctx.attendance,getItDone:ctx.getItDone,asOfYear}),
+        word:trustworthy(s,{promises:ctx.promises?.[s.id]||null,today:ctx.today||null,truth:ctx.truth?.[s.id]||null}),
+        showsup:showsUp(s,{attendance:ctx.attendance,getItDone:ctx.getItDone,across:ctx.across,asOfYear}),
         aboveboard:aboveBoard(s,{trades:ctx.trades||reviewedTrades(s),conflicts:ctx.conflicts,asOfYear}),
         peoplefirst:peopleFirst(v,behaviorCci({businessVotes:votes,lobbied})),
       };
@@ -118,8 +128,8 @@ export function gradedPeople(data,{senate=[],house=[]}={}){
 // questions: {list, categories} from public/questions.json, for the Ideology lean (each person's stances are person.qst).
 // promises: public/promises.json (each profile's promises and verdicts); today: the day its "no action yet" deadlines are
 // checked against (default: today). lobbying: public/lobbied-bills.json, who lobbied each scored bill (Lobbied Bills).
-export const sixContext=({attendance=null,getItDone=null,conflicts=null,ratings=null,questions=null,promises=null,lobbying=null,today=null}={})=>({attendance:attendance||null,getItDone:getItDone||null,conflicts:conflicts||null,ratings:ratings?.people||null,questions:questions||null,promises:promises?.people||null,lobbying:lobbying||null,today:today||new Date().toISOString().slice(0,10)});
+export const sixContext=({attendance=null,getItDone=null,across=null,conflicts=null,ratings=null,questions=null,promises=null,lobbying=null,truth=null,today=null}={})=>({attendance:attendance||null,getItDone:getItDone||null,across:across||null,conflicts:conflicts||null,ratings:ratings?.people||null,questions:questions||null,promises:promises?.people||null,lobbying:lobbying||null,truth:truth?.people||null,today:today||new Date().toISOString().slice(0,10)});
 // The grades the monthly change log records: those that come from the site's own files alone, so they're the same on
-// every page that shows them. Big Money Independence, and Plays by the Rules once a profile has read the refresh's trade records, also use
+// every page that shows them. Big Money Independence, and Ethics Record once a profile has read the refresh's trade records, also use
 // the refresh's saved records, so the log leaves them out for now.
 export const LOGGED_GRADES=['word','showsup','peoplefirst'];

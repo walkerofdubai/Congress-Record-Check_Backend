@@ -1,0 +1,64 @@
+{
+ "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
+ "person": "barrasso",
+ "name": "John Barrasso",
+ "built": "2026-12-02",
+ "claims": [
+  {
+   "claim": "Under the Democrats’ Build Back Better bill, “the experts are telling us that 30% of middle class Americans will end up paying higher taxes” while giving “a tax break to two-thirds of the millionaires in America.”",
+   "claimant": "John Barrasso",
+   "date": "2021-11-14",
+   "publisher": "PolitiFact",
+   "rating": "Needs context",
+   "url": "https://politifact.com/article/2021/nov/16/how-the-build-back-better-bill-affects-taxes/"
+  },
+  {
+   "claim": "“Nowhere are Americans feeling the pain more than at the pump. Gasoline prices have spiked about 70 cents per gallon since President Biden was inaugurated. They will only continue to climb.”",
+   "claimant": "John Barrasso",
+   "date": "2021-07-13",
+   "publisher": "The Washington Post",
+   "rating": "Four Pinocchios",
+   "url": "https://www.washingtonpost.com/politics/2021/07/13/bogus-gop-claim-that-biden-is-responsible-higher-gasoline-prices/"
+  },
+  {
+   "claim": "\"Joe Biden will never veto a bill. He’ll go down in history as a president who has never vetoed a bill, cause he will sign whatever Chuck Schumer and Nancy Pelosi put on his desk. ... They’re running the show.\"",
+   "claimant": "John Barrasso",
+   "date": "2021-06-10",
+   "publisher": "FactCheck.org",
+   "rating": "Lacks Context",
+   "url": "https://www.factcheck.org/2021/06/presidential-vetoes-rare-in-unified-government/"
+  },
+  {
+   "claim": "The relief bill signed by President Joe Biden \"punished the states that opened earlier, and it rewarded the states that stayed closed the longest.\"",
+   "claimant": "John Barrasso",
+   "date": "2021-03-14",
+   "publisher": "PolitiFact",
+   "rating": "Linkage isn't perfect",
+   "url": "https://politifact.com/article/2021/mar/19/fact-checking-gop-talking-point-state-local-relief/"
+  },
+  {
+   "claim": "\"With this bill, they’re going to people in prison, they’re going to people who are illegal immigrants.\"",
+   "claimant": "John Barrasso",
+   "date": "2021-03-09",
+   "publisher": "The Washington Post",
+   "rating": "Two Pinocchios",
+   "url": "https://www.washingtonpost.com/politics/2021/03/09/murderers-undocumented-immigrants-hyped-claims-about-whos-getting-stimulus-checks/"
+  },
+  {
+   "claim": "American Rescue Plan Act stimulus checks are \"going to people in prison, they’re going to people who are illegal immigrants.\"",
+   "claimant": "John Barrasso",
+   "date": "2021-03-07",
+   "publisher": "FactCheck.org",
+   "rating": "Spins the Facts",
+   "url": "https://www.factcheck.org/2021/03/factchecking-barrassos-claims-about-stimulus-check-recipients/"
+  },
+  {
+   "claim": "Claimed “every Supreme Court vote in the United States Senate, for over 200 and some years, has been an up-or-down vote.\"",
+   "claimant": "John Barrasso",
+   "date": "2017-03-31",
+   "publisher": "FactCheck.org",
+   "rating": "Misleading",
+   "url": "https://www.factcheck.org/2017/03/partisan-spin-gorsuch-vote/"
+  }
+ ]
+}

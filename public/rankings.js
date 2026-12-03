@@ -6,25 +6,25 @@
 // promises, votes, trades or scored actions), then by name, and a box says how many are tied. Each right-hand box carries
 // a line saying a low score isn't a finding of wrongdoing. The page builds each person's row (public/app.js); this file
 // sorts and draws them.
-import {letter,pct1} from './grades.js';
+import {letter,gradeMark,gradeKey,pct1} from './grades.js';
 import {leanLabel} from './six-scores.js';
 
 export const RANK={size:10,cut:70};
 export const RANK_SCORES=[
   {key:'ideology',name:'Ideology',left:'Top 10 Liberal',right:'Top 10 Conservative',position:true,unit:'questions',
     note:'A position from −100 (most liberal) to +100 (most conservative), not a grade.'},
-  {key:'word',name:'Keeps Their Word',left:'Top 10 Honest',right:'Top 10 Dishonest',unit:'promises',
-    note:'The share of their decided promises they kept. It needs 3 decided promises.'},
-  {key:'showsup',name:'Shows Up',left:'Top 10 Stalwarts',right:'Top 10 Slackers',unit:'votes',
-    note:'Roll-call attendance since 2018, and how far the bills they sponsor get. Delegates aren\'t graded.',
+  {key:'word',name:'Trustworthy',left:'Top 10 Most Trustworthy',right:'Top 10 Least Trustworthy',unit:'promises',
+    note:'Whether they keep their promises (70%) and whether what they say is true (30%). It needs 3 decided promises or 5 checked claims. Called Keeps Their Word until Dec. 2, 2026.'},
+  {key:'showsup',name:'Effectiveness',left:'Top 10 Most Effective',right:'Top 10 Least Effective',unit:'votes',
+    note:'Roll-call attendance since 2018, how far the bills they sponsor get, and how much they work with the other party (called Shows Up until Nov. 29, 2026). Delegates aren\'t graded.',
     // Graded two ways (public/six-scores.js showsUp basis), so ranked apart (from the Nov. 18, 2026 audit).
-    bases:[['both','Attendance + bills moved'],['attendance','Attendance only']],
-    basisNote:'Without Get It Done (fewer than 10 sponsored bills, or not read yet) the grade is attendance alone, so those are ranked on their own.'},
+    bases:[['both','Attendance + bills or cross-party work'],['attendance','Attendance only']],
+    basisNote:'Without Lawmaking or Working Across the Aisle (too few bills, or not read yet) the grade is attendance alone, so those are ranked on their own.'},
   {key:'unbought',name:'Big Money Independence',left:'Top 10 Purists',right:'Top 10 Sellouts',unit:null,disclosure:true,
     note:'How independent their campaign money and holdings are from special interests. It needs their financial disclosure read.'},
-  {key:'aboveboard',name:'Plays by the Rules',left:'Top 10 Ethical',right:'Top 10 Unethical',unit:'trades',disclosure:true,
+  {key:'aboveboard',name:'Ethics Record',left:'Top 10 Ethical',right:'Top 10 Unethical',unit:'trades',disclosure:true,
     note:'Conflicts, the disclosure rules and legal trouble. It needs their legal record reviewed and their trade reports read.'},
-  {key:'peoplefirst',name:'People First',left:'Top 10 for Working People',right:'Top 10 for the Rich',unit:'scored actions',
+  {key:'peoplefirst',name:'Working Families First',left:'Top 10 for Working People',right:'Top 10 for the Rich',unit:'scored actions',
     note:'Whether their votes and bills favor working people or business interests.'},
 ];
 export const RANK_BY=Object.fromEntries(RANK_SCORES.map(s=>[s.key,s]));
@@ -55,7 +55,7 @@ const valueText=(score,v)=>score.position?signed(v):pct1(v);
 function rowHTML(r,i,score,portraits){
   const v=r.scores[score.key],n=r.n?.[score.key],file=portraits?.[r.id]?.file,side=r.party==='D'?'d':r.party==='R'?'r':'i';
   const val=score.position?`<b>${esc(signed(v))}</b><span class="rk-chip rk-lean rk-${v<0?'lib':'con'}">${esc(leanLabel(v))}</span>`
-    :`<b>${pct1(v)}</b><span class="rk-chip gr-${letter(Math.min(100,v))}">${letter(Math.min(100,v))}</span>`;
+    :`<b>${pct1(v)}</b><span class="rk-chip gr-${gradeKey(v)}">${gradeMark(v)}</span>`;
   return `<a class="rk-row" href="#${esc(r.id)}"><span class="rk-n">${i+1}</span>${file?`<img class="rk-pic rk-${side}" src="/${esc(file)}" alt="" loading="lazy" decoding="async">`:`<span class="rk-pic rk-ini rk-${side}" aria-hidden="true">${esc(ini(r.name))}</span>`}`
     +`<span class="rk-who"><span class="rk-nm">${esc(r.name)}</span><span class="rk-sub">${esc([r.party,r.state,r.officeLabel].filter(Boolean).join(' · '))}${n&&score.unit?` · ${n.toLocaleString('en-US')} ${esc(score.unit)}`:''}</span></span><span class="rk-v">${val}</span></a>`;
 }

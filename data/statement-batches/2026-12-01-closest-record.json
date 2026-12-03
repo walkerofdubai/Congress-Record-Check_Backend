@@ -1,0 +1,62 @@
+{
+ "about": "Tags from the Congressional Record for the people closest to a Keeps Their Word grade (two decided promises), each a sentence that commits them, picked by hand from the candidates the promise builder reads as promises: {person: {question: [[side, quote, date, link, where, confidence]]}}. Checked automatically and moved in by npm run statements:accept.",
+ "status": "accepted automatically 2026-12-01: 5 tags moved into data/question-statements.json",
+ "people": {
+  "schumer": {
+   "war-with-iran": [
+    [
+     1,
+     "Madam President, Senate Democrats have been unwavering in calling for an immediate end to Trump's war with Iran, and we will continue to do so until his blunder is well and truly over.",
+     "2026-06-15",
+     "https://www.govinfo.gov/content/pkg/CREC-2026-06-15/html/CREC-2026-06-15-pt1-PgS2776-2.htm",
+     "Floor speech, Congressional Record: IRAN",
+     "high"
+    ]
+   ],
+   "medicaid-funding": [
+    [
+     0,
+     "And we will make it clear to the American people that while Republicans work like hell to eliminate Medicaid to cut taxes for the rich, Democrats are fighting to protect the healthcare the American people deserve and need.",
+     "2025-04-03",
+     "https://www.govinfo.gov/content/pkg/CREC-2025-04-03/html/CREC-2025-04-03-pt1-PgS2159-5.htm",
+     "Floor speech, Congressional Record: ESTABLISHING THE CONGRESSIONAL BUDGET FOR THE UNITED STATES GOVERNMENT FOR FISCAL YEAR 2025 AND SETTING FORTH THE APPROPRIATE BUDGETARY LEVELS FOR FISCAL YEARS 2026",
+     "high"
+    ]
+   ]
+  },
+  "thune": {
+   "cut-spending-debt": [
+    [
+     0,
+     "I intend to bring the President's rescissions package to the floor this month for debate and amendment to ratify some of the good work the administration has done in identifying wasteful and inappropriate uses of taxpayer dollars.",
+     "2025-07-09",
+     "https://www.govinfo.gov/content/pkg/CREC-2025-07-09/html/CREC-2025-07-09-pt1-PgS4264-2.htm",
+     "Floor speech, Congressional Record: Business Before the Senate (Executive Session)",
+     "high"
+    ]
+   ],
+   "climate-regulations": [
+    [
+     1,
+     "Mr. President, this week, we are going to be moving to take up Congressional Review Act resolutions to overturn Clean Air Act preemption waivers the Environmental Protection Agency granted to California that allow California to dictate emission standards for the whole country, effectively imposing a nationwide electric vehicle mandate.",
+     "2025-05-20",
+     "https://www.govinfo.gov/content/pkg/CREC-2025-05-20/html/CREC-2025-05-20-pt1-PgS2983-6.htm",
+     "Floor speech, Congressional Record: LEGISLATIVE SESSION",
+     "high"
+    ]
+   ]
+  },
+  "sanders": {
+   "arms-human-rights": [
+    [
+     0,
+     "Today, we will vote on two resolutions to block two of the most egregious of these Trump administration offensive arms sales, which would provide almost $9 billion more in heavy bombs and other munitions to Netanyahu, including more than 35,000--35,000--massive 2,000-pound bombs that have killed so many civilians.",
+     "2025-04-03",
+     "https://www.govinfo.gov/content/pkg/CREC-2025-04-03/html/CREC-2025-04-03-pt1-PgS2152.htm",
+     "Floor speech, Congressional Record: MOTIONS TO DISCHARGE--S.J. RES. 33 AND S.J. RES. 26",
+     "high"
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "about": "Tags from the Congressional Record for House members without a Trustworthy grade (batch 12: Huffman, Fong, Chu, Simpson, Jonathan Jackson, Zinke, McIver, Burchett, Kustoff, Gill, Julie Johnson and Wied), each a sentence that commits them, picked by hand: {person: {question: [[side, quote, date, link, where, confidence]]}}. Checked automatically and moved in by npm run statements:accept.",
+ "status": "accepted automatically 2026-12-02: 3 tags moved into data/question-statements.json",
+ "people": {
+  "mciver": {
+   "gun-purchase-limits": [
+    [
+     0,
+     "We will continue to demand comprehensive gun reform, background checks, closing loopholes, and a ban on assault weapons because our lives and our children's lives depend on it.",
+     "2025-06-03",
+     "https://www.govinfo.gov/content/pkg/CREC-2025-06-03/html/CREC-2025-06-03-pt1-PgH2411.htm",
+     "Floor speech, Congressional Record: NATIONAL GUN VIOLENCE AWARENESS MONTH",
+     "high"
+    ]
+   ],
+   "assault-weapons": [
+    [
+     0,
+     "We will continue to demand comprehensive gun reform, background checks, closing loopholes, and a ban on assault weapons because our lives and our children's lives depend on it.",
+     "2025-06-03",
+     "https://www.govinfo.gov/content/pkg/CREC-2025-06-03/html/CREC-2025-06-03-pt1-PgH2411.htm",
+     "Floor speech, Congressional Record: NATIONAL GUN VIOLENCE AWARENESS MONTH",
+     "high"
+    ]
+   ]
+  },
+  "jjohnson": {
+   "medicaid-funding": [
+    [
+     0,
+     "I will fight tooth and nail to protect Medicaid, to protect our hospitals, and to make sure no Texan is left behind simply because they are sick, struggling, or don't make enough money to exceed the meager income limits for Medicaid.",
+     "2025-05-15",
+     "https://www.govinfo.gov/content/pkg/CREC-2025-05-15/html/CREC-2025-05-15-pt1-PgH2060-2.htm",
+     "Floor speech, Congressional Record: REPUBLICANS' ASSAULT ON AMERICAN ARTS, CULTURE, AND PUBLIC KNOWLEDGE",
+     "high"
+    ]
+   ]
+  }
+ }
+}

@@ -55,6 +55,7 @@ test('a reply over 12 MB fails unless the request allows more, and never over 40
   await assert.rejects(requestSource('https://api.govinfo.gov/packages/CREC-2026-01-01/mods',env,{as:'text'}),/exceeds safe page size/);
   assert.equal((await requestSource('https://api.govinfo.gov/packages/CREC-2026-01-01/mods',env,{as:'text',maxChars:40_000_000})).length,13_000_000);
   await assert.rejects(requestSource('https://api.govinfo.gov/x',{GOVINFO_API_KEY:'gk',fetch:async()=>new Response('x'.repeat(40_000_001))},{as:'text',maxChars:90_000_000}),/exceeds safe page size/);
+  assert.equal((await requestSource('https://api.govinfo.gov/x',{GOVINFO_API_KEY:'gk',fetch:async()=>new Response('x'.repeat(40_000_001))},{as:'text',maxChars:90_000_000,big:true})).length,40_000_001,'a whole download asked for on purpose (a big state\'s LegiScan dataset) may be bigger');
 });
 
 test('FEC enforcement search leaves out type, which the FEC rejects as "all"',async()=>{

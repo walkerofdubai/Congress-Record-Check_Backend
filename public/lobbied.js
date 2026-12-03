@@ -1,4 +1,4 @@
-// Lobbied Bills, inside People First's Corporation Compromised: of the scored bills that one of their top business donors
+// Lobbied Bills, inside Working Families First's Corporation Compromised: of the scored bills that one of their top business donors
 // lobbied on, the share where they took the Profit side. "Lobbied on" means a lobbying report (LDA.gov) for the donor
 // names the bill, or a report for a coalition that lists the donor among its members does. A report doesn't say which
 // side the client was on, so this measures how often they sided with profit on the bills their business funders worked

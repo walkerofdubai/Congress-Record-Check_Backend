@@ -1,0 +1,2057 @@
+{
+ "about": "State legislature bills tagged to the alignment questions: {person: {question: [[the side passing the bill takes, bill key from data/state-records/<id>.json]]}}, and (bills, since Dec. 2, 2026) a bill tagged once for everyone whose record has it: {bill key: [[question, the side passing it takes]]}. What the person did on it (sponsored, cosponsored, voted) gives their side. Read by npm run state:acts (scripts/state-acts.mjs), which writes public/question-state.json.",
+ "people": {
+  "talarico": {
+   "abortion": [
+    [
+     1,
+     "TX-HB5310-2025"
+    ],
+    [
+     1,
+     "TX-HJR204-2025"
+    ],
+    [
+     1,
+     "TX-HB819-2023"
+    ],
+    [
+     1,
+     "TX-HJR56-2023"
+    ]
+   ],
+   "marijuana": [
+    [
+     0,
+     "TX-HB5307-2025"
+    ],
+    [
+     0,
+     "TX-HB1831-2023"
+    ],
+    [
+     0,
+     "TX-HB4089-2021"
+    ]
+   ],
+   "medicaid-funding": [
+    [
+     0,
+     "TX-HB652-2023"
+    ],
+    [
+     0,
+     "TX-HB590-2019"
+    ]
+   ],
+   "union-rights": [
+    [
+     0,
+     "TX-HB5315-2025"
+    ],
+    [
+     0,
+     "TX-HB3268-2023"
+    ]
+   ],
+   "drug-prices": [
+    [
+     0,
+     "TX-HB40-2021"
+    ],
+    [
+     0,
+     "TX-SB827-2021"
+    ]
+   ],
+   "gun-purchase-limits": [
+    [
+     0,
+     "TX-HB236-2023"
+    ],
+    [
+     0,
+     "TX-HB3507-2019"
+    ]
+   ],
+   "tax-the-rich": [
+    [
+     0,
+     "TX-HB4453-2021"
+    ]
+   ],
+   "climate-regulations": [
+    [
+     0,
+     "TX-HB57-2023"
+    ],
+    [
+     0,
+     "TX-HB2206-2021"
+    ]
+   ],
+   "mental-health-funding": [
+    [
+     0,
+     "TX-HB5306-2025"
+    ],
+    [
+     0,
+     "TX-HB2588-2023"
+    ],
+    [
+     0,
+     "TX-HB19-2019"
+    ],
+    [
+     0,
+     "TX-HB4079-2021"
+    ]
+   ],
+   "affordable-housing": [
+    [
+     0,
+     "TX-HB3792-2025"
+    ]
+   ],
+   "universal-preschool": [
+    [
+     0,
+     "TX-HB4469-2023"
+    ]
+   ],
+   "ranked-choice": [
+    [
+     0,
+     "TX-HB2825-2023"
+    ]
+   ],
+   "public-pensions": [
+    [
+     0,
+     "TX-HB3214-2021"
+    ]
+   ],
+   "minimum-wage": [
+    [
+     0,
+     "TX-HB5297-2025"
+    ]
+   ]
+  },
+  "turek": {
+   "medicaid-funding": [
+    [
+     0,
+     "IA-HF408-2025"
+    ],
+    [
+     0,
+     "IA-HF2205-2024"
+    ],
+    [
+     0,
+     "IA-HF2108-2024"
+    ]
+   ],
+   "union-rights": [
+    [
+     0,
+     "IA-HF281-2025"
+    ],
+    [
+     0,
+     "IA-HF677-2025"
+    ],
+    [
+     0,
+     "IA-HF520-2023"
+    ]
+   ],
+   "election-day-holiday": [
+    [
+     0,
+     "IA-HF287-2025"
+    ],
+    [
+     0,
+     "IA-HF407-2023"
+    ]
+   ],
+   "school-vouchers": [
+    [
+     1,
+     "IA-HF199-2025"
+    ]
+   ],
+   "first-time-buyers": [
+    [
+     0,
+     "IA-HF697-2023"
+    ]
+   ],
+   "marijuana": [
+    [
+     0,
+     "IA-HF442-2023"
+    ]
+   ],
+   "donation-limits": [
+    [
+     0,
+     "IA-HF2430-2026"
+    ],
+    [
+     0,
+     "IA-HF286-2025"
+    ],
+    [
+     0,
+     "IA-HF288-2025"
+    ]
+   ],
+   "automatic-registration": [
+    [
+     0,
+     "IA-HF290-2025"
+    ],
+    [
+     0,
+     "IA-HF444-2023"
+    ]
+   ],
+   "minimum-wage": [
+    [
+     0,
+     "IA-HF349-2025"
+    ]
+   ],
+   "drug-prices": [
+    [
+     0,
+     "IA-HF405-2025"
+    ],
+    [
+     0,
+     "IA-HF694-2023"
+    ],
+    [
+     0,
+     "IA-HF502-2023"
+    ]
+   ]
+  },
+  "jackson": {
+   "election-day-holiday": [
+    [
+     0,
+     "ME-LD1239-2023"
+    ],
+    [
+     0,
+     "ME-LD286-2021"
+    ]
+   ],
+   "homeless-funding": [
+    [
+     0,
+     "ME-LD2-2023"
+    ],
+    [
+     0,
+     "ME-LD1293-2023"
+    ],
+    [
+     0,
+     "ME-LD501-2019"
+    ]
+   ],
+   "universal-preschool": [
+    [
+     0,
+     "ME-LD1799-2023"
+    ]
+   ],
+   "paid-leave": [
+    [
+     0,
+     "ME-LD1964-2023"
+    ],
+    [
+     0,
+     "ME-LD69-2019"
+    ],
+    [
+     0,
+     "ME-LD1823-2021"
+    ]
+   ],
+   "drug-prices": [
+    [
+     0,
+     "ME-LD1117-2021"
+    ],
+    [
+     0,
+     "ME-LD1499-2019"
+    ],
+    [
+     0,
+     "ME-LD1829-2023"
+    ]
+   ],
+   "union-rights": [
+    [
+     0,
+     "ME-LD449-2021"
+    ],
+    [
+     0,
+     "ME-LD1451-2019"
+    ],
+    [
+     0,
+     "ME-LD1211-2019"
+    ],
+    [
+     0,
+     "ME-LD829-2009"
+    ],
+    [
+     0,
+     "ME-LD801-2009"
+    ],
+    [
+     0,
+     "ME-LD1041-2019"
+    ]
+   ],
+   "minimum-wage": [
+    [
+     0,
+     "ME-LD447-2011"
+    ],
+    [
+     0,
+     "ME-LD403-2009"
+    ],
+    [
+     0,
+     "ME-LD192-2009"
+    ],
+    [
+     0,
+     "ME-LD734-2021"
+    ]
+   ],
+   "electoral-college": [
+    [
+     0,
+     "ME-LD816-2019"
+    ],
+    [
+     0,
+     "ME-LD1578-2023"
+    ]
+   ],
+   "ranked-choice": [
+    [
+     0,
+     "ME-LD1083-2019"
+    ],
+    [
+     0,
+     "ME-LD202-2021"
+    ]
+   ],
+   "automatic-registration": [
+    [
+     0,
+     "ME-LD1463-2019"
+    ]
+   ],
+   "climate-regulations": [
+    [
+     0,
+     "ME-LD1679-2019"
+    ]
+   ],
+   "public-pensions": [
+    [
+     0,
+     "ME-LD1537-2019"
+    ]
+   ],
+   "equal-pay": [
+    [
+     0,
+     "ME-LD1703-2023"
+    ]
+   ],
+   "corporate-tax": [
+    [
+     0,
+     "ME-LD403-2019"
+    ],
+    [
+     0,
+     "ME-LD784-2017"
+    ]
+   ],
+   "noncitizen-voting": [
+    [
+     0,
+     "ME-LD1195-2009"
+    ]
+   ],
+   "gmo-labels": [
+    [
+     0,
+     "ME-LD718-2013"
+    ]
+   ],
+   "right-to-repair": [
+    [
+     0,
+     "ME-LD1977-2019"
+    ],
+    [
+     0,
+     "ME-LD788-2013"
+    ]
+   ],
+   "contraception": [
+    [
+     0,
+     "ME-LD1954-2021"
+    ]
+   ],
+   "free-school-meals": [
+    [
+     0,
+     "ME-LD1679-2021"
+    ]
+   ],
+   "gun-purchase-limits": [
+    [
+     0,
+     "ME-LD2238-2023"
+    ],
+    [
+     0,
+     "ME-LD2224-2023"
+    ],
+    [
+     1,
+     "ME-LD1401-2017"
+    ]
+   ],
+   "medicaid-funding": [
+    [
+     0,
+     "ME-LD1640-2013"
+    ]
+   ],
+   "abortion": [
+    [
+     1,
+     "ME-LD1619-2023"
+    ],
+    [
+     0,
+     "ME-LD972-2013"
+    ]
+   ]
+  },
+  "flanagan": {
+   "marijuana": [
+    [
+     0,
+     "MN-HF4541-2018"
+    ],
+    [
+     0,
+     "MN-HF926-2017"
+    ]
+   ],
+   "gun-purchase-limits": [
+    [
+     0,
+     "MN-HF1669-2018"
+    ],
+    [
+     0,
+     "MN-HF2897-2015"
+    ],
+    [
+     0,
+     "MN-HF1678-2018"
+    ]
+   ],
+   "assault-weapons": [
+    [
+     0,
+     "MN-HF3954-2018"
+    ]
+   ],
+   "paid-leave": [
+    [
+     0,
+     "MN-HF1013-2018"
+    ],
+    [
+     0,
+     "MN-HF2963-2015"
+    ]
+   ],
+   "minimum-wage": [
+    [
+     0,
+     "MN-HF1965-2017"
+    ],
+    [
+     0,
+     "MN-HF4005-2015"
+    ]
+   ],
+   "union-rights": [
+    [
+     0,
+     "MN-HF3031-2018"
+    ],
+    [
+     0,
+     "MN-HF8-2017"
+    ]
+   ],
+   "automatic-registration": [
+    [
+     0,
+     "MN-HF245-2017"
+    ]
+   ],
+   "contraception": [
+    [
+     0,
+     "MN-HF3453-2018"
+    ],
+    [
+     0,
+     "MN-HF795-2017"
+    ]
+   ],
+   "electoral-college": [
+    [
+     0,
+     "MN-HF845-2017"
+    ]
+   ],
+   "local-police-ice": [
+    [
+     1,
+     "MN-HF1576-2017"
+    ]
+   ],
+   "private-prisons": [
+    [
+     1,
+     "MN-HF1692-2018"
+    ],
+    [
+     1,
+     "MN-HF2895-2015"
+    ]
+   ],
+   "drug-prices": [
+    [
+     0,
+     "MN-HF3131-2018"
+    ]
+   ],
+   "universal-preschool": [
+    [
+     0,
+     "MN-HF3452-2015"
+    ]
+   ],
+   "minors-transition-care": [
+    [
+     0,
+     "MN-HF1446-2017"
+    ],
+    [
+     0,
+     "MN-HF2672-2015"
+    ]
+   ]
+  },
+  "rutinel": {
+   "union-rights": [
+    [
+     0,
+     "CO-HB1005-2026"
+    ],
+    [
+     0,
+     "CO-SB005-2025"
+    ]
+   ],
+   "climate-regulations": [
+    [
+     0,
+     "CO-HB1226-2026"
+    ],
+    [
+     0,
+     "CO-HB1119-2025"
+    ],
+    [
+     0,
+     "CO-SB214-2024"
+    ],
+    [
+     0,
+     "CO-SB101-2026"
+    ]
+   ],
+   "free-school-meals": [
+    [
+     0,
+     "CO-HB1274-2025"
+    ],
+    [
+     0,
+     "CO-SB214-2025"
+    ]
+   ],
+   "drug-prices": [
+    [
+     0,
+     "CO-HB1438-2024"
+    ]
+   ],
+   "abortion": [
+    [
+     1,
+     "CO-HB1335-2026"
+    ],
+    [
+     1,
+     "CO-SJR003-2024"
+    ]
+   ],
+   "minors-transition-care": [
+    [
+     0,
+     "CO-HB1309-2025"
+    ]
+   ],
+   "affordable-housing": [
+    [
+     0,
+     "CO-HB1434-2024"
+    ],
+    [
+     0,
+     "CO-SB006-2025"
+    ],
+    [
+     0,
+     "CO-HB1175-2024"
+    ]
+   ],
+   "right-to-repair": [
+    [
+     0,
+     "CO-HB1121-2024"
+    ]
+   ],
+   "planned-parenthood": [
+    [
+     0,
+     "CO-SJR008-2024"
+    ]
+   ],
+   "backyard-cottages": [
+    [
+     0,
+     "CO-HB1152-2024"
+    ]
+   ],
+   "dense-housing": [
+    [
+     0,
+     "CO-HB1093-2025"
+    ]
+   ],
+   "gun-purchase-limits": [
+    [
+     0,
+     "CO-SB003-2025"
+    ],
+    [
+     0,
+     "CO-HB1133-2025"
+    ]
+   ],
+   "mental-health-funding": [
+    [
+     0,
+     "CO-HB1132-2025"
+    ]
+   ]
+  },
+  "tronegarriott": {
+   "school-vouchers": [
+    [
+     1,
+     "IA-SF2321-2026"
+    ]
+   ],
+   "drug-prices": [
+    [
+     0,
+     "IA-SF264-2025"
+    ],
+    [
+     0,
+     "IA-SF2238-2024"
+    ]
+   ],
+   "paid-leave": [
+    [
+     0,
+     "IA-SF2239-2026"
+    ],
+    [
+     0,
+     "IA-SF109-2025"
+    ]
+   ],
+   "union-rights": [
+    [
+     0,
+     "IA-SF452-2025"
+    ],
+    [
+     0,
+     "IA-SF263-2025"
+    ],
+    [
+     0,
+     "IA-SF458-2023"
+    ]
+   ],
+   "contraception": [
+    [
+     0,
+     "IA-SF2135-2024"
+    ],
+    [
+     0,
+     "IA-SF188-2025"
+    ],
+    [
+     0,
+     "IA-SF336-2025"
+    ],
+    [
+     0,
+     "IA-SF2141-2024"
+    ]
+   ],
+   "equal-pay": [
+    [
+     0,
+     "IA-SF187-2025"
+    ],
+    [
+     0,
+     "IA-SF396-2023"
+    ]
+   ],
+   "medicaid-funding": [
+    [
+     0,
+     "IA-SF339-2025"
+    ],
+    [
+     0,
+     "IA-SF2142-2024"
+    ]
+   ],
+   "minimum-wage": [
+    [
+     0,
+     "IA-SF2045-2026"
+    ]
+   ],
+   "universal-preschool": [
+    [
+     0,
+     "IA-SF467-2023"
+    ],
+    [
+     0,
+     "IA-SF310-2023"
+    ]
+   ],
+   "gun-purchase-limits": [
+    [
+     0,
+     "IA-SF2080-2024"
+    ]
+   ],
+   "ranked-choice": [
+    [
+     0,
+     "IA-SF561-2025"
+    ]
+   ]
+  },
+  "climer": {
+   "term-limits": [
+    [
+     0,
+     "SC-S590-2025"
+    ],
+    [
+     0,
+     "SC-S172-2023"
+    ],
+    [
+     0,
+     "SC-S0302-2021"
+    ]
+   ],
+   "abortion": [
+    [
+     0,
+     "SC-S0001-2021"
+    ],
+    [
+     0,
+     "SC-S1327-2021"
+    ],
+    [
+     0,
+     "SC-S0032-2019"
+    ]
+   ],
+   "support-israel": [
+    [
+     0,
+     "SC-S769-2023"
+    ]
+   ],
+   "border-security": [
+    [
+     0,
+     "SC-S1149-2023"
+    ],
+    [
+     0,
+     "SC-S1032-2021"
+    ]
+   ],
+   "gun-purchase-limits": [
+    [
+     1,
+     "SC-S338-2025"
+    ]
+   ]
+  },
+  "gaines": {
+   "police-funding-shift": [
+    [
+     1,
+     "GA-HB286-2021"
+    ],
+    [
+     1,
+     "GA-HB309-2026"
+    ],
+    [
+     1,
+     "GA-SB361-2021"
+    ],
+    [
+     1,
+     "GA-HB330-2025"
+    ]
+   ],
+   "local-police-ice": [
+    [
+     0,
+     "GA-HB1415-2024"
+    ],
+    [
+     0,
+     "GA-HB319-2025"
+    ]
+   ],
+   "tax-the-rich": [
+    [
+     1,
+     "GA-HR30-2025"
+    ]
+   ],
+   "school-vouchers": [
+    [
+     0,
+     "GA-HB1135-2026"
+    ]
+   ]
+  },
+  "garrett": {
+   "local-police-ice": [
+    [
+     0,
+     "TN-HB2219-2026"
+    ]
+   ],
+   "border-wall": [
+    [
+     0,
+     "TN-HJR0027-2023"
+    ]
+   ],
+   "border-security": [
+    [
+     0,
+     "TN-HB2774-2023"
+    ],
+    [
+     0,
+     "TN-HJR0810-2023"
+    ]
+   ],
+   "support-israel": [
+    [
+     0,
+     "TN-HJR0688-2023"
+    ]
+   ],
+   "stay-in-un": [
+    [
+     1,
+     "TN-HJR0849-2023"
+    ]
+   ],
+   "union-rights": [
+    [
+     1,
+     "TN-HJR0072-2021"
+    ]
+   ],
+   "court-reform": [
+    [
+     1,
+     "TN-HJR0065-2021"
+    ]
+   ],
+   "nuclear-energy": [
+    [
+     0,
+     "TN-HJR1009-2021"
+    ]
+   ],
+   "abortion": [
+    [
+     0,
+     "TN-HB1029-2019"
+    ]
+   ]
+  },
+  "taylortn": {
+   "local-police-ice": [
+    [
+     0,
+     "TN-SB1486-2026"
+    ],
+    [
+     0,
+     "TN-SB2576-2024"
+    ]
+   ],
+   "homeless-encampments": [
+    [
+     1,
+     "TN-SB217-2025"
+    ]
+   ],
+   "fund-who": [
+    [
+     1,
+     "TN-SB669-2025"
+    ]
+   ],
+   "support-israel": [
+    [
+     0,
+     "TN-SJR0870-2023"
+    ],
+    [
+     0,
+     "TN-SJR0004-2023"
+    ]
+   ],
+   "border-security": [
+    [
+     0,
+     "TN-SR0188-2023"
+    ]
+   ],
+   "school-vouchers": [
+    [
+     0,
+     "TN-SB2195-2026"
+    ]
+   ]
+  }
+ },
+ "bills": {
+  "TX-SB8-2021": [
+   [
+    "abortion",
+    0
+   ]
+  ],
+  "TX-HB1280-2021": [
+   [
+    "abortion",
+    0
+   ]
+  ],
+  "TX-HB16-2019": [
+   [
+    "abortion",
+    0
+   ]
+  ],
+  "TX-SB14-2023": [
+   [
+    "minors-transition-care",
+    1
+   ]
+  ],
+  "TX-SB15-2023": [
+   [
+    "gender-identity-protections",
+    1
+   ]
+  ],
+  "TX-HB25-2021": [
+   [
+    "gender-identity-protections",
+    1
+   ]
+  ],
+  "TX-HB900-2023": [
+   [
+    "remove-library-books",
+    0
+   ]
+  ],
+  "TX-SB2-2025": [
+   [
+    "school-vouchers",
+    0
+   ]
+  ],
+  "TX-HB2102-2023": [
+   [
+    "charter-schools",
+    0
+   ]
+  ],
+  "TX-HB1900-2021": [
+   [
+    "police-funding-shift",
+    1
+   ]
+  ],
+  "TX-HB1925-2021": [
+   [
+    "homeless-encampments",
+    1
+   ]
+  ],
+  "TX-HB9-2021": [
+   [
+    "border-security",
+    0
+   ]
+  ],
+  "TX-HB3782-2023": [
+   [
+    "border-security",
+    0
+   ]
+  ],
+  "TX-HB6-2023": [
+   [
+    "border-wall",
+    0
+   ]
+  ],
+  "TX-SB784-2023": [
+   [
+    "climate-regulations",
+    1
+   ]
+  ],
+  "TX-HB544-2023": [
+   [
+    "gun-purchase-limits",
+    0
+   ]
+  ],
+  "TX-SB728-2023": [
+   [
+    "gun-purchase-limits",
+    0
+   ]
+  ],
+  "TX-HB12-2023": [
+   [
+    "medicaid-funding",
+    0
+   ]
+  ],
+  "TX-HB744-2019": [
+   [
+    "medicaid-funding",
+    0
+   ]
+  ],
+  "TX-HB290-2021": [
+   [
+    "medicaid-funding",
+    0
+   ]
+  ],
+  "TX-HB1599-2023": [
+   [
+    "medicaid-funding",
+    0
+   ]
+  ],
+  "TX-HB1614-2023": [
+   [
+    "universal-preschool",
+    0
+   ]
+  ],
+  "TX-HB15-2023": [
+   [
+    "mental-health-funding",
+    0
+   ]
+  ],
+  "TX-HB441-2021": [
+   [
+    "marijuana",
+    0
+   ]
+  ],
+  "TX-HB1535-2021": [
+   [
+    "marijuana",
+    0
+   ]
+  ],
+  "TX-HB4-2023": [
+   [
+    "data-privacy",
+    0
+   ]
+  ],
+  "IA-HF442-2023": [
+   [
+    "marijuana",
+    0
+   ]
+  ],
+  "IA-HF2130-2024": [
+   [
+    "gun-purchase-limits",
+    0
+   ]
+  ],
+  "IA-HF283-2025": [
+   [
+    "minimum-wage",
+    0
+   ]
+  ],
+  "IA-HF2378-2026": [
+   [
+    "minimum-wage",
+    0
+   ]
+  ],
+  "IA-HF188-2021": [
+   [
+    "equal-pay",
+    0
+   ]
+  ],
+  "IA-SF139-2021": [
+   [
+    "equal-pay",
+    0
+   ]
+  ],
+  "IA-HF690-2023": [
+   [
+    "medicaid-funding",
+    0
+   ]
+  ],
+  "IA-SF2005-2022": [
+   [
+    "medicaid-funding",
+    0
+   ]
+  ],
+  "IA-SF137-2021": [
+   [
+    "paid-leave",
+    0
+   ]
+  ],
+  "IA-SF95-2023": [
+   [
+    "paid-leave",
+    0
+   ]
+  ],
+  "IA-HF179-2021": [
+   [
+    "union-rights",
+    0
+   ]
+  ],
+  "IA-SF141-2021": [
+   [
+    "union-rights",
+    0
+   ]
+  ],
+  "IA-HF672-2025": [
+   [
+    "union-rights",
+    0
+   ]
+  ],
+  "IA-HJR5-2021": [
+   [
+    "abortion",
+    0
+   ]
+  ],
+  "IA-HF594-2019": [
+   [
+    "abortion",
+    0
+   ]
+  ],
+  "IA-SF496-2023": [
+   [
+    "remove-library-books",
+    0
+   ]
+  ],
+  "IA-SF615-2025": [
+   [
+    "medicaid-work",
+    0
+   ],
+   [
+    "welfare-restrictions",
+    0
+   ]
+  ],
+  "TX-HB1686-2023": [
+   [
+    "minors-transition-care",
+    1
+   ]
+  ],
+  "TX-HB1752-2023": [
+   [
+    "minors-transition-care",
+    1
+   ]
+  ],
+  "TX-HB41-2023": [
+   [
+    "minors-transition-care",
+    1
+   ]
+  ],
+  "TX-HB122-2023": [
+   [
+    "minors-transition-care",
+    1
+   ]
+  ],
+  "TX-HB23-2023": [
+   [
+    "gender-identity-protections",
+    1
+   ]
+  ],
+  "TX-HB84-2021": [
+   [
+    "gender-identity-protections",
+    1
+   ]
+  ],
+  "TX-HB274-2021": [
+   [
+    "gender-identity-protections",
+    1
+   ]
+  ],
+  "TX-SB602-2023": [
+   [
+    "border-security",
+    0
+   ]
+  ],
+  "TX-SB1484-2023": [
+   [
+    "border-security",
+    0
+   ]
+  ],
+  "TX-HB7-2023": [
+   [
+    "border-security",
+    0
+   ]
+  ],
+  "TX-SB1403-2023": [
+   [
+    "border-wall",
+    0
+   ]
+  ],
+  "TX-HB82-2023": [
+   [
+    "border-wall",
+    0
+   ]
+  ],
+  "TX-HB2622-2021": [
+   [
+    "gun-purchase-limits",
+    1
+   ]
+  ],
+  "TX-HB3-2025": [
+   [
+    "school-vouchers",
+    0
+   ]
+  ],
+  "TX-HB1805-2023": [
+   [
+    "marijuana",
+    0
+   ]
+  ],
+  "TX-HB1365-2019": [
+   [
+    "marijuana",
+    0
+   ]
+  ],
+  "TX-HB63-2019": [
+   [
+    "marijuana",
+    0
+   ]
+  ],
+  "IA-HF2293-2024": [
+   [
+    "minimum-wage",
+    0
+   ]
+  ],
+  "IA-HF2297-2024": [
+   [
+    "gun-purchase-limits",
+    0
+   ]
+  ],
+  "IA-HF694-2023": [
+   [
+    "drug-prices",
+    0
+   ]
+  ],
+  "IA-HF658-2025": [
+   [
+    "drug-prices",
+    0
+   ]
+  ],
+  "IA-HJR9-2023": [
+   [
+    "abortion",
+    1
+   ]
+  ],
+  "IA-HF691-2023": [
+   [
+    "contraception",
+    0
+   ]
+  ],
+  "IA-HF2108-2024": [
+   [
+    "medicaid-funding",
+    0
+   ]
+  ],
+  "IA-HF2264-2026": [
+   [
+    "medicaid-funding",
+    0
+   ]
+  ],
+  "IA-HF304-2023": [
+   [
+    "ev-support",
+    0
+   ]
+  ],
+  "IA-HF2468-2024": [
+   [
+    "universal-preschool",
+    0
+   ]
+  ],
+  "IA-HF692-2023": [
+   [
+    "mental-health-funding",
+    0
+   ]
+  ],
+  "TN-HB2263-2019": [
+   [
+    "abortion",
+    0
+   ]
+  ],
+  "TN-SB1257-2019": [
+   [
+    "abortion",
+    0
+   ]
+  ],
+  "TN-SB1971-2023": [
+   [
+    "abortion",
+    0
+   ]
+  ],
+  "TN-SB837-2024": [
+   [
+    "abortion",
+    0
+   ]
+  ],
+  "TN-SB0001-2023": [
+   [
+    "minors-transition-care",
+    1
+   ]
+  ],
+  "TN-HB0001-2023": [
+   [
+    "minors-transition-care",
+    1
+   ]
+  ],
+  "TN-HB0003-2021": [
+   [
+    "gender-identity-protections",
+    1
+   ]
+  ],
+  "TN-SB1573-2021": [
+   [
+    "union-rights",
+    1
+   ]
+  ],
+  "TN-SJR2-2021": [
+   [
+    "union-rights",
+    1
+   ]
+  ],
+  "TN-SJR648-2019": [
+   [
+    "union-rights",
+    1
+   ]
+  ],
+  "TN-SB12-2023": [
+   [
+    "school-vouchers",
+    0
+   ]
+  ],
+  "TN-SB638-2023": [
+   [
+    "school-vouchers",
+    0
+   ]
+  ],
+  "TN-HB2124-2023": [
+   [
+    "local-police-ice",
+    0
+   ]
+  ],
+  "TN-SB1993-2021": [
+   [
+    "support-israel",
+    0
+   ]
+  ],
+  "TN-SJR870-2023": [
+   [
+    "support-israel",
+    0
+   ]
+  ],
+  "TN-SJR4-2023": [
+   [
+    "support-israel",
+    0
+   ]
+  ],
+  "TN-SJR58-2019": [
+   [
+    "support-israel",
+    0
+   ]
+  ],
+  "TN-HB1747-2021": [
+   [
+    "marijuana",
+    0
+   ]
+  ],
+  "TN-SB118-2021": [
+   [
+    "marijuana",
+    0
+   ]
+  ],
+  "SC-S474-2023": [
+   [
+    "abortion",
+    0
+   ]
+  ],
+  "SC-H5399-2021": [
+   [
+    "abortion",
+    0
+   ]
+  ],
+  "SC-S0676-2021": [
+   [
+    "school-vouchers",
+    0
+   ]
+  ],
+  "SC-S0556-2019": [
+   [
+    "school-vouchers",
+    0
+   ]
+  ],
+  "SC-S0523-2019": [
+   [
+    "school-vouchers",
+    0
+   ]
+  ],
+  "SC-S0622-2017": [
+   [
+    "school-vouchers",
+    0
+   ]
+  ],
+  "GA-SB140-2023": [
+   [
+    "minors-transition-care",
+    1
+   ]
+  ],
+  "GA-HB1105-2023": [
+   [
+    "local-police-ice",
+    0
+   ]
+  ],
+  "GA-HB1013-2021": [
+   [
+    "mental-health-funding",
+    0
+   ]
+  ],
+  "GA-HB49-2021": [
+   [
+    "mental-health-funding",
+    0
+   ]
+  ],
+  "GA-SB338-2021": [
+   [
+    "medicaid-funding",
+    0
+   ]
+  ],
+  "GA-SB202-2021": [
+   [
+    "mail-ballots",
+    1
+   ]
+  ],
+  "GA-SB362-2023": [
+   [
+    "union-rights",
+    1
+   ]
+  ],
+  "GA-SB175-2025": [
+   [
+    "ranked-choice",
+    1
+   ]
+  ],
+  "GA-HB209-2021": [
+   [
+    "medicaid-funding",
+    0
+   ]
+  ],
+  "GA-HB813-2019": [
+   [
+    "medicaid-funding",
+    0
+   ]
+  ],
+  "GA-HB72-2021": [
+   [
+    "medicaid-funding",
+    0
+   ]
+  ],
+  "GA-HB75-2023": [
+   [
+    "abortion",
+    1
+   ]
+  ],
+  "GA-HR669-2021": [
+   [
+    "abortion",
+    1
+   ]
+  ],
+  "GA-HB1248-2026": [
+   [
+    "marijuana",
+    0
+   ]
+  ],
+  "GA-HB1425-2021": [
+   [
+    "marijuana",
+    0
+   ]
+  ],
+  "GA-HB163-2021": [
+   [
+    "medicaid-funding",
+    0
+   ]
+  ],
+  "GA-HB1192-2021": [
+   [
+    "medicaid-funding",
+    0
+   ]
+  ],
+  "GA-HB937-2021": [
+   [
+    "medicaid-funding",
+    0
+   ]
+  ],
+  "GA-HB328-2026": [
+   [
+    "school-vouchers",
+    0
+   ]
+  ],
+  "TX-SB1-2021": [
+   [
+    "mail-ballots",
+    1
+   ]
+  ],
+  "MI-HB4004-2023": [
+   [
+    "union-rights",
+    0
+   ]
+  ],
+  "MI-HB4005-2023": [
+   [
+    "union-rights",
+    0
+   ]
+  ],
+  "MI-HB4233-2023": [
+   [
+    "union-rights",
+    0
+   ]
+  ],
+  "MI-HB4356-2023": [
+   [
+    "union-rights",
+    0
+   ]
+  ],
+  "MI-HB4357-2023": [
+   [
+    "union-rights",
+    0
+   ]
+  ],
+  "MI-SB185-2023": [
+   [
+    "union-rights",
+    0
+   ]
+  ],
+  "MI-SB1167-2023": [
+   [
+    "union-rights",
+    0
+   ]
+  ],
+  "MI-SB319-2025": [
+   [
+    "union-rights",
+    0
+   ]
+  ],
+  "MI-SB116-2011": [
+   [
+    "union-rights",
+    1
+   ]
+  ],
+  "MI-HB4054-2011": [
+   [
+    "union-rights",
+    1
+   ]
+  ],
+  "MI-HB4059-2011": [
+   [
+    "union-rights",
+    1
+   ]
+  ],
+  "MI-HB4152-2011": [
+   [
+    "union-rights",
+    1
+   ]
+  ],
+  "MI-HB4006-2023": [
+   [
+    "abortion",
+    1
+   ]
+  ],
+  "MI-HB4949-2023": [
+   [
+    "abortion",
+    1
+   ]
+  ],
+  "MI-HB4109-2011": [
+   [
+    "abortion",
+    0
+   ]
+  ],
+  "MI-SB160-2011": [
+   [
+    "abortion",
+    0
+   ]
+  ],
+  "MI-HB4799-2011": [
+   [
+    "abortion",
+    0
+   ]
+  ],
+  "MI-HB4787-2015": [
+   [
+    "abortion",
+    0
+   ]
+  ],
+  "MI-SB229-2019": [
+   [
+    "abortion",
+    0
+   ]
+  ],
+  "MI-SB1198-2017": [
+   [
+    "abortion",
+    0
+   ]
+  ],
+  "MI-HB4003-2023": [
+   [
+    "gender-identity-protections",
+    0
+   ]
+  ],
+  "MI-SB208-2021": [
+   [
+    "gender-identity-protections",
+    0
+   ]
+  ],
+  "MI-HB4619-2023": [
+   [
+    "gender-identity-protections",
+    0
+   ]
+  ],
+  "MI-HB4718-2023": [
+   [
+    "gender-identity-protections",
+    0
+   ]
+  ],
+  "MI-HB4138-2023": [
+   [
+    "gun-purchase-limits",
+    0
+   ]
+  ],
+  "MI-HB4146-2023": [
+   [
+    "gun-purchase-limits",
+    0
+   ]
+  ],
+  "MI-HB4145-2023": [
+   [
+    "gun-purchase-limits",
+    0
+   ]
+  ],
+  "MI-SB156-2019": [
+   [
+    "gun-purchase-limits",
+    0
+   ]
+  ],
+  "MI-SB157-2019": [
+   [
+    "gun-purchase-limits",
+    0
+   ]
+  ],
+  "MI-HB4714-2013": [
+   [
+    "medicaid-funding",
+    0
+   ]
+  ],
+  "MI-SB1033-2019": [
+   [
+    "medicaid-funding",
+    0
+   ]
+  ],
+  "MI-SB252-2021": [
+   [
+    "medicaid-funding",
+    0
+   ]
+  ],
+  "MI-HB4224-2023": [
+   [
+    "medicaid-work",
+    1
+   ]
+  ],
+  "MI-SB168-2019": [
+   [
+    "minimum-wage",
+    0
+   ]
+  ],
+  "MI-SB1171-2017": [
+   [
+    "minimum-wage",
+    1
+   ]
+  ],
+  "MI-SB271-2023": [
+   [
+    "climate-regulations",
+    0
+   ]
+  ],
+  "MI-HB4983-2023": [
+   [
+    "automatic-registration",
+    0
+   ]
+  ],
+  "MI-HB5061-2011": [
+   [
+    "voter-id",
+    0
+   ]
+  ],
+  "MI-SB323-2021": [
+   [
+    "equal-pay",
+    0
+   ]
+  ],
+  "MI-SB329-2019": [
+   [
+    "equal-pay",
+    0
+   ]
+  ],
+  "IA-HF68-2023": [
+   [
+    "school-vouchers",
+    0
+   ]
+  ],
+  "IA-HF732-2023": [
+   [
+    "abortion",
+    0
+   ]
+  ],
+  "IA-HF2788-2025": [
+   [
+    "abortion",
+    0
+   ]
+  ],
+  "IA-SF538-2023": [
+   [
+    "minors-transition-care",
+    1
+   ]
+  ],
+  "IA-SF482-2023": [
+   [
+    "school-bathrooms",
+    1
+   ]
+  ],
+  "IA-SF418-2025": [
+   [
+    "gender-identity-protections",
+    1
+   ]
+  ],
+  "IA-HF802-2021": [
+   [
+    "sensitivity-training",
+    1
+   ]
+  ],
+  "IA-HF856-2025": [
+   [
+    "end-dei-hiring",
+    0
+   ]
+  ],
+  "IA-HF269-2025": [
+   [
+    "end-dei-hiring",
+    0
+   ]
+  ],
+  "IA-HF2487-2025": [
+   [
+    "end-dei-hiring",
+    0
+   ]
+  ],
+  "IA-SF507-2025": [
+   [
+    "end-dei-hiring",
+    0
+   ]
+  ],
+  "IA-SF472-2025": [
+   [
+    "union-rights",
+    1
+   ]
+  ],
+  "IA-SF413-2021": [
+   [
+    "mail-ballots",
+    1
+   ]
+  ],
+  "IA-HF2317-2021": [
+   [
+    "tax-the-rich",
+    1
+   ]
+  ],
+  "IA-HF943-2025": [
+   [
+    "eminent-domain",
+    1
+   ]
+  ],
+  "IA-HF2104-2025": [
+   [
+    "eminent-domain",
+    1
+   ]
+  ],
+  "IA-SF2204-2023": [
+   [
+    "foreign-farmland",
+    0
+   ]
+  ]
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
+ "person": "ernst",
+ "name": "Joni Ernst",
+ "built": "2026-12-02",
+ "claims": [
+  {
+   "claim": "“So the president continues to say, ‘It’s not the enhanced unemployment benefits keeping people home,’ well, yes, folks, it is.\"",
+   "claimant": "Joni Ernst",
+   "date": "2021-06-01",
+   "publisher": "FactCheck.org",
+   "rating": "Experts Divided",
+   "url": "https://www.factcheck.org/2021/06/is-unemployment-bonus-keeping-workers-on-sideline/"
+  },
+  {
+   "claim": "“At $93 trillion, the Green New Deal would cost more than the entire recorded spending of the U.S. since the Constitution went into effect in 1789.”",
+   "claimant": "Joni Ernst",
+   "date": "2019-03-13",
+   "publisher": "PolitiFact",
+   "rating": "False",
+   "url": "https://politifact.com/factchecks/2019/mar/12/joni-ernst/joni-ernst-says-green-new-deal-would-cost-93-trill/"
+  }
+ ]
+}

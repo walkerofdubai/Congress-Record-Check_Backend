@@ -1,0 +1,24 @@
+{
+ "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
+ "person": "risch",
+ "name": "James E. Risch",
+ "built": "2026-12-02",
+ "claims": [
+  {
+   "claim": "“It’s been widely reported that somebody has the ability to push the button and cut off his sound and stop him from speaking. Who is that person?”",
+   "claimant": "James E. Risch",
+   "date": "2021-09-14",
+   "publisher": "The Washington Post",
+   "rating": "Four Pinocchios",
+   "url": "https://www.washingtonpost.com/politics/2021/09/15/no-white-house-did-not-silence-biden-with-mute-button/"
+  },
+  {
+   "claim": "\"The minute the president speaks about it to someone, he has the ability to declassify anything at any time without any process.\"",
+   "claimant": "James Risch",
+   "date": "2017-05-16",
+   "publisher": "PolitiFact",
+   "rating": "Mostly True",
+   "url": "https://politifact.com/factchecks/2017/may/16/james-risch/does-president-have-ability-declassify-anything-an/"
+  }
+ ]
+}

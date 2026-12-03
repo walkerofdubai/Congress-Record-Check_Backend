@@ -1,0 +1,50 @@
+{
+ "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
+ "person": "jjohnson",
+ "name": "Julie Johnson",
+ "built": "2026-12-02",
+ "sites": [
+  "https://juliejohnsonforcongress.com/"
+ ],
+ "years": [
+  2024,
+  2026
+ ],
+ "campaigns": [
+  {
+   "year": 2024,
+   "electionDay": "2024-11-05",
+   "site": "https://juliejohnsonforcongress.com/",
+   "saved": true,
+   "capture": {
+    "date": "2024-08-09",
+    "url": "https://web.archive.org/web/20240809182532/https://www.juliejohnsonforcongress.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20240809182532/https://www.juliejohnsonforcongress.com/",
+     "original": "https://www.juliejohnsonforcongress.com/",
+     "date": "2024-08-09",
+     "title": "Coming Soon",
+     "text": "## juliejohnsonforcongress.com\nWe're under construction. Please check back for an update soon."
+    },
+    {
+     "url": "https://web.archive.org/web/20230718021823/https://www.juliejohnsonforcongress.com/.well-known/dnt-policy.txt",
+     "original": "https://www.juliejohnsonforcongress.com/.well-known/dnt-policy.txt",
+     "date": "2023-07-18",
+     "title": "Coming Soon",
+     "text": "## juliejohnsonforcongress.com\nWe're under construction. Please check back for an update soon."
+    }
+   ],
+   "posts": []
+  },
+  {
+   "year": 2026,
+   "electionDay": "2026-11-03",
+   "site": "https://juliejohnsonforcongress.com/",
+   "saved": false,
+   "pages": [],
+   "posts": []
+  }
+ ]
+}

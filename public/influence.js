@@ -1,4 +1,4 @@
-// Money rules: PAC and outside-spending sectors, top donors, funders' votes against their party (inside People First's
+// Money rules: PAC and outside-spending sectors, top donors, funders' votes against their party (inside Working Families First's
 // Corporation Compromised) and donation timing. Shared by the page, the monthly scoring script and the tests. Values the methodology
 // still lists under "Open decisions" are marked (placeholder).
 export const TOP_DONORS=20, SWING=0.5, WINDOW_MONTHS=6; // (placeholder) top 20 donors, a 50% change, a 6-month window

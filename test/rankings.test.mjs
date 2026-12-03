@@ -8,7 +8,7 @@ const row=(id,scores,extra={})=>({id,name:extra.name||id,party:'D',state:'NY',ch
 
 test('the six tabs and their box names',()=>{
   assert.deepEqual(RANK_SCORES.map(s=>[s.key,s.left,s.right]),[
-    ['ideology','Top 10 Liberal','Top 10 Conservative'],['word','Top 10 Honest','Top 10 Dishonest'],['showsup','Top 10 Stalwarts','Top 10 Slackers'],
+    ['ideology','Top 10 Liberal','Top 10 Conservative'],['word','Top 10 Most Trustworthy','Top 10 Least Trustworthy'],['showsup','Top 10 Most Effective','Top 10 Least Effective'],
     ['unbought','Top 10 Purists','Top 10 Sellouts'],['aboveboard','Top 10 Ethical','Top 10 Unethical'],['peoplefirst','Top 10 for Working People','Top 10 for the Rich']]);
   assert.deepEqual([RANK.size,RANK.cut],[10,70]);
 });
@@ -48,7 +48,7 @@ test('filters: a state, and Senate, House or candidates (the president only unde
 test('markup: tabs, the score\'s note, "only N" when fewer qualify, the no-wrongdoing line, waiting and empty boxes, escaped names',()=>{
   const rows=[row('x',{word:40},{name:'<b>X</b>',n:{word:5}}),row('y',{word:90})];
   const html=rankingsHTML(rows,{key:'word'},{portraits:{y:{file:'portraits/y.webp'}}});
-  assert.match(html,/data-key="word" aria-selected="true">Keeps Their Word/);
+  assert.match(html,/data-key="word" aria-selected="true">Trustworthy/);
   assert.match(html,/Only 1 scores under 70%\./);assert.match(html,/Only 1 scores 70% or higher\./);
   assert.match(html,/Lowest scores on this measure, not a finding of wrongdoing\./);
   assert.ok(html.includes('&lt;b&gt;X&lt;/b&gt;')&&!html.includes('<b>X</b>'));assert.match(html,/5 promises/);
@@ -59,7 +59,7 @@ test('markup: tabs, the score\'s note, "only N" when fewer qualify, the no-wrong
   assert.match(rankingsHTML([row('i',{ideology:-50})],{key:'ideology'}),/<b>−50<\/b><span class="rk-chip rk-lean rk-lib">Liberal<\/span>/);
 });
 
-test('Shows Up ranks attendance-only grades apart from grades with both parts (Nov. 18, 2026 audit)',()=>{
+test('Effectiveness (Shows Up before Nov. 29, 2026) ranks attendance-only grades apart from grades with more parts (Nov. 18, 2026 audit)',()=>{
   const rows=[row('a',{showsup:99},{basis:{showsup:'both'}}),row('b',{showsup:100},{basis:{showsup:'attendance'}}),row('c',{showsup:60},{basis:{showsup:'both'}}),
     row('d',{showsup:50},{basis:{showsup:'attendance'}}),row('e',{showsup:95})];
   const both=rankSides(rows,RANK_BY.showsup);
@@ -70,7 +70,7 @@ test('Shows Up ranks attendance-only grades apart from grades with both parts (N
   // Other scores don't split.
   assert.equal(rankSides(rows.map(r=>({...r,scores:{word:r.scores.showsup}})),RANK_BY.word).pool,5);
   const html=rankingsHTML(rows,{key:'showsup',basis:'attendance'});
-  assert.match(html,/<select class="rk-sel" data-filter="basis"><option value="both">Attendance \+ bills moved \(3\)<\/option><option value="attendance" selected>Attendance only \(2\)<\/option><\/select>/);
+  assert.match(html,/<select class="rk-sel" data-filter="basis"><option value="both">Attendance \+ bills or cross-party work \(3\)<\/option><option value="attendance" selected>Attendance only \(2\)<\/option><\/select>/);
   assert.match(html,/ranked on their own/);
   assert.doesNotMatch(rankingsHTML(rows,{key:'word'}),/data-filter="basis"/);
 });

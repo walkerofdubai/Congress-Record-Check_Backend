@@ -1,0 +1,70 @@
+{
+ "about": "State legislature bills tagged to the alignment questions, for approval (batch state-4: the bills on the topics of the state-race campaign promises in batch campaign-state-1, so those promises can be checked against what they did): {person: {question: [[the side passing the bill takes, bill key from data/state-records/<id>.json, the bill, what they did]]}}. Each bill's text was read on the legislature's own site. Once approved, the side and key go in data/question-state-acts.json and npm run state:acts writes public/question-state.json.",
+ "status": "approved 2026-12-03: 8 tags moved into data/question-state-acts.json",
+ "people": {
+  "turek": {
+   "minimum-wage": [
+    [
+     0,
+     "IA-HF349-2025",
+     "HF 349 (2025): relating to the state minimum hourly wage.: raises the state minimum wage to $13.50",
+     "Sponsored it."
+    ]
+   ],
+   "drug-prices": [
+    [
+     0,
+     "IA-HF405-2025",
+     "HF 405 (2025): relating to insurance coverage for prescription insulin drugs.: caps insulin copays at $25 a month",
+     "Sponsored it."
+    ],
+    [
+     0,
+     "IA-HF694-2023",
+     "HF 694 (2023): relating to insurance coverage for prescription insulin drugs.: caps insulin copays",
+     "Sponsored it."
+    ],
+    [
+     0,
+     "IA-HF502-2023",
+     "HF 502 (2023): relating to insurance coverage for prescription insulin drugs.: caps insulin copays",
+     "Sponsored it."
+    ]
+   ]
+  },
+  "talarico": {
+   "minimum-wage": [
+    [
+     0,
+     "TX-HB5297-2025",
+     "HB 5297 (2025): Relating to the minimum wage.: raises the state minimum wage to $15",
+     "Sponsored it."
+    ]
+   ]
+  },
+  "rutinel": {
+   "gun-purchase-limits": [
+    [
+     0,
+     "CO-SB003-2025",
+     "SB003 (2025): Semiautomatic Firearms & Rapid-Fire Devices: bans buying certain semiautomatic guns without a permit and training",
+     "Cosponsored it."
+    ],
+    [
+     0,
+     "CO-HB1133-2025",
+     "HB1133 (2025): Requirements for Sale of Firearms Ammunition: bans selling ammunition to people under 21",
+     "Cosponsored it."
+    ]
+   ],
+   "mental-health-funding": [
+    [
+     0,
+     "CO-HB1132-2025",
+     "HB1132 (2025): Military Family Behavioral Health Grant Program: grants for veterans' and military families' mental health programs",
+     "Cosponsored it."
+    ]
+   ]
+  }
+ }
+}

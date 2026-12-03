@@ -1,14 +1,18 @@
 // The home page's seating charts of who takes corporate PAC money (public/seats.js), and the bulk-file reader behind
 // them (scripts/build-corporate-pacs.mjs).
+import {withRemovedHouse,withRemovedSenate} from './fixtures/with-removed.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {seatLayout,seatOrder,seatChart,corporateStatus,tookShare,TERRITORIES,SEAT_COLORS} from '../public/seats.js';
 import {committeeKind,corporateCheck,membersByCandidate,corporateTotals,trackersOf,trackerTotals,kindTotals,conduitList,earmarkTotals,paymentTotals,keptEarmarks,conduitPayments,slimPayment,candidateRow,pastCandidates} from '../scripts/build-corporate-pacs.mjs';
+import {removedList} from '../scripts/remove-people.mjs';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
-import senate from '../public/senate.json' with {type:'json'};
-import house from '../public/house.json' with {type:'json'};
+import senateFile from '../public/senate.json' with {type:'json'};
+const senate=withRemovedSenate(senateFile);
+import houseFile from '../public/house.json' with {type:'json'};
+const house=withRemovedHouse(houseFile);
 
 test('seats: rows of arcs, every seat once, in order from the left',()=>{
   for(const [n,rows] of [[435,12],[100,5],[7,2]]){
@@ -42,6 +46,44 @@ test('a chamber\'s chart: a dot for each seat, linked to the profile, colored by
   assert.ok(!voting.some(x=>['DC','PR','GU','VI','AS','MP'].includes(x.state)));
   const evil=seatChart([{id:'x"><script>',name:'<b>',party:'D',state:'ZZ'}],{total:3,rows:1,r0:20,r1:40,dot:4,label:'T',statusOf:()=>'none'});
   assert.doesNotMatch(evil.svg,/<script|<b>/);
+});
+
+test('a seat held until Jan. 3 by a member who lost in 2026: in their party\'s place, gray, without a name or a link; vacant only when no one holds it',()=>{
+  const m=(id,party,st)=>({id,party,st,name:id,state:'XX'}),statusOf=x=>x.st;
+  const lost=[{state:'PA',district:10,party:'R',until:'2027-01-03'},{state:'CA',district:34,party:'D',until:'2027-01-03'}];
+  const o=seatOrder([m('d1','D','took'),m('r1','R','none')],5,statusOf,lost);
+  assert.deepEqual(o.map(x=>x?(x.lost?`lost-${x.party}`:x.id):null),['d1','lost-D',null,'lost-R','r1'],'next to their party\'s members not read yet');
+  const c=seatChart([m('d1','D','took'),m('r1','R','none')],{total:5,rows:1,r0:20,r1:40,dot:4,label:'T',statusOf,lost});
+  assert.deepEqual(c.counts,{took:1,none:1,waiting:0,vacant:1,lost:2});assert.deepEqual(c.parties,[['D',2],['R',2]],'the seat counts for its party');
+  assert.match(c.svg,/<circle[^>]*r="2\.2" fill="#8b95a5"><title>Republican seat \(PA-10\): its member lost in 2026 and serves until Jan\. 3, 2027<\/title><\/circle>/);
+  assert.equal((c.svg.match(/<a href=/g)||[]).length,2,'only the members on the site are linked');
+  assert.match(seatChart([],{total:1,rows:1,r0:20,r1:40,dot:4,label:'T',statusOf,lost:[{state:'OH',party:'R',until:null}]}).svg,/Republican seat \(OH\): its member lost in 2026 and serves until the winner takes office/);
+  assert.equal(tookShare(c.counts),'50%','a lost seat isn\'t read, and doesn\'t count toward the share');
+  // The files on hand: the House and the Senate are full again, but for the House's real vacancies.
+  // (this file's other tests put the removed members back into the directories: they're left out here)
+  const gone=removedList().bioguides,voting=houseFile.members.filter(x=>!TERRITORIES.has(x.state)&&!gone.has(x.bioguide)),hl=houseFile.lostSeats.filter(s=>!TERRITORIES.has(s.state));
+  const h=seatChart(voting,{total:435,rows:12,r0:66,r1:168,dot:4.3,label:'House',statusOf:()=>'waiting',lost:hl});
+  assert.equal(h.counts.lost,38,'34, and four whose races were called after Nov. 12');assert.equal(h.counts.vacant,435-voting.length-38);assert.ok(h.counts.vacant<=3,`${h.counts.vacant} vacant`);
+  const s=seatChart(senateFile.senators.filter(x=>!gone.has(x.bioguide)),{total:100,rows:5,r0:44,r1:100,dot:5.6,label:'Senate',statusOf:()=>'waiting',lost:senateFile.lostSeats});
+  assert.deepEqual([s.counts.lost,s.counts.vacant],[6,0],'Alaska\'s too, since Nov. 19');
+  for(const x of [...houseFile.lostSeats,...senateFile.lostSeats])assert.deepEqual(Object.keys(x).filter(k=>!['state','district','party','until'].includes(k)),[],'no name or ID kept');
+});
+
+test('the charts show each chamber from Jan. 3, 2027: the newly elected in their seats, a seat not called yet as a dashed ring between the parties',()=>{
+  const m=(id,party,st,extra={})=>({id,party,st,name:id,state:'XX',...extra}),statusOf=x=>x.st;
+  const pending=[{seat:'NC-5',state:'NC',why:'Recount'}];
+  const o=seatOrder([m('d1','D','took'),m('r1','R','none')],4,statusOf,[],pending);
+  assert.deepEqual(o.map(x=>x?(x.pending?'pending':x.id):null),['d1','pending',null,'r1'],'between the parties, before the vacant seats');
+  const c=seatChart([m('d1','D','took',{newly:true}),m('r1','R','none')],{total:3,rows:1,r0:20,r1:40,dot:4,label:'T',statusOf,pending});
+  assert.deepEqual(c.counts,{took:1,none:1,waiting:0,vacant:0,pending:1});assert.deepEqual(c.parties,[['D',1],['R',1]],'a seat not called yet has no party');
+  assert.match(c.svg,/stroke-dasharray="2 1\.6"><title>NC-5: not called yet \(Recount\)<\/title>/);assert.match(c.svg,/<title>d1 \(D-XX\), newly elected: took/);
+  assert.equal(tookShare(c.counts),'50%','not counted as read');
+  const app=fs.readFileSync(new URL('../public/app.js',import.meta.url),'utf8');
+  assert.match(app,/function nextChambers\(\)/);assert.match(app,/of=c=>every\.filter\(s=>nextOf\(s\)===c&&!\(c==='H'&&TERRITORIES\.has\(s\.state\)\)\)/,'the House and Senate from Jan. 3');
+  assert.match(app,/label:'House',statusOf,says,lost:houseLost,pending\}/);
+  // The bulk files read the newly elected too, a sitting member's own ID first.
+  const byCand=membersByCandidate({senators:[{id:'pappas',fecCand:'H6NH01990'}]},{members:[]},[{id:'carl',fecCand:'H0AL01055'},{id:'pappasdup',fecCand:'H6NH01990'},{id:'nofec'}]);
+  assert.deepEqual([...byCand],[['H6NH01990','pappas'],['H0AL01055','carl']]);
 });
 
 // FEC bulk-file lines, as the files lay them out (pipe-separated): cm.txt and itpas2.txt.
@@ -85,7 +127,14 @@ test('each tracker\'s checks, matched as its Tracker matches PACs, with AIPAC\'s
   const checks=[{cand:'S6ME00159',cmte:'C00797670',amount:10000,keys:['aipac']},{cand:'S8GA00180',cmte:'C09999999',amount:2500,keys:['pharma']},{cand:'S8GA00180',cmte:'C09999999',amount:-2500,keys:['pharma']},{cand:'H2AK01083',cmte:'C09999998',amount:1000,keys:['oil']}];
   const t=trackerTotals(checks,byCand,routed);
   assert.deepEqual(t.aipac,{collins:[10000,1,3348020.18,0]});assert.deepEqual(t.pharma,{},'refunded in full: none');assert.deepEqual(t.oil,{begich:[1000,1]});
-  assert.deepEqual(Object.keys(t),['aipac','pharma','insurers','oil','tech','crypto','defense','wallstreet'],'both health trackers, so a file built after the split answers for each');
+  assert.deepEqual(Object.keys(t),['aipac','pharma','insurers','oil','tech','crypto','defense','wallstreet','union','environment','peace'],'both health trackers, so a file built after the split answers for each, and the cause groups');
+  // Each tracker's passed-on gifts, by tracker (Nov. 28, 2026): J Street's count for Pro-Peace / Two-State + Palestine.
+  const byT=trackerTotals([{cand:'S8GA00180',cmte:'C00441949',amount:19969,keys:['peace']}],byCand,{aipac:{collins:100},peace:{ossoff:309639.01,begich:50}});
+  assert.deepEqual(byT.peace,{ossoff:[19969,1,309639.01,0],begich:[0,0,50,0]});assert.deepEqual(byT.aipac,{collins:[0,0,100,0]});assert.deepEqual(byT.union,{});
+  // A union's PAC by its FEC label (a labor organization's), and never one the FEC labels so that isn't a union.
+  assert.deepEqual(trackersOf('C09999990','LOCAL 1 NEW UNION PAC','labor'),['union']);
+  assert.deepEqual(trackersOf('C00406850','BLUE CROSS BLUE SHIELD OF SOUTH CAROLINA FEDERAL GOVERNMENT PROGRAMS','labor'),['insurers'],'an insurer\'s, not a union\'s');
+  assert.deepEqual(trackersOf('C00441949','JSTREETPAC'),['peace'],'J Street: not the Pro-Israel Lobby');
   assert.deepEqual(trackersOf('C09999995','HUMANA INC. POLITICAL ACTION COMMITTEE'),['insurers']);
   assert.deepEqual(trackerTotals([],byCand,{ossoff:250}).aipac,{ossoff:[0,0,250,0]},'routed gifts alone count');
   assert.deepEqual(trackerTotals([],byCand,{},{begich:3300}).aipac,{begich:[0,0,0,3300]},'the named donors\' checks alone count');

@@ -1,0 +1,24 @@
+{
+ "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
+ "person": "trump",
+ "name": "Donald J. Trump",
+ "built": "2026-12-02",
+ "claims": [
+  {
+   "claim": "Solar panels kill all the animals",
+   "claimant": "Donald Trump",
+   "date": "2026-10-29",
+   "publisher": "AFP Fact Check",
+   "rating": "False",
+   "url": "https://factcheck.afp.com/doc.afp.com.D4QG3ZQ"
+  },
+  {
+   "claim": "Denzel Washington said he is a \"steadfast supporter\" of Donald Trump",
+   "claimant": "Donald Trump",
+   "date": "2026-10-13",
+   "publisher": "AFP Fact Check",
+   "rating": "False",
+   "url": "https://factcheck.afp.com/doc.afp.com.D36H4ZQ"
+  }
+ ]
+}

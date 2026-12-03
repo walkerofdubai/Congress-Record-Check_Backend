@@ -229,6 +229,29 @@ export function moneyMapBlock(s,opts={}){
   const corpTotal=m.corporate.reduce((t,p)=>t+p.a,0);
   const corporate=`<div class="mm-panel mm-corp" id="f-corporate"><h3>Corporate PAC donors</h3>${m.corporate.length?`<p class="mm-corp-sum"><b class="num">${full$(corpTotal)}</b> from ${m.corporate.length} corporate PAC${m.corporate.length===1?'':'s'}</p>${showFirst(m.corporate.map(p=>`<li><span><i class="mm-badge" aria-hidden="true">${esc(initials(p.name))}</i>${esc(p.name)}</span><span class="num">${full$(p.a)}</span></li>`),h=>`<ul class="mm-pacs mm-corp-list">${h}</ul>`,'corporate PACs')}<p class="small muted">PACs the FEC records as sponsored by a corporation, from the lines read.</p>`:m.pacRead?'<p class="small">None of the PAC lines read are from corporate PACs.</p>':'<p class="small muted">No PAC lines read yet.</p>'}</div>`;
   const bundled=opts.withBundled===false?'':bundledPanel(m);
+  // The card design (since Nov. 28, 2026; opts.v2, the Big Money Independence tab): the map in a card with a Map /
+  // Table switch, money in and out as bars on one dollar scale, and the PACs by kind and corporate donors as cards.
+  if(opts.v2){
+    const scale=Math.max(m.receipts||0,m.outs.reduce((t,n)=>t+n.a,0))||1;
+    const seg=n=>n.a>0?`<i style="width:${(n.a/scale*100).toFixed(2)}%;background:var(${n.color||'--line-2'})" title="${esc(`${n.label}: ${full$(n.a)}`)}"></i>`:'';
+    const legend=list=>`<ul class="mm2-legend">${list.filter(n=>n.a>0).map(n=>`<li><i style="background:var(${n.color||'--line-2'})"></i><span>${esc(n.label)}</span><b class="num">${full$(n.a)}</b></li>`).join('')}</ul>`;
+    const bars=`<div class="mm2-bar-h"><b>Money in</b><span class="num">${full$(m.receipts)}</span></div><div class="mm2-bar">${m.ins.map(seg).join('')}</div>${legend(m.ins)}
+      <div class="mm2-bar-h"><b>Spending &amp; balance</b><span class="num">${full$(m.outs.reduce((t,n)=>t+n.a,0))}</span></div><div class="mm2-bar">${m.outs.map(seg).join('')}</div>${legend(m.outs)}
+      ${m.side.length?`<div class="mm2-bar-h"><b>Outside groups' own spending</b><span class="muted small">not money the campaign received</span></div><div class="mm2-bar">${m.side.map(n=>seg({...n,color:n.k==='against'?'--against-ink':'--for-ink'})).join('')}</div>${legend(m.side.map(n=>({...n,color:n.k==='against'?'--against-ink':'--for-ink'})))}`:''}`;
+    const card=(ico,title,sub,body,extra='',cls='')=>`<div class="st2-card ${cls}"><header class="st2-ch"><span class="st2-ico" aria-hidden="true">${ico}</span><div><h3>${title}</h3>${sub?`<p>${sub}</p>`:''}</div>${extra}</header>${body}</div>`;
+    const toggle=(a,b)=>`<div class="mm2-toggle" role="group" aria-label="Show as"><button type="button" data-mm2="${a.toLowerCase()}" aria-pressed="true">${a}</button><button type="button" data-mm2="${b.toLowerCase()}" aria-pressed="false">${b}</button></div>`;
+    const src=`${esc(m.cmte)}${m.cmteId?` (${esc(m.cmteId)})`:''} · FEC committee totals, ${day(m.start)} – ${day(m.end)}${m.src?` · <a href="${esc(m.src)}" target="_blank" rel="noopener">source ↗</a>`:''}`;
+    return `<section class="mm mm2" id="f-map">
+      ${card('⇶','Money map',`From reported sources to the campaign and its spending. ${src}`,
+        `<div class="mm2-view" data-view="map"><div class="mm-diagram">${mapSVG(m)}${mapSVGTall(m)}</div>
+          <div class="mm-key small muted"><span><i class="mm-dot"></i>Circle area = dollars</span><span><i class="mm-line"></i>Line width = dollars, in the direction the money moved</span>${m.side.length?'<span><i class="mm-dash"></i>Outside groups\' own spending, never given to the campaign</span>':''}</div></div>
+        <div class="mm2-view" data-view="table" hidden><div class="tablewrap"><table class="mm2-table">${money}</table></div></div>`,toggle('Map','Table'),'mm2-card mm2-map')}
+      <div class="mm2-row">
+        <div class="mm2-col">${card('▤','Money in / out','What came in, what was spent and what\'s left, on the same dollar scale.',`<div class="mm2-bars">${bars}</div>`,'','mm2-card')}${opts.under||''}</div>
+        <div class="mm2-col">${card('▦','PACs by kind','',`<div class="mm-pk" id="f-kinds">${kinds}</div>`,'','mm2-card')}${corporate}${bundled}</div>
+      </div>
+    </section>`;
+  }
   return `<section class="mm" id="f-map">
     <h2>Money map</h2>
     <p class="small muted" style="margin:4px 0 10px">${esc(m.cmte)}${m.cmteId?` (${esc(m.cmteId)})`:''} · FEC committee totals, ${day(m.start)} – ${day(m.end)}${m.src?` · <a href="${esc(m.src)}" target="_blank" rel="noopener">source ↗</a>`:''}</p>

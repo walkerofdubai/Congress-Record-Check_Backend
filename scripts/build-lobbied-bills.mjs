@@ -1,4 +1,4 @@
-// Who lobbied on each scored People First bill (LDA.gov lobbying reports), for Lobbied Bills inside Corporation
+// Who lobbied on each scored Working Families First bill (LDA.gov lobbying reports), for Lobbied Bills inside Corporation
 // Compromised (public/lobbied.js): public/lobbied-bills.json.
 //
 // For each scored bill and each of its versions, every report filed in the two years of its Congress that names the bill
@@ -124,7 +124,7 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
   // Keep only the names that match a profile's top business donor.
   const scorer=makeScorer(research),people=gradedPeople(research,{senate:senate.senators||[],house:house.members||[]});
   const donors=[...new Map(people.flatMap(p=>scorer.businessDonors(p)).map(d=>[d.words.join(' '),d.words])).values()];
-  const out={about:'Who lobbied on each scored People First bill (LDA.gov reports, and coalitions\' listed members), kept when the name matches a profile\'s top business donor. See scripts/build-lobbied-bills.mjs and public/lobbied.js.',
+  const out={about:'Who lobbied on each scored Working Families First bill (LDA.gov reports, and coalitions\' listed members), kept when the name matches a profile\'s top business donor. See scripts/build-lobbied-bills.mjs and public/lobbied.js.',
     built:today,bills:{}};
   for(const b of bills){
     const mine=searches([b],thisYear),clients={};

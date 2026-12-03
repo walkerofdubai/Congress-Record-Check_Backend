@@ -4,6 +4,7 @@ import {makeOrgs,EMPLOYER_ABOUT} from './orgs.js';
 import {sizeParts,sizeShare} from './donor-sizes.js';
 import {rangeText} from './net-worth.js';
 import {holdingsLead,officialDisclosureCoverage} from './holdings.js';
+import {tradeCoverage} from './six-scores.js';
 import {npOf,npLine,npDetails,npChip} from './nonprofits.js';
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const cash=n=>n==null?'Not reported':new Intl.NumberFormat('en-US',{style:'currency',currency:'USD',maximumFractionDigits:0}).format(n);
@@ -71,7 +72,7 @@ export function netWorthYears(x){
 }
 const profileCache=new Map();
 function profileData(id){const c=profileCache.get(id);if(c&&Date.now()-c.t<15000)return c.p;const p=get('/api/profile?id='+encodeURIComponent(id)).catch(e=>{profileCache.delete(id);throw e;});profileCache.set(id,{t:Date.now(),p});return p;}
-async function get(url){const r=await fetch(url,{cache:'no-store'});if(!r.ok)throw new Error('Saved records are temporarily unavailable.');return r.json();}
+async function get(url){const r=await fetch(url,{cache:'no-store'});if(!r.ok)throw Object.assign(new Error('Saved records are temporarily unavailable.'),{status:r.status});return r.json();}
 const setup=s=>{const have=KEYS.filter(([k])=>s.keys[k]).length,needed=KEYS.filter(([k,,what])=>!s.keys[k]&&!/optional/i.test(what)).length;return `<details class="live-card live-setup" ${needed?'open':''}><summary>Connect official data sources (${have} of ${KEYS.length} keys set)</summary>${pts([['No key needed','The Federal Register, Bluesky, the Wayback Machine, GDELT, DOJ releases, FARA, USAspending and ProPublica. The websites on <a href="#websites">Website updates</a> need no key either.'],['More Bluesky accounts','Run <code>npm run social:bluesky</code> to find and confirm them.'],['Free keys','Each key below unlocks only its own sources. Every key that is set is used at the same time.']])}
   <div class="tablewrap"><table><thead><tr><th>Key in <code>.dev.vars</code></th><th>Unlocks</th><th>Set</th></tr></thead><tbody>${KEYS.map(([k,u,what])=>`<tr><td><code>${esc(k)}</code><div class="live-meta">${link(u,'Get it')}</div></td><td>${esc(what)}</td><td>${s.keys[k]?'<span class="live-state ready">Set</span>':/optional/i.test(what)?'<span class="live-state">Optional</span>':'<span class="live-state blocked">Not set</span>'}</td></tr>`).join('')}</tbody></table></div>
   <ol><li>Copy <code>.dev.vars.example</code> to <code>.dev.vars</code> in the project folder and enter each key after its name.</li><li>Restart the local server. Queued sources start updating on their own.</li></ol>${pts([['Keys','Stay on the backend and are never saved in links.'],['Scheduled checks','Need this local server running. Deploying to Cloudflare runs them unattended.']])}</details>`;};
@@ -119,6 +120,17 @@ const byCongress=by=>by&&Object.keys(by).length>1?`<p class="live-meta">By Congr
 const billsMeta=(x,what)=>x.since||x.byCongress?`<p class="live-meta">${x.count.toLocaleString()} measures ${what} from the ${esc(congressName(congressOf(x.since||2016)))} on.</p>${byCongress(x.byCongress)}`:`<p class="live-meta">${x.count} measures ${what} in Congress ${x.congress}. Showing the latest ${x.rows.length}.</p>`;
 // An alignment issue's name, for the Threads posts found by searching for it.
 const issueName=id=>(window.DATA?.issues||[]).find(i=>i.id===id)?.label||id;
+// Each part of the saved research with the date it runs through (from the Nov. 18, 2026 audit: one "snapshot" date for
+// the whole file read as if outside spending stopped when the hand research did, or the other way round).
+const isoDay=d=>/^\d{4}-\d{2}-\d{2}$/.test(d||'')?new Date(d+'T12:00:00Z').toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric',timeZone:'UTC'}):d||'';
+export function sectionDates(D=window.DATA,reviewedAt=null){
+  const out=[];const r=reviewedAt||D?.asof;if(r)out.push(['Reviewed research',r]);
+  if(D?.ie?.asof)out.push(['Outside spending filed through',isoDay(D.ie.asof)]);
+  if(D?.bundled?.asOf)out.push(['Gifts routed through groups read',isoDay(D.bundled.asOf)]);
+  out.push(['Campaign money','through each campaign\'s latest FEC report']);
+  return out;
+}
+const datesText=(D,r)=>sectionDates(D,r).map(([k,v])=>`${k}: ${v}`).join(' · ');
 const chips=a=>(a||[]).map(x=>`<span class="live-state">${esc(x)}</span>`).join(' ');
 const billName=k=>{const m=/^(\d+)-([a-z]+)-(\d+)$/.exec(k||'');const L={hr:'H.R.',s:'S.',hjres:'H.J.Res.',sjres:'S.J.Res.',hconres:'H.Con.Res.',sconres:'S.Con.Res.',hres:'H.Res.',sres:'S.Res.'};return m?`${L[m[2]]} ${m[3]} (${m[1]}th)`:k;};
 const SECTIONS={
@@ -232,31 +244,31 @@ export const RecordLive={
   // The person's net-worth record, from whichever chamber's reports cover them.
   async netWorth(id){const p=await profileData(id);return p?.sections?.['net-worth-house']||p?.sections?.['net-worth-senate']||null;},
   async netWorthStatus(id){const s=await status();return s.jobs.find(j=>j.subject===id&&/^net-worth-/.test(j.kind))||null;},
-  // What the official disclosure reports read so far say, for the Big Money Independence and Plays by the Rules grades: the latest annual
+  // What the official disclosure reports read so far say, for the Big Money Independence and Ethics Record grades: the latest annual
   // report (assets), the gift sizes, and the trades (merged, with each company's industry) with whether the trade reports
   // were read completely. null when the update service is offline.
   async disclosure(id,chamber){
     let p,st;try{[p,st]=await Promise.all([profileData(id),status()]);}catch{return null;}
     const kind=chamber==='S'?'trades-senate':'trades-house',sec=p?.sections?.[kind]||null,job=st?.jobs?.find(j=>j.subject===id&&j.kind===kind)||null;
-    const unread=(p?.merged?.tradesUnread||[]).length,ready=!!job&&job.status==='ready'&&!job.stale;
-    const why=!sec?'Their stock trade reports haven\'t been read yet':sec.more?'Their older trade reports are still being read':unread?`${unread} trade report${unread===1?' was':'s were'} filed on paper and can't be read automatically`:!ready?(job?.error||'The latest read of their trade reports hasn\'t finished'):null;
+    const {why,asOf}=tradeCoverage(sec,job,(p?.merged?.tradesUnread||[]).length);
     const official=(p?.merged?.trades||[]).filter(t=>t.official);
     const part=k=>p?.sections?.[k]||null;
     return {netWorth:p?.sections?.['net-worth-house']||p?.sections?.['net-worth-senate']||null,sizes:p?.sections?.['donor-sizes']||null,
       money:{history:part('campaign-history'),pacs:part('pac-history'),efile:part('pac-efile'),states:part('donor-states'),jfc:part('joint-fundraising'),industry:part('industry-gifts')},
-      trades:{rows:official,covered:!why,why,checkedAt:sec?.checkedAt||null}};
+      trades:{rows:official,covered:!why,why,asOf,checkedAt:sec?.checkedAt||null}};
   },
   async netWorthStatus(id){const s=await status();return s.jobs.find(j=>j.subject===id&&/^net-worth-/.test(j.kind))||null;},
   async standalone(host,id){
     host.innerHTML='<section class="section"><p>Loading candidate…</p></section>';
-    try{const p=await get('/api/profile?id='+encodeURIComponent(id));if(!location.hash.startsWith('#'+id))return;host.innerHTML=`<div class="live-head"><h1>${esc(p.person.name)}</h1><a href="#races">Back to races</a></div><section class="section" id="live-person"></section>`;await this.profile(p.person,host.querySelector('#live-person'));}catch{host.innerHTML='<section class="section"><h1>Profile unavailable</h1><a href="#updates">Return to updates</a></section>';}
+    try{const p=await get('/api/profile?id='+encodeURIComponent(id));if(!location.hash.startsWith('#'+id))return;host.innerHTML=`<div class="live-head"><h1>${esc(p.person.name)}</h1><a href="#home">Back to people</a></div><section class="section" id="live-person"></section>`;await this.profile(p.person,host.querySelector('#live-person'));}catch{host.innerHTML='<section class="section"><h1>Profile unavailable</h1><a href="#updates">Return to updates</a></section>';}
   },
   async banner(){
     const element=document.querySelector('#refresh-banner');if(!element)return;
     try{const s=await status();
-      element.innerHTML=`<span>Research snapshot: ${esc(s.reviewedAt)}. Official records refresh separately.</span><a href="#updates">Source status &amp; coverage</a>`;
+      element.innerHTML=`<span>${esc(datesText(window.DATA,s.reviewedAt))}. Official records refresh separately.</span><a href="#updates">Source status &amp; coverage</a>`;
       const pane=document.querySelector('#pane'),hash=location.hash;
-      if(pane&&!pane.dataset.basic&&!document.querySelector('.profile-coverage')&&/^#[a-zA-Z0-9]+(-[a-z]+)?$/.test(hash)&&!pane.querySelector('.snapshot-note')){pane.insertAdjacentHTML('afterbegin',`<div class="snapshot-note"><b>Reviewed research:</b> as of ${esc(s.reviewedAt)}. Figures below keep their original reporting dates. <a href="${esc('#'+hash.slice(1).split('-')[0]+'-latest')}">See latest official records</a>.</div>`);
+      if(pane&&!pane.dataset.basic&&!document.querySelector('.profile-coverage')&&/^#[a-zA-Z0-9]+(-[a-z]+)?$/.test(hash)&&!pane.querySelector('.snapshot-note')){pane.insertAdjacentHTML('afterbegin',`<div class="snapshot-note">${esc(datesText(window.DATA,s.reviewedAt))}. Figures below keep their original reporting dates.${pane.querySelector('#live-records')?' <a href="#live-records" data-latest>See latest official records</a>.':''}</div>`);
+        pane.querySelector('[data-latest]')?.addEventListener('click',e=>{e.preventDefault();const t=pane.querySelector('#live-records');if(!t)return;for(let d=t.closest('details');d;d=d.parentElement?.closest('details'))d.open=true;t.scrollIntoView({behavior:'smooth',block:'start'});});
         const own=pane.querySelector('#live-records'),a=pane.querySelector('.snapshot-note a');if(own&&a)a.addEventListener('click',e=>{e.preventDefault();own.scrollIntoView({behavior:'smooth',block:'start'});});}
     }catch{element.innerHTML='Saved research is available. The update service is offline.';}
   },
@@ -302,6 +314,8 @@ export const RecordLive={
       ${want('votes')?`<div class="live-card"><h3>Roll-call votes</h3><p class="live-footnote">${esc(p.voteScope)} A missing record doesn't mean they voted or were absent.</p>${p.votes.length?`<ul class="live-linklist">${p.votes.map(v=>`<li><span class="live-state">${esc(v.position)}</span> ${link(v.source,v.title)}<small>${date(v.date)} · ${v.chamber==='S'?'Senate':'House'} roll ${v.number} · ${esc(v.result)}${v.via?` · from ${v.voteview?link(v.voteview,v.via):esc(v.via)}`:''} · checked ${time(v.checkedAt)}</small></li>`).join('')}</ul>`:'<div class="live-empty">No matching official roll calls have completed a refresh yet.</div>'}</div>`:''}`;
       for(const k of parts||[]){const d=SECTIONS[k];if(d?.mount){const x=d.merged?p.merged?.[k]:p.sections[k];if(x)d.mount(host,x,person);}}
       hoverTips(host);
-    }catch{if(host.isConnected)host.innerHTML='<div class="live-empty">Latest official records are temporarily unavailable. The reviewed research on this profile is unaffected.</div>';}
+    }catch(e){if(!host.isConnected)return;
+      // Someone the refresh doesn't read (a member-elect who didn't serve in a state legislature, until they take office).
+      host.innerHTML=e?.status===404?'<div class="live-empty">The refresh doesn\'t read official records for this profile yet. It starts once they take office and the new House is read.</div>':'<div class="live-empty">Latest official records are temporarily unavailable. The reviewed research on this profile is unaffected.</div>';}
   }
 };

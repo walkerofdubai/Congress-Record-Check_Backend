@@ -1,0 +1,64 @@
+{
+ "about": "Tags from the Congressional Record for senators without a Keeps Their Word grade (the next 20 in state order, Indiana to North Carolina), each a sentence that commits them, picked by hand from the candidates the promise builder reads as promises: {person: {question: [[side, quote, date, link, where, confidence]]}}. Checked automatically and moved in by npm run statements:accept.",
+ "status": "accepted automatically 2026-12-01: 5 tags moved into data/question-statements.json",
+ "people": {
+  "cassidy": {
+   "cut-spending-debt": [
+    [
+     0,
+     "As we move on from this budget resolution to the reconciliation bill, I will look to make sure that we are truly paying for it and addressing the national debt.",
+     "2025-04-04",
+     "https://www.govinfo.gov/content/pkg/CREC-2025-04-04/html/CREC-2025-04-04-pt1-PgS2275-7.htm",
+     "Floor speech, Congressional Record: LEGISLATIVE SESSION",
+     "high"
+    ]
+   ]
+  },
+  "kennedy": {
+   "cut-spending-debt": [
+    [
+     0,
+     "We are going to have to reduce spending to prepandemic levels.",
+     "2025-01-28",
+     "https://www.govinfo.gov/content/pkg/CREC-2025-01-28/html/CREC-2025-01-28-pt1-PgS436-9.htm",
+     "Floor speech, Congressional Record: TRUMP EXECUTIVE ORDERS",
+     "high"
+    ]
+   ]
+  },
+  "markey": {
+   "war-with-iran": [
+    [
+     1,
+     "I fully support the current cease- fire with Iran, but tenuous as it may be, Vice President JD Vance's bid for a peace deal in Pakistan last weekend failed, and fighting could resume at any time.",
+     "2026-04-15",
+     "https://www.govinfo.gov/content/pkg/CREC-2026-04-15/html/CREC-2026-04-15-pt1-PgS1775.htm",
+     "Floor speech, Congressional Record: PROVIDING FOR CONGRESSIONAL DISAPPROVAL OF THE PROPOSED FOREIGN MILITARY SALE TO THE GOVERNMENT OF ISRAEL OF CERTAIN DEFENSE ARTICLES AND SERVICES--Motion to Discha",
+     "high"
+    ]
+   ],
+   "tariffs": [
+    [
+     1,
+     "I am going to continue to stand up for small businesses across the country, across Massachusetts, from red States to blue States, who are bearing the burden of these tariffs, and I hope that our Republican colleagues will join us today by voting to pass this resolution.",
+     "2025-10-29",
+     "https://www.govinfo.gov/content/pkg/CREC-2025-10-29/html/CREC-2025-10-29-pt1-PgS7811.htm",
+     "Floor speech, Congressional Record: TERMINATING THE NATIONAL EMERGENCY DECLARED TO IMPOSE DUTIES ON ARTICLES IMPORTED FROM CANADA",
+     "high"
+    ]
+   ]
+  },
+  "klobuchar": {
+   "tariffs": [
+    [
+     1,
+     "Because the administration has refused to lift this so-called emergency and instead doubled down by raising tariffs on Canada to 35 percent as of August 1, with a threat of more, we are back on the floor today, and we will be back on the floor until this passes.",
+     "2025-10-29",
+     "https://www.govinfo.gov/content/pkg/CREC-2025-10-29/html/CREC-2025-10-29-pt1-PgS7811.htm",
+     "Floor speech, Congressional Record: TERMINATING THE NATIONAL EMERGENCY DECLARED TO IMPOSE DUTIES ON ARTICLES IMPORTED FROM CANADA",
+     "high"
+    ]
+   ]
+  }
+ }
+}

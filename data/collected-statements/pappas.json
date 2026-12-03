@@ -2,15 +2,24 @@
  "about": "What this person said that the local refresh collected (floor speeches in their own words, press releases, Bluesky and Threads posts), keeping only the sentences that name an alignment question's search phrases, for tagging to the questions (data/question-statements.json). From scripts/export-statements.mjs.",
  "person": "pappas",
  "name": "Chris Pappas",
- "built": "2026-11-13",
+ "built": "2026-12-01",
  "since": 2016,
  "counts": {
-  "floor": 58,
+  "floor": 59,
   "press": 6,
   "bluesky": 0,
   "threads": 0
  },
  "statements": [
+  {
+   "date": "2026-11-12",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: Providing for Consideration of H.R. 2102, Major Richard Star Act",
+   "url": "https://www.govinfo.gov/app/details/CREC-2026-11-12/CREC-2026-11-12-pt1-PgH6194-4",
+   "sentences": [
+    "Today, we can put those words into action by passing the Major Richard Star Act and take another step to pay down the debt we owe those brave men and women who fought for our great Nation."
+   ]
+  },
   {
    "date": "2026-05-19",
    "source": "floor",

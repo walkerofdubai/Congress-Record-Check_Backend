@@ -1,0 +1,24 @@
+{
+ "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
+ "person": "cantwell",
+ "name": "Maria Cantwell",
+ "built": "2026-12-02",
+ "claims": [
+  {
+   "claim": "“7 million more Americans are uninsured now than when President Trump was elected.”",
+   "claimant": "Maria Cantwell",
+   "date": "2019-01-25",
+   "publisher": "PolitiFact",
+   "rating": "Half True",
+   "url": "https://politifact.com/factchecks/2019/jan/25/maria-cantwell/have-7-million-americans-become-uninsured-2016/"
+  },
+  {
+   "claim": "The shutdown is \"causing confusion and creating hardships for taxpayers going into the tax filing season.\"",
+   "claimant": "Maria Cantwell",
+   "date": "2019-01-15",
+   "publisher": "PolitiFact",
+   "rating": "Affects a small group",
+   "url": "https://politifact.com/article/2019/jan/15/fact-checking-claims-about-impact-federal-governme/"
+  }
+ ]
+}

@@ -1,0 +1,1161 @@
+{
+ "about": "State bills tagged to the alignment questions once by bill, for approval (batch state-6: Tennessee, South Carolina, Georgia and Michigan landmark bills). {bill key: {tags: [[question, the side passing the bill takes]], what, title, people: who on the site acted on it}}. Once approved, each goes under bills in data/question-state-acts.json and counts for everyone who sponsored or voted on it (npm run state:acts). Picked by hand from their records; Tennessee's generic titles checked on the legislature's site; held to the same standard for both parties.",
+ "status": "approved 2026-12-03: 85 tags on 85 bills moved under bills in data/question-state-acts.json",
+ "bills": {
+  "TN-HB2263-2019": {
+   "tags": [
+    [
+     "abortion",
+     0
+    ]
+   ],
+   "what": "Bans abortion once a heartbeat is detected (2020).",
+   "title": "As enacted, creates the Class C felony of performing or inducing, or attempting to perform or induce, an abortion upon a pregnant woman whose unborn child has a",
+   "people": [
+    "garrett (voted yes)"
+   ]
+  },
+  "TN-SB1257-2019": {
+   "tags": [
+    [
+     "abortion",
+     0
+    ]
+   ],
+   "what": "Human Life Protection Act: bans abortion once Roe v. Wade is overturned.",
+   "title": "As enacted, enacts the \"Human Life Protection Act,\" which bans abortion in this state effective on the 30th day after the U.S. Supreme Court overturns Roe v. Wa",
+   "people": [
+    "garrett (voted yes)"
+   ]
+  },
+  "TN-SB1971-2023": {
+   "tags": [
+    [
+     "abortion",
+     0
+    ]
+   ],
+   "what": "Makes helping a minor get an abortion without a parent's consent a crime (abortion trafficking).",
+   "title": "AN ACT to amend Tennessee Code Annotated, Title 8, Chapter 6; Title 29; Title 37 and Title 39, relative to abortion.",
+   "people": [
+    "taylortn (voted yes)"
+   ]
+  },
+  "TN-SB837-2024": {
+   "tags": [
+    [
+     "abortion",
+     0
+    ]
+   ],
+   "what": "Tax credits for businesses that give to pregnancy resource centers.",
+   "title": "Taxes, Exemption and Credits - As introduced, enacts the \"Pregnancy Resource Tax Credit Act,\" which authorizes business, excise, and franchise tax credits for b",
+   "people": [
+    "taylortn (sponsor)"
+   ]
+  },
+  "TN-SB0001-2023": {
+   "tags": [
+    [
+     "minors-transition-care",
+     1
+    ]
+   ],
+   "what": "Bans gender-transition treatment for people under 18.",
+   "title": "AN ACT to amend Tennessee Code Annotated, Title 28; Title 29; Title 33; Title 34; Title 36; Title 37; Title 39; Title 40; Title 49; Title 56; Title 63; Title 68",
+   "people": [
+    "taylortn (cosponsor, voted yes, voted no)"
+   ]
+  },
+  "TN-HB0001-2023": {
+   "tags": [
+    [
+     "minors-transition-care",
+     1
+    ]
+   ],
+   "what": "Bans gender-transition treatment for people under 18 (House version).",
+   "title": "AN ACT to amend Tennessee Code Annotated, Title 28; Title 29; Title 33; Title 34; Title 36; Title 37; Title 39; Title 40; Title 49; Title 56; Title 63; Title 68",
+   "people": [
+    "garrett (cosponsor)"
+   ]
+  },
+  "TN-HB0003-2021": {
+   "tags": [
+    [
+     "gender-identity-protections",
+     1
+    ]
+   ],
+   "what": "School athletes must compete by sex at birth.",
+   "title": "AN ACT to amend Tennessee Code Annotated, Title 49, relative to school sports.",
+   "people": [
+    "garrett (cosponsor)"
+   ]
+  },
+  "TN-SB1573-2021": {
+   "tags": [
+    [
+     "union-rights",
+     1
+    ]
+   ],
+   "what": "Strengthens Tennessee's right-to-work law.",
+   "title": "AN ACT to amend Tennessee Code Annotated, Title 4; Title 5; Title 6; Title 7; Title 50, Chapter 1, Part 2; Title 58 and Title 68, relative to the right to work.",
+   "people": [
+    "garrett (voted yes)"
+   ]
+  },
+  "TN-SJR2-2021": {
+   "tags": [
+    [
+     "union-rights",
+     1
+    ]
+   ],
+   "what": "Constitutional amendment putting right-to-work in the state constitution.",
+   "title": "A RESOLUTION to propose an amendment to Article XI, of the Constitution of Tennessee, relative to the right to work.",
+   "people": [
+    "garrett (voted yes)"
+   ]
+  },
+  "TN-SJR648-2019": {
+   "tags": [
+    [
+     "union-rights",
+     1
+    ]
+   ],
+   "what": "Constitutional amendment putting right-to-work in the state constitution.",
+   "title": "Proposes adding a provision establishing right to work regardless of status of affiliation with any labor union or employee organization.",
+   "people": [
+    "garrett (voted yes)"
+   ]
+  },
+  "TN-SB12-2023": {
+   "tags": [
+    [
+     "school-vouchers",
+     0
+    ]
+   ],
+   "what": "Expands who can get an education savings account (vouchers).",
+   "title": "AN ACT to amend Tennessee Code Annotated, Title 49, Chapter 6, relative to the Tennessee Education Savings Account Pilot Program.",
+   "people": [
+    "garrett (voted yes)",
+    "taylortn (voted yes)"
+   ]
+  },
+  "TN-SB638-2023": {
+   "tags": [
+    [
+     "school-vouchers",
+     0
+    ]
+   ],
+   "what": "Expands who can get an education savings account (vouchers).",
+   "title": "AN ACT to amend Tennessee Code Annotated, Title 49, Chapter 6, relative to education savings accounts.",
+   "people": [
+    "garrett (voted yes)",
+    "taylortn (voted yes)"
+   ]
+  },
+  "TN-HB2124-2023": {
+   "tags": [
+    [
+     "local-police-ice",
+     0
+    ]
+   ],
+   "what": "Requires officials to share immigration status information with federal authorities.",
+   "title": "AN ACT to amend Tennessee Code Annotated, Title 7, Chapter 68, relative to communication with federal officials regarding immigration status.",
+   "people": [
+    "garrett (cosponsor, voted yes)"
+   ]
+  },
+  "TN-SB1993-2021": {
+   "tags": [
+    [
+     "support-israel",
+     0
+    ]
+   ],
+   "what": "Bars state contracts with companies that boycott Israel.",
+   "title": "AN ACT to amend Tennessee Code Annotated, Title 4; Title 8; Title 9 and Title 12, relative to discrimination against Israel.",
+   "people": [
+    "garrett (voted yes)"
+   ]
+  },
+  "TN-SJR870-2023": {
+   "tags": [
+    [
+     "support-israel",
+     0
+    ]
+   ],
+   "what": "Supports Israel after the October 7, 2023 attacks.",
+   "title": "A RESOLUTION expressing support for the State of Israel and the Israeli people and condemning the violent events of October 7, 2023.",
+   "people": [
+    "garrett (voted yes)",
+    "taylortn (cosponsor, voted yes)"
+   ]
+  },
+  "TN-SJR4-2023": {
+   "tags": [
+    [
+     "support-israel",
+     0
+    ]
+   ],
+   "what": "Honors Israel's 75th anniversary.",
+   "title": "A RESOLUTION to honor the Nation of Israel on the celebration of its seventy-fifth anniversary.",
+   "people": [
+    "garrett (voted yes)",
+    "taylortn (cosponsor, voted yes)"
+   ]
+  },
+  "TN-SJR58-2019": {
+   "tags": [
+    [
+     "support-israel",
+     0
+    ]
+   ],
+   "what": "Expresses support for Israel.",
+   "title": "Expresses support for the Nation of Israel.",
+   "people": [
+    "garrett (voted yes)"
+   ]
+  },
+  "TN-HB1747-2021": {
+   "tags": [
+    [
+     "marijuana",
+     0
+    ]
+   ],
+   "what": "Adds medical conditions that qualify for medical cannabis.",
+   "title": "AN ACT to amend Tennessee Code Annotated, Title 39, Chapter 17 and Title 68, Chapter 7, relative to qualifying medical diagnoses for the use of medical cannabis",
+   "people": [
+    "garrett (voted no)"
+   ]
+  },
+  "TN-SB118-2021": {
+   "tags": [
+    [
+     "marijuana",
+     0
+    ]
+   ],
+   "what": "Medical cannabis program.",
+   "title": "AN ACT to amend Tennessee Code Annotated, Title 4, Chapter 29; Title 4, Chapter 3; Title 38, Chapter 3; Title 39, Chapter 17; Title 43; Title 50; Title 53; Titl",
+   "people": [
+    "garrett (voted no)"
+   ]
+  },
+  "SC-S474-2023": {
+   "tags": [
+    [
+     "abortion",
+     0
+    ]
+   ],
+   "what": "Bans abortion once a heartbeat is detected (2023).",
+   "title": "Abortion - Fetal Heartbeat",
+   "people": [
+    "climer (voted yes)"
+   ]
+  },
+  "SC-H5399-2021": {
+   "tags": [
+    [
+     "abortion",
+     0
+    ]
+   ],
+   "what": "Bans abortion (2022).",
+   "title": "Prohibition of abortion",
+   "people": [
+    "climer (voted yes)"
+   ]
+  },
+  "SC-S0676-2021": {
+   "tags": [
+    [
+     "school-vouchers",
+     0
+    ]
+   ],
+   "what": "Equal Opportunity Education Scholarship Accounts (vouchers).",
+   "title": "Equal Opportunity Education Scholarship Account Act",
+   "people": [
+    "climer (cosponsor)"
+   ]
+  },
+  "SC-S0556-2019": {
+   "tags": [
+    [
+     "school-vouchers",
+     0
+    ]
+   ],
+   "what": "Equal Opportunity Education Scholarship Accounts (vouchers).",
+   "title": "Equal Opportunity Education Scholarship Account Act",
+   "people": [
+    "climer (cosponsor)"
+   ]
+  },
+  "SC-S0523-2019": {
+   "tags": [
+    [
+     "school-vouchers",
+     0
+    ]
+   ],
+   "what": "Equal Opportunity Education Scholarship Accounts (vouchers).",
+   "title": "Equal Opportunity Education Scholarship Account Act",
+   "people": [
+    "climer (cosponsor)"
+   ]
+  },
+  "SC-S0622-2017": {
+   "tags": [
+    [
+     "school-vouchers",
+     0
+    ]
+   ],
+   "what": "Equal Opportunity Education Scholarship Accounts (vouchers).",
+   "title": "Equal Opportunity Education Scholarship Account Act",
+   "people": [
+    "climer (cosponsor)"
+   ]
+  },
+  "GA-SB140-2023": {
+   "tags": [
+    [
+     "minors-transition-care",
+     1
+    ]
+   ],
+   "what": "Bans gender-transition surgery and hormone treatment for minors.",
+   "title": "Hospitals; the treatment of gender dysphoria in minors performed in hospitals and other licensed healthcare facilities; prohibit certain surgical procedures",
+   "people": [
+    "clarkga (voted no)",
+    "gaines (voted yes)"
+   ]
+  },
+  "GA-HB1105-2023": {
+   "tags": [
+    [
+     "local-police-ice",
+     0
+    ]
+   ],
+   "what": "Georgia Criminal Alien Track and Report Act: jails must check immigration status and work with ICE.",
+   "title": "Georgia Criminal Alien Track and Report Act of 2024; enact",
+   "people": [
+    "gaines (voted yes)"
+   ]
+  },
+  "GA-HB1013-2021": {
+   "tags": [
+    [
+     "mental-health-funding",
+     0
+    ]
+   ],
+   "what": "Mental Health Parity Act: insurers must cover mental health like physical health; more services.",
+   "title": "Mental Health Parity Act; enact",
+   "people": [
+    "clarkga (voted yes)",
+    "gaines (voted yes)"
+   ]
+  },
+  "GA-HB49-2021": {
+   "tags": [
+    [
+     "mental-health-funding",
+     0
+    ]
+   ],
+   "what": "Mental Health Parity Act (an earlier version).",
+   "title": "Mental Health Parity Act; enact",
+   "people": [
+    "clarkga (sponsor)"
+   ]
+  },
+  "GA-SB338-2021": {
+   "tags": [
+    [
+     "medicaid-funding",
+     0
+    ]
+   ],
+   "what": "Medicaid for a year after giving birth, up from six months.",
+   "title": "Medicaid; postpartum coverage under Medicaid from six months to one year following birth; increase",
+   "people": [
+    "clarkga (voted yes)",
+    "gaines (voted yes)"
+   ]
+  },
+  "GA-SB202-2021": {
+   "tags": [
+    [
+     "mail-ballots",
+     1
+    ]
+   ],
+   "what": "Election Integrity Act: officials may no longer mail absentee applications to every voter.",
+   "title": "Elections and Primaries; persons or entities that mail absentee ballot applications shall mail such applications only to eligible registered electors; provide",
+   "people": [
+    "clarkga (voted no)",
+    "gaines (voted yes)"
+   ]
+  },
+  "GA-SB362-2023": {
+   "tags": [
+    [
+     "union-rights",
+     1
+    ]
+   ],
+   "what": "Companies getting state incentives must use secret-ballot union elections.",
+   "title": "State Government; employee representation by a labor organization for employers to receive certain economic development incentives from the state; provide requi",
+   "people": [
+    "clarkga (voted no)",
+    "gaines (voted yes)"
+   ]
+  },
+  "GA-SB175-2025": {
+   "tags": [
+    [
+     "ranked-choice",
+     1
+    ]
+   ],
+   "what": "Bans ranked-choice voting.",
+   "title": "Elections and Primaries; use of ranked-choice voting; prohibit",
+   "people": [
+    "clarkga (voted no)",
+    "gaines (voted yes)"
+   ]
+  },
+  "GA-HB209-2021": {
+   "tags": [
+    [
+     "medicaid-funding",
+     0
+    ]
+   ],
+   "what": "Expands Medicaid.",
+   "title": "Public assistance; Medicaid Expansion Program; provide establishment",
+   "people": [
+    "clarkga (sponsor)"
+   ]
+  },
+  "GA-HB813-2019": {
+   "tags": [
+    [
+     "medicaid-funding",
+     0
+    ]
+   ],
+   "what": "Expands Medicaid.",
+   "title": "Public assistance; Medicaid Expansion Program; provide establishment",
+   "people": [
+    "clarkga (sponsor)"
+   ]
+  },
+  "GA-HB72-2021": {
+   "tags": [
+    [
+     "medicaid-funding",
+     0
+    ]
+   ],
+   "what": "New Mothers Medicaid Expansion Act.",
+   "title": "New Mothers Medicaid Expansion Act; enact",
+   "people": [
+    "clarkga (sponsor)"
+   ]
+  },
+  "GA-HB75-2023": {
+   "tags": [
+    [
+     "abortion",
+     1
+    ]
+   ],
+   "what": "Reproductive Freedom Act.",
+   "title": "Reproductive Freedom Act; enact",
+   "people": [
+    "clarkga (sponsor)"
+   ]
+  },
+  "GA-HR669-2021": {
+   "tags": [
+    [
+     "abortion",
+     1
+    ]
+   ],
+   "what": "Commits to uphold reproductive freedom on Roe v. Wade's anniversary.",
+   "title": "Roe v. Wade; 49th anniversary; commit to uphold reproductive freedom",
+   "people": [
+    "clarkga (sponsor)"
+   ]
+  },
+  "GA-HB1248-2026": {
+   "tags": [
+    [
+     "marijuana",
+     0
+    ]
+   ],
+   "what": "Georgia Cannabis Freedom and Integrity Act: legalizes cannabis.",
+   "title": "Georgia Cannabis Freedom and Integrity Act; enact",
+   "people": [
+    "clarkga (sponsor)"
+   ]
+  },
+  "GA-HB1425-2021": {
+   "tags": [
+    [
+     "marijuana",
+     0
+    ]
+   ],
+   "what": "Licenses to produce medical cannabis.",
+   "title": "Medical cannabis; Governor to issue initial Class 1 and Class 2 production licenses for a limited time period; authorize",
+   "people": [
+    "clarkga (voted yes)",
+    "gaines (voted yes)"
+   ]
+  },
+  "GA-HB163-2021": {
+   "tags": [
+    [
+     "medicaid-funding",
+     0
+    ]
+   ],
+   "what": "Express-lane enrollment in Medicaid.",
+   "title": "Community Health, Department of; submit state plan amendment to implement express lane enrollment in Medicaid; direct",
+   "people": [
+    "clarkga (voted yes)",
+    "gaines (sponsor, voted yes)"
+   ]
+  },
+  "GA-HB1192-2021": {
+   "tags": [
+    [
+     "medicaid-funding",
+     0
+    ]
+   ],
+   "what": "Medicaid treatment services for people with HIV.",
+   "title": "Social services; treatment services under Medicaid to persons with HIV; provisions",
+   "people": [
+    "clarkga (voted yes)",
+    "gaines (sponsor, voted yes)"
+   ]
+  },
+  "GA-HB937-2021": {
+   "tags": [
+    [
+     "medicaid-funding",
+     0
+    ]
+   ],
+   "what": "Free annual mammograms under Medicaid.",
+   "title": "Medicaid; coverage for annual mammograms at no cost to recipient; provide",
+   "people": [
+    "clarkga (voted yes)",
+    "gaines (voted yes)"
+   ]
+  },
+  "GA-HB328-2026": {
+   "tags": [
+    [
+     "school-vouchers",
+     0
+    ]
+   ],
+   "what": "Raises the cap on tax credits for giving to private school scholarship groups.",
+   "title": "Revenue and taxation; increase annual aggregate limit for tax credits available for certain contributions to student scholarship organizations",
+   "people": [
+    "gaines (sponsor, voted yes)"
+   ]
+  },
+  "TX-SB1-2021": {
+   "tags": [
+    [
+     "mail-ballots",
+     1
+    ]
+   ],
+   "what": "Election law: officials may no longer send absentee applications to voters who didn't ask.",
+   "title": "Relating to election integrity and security, including by preventing fraud in the conduct of elections in this state; increasing criminal penalties; creating cr",
+   "people": [
+    "talarico (voted no)",
+    "toth (cosponsor, voted no, voted yes)"
+   ]
+  },
+  "MI-HB4004-2023": {
+   "tags": [
+    [
+     "union-rights",
+     0
+    ]
+   ],
+   "what": "Repeals Michigan's right-to-work law.",
+   "title": "Labor: collective bargaining; requirement for agency fee for nonunion members; allow in bargaining agreements and as condition of employment in public sector. A",
+   "people": [
+    "mccann (voted yes)",
+    "mckinney (cosponsor, voted yes)",
+    "moss (voted yes)"
+   ]
+  },
+  "MI-HB4005-2023": {
+   "tags": [
+    [
+     "union-rights",
+     0
+    ]
+   ],
+   "what": "Restores public employees' bargaining rights.",
+   "title": "Labor: collective bargaining; collective bargaining rights; revise to restore former provisions. Amends secs. 1, 2, 8, 14, 17 & 22 of 1939 PA 176 (MCL 423.1 et ",
+   "people": [
+    "mckinney (voted yes)"
+   ]
+  },
+  "MI-HB4233-2023": {
+   "tags": [
+    [
+     "union-rights",
+     0
+    ]
+   ],
+   "what": "Lets public schools help collect union dues again.",
+   "title": "Labor: public service employment; labor organizations' assistance in collecting dues from public school employees; remove prohibition against. Amends sec. 10 of",
+   "people": [
+    "mccann (voted yes)",
+    "mckinney (voted yes)",
+    "moss (voted yes)"
+   ]
+  },
+  "MI-HB4356-2023": {
+   "tags": [
+    [
+     "union-rights",
+     0
+    ]
+   ],
+   "what": "Removes limits on what public school employees can bargain over.",
+   "title": "Labor: collective bargaining; prohibited subjects of bargaining; remove a public school employer's decision to contract with a third party for noninstructional ",
+   "people": [
+    "mccann (voted yes)",
+    "mckinney (voted yes)",
+    "moss (voted yes)"
+   ]
+  },
+  "MI-HB4357-2023": {
+   "tags": [
+    [
+     "union-rights",
+     0
+    ]
+   ],
+   "what": "Allows automatic union dues deduction in contracts again.",
+   "title": "Labor: collective bargaining; collective bargaining agreements that require the automatic deduction of union dues; remove prohibition against a district or inte",
+   "people": [
+    "mccann (voted yes)",
+    "mckinney (voted yes)",
+    "moss (voted yes)"
+   ]
+  },
+  "MI-SB185-2023": {
+   "tags": [
+    [
+     "union-rights",
+     0
+    ]
+   ],
+   "what": "Lets graduate assistants bargain as public employees.",
+   "title": "Labor: collective bargaining; definition of public employee in 1947 PA 336; remove exclusion of certain graduate assistants from. Amends sec. 1 of 1947 PA 336 (",
+   "people": [
+    "mccann (voted yes)",
+    "mckinney (voted yes)",
+    "moss (cosponsor, voted yes)"
+   ]
+  },
+  "MI-SB1167-2023": {
+   "tags": [
+    [
+     "union-rights",
+     0
+    ]
+   ],
+   "what": "Makes staffing levels a mandatory subject of bargaining.",
+   "title": "Labor: collective bargaining; minimum staffing levels within a bargaining unit; make a mandatory subject of bargaining. Amends secs. 11 & 15 of 1947 PA 336 (MCL",
+   "people": [
+    "mccann (voted yes)",
+    "moss (voted yes)"
+   ]
+  },
+  "MI-SB319-2025": {
+   "tags": [
+    [
+     "union-rights",
+     0
+    ]
+   ],
+   "what": "Makes staffing levels a mandatory subject of bargaining.",
+   "title": "Labor: collective bargaining; minimum staffing levels within a bargaining unit; make a mandatory subject of bargaining for certain public employees. Amends secs",
+   "people": [
+    "mccann (voted yes)",
+    "moss (voted yes)"
+   ]
+  },
+  "MI-SB116-2011": {
+   "tags": [
+    [
+     "union-rights",
+     1
+    ]
+   ],
+   "what": "Michigan's 2012 right-to-work law: bans required union fees.",
+   "title": "Labor; collective bargaining; requirement for agency fee for nonunion members; prohibit in bargaining agreements and as a condition of employment in the private",
+   "people": [
+    "mccann (voted no)"
+   ]
+  },
+  "MI-HB4054-2011": {
+   "tags": [
+    [
+     "union-rights",
+     1
+    ]
+   ],
+   "what": "Right-to-work zones.",
+   "title": "Local government; other; right-to-work zone; permit. Amends sec. 14 of 1939 PA 176 (MCL 423.14) & adds sec. 14a.",
+   "people": [
+    "mccann (voted no)"
+   ]
+  },
+  "MI-HB4059-2011": {
+   "tags": [
+    [
+     "union-rights",
+     1
+    ]
+   ],
+   "what": "Bans public contracts that pay union officials for union work.",
+   "title": "Labor; collective bargaining; public employer contracts that pay union officials for time conducting union business; prohibit. Amends sec. 10 of 1947 PA 336 (MC",
+   "people": [
+    "mccann (voted no)"
+   ]
+  },
+  "MI-HB4152-2011": {
+   "tags": [
+    [
+     "union-rights",
+     1
+    ]
+   ],
+   "what": "Freezes public employees' pay and benefits during contract talks.",
+   "title": "Labor; collective bargaining; wages and benefits for certain public employees; freeze during contract negotiations. Amends 1947 PA 336 (MCL 423.201 - 423.217) b",
+   "people": [
+    "mccann (voted no)"
+   ]
+  },
+  "MI-HB4006-2023": {
+   "tags": [
+    [
+     "abortion",
+     1
+    ]
+   ],
+   "what": "Repeals Michigan's 1931 abortion ban.",
+   "title": "Crimes: abortion; penalty for administering with intent to procure miscarriage and advertisement or sale of certain drugs; repeal. Repeals secs. 14 & 15 of 1931",
+   "people": [
+    "mccann (voted yes)",
+    "mckinney (voted yes)",
+    "moss (voted yes)"
+   ]
+  },
+  "MI-HB4949-2023": {
+   "tags": [
+    [
+     "abortion",
+     1
+    ]
+   ],
+   "what": "Reproductive Health Act: repeals abortion restrictions.",
+   "title": "Health: abortion; reproductive health act; create. Creates new act & repeals (See bill). TIE BAR WITH: SB 0474'23",
+   "people": [
+    "mccann (voted yes)",
+    "mckinney (voted yes)",
+    "moss (voted yes)"
+   ]
+  },
+  "MI-HB4109-2011": {
+   "tags": [
+    [
+     "abortion",
+     0
+    ]
+   ],
+   "what": "Bans partial-birth abortion.",
+   "title": "Health; abortion; partial-birth abortions; prohibit. Amends 1931 PA 328 (MCL 750.1 - 750.568) by adding sec. 90h.",
+   "people": [
+    "mccann (voted no)"
+   ]
+  },
+  "MI-SB160-2011": {
+   "tags": [
+    [
+     "abortion",
+     0
+    ]
+   ],
+   "what": "Bans partial-birth abortion.",
+   "title": "Health; abortion; partial-birth abortions; prohibit. Amends 1931 PA 328 (MCL 750.1 - 750.568) by adding sec. 90h.",
+   "people": [
+    "mccann (voted no)"
+   ]
+  },
+  "MI-HB4799-2011": {
+   "tags": [
+    [
+     "abortion",
+     0
+    ]
+   ],
+   "what": "Makes coercing someone into an abortion a crime.",
+   "title": "Crimes; other; coercing female to have an abortion against her will; prohibit, and provide penalties. Amends 1931 PA 328 (MCL 750.1 - 750.568) by adding sec. 21",
+   "people": [
+    "mccann (voted no)"
+   ]
+  },
+  "MI-HB4787-2015": {
+   "tags": [
+    [
+     "abortion",
+     0
+    ]
+   ],
+   "what": "Makes coercing someone into an abortion a crime.",
+   "title": "Crimes; other; coercing female to have an abortion against her will; prohibit, and provide penalties. Amends 1931 PA 328 (MCL 750.1 - 750.568) by adding sec. 21",
+   "people": [
+    "moss (voted no)"
+   ]
+  },
+  "MI-SB229-2019": {
+   "tags": [
+    [
+     "abortion",
+     0
+    ]
+   ],
+   "what": "Bans dismemberment abortion.",
+   "title": "Health: abortion; partial-birth abortion provision; modify to include dismemberment abortion. Amends sec. 90h of 1931 PA 328 (MCL 750.90h).",
+   "people": [
+    "mccann (voted no)",
+    "moss (voted no)"
+   ]
+  },
+  "MI-SB1198-2017": {
+   "tags": [
+    [
+     "abortion",
+     0
+    ]
+   ],
+   "what": "Keeps the physical exam requirement before an abortion.",
+   "title": "Health; abortion; physical examination requirements; eliminate sunset. Amends sec. 17017 of 1978 PA 368 (MCL 333.17017).",
+   "people": [
+    "moss (voted no)"
+   ]
+  },
+  "MI-HB4003-2023": {
+   "tags": [
+    [
+     "gender-identity-protections",
+     0
+    ]
+   ],
+   "what": "Adds sexual orientation and gender identity to the Elliott-Larsen Civil Rights Act.",
+   "title": "Civil rights: general discrimination; sexual orientation and gender identity or expression; include as categories protected under the Elliott-Larsen civil right",
+   "people": [
+    "mckinney (cosponsor, voted yes)"
+   ]
+  },
+  "MI-SB208-2021": {
+   "tags": [
+    [
+     "gender-identity-protections",
+     0
+    ]
+   ],
+   "what": "Adds sexual orientation and gender identity to the Elliott-Larsen Civil Rights Act.",
+   "title": "Civil rights: general discrimination; sexual orientation and gender identity or expression; include as categories protected under the Elliott-Larsen civil right",
+   "people": [
+    "mccann (sponsor)",
+    "moss (sponsor)"
+   ]
+  },
+  "MI-HB4619-2023": {
+   "tags": [
+    [
+     "gender-identity-protections",
+     0
+    ]
+   ],
+   "what": "Insurers may not deny coverage because of gender identity or sexual orientation.",
+   "title": "Insurance: insurers; denying coverage based on gender, gender identity, or sexual orientation or expression; prohibit. Amends sec. 2027 of 1956 PA 218 (MCL 500.",
+   "people": [
+    "mccann (voted yes)",
+    "mckinney (cosponsor, voted yes)",
+    "moss (voted yes)"
+   ]
+  },
+  "MI-HB4718-2023": {
+   "tags": [
+    [
+     "gender-identity-protections",
+     0
+    ]
+   ],
+   "what": "Bans the gay and trans panic defense.",
+   "title": "Criminal procedure: defenses; sexual orientation or gender identity of a victim as a defense to a crime; prohibit. Amends 1927 PA 175 (MCL 760.1 - 777.69) by ad",
+   "people": [
+    "mccann (voted yes)",
+    "mckinney (cosponsor, voted yes)",
+    "moss (voted yes)"
+   ]
+  },
+  "MI-HB4138-2023": {
+   "tags": [
+    [
+     "gun-purchase-limits",
+     0
+    ]
+   ],
+   "what": "Background checks for all gun purchases.",
+   "title": "Weapons: firearms; license or background check for purchase of firearms; require. Amends secs. 1, 2, 2a, 2b, 12 & 14a of 1927 PA 372 (MCL 28.421 et seq.).",
+   "people": [
+    "mccann (voted yes)",
+    "mckinney (cosponsor, voted yes)",
+    "moss (voted yes)"
+   ]
+  },
+  "MI-HB4146-2023": {
+   "tags": [
+    [
+     "gun-purchase-limits",
+     0
+    ]
+   ],
+   "what": "Bans buying a gun while under an extreme risk protection order.",
+   "title": "Weapons: firearms; purchase of firearms or obtaining a concealed pistol license; prohibit if individual has an extreme risk protection order. Amends secs. 2, 2b",
+   "people": [
+    "mccann (voted yes)",
+    "mckinney (cosponsor, voted yes)",
+    "moss (voted yes)"
+   ]
+  },
+  "MI-HB4145-2023": {
+   "tags": [
+    [
+     "gun-purchase-limits",
+     0
+    ]
+   ],
+   "what": "Extreme Risk Protection Order Act (red flag law).",
+   "title": "Civil procedure: injunctions; extreme risk protection order act; enact. Creates new act. TIE BAR WITH: HB 4146'23, HB 4147'23",
+   "people": [
+    "mckinney (cosponsor, voted yes)"
+   ]
+  },
+  "MI-SB156-2019": {
+   "tags": [
+    [
+     "gun-purchase-limits",
+     0
+    ]
+   ],
+   "what": "Extreme Risk Protection Order Act (red flag law).",
+   "title": "Civil procedure: injunctions; extreme risk protection order act; enact. Creates new act.",
+   "people": [
+    "moss (sponsor)"
+   ]
+  },
+  "MI-SB157-2019": {
+   "tags": [
+    [
+     "gun-purchase-limits",
+     0
+    ]
+   ],
+   "what": "Bans buying a gun while under an extreme risk protection order.",
+   "title": "Weapons: firearms; purchase of firearms; prohibit if individual has an extreme risk protection order. Amends secs. 2, 2b & 5b of 1927 PA 372 (MCL 28.422 et seq.",
+   "people": [
+    "moss (sponsor)"
+   ]
+  },
+  "MI-HB4714-2013": {
+   "tags": [
+    [
+     "medicaid-funding",
+     0
+    ]
+   ],
+   "what": "Healthy Michigan: expands Medicaid under the Affordable Care Act.",
+   "title": "Human services; medical services; medicaid eligibility expansion; provide for, and sunset under certain conditions. Amends secs. 105, 105a, 106, 107, 108 & 109c",
+   "people": [
+    "mccann (voted yes)"
+   ]
+  },
+  "MI-SB1033-2019": {
+   "tags": [
+    [
+     "medicaid-funding",
+     0
+    ]
+   ],
+   "what": "Medicaid for a year after giving birth.",
+   "title": "Human services: medical services; Medicaid coverage for postpartum women; provide for. Amends 1939 PA 280 (MCL 400.1 - 400.119b) by adding sec. 109n.",
+   "people": [
+    "mccann (sponsor)",
+    "moss (sponsor)"
+   ]
+  },
+  "MI-SB252-2021": {
+   "tags": [
+    [
+     "medicaid-funding",
+     0
+    ]
+   ],
+   "what": "Medicaid for a year after giving birth.",
+   "title": "Human services: medical services; Medicaid coverage for postpartum women; provide for. Amends 1939 PA 280 (MCL 400.1 - 400.119b) by adding sec. 109n.",
+   "people": [
+    "mccann (sponsor)",
+    "moss (sponsor)"
+   ]
+  },
+  "MI-HB4224-2023": {
+   "tags": [
+    [
+     "medicaid-work",
+     1
+    ]
+   ],
+   "what": "Repeals work requirements for Healthy Michigan Medicaid.",
+   "title": "Human services: medical services; workforce engagement requirements for Healthy Michigan plan; repeal. Repeals secs. 107a & 107b of 1939 PA 280 (MCL 400.107a & ",
+   "people": [
+    "mckinney (cosponsor, voted yes)"
+   ]
+  },
+  "MI-SB168-2019": {
+   "tags": [
+    [
+     "minimum-wage",
+     0
+    ]
+   ],
+   "what": "Raises the minimum wage, including for tipped workers.",
+   "title": "Labor; hours and wages; minimum wage; increase and modify for tipped employees. Amends secs. 4 & 4d of 2018 PA 337 (MCL 408.934 & 408.934d).",
+   "people": [
+    "mccann (sponsor)",
+    "moss (sponsor)"
+   ]
+  },
+  "MI-SB1171-2017": {
+   "tags": [
+    [
+     "minimum-wage",
+     1
+    ]
+   ],
+   "what": "The 2018 lame-duck law that slowed the minimum wage increases voters were set to pass.",
+   "title": "Labor; hours and wages; minimum wage for tipped employees; modify. Amends secs. 3, 4, 4a, 4d, 10 & 15 of 2018 PA 337 (MCL 408.933 et seq.).",
+   "people": [
+    "moss (voted no)"
+   ]
+  },
+  "MI-SB271-2023": {
+   "tags": [
+    [
+     "climate-regulations",
+     0
+    ]
+   ],
+   "what": "100% clean energy by 2040, with higher renewable targets.",
+   "title": "Energy: alternative sources; energy storage, clean energy, and increased renewable energy; set targets for. Amends title, heading of subpt. A of pt. 2, secs. 1,",
+   "people": [
+    "mccann (voted yes)",
+    "mckinney (voted yes)",
+    "moss (cosponsor, voted yes)"
+   ]
+  },
+  "MI-HB4983-2023": {
+   "tags": [
+    [
+     "automatic-registration",
+     0
+    ]
+   ],
+   "what": "Automatic voter registration (carrying out Proposal 3).",
+   "title": "Elections: registration; automatic voter registration; modify. Amends secs. 493a, 500a & 501 of 1954 PA 116 (MCL 168.493a et seq.) & adds sec. 493b. TIE BAR WIT",
+   "people": [
+    "mccann (voted yes)",
+    "mckinney (voted yes)",
+    "moss (voted yes)"
+   ]
+  },
+  "MI-HB5061-2011": {
+   "tags": [
+    [
+     "voter-id",
+     0
+    ]
+   ],
+   "what": "Photo ID required to get an absentee ballot.",
+   "title": "Elections; absent voters; photograph identification; require when obtaining an absentee ballot, require certain reporting by local clerks concerning registratio",
+   "people": [
+    "mccann (voted no)"
+   ]
+  },
+  "MI-SB323-2021": {
+   "tags": [
+    [
+     "equal-pay",
+     0
+    ]
+   ],
+   "what": "Higher damages for unequal pay.",
+   "title": "Civil rights: employment discrimination; actions for unequal pay; increase damages, and modify accrual date of claims. Amends sec. 801 of 1976 PA 453 (MCL 37.28",
+   "people": [
+    "mccann (sponsor)",
+    "moss (sponsor)"
+   ]
+  },
+  "MI-SB329-2019": {
+   "tags": [
+    [
+     "equal-pay",
+     0
+    ]
+   ],
+   "what": "Higher damages for unequal pay.",
+   "title": "Civil rights: employment discrimination; actions for unequal pay; increase damages, and modify accrual date of claims. Amends sec. 801 of 1976 PA 453 (MCL 37.28",
+   "people": [
+    "mccann (sponsor)",
+    "moss (sponsor)"
+   ]
+  }
+ }
+}

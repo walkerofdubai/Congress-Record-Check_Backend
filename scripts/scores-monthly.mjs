@@ -1,14 +1,14 @@
 // The monthly recalculation, run after the month's review: recalculates the grades the profiles show from the site's
-// own files, Keeps Their Word, Shows Up and People First (LOGGED_GRADES in public/scoring.js), for everyone graded: the
+// own files, Trustworthy, Effectiveness and Working Families First (LOGGED_GRADES in public/scoring.js), for everyone graded: the
 // reviewed profiles and every senator's and House member's basic profile. It uses the page's own code and files
 // (gradedPeople, sixContext and makeScorer in public/scoring.js, with research.json, senate.json, house.json,
-// attendance.json, get-it-done.json, conflicts.json, group-ratings.json, the committee files and vote-party.json), so a
+// attendance.json, get-it-done.json, across.json, conflicts.json, group-ratings.json, the committee files and vote-party.json), so a
 // logged grade is the one the page shows. It reruns the Money & Influence timing flags too, and adds an entry to
 // public/score-log.json saying which grade moved, by how much and why.
-// Not logged: Big Money Independence, and Plays by the Rules once a profile has read the refresh's trade records, since both also use the
+// Not logged: Big Money Independence, and Ethics Record once a profile has read the refresh's trade records, since both also use the
 // refresh's saved records; Ideology, which is a position, not a grade; and Your match, which depends on each visitor.
 // Entries marked formula "retired" logged the grades the six scores replaced (Promises delivered, Ethics and the earlier
-// People First formula). They are kept as they were, and a new entry is compared only with the last one of its formula.
+// Working Families First formula). They are kept as they were, and a new entry is compared only with the last one of its formula.
 //   npm run scores:monthly               write this month's entry (a second run on the same day replaces it)
 //   npm run scores:monthly -- --dry-run  print the changes without writing
 import fs from 'node:fs';
@@ -16,7 +16,7 @@ import crypto from 'node:crypto';
 import {pathToFileURL} from 'node:url';
 import {ETHICS_COST,CASE_KIND,CASE_AGE,INDEX_COST,INSIDER,DODGER,LATE_DAYS,WEIGHT,MIN_CHECKS,MIN_PVP_ACTIONS,CORP_COMPROMISED} from '../public/grades.js';
 import {makeScorer,gradedPeople,sixContext,LOGGED_GRADES} from '../public/scoring.js';
-import {PEOPLE_FIRST} from '../public/six-scores.js';
+import {PEOPLE_FIRST,EFFECTIVENESS,ACROSS_MIN,TRUSTWORTHY,TRUTH_POINTS} from '../public/six-scores.js';
 import {SHOWING_UP_PER_POINT,SHOWING_UP_MIN_VOTES,GET_IT_DONE_MIN_BILLS,SHOWING_UP_PARTS} from '../public/integrity.js';
 import {timingFlags,SWING,WINDOW_MONTHS,TOP_DONORS} from '../public/influence.js';
 
@@ -36,19 +36,20 @@ export function personScores(s,scorer,history,ctx={}){
     for(const g of s.funderPos||[]){const series={};for(const [m,v] of (h[g.key]||{}).c||[])series[m]=(series[m]||0)+v;
       flags+=timingFlags(g.org,series,(g.compared||[]).map(c=>({date:c.date,match:c.match})),through).length;}}
   return {
-    word:{pct:x.word.pct,kept:w.kept,half:w.half,broken:w.broken+(w.alleged||0),counted:w.clear},
-    showsup:{pct:u.pct,missed:a.complete?a.missed:null,votes:a.complete?a.votes:null,getItDone:d.complete?round1(d.value):null},
+    word:{pct:x.word.pct,kept:w.kept,half:w.half,broken:w.broken+(w.alleged||0),counted:w.clear,claims:x.word.truth?.n||0,truth:x.word.truth?.pct??null},
+    showsup:{pct:u.pct,missed:a.complete?a.missed:null,votes:a.complete?a.votes:null,getItDone:d.complete?round1(d.value):null,across:u.across?.complete?round1(u.across.value):null},
     // Counts of actions on each side (each one is weighted by its bill's strength in the grade itself).
-    peoplefirst:{pct:pf.pct,people:pf.v?.nPeople??0,profit:pf.v?.nProfit??0,actions:pf.v?.n??0,cci:pf.cci?.index??null},
+    // A provisional Working Families First (too few scored actions for a grade) logs its number, marked, so the log stays continuous.
+    peoplefirst:{pct:pf.pct??pf.provisional?.pct??null,...(pf.provisional?{provisional:true}:{}),people:pf.v?.nPeople??0,profit:pf.v?.nProfit??0,actions:pf.v?.n??0,cci:pf.cci?.index??null},
     flags,
   };
 }
-export const NAMES={word:'Keeps Their Word',showsup:'Shows Up',peoplefirst:'People First',promises:'Promises delivered (retired)',ethics:'Ethics (retired)',pvp:'People First (earlier formula)'};
+export const NAMES={word:'Trustworthy',showsup:'Effectiveness',peoplefirst:'Working Families First',promises:'Promises delivered (retired)',ethics:'Ethics (retired)',pvp:'People First (earlier formula)'};
 // The counts behind each grade, as [field, one, several], for the reason given with each change. The retired grades'
 // are kept so their entries still read.
 const PARTS={
   word:[['kept','kept promise','kept promises'],['half','partly kept or changed promise','partly kept or changed promises'],['broken','contradicted promise','contradicted promises'],['counted','counted check','counted checks']],
-  showsup:[['missed','missed roll call','missed roll calls'],['votes','roll call on record','roll calls on record'],['getItDone','Get It Done point','Get It Done points']],
+  showsup:[['missed','missed roll call','missed roll calls'],['votes','roll call on record','roll calls on record'],['getItDone','Get It Done point','Get It Done points'],['across','Working Across the Aisle point','Working Across the Aisle points']],
   peoplefirst:[['people','action for working people','actions for working people'],['profit','action for the wealthy and corporations','actions for the wealthy and corporations'],['cci','Corporation Compromised point','Corporation Compromised points']],
   promises:[['kept','kept promise','kept promises'],['half','partly kept or changed promise','partly kept or changed promises'],['broken','contradicted promise','contradicted promises'],['counted','counted check','counted checks']],
   ethics:[['finding','confirmed finding','confirmed findings'],['open','open investigation','open investigations'],['closed','investigation closed without a finding','investigations closed without a finding'],['allegation','unresolved allegation','unresolved allegations'],['late','late disclosure','late disclosures'],['conflict','committee-conflict trade','committee-conflict trades'],
@@ -73,21 +74,21 @@ export function compare(before,after){
   for(const id of Object.keys(before||{}))if(!after[id])changes.push({id,grade:'all',from:null,to:null,why:'No longer profiled'});
   return changes.filter(c=>!(c.from===undefined&&c.to===null&&c.why==='First recorded score'));
 }
-// files: the parsed senate.json, house.json, attendance.json, get-it-done.json, conflicts.json, group-ratings.json,
+// files: the parsed senate.json, house.json, attendance.json, get-it-done.json, across.json, conflicts.json, group-ratings.json,
 // promises.json and lobbied-bills.json.
 export function buildEntry(research,committees,sectors,history,config,date,tallies=null,files={}){
-  const scorer=makeScorer(research,committees,sectors.committees||{},tallies),ctx=sixContext({...files,today:date});
+  const scorer=makeScorer(research,committees,sectors.committees||{},tallies,{statePvp:files.statePvp||null}),ctx=sixContext({...files,today:date});
   const people=gradedPeople(research,{senate:files.senate?.senators||[],house:files.house?.members||[]});
   const scores=Object.fromEntries(people.map(s=>[s.id,personScores(s,scorer,history,ctx)]));
   return {date,formula:SIX,grades:LOGGED_GRADES,reviewedAt:config.reviewedAt,research:crypto.createHash('sha256').update(JSON.stringify(research)).digest('hex').slice(0,12),
-    rules:{MIN_CHECKS,MIN_PVP_ACTIONS,PEOPLE_FIRST,SHOWING_UP_PER_POINT,SHOWING_UP_MIN_VOTES,GET_IT_DONE_MIN_BILLS,SHOWING_UP_PARTS,CORP_COMPROMISED,SWING,WINDOW_MONTHS,TOP_DONORS},scores};
+    rules:{MIN_CHECKS,MIN_PVP_ACTIONS,TRUSTWORTHY,TRUTH_POINTS,PEOPLE_FIRST,SHOWING_UP_PER_POINT,SHOWING_UP_MIN_VOTES,GET_IT_DONE_MIN_BILLS,SHOWING_UP_PARTS,EFFECTIVENESS,ACROSS_MIN,CORP_COMPROMISED,SWING,WINDOW_MONTHS,TOP_DONORS},scores};
 }
 // The files the page scores with, as buildEntry takes them (a missing one is null, as on the page).
-export const sixFiles=()=>({senate:readIf('public/senate.json'),house:readIf('public/house.json'),attendance:readIf('public/attendance.json'),
-  getItDone:readIf('public/get-it-done.json'),conflicts:readIf('public/conflicts.json'),ratings:readIf('public/group-ratings.json'),promises:readIf('public/promises.json'),lobbying:readIf('public/lobbied-bills.json')});
+export const sixFiles=()=>({statePvp:readIf('public/state-pvp.json'),senate:readIf('public/senate.json'),house:readIf('public/house.json'),attendance:readIf('public/attendance.json'),
+  getItDone:readIf('public/get-it-done.json'),across:readIf('public/across.json'),truth:readIf('public/truth.json'),conflicts:readIf('public/conflicts.json'),ratings:readIf('public/group-ratings.json'),promises:readIf('public/promises.json'),lobbying:readIf('public/lobbied-bills.json')});
 // The entry before this one to compare with: the latest of the same formula, not from today.
 export const previousOf=(entries,entry)=>entries.filter(e=>e.date!==entry.date&&formulaOf(e)===formulaOf(entry)).at(-1)||null;
-export const ABOUT='Monthly recalculations, after review, of the grades the profiles show from the site\'s own files (Keeps Their Word, Shows Up and People First), for the reviewed profiles and every senator\'s and House member\'s basic profile, with every change and why. Entries marked "retired" logged the grades the six scores replaced (Promises delivered, Ethics and the earlier People First formula) and are kept as they were. Written by scripts/scores-monthly.mjs; newest last.';
+export const ABOUT='Monthly recalculations, after review, of the grades the profiles show from the site\'s own files (Trustworthy, Effectiveness and Working Families First), for the reviewed profiles and every senator\'s and House member\'s basic profile, with every change and why. Entries marked "retired" logged the grades the six scores replaced (Promises delivered, Ethics and the earlier People First formula) and are kept as they were. Written by scripts/scores-monthly.mjs; newest last.';
 
 // The log file: one entry per line keeps it reviewable as a diff.
 export const logText=log=>`{"about":${JSON.stringify(log.about)},"entries":[\n${log.entries.map(e=>JSON.stringify(e)).join(',\n')}\n]}\n`;

@@ -1,0 +1,24 @@
+{
+ "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
+ "person": "whitehouse",
+ "name": "Sheldon Whitehouse",
+ "built": "2026-12-02",
+ "claims": [
+  {
+   "claim": "\"One unnamed donor gave $17 million to the Leo-affiliated Judicial Crisis Network to block the nomination of Judge Merrick Garland and to support Gorsuch; then a donor — perhaps the same one — gave another $17 million to prop up Kavanaugh.\"",
+   "claimant": "Sheldon Whitehouse, D-R.I.",
+   "date": "2019-09-06",
+   "publisher": "PolitiFact",
+   "rating": "True",
+   "url": "https://politifact.com/factchecks/2019/sep/11/sheldon-whitehouse/its-true-millions-dark-money-has-been-spent-tilt-c/"
+  },
+  {
+   "claim": "\"Now that we have this deficit problem we caused with this tax\nbill, they turn around and they say they have got to get rid\nof Medicare, Medicaid and Social Security.\"",
+   "claimant": "Sheldon Whitehouse",
+   "date": "2018-10-23",
+   "publisher": "The Washington Post",
+   "rating": "Four Pinocchios",
+   "url": "https://www.washingtonpost.com/politics/2018/10/23/are-republicans-seeking-get-rid-medicare-medicaid-social-security/"
+  }
+ ]
+}

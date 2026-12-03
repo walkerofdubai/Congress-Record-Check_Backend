@@ -1,0 +1,96 @@
+{
+ "about": "Tags for the people closest to a Keeps Their Word grade (two decided promises), picked by hand the same way, from campaign websites and from floor speeches saved by the local refresh (data/collected-statements/), which the automatic check doesn't read: {person: {question: [[side, quote, date, link, where, confidence]]}}. Waiting for approval.",
+ "status": "approved 2026-12-01: 7 tags moved into data/question-statements.json; Schumer’s gun-purchase-limits tag (2026-05-11) left out at the owner’s choice: a party leader rarely cosponsors, and the allegedly-broken rule has no exception for leaders",
+ "people": {
+  "kaptur": {
+   "abortion": [
+    [
+     1,
+     "Marcy opposes a national abortion ban, especially a ban that would not make exceptions for rape, incest or life of the mother.",
+     "2024-11-05",
+     "https://web.archive.org/web/20241105135634/https://marcykaptur.com/priorities/",
+     "Campaign website, 2024: Marcy’s Priorities - Marcy Kaptur",
+     "high"
+    ]
+   ],
+   "ukraine-aid": [
+    [
+     0,
+     "I will ask my colleagues who oppose assistance to Ukraine: Have their lives perhaps been too comfortable?",
+     "2024-04-12",
+     "https://www.govinfo.gov/app/details/CREC-2024-04-12/CREC-2024-04-12-pt1-PgH2361-6",
+     "Floor speech, Congressional Record: Addressing U.S.-Japan Trade Deficits",
+     "high"
+    ]
+   ],
+   "medicaid-funding": [
+    [
+     0,
+     "We can't allow Republicans to cut education, cut Medicare, cut Social Security, cut Medicaid, which serve the elderly and the ill.",
+     "2017-10-26",
+     "https://www.govinfo.gov/app/details/CREC-2017-10-26/CREC-2017-10-26-pt1-PgH8260-5",
+     "Floor speech, Congressional Record: Let'S Work on Bipartisan Tax Reform",
+     "high"
+    ]
+   ]
+  },
+  "pappas": {
+   "dense-housing": [
+    [
+     0,
+     "I will continue to ensure Washington provides the help our communities need to modernize zoning and the financial tools that will make more projects viable.",
+     "2024-11-05",
+     "https://web.archive.org/web/20241105165836/https://www.chrispappas.org/issues",
+     "Campaign website, 2024: On the Issues — Chris Pappas for Congress",
+     "high"
+    ]
+   ],
+   "gun-purchase-limits": [
+    [
+     0,
+     "I’ll continue to fight for commonsense reforms to protect our communities from gun violence.",
+     "2024-11-05",
+     "https://web.archive.org/web/20241105165836/https://www.chrispappas.org/issues",
+     "Campaign website, 2024: On the Issues — Chris Pappas for Congress",
+     "high"
+    ]
+   ],
+   "chips-industry": [
+    [
+     0,
+     "I will offer an amendment later today that strengthens provisions that support domestic manufacturing and American small businesses.",
+     "2022-02-02",
+     "https://www.govinfo.gov/app/details/CREC-2022-02-02/CREC-2022-02-02-pt1-PgH346-8",
+     "Floor speech, Congressional Record: Make More Things in America",
+     "high"
+    ]
+   ]
+  },
+  "barr": {
+   "licensing-reform": [
+    [
+     0,
+     "We are going to be proposing ideas about eliminating overly restrictive occupational licensing requirements and giving workers greater flexibility in the way they are compensated, to choose comp time as opposed to just overtime.",
+     "2020-09-22",
+     "https://www.govinfo.gov/app/details/CREC-2020-09-22/CREC-2020-09-22-pt1-PgH4648-2",
+     "Floor speech, Congressional Record: Unleashing the Spirit of the American Dream",
+     "high"
+    ]
+   ]
+  }
+ },
+ "leftOut": {
+  "schumer": {
+   "gun-purchase-limits": [
+    [
+     0,
+     "Chuck Schumer supports passing the bipartisan legislation known as H.R. 8, which would require background checks on all gun sales and close the gun show and online loopholes.",
+     "2026-05-11",
+     "https://web.archive.org/web/20260511015611/https://www.chuckschumer.com/issues/gun-violence/",
+     "Campaign website, 2026: Gun Violence Prevention - Chuck Schumer for Senate",
+     "high"
+    ]
+   ]
+  }
+ }
+}

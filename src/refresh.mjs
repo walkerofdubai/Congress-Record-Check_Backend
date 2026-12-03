@@ -48,7 +48,9 @@ async function applySeed(db,seed) {
 // the signature changes and the missing jobs are added, without touching existing ones.
 // House members with a basic profile (light: true, scripts/build-house.mjs) get the lighter set: their cosponsored
 // bills and their House disclosures here, and their sponsored bills and campaign committee and totals in addPerson.
-export const LIGHT_KINDS=new Set(['cosponsored','trades-house','net-worth-house']);
+// The state legislative feeds are in it too: they read only those who served in a state legislature, which for a light
+// entry is a member-elect's (elect: true, scripts/build-members-elect.mjs), their only jobs until they take office.
+export const LIGHT_KINDS=new Set(['cosponsored','trades-house','net-worth-house','state-openstates','state-legiscan']);
 const feedJobs=()=>{const light=new Set(config.people.filter(p=>p.light).map(p=>p.id));
   return FEED_KINDS.flatMap(kind=>FEEDS[kind].jobs(config).filter(j=>!light.has(j.subject)||LIGHT_KINDS.has(kind)).map(j=>({...j,kind})));};
 const hash=text=>{let h=0;for(const c of text)h=(Math.imul(h,31)+c.charCodeAt(0))|0;return (h>>>0).toString(36);};
@@ -81,7 +83,10 @@ async function ensureFeeds(db){
   const version=await statement(db,"SELECT value FROM metadata WHERE key='feeds-version'").first();
   if(version?.value!==String(FEEDS_VERSION)){
     const kinds=FEED_KINDS.filter(k=>FEEDS[k].rereadOnUpgrade);
-    if(kinds.length)await statement(db,`UPDATE jobs SET next_due=0 WHERE kind IN (${kinds.map(()=>'?').join(',')}) AND status!='running'`,...kinds).run();
+    // The full profiles' checks first (due at 0), then the basic profiles' (due at 1, still due now): a re-read of every
+    // House member's reports takes hours at the House Clerk's pace, and the full profiles are the ones the pages grade.
+    const light=config.people.filter(p=>p.light).map(p=>p.id);
+    if(kinds.length)await statement(db,`UPDATE jobs SET next_due=CASE WHEN subject IN (SELECT value FROM json_each(?)) THEN 1 ELSE 0 END WHERE kind IN (${kinds.map(()=>'?').join(',')}) AND status!='running'`,JSON.stringify(light),...kinds).run();
     await statement(db,"INSERT OR REPLACE INTO metadata(key,value) VALUES('feeds-version',?)",String(FEEDS_VERSION)).run();
   }
   // A roll call is read once, with the positions of the people configured then. When someone who votes in that chamber
@@ -373,7 +378,7 @@ export async function getStatus(env) {
     history:(await statement(env.DB,'SELECT job_id,status,at,message,row_count FROM refresh_history ORDER BY id DESC LIMIT 120').all()).results};
 }
 const GLOBAL_KINDS=FEED_KINDS.filter(k=>FEEDS[k].scope==='global');
-// The lobbying counts for each key bill, for the People First bill scores.
+// The lobbying counts for each key bill, for the Working Families First bill scores.
 export async function getBills(env){
   const rows=(await statement(env.DB,"SELECT j.subject,s.payload,s.updated_at FROM snapshots s JOIN jobs j ON j.id=s.job_id WHERE j.kind='bill-lobbying'").all()).results;
   const co=await statement(env.DB,"SELECT s.payload,s.updated_at FROM snapshots s WHERE s.job_id='lobby-coalitions'").first();

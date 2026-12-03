@@ -1,0 +1,40 @@
+{
+ "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
+ "person": "banks",
+ "name": "Jim Banks",
+ "built": "2026-12-02",
+ "claims": [
+  {
+   "claim": "Says he is the ‘ranking member’ of the House select committee investigating the Jan. 6 attack on the U.S. Capitol.",
+   "claimant": "Jim Banks",
+   "date": "2021-09-16",
+   "publisher": "PolitiFact",
+   "rating": "False",
+   "url": "https://politifact.com/factchecks/2021/oct/25/jim-banks/indiana-congressman-signed-letter-top-republican-j/"
+  },
+  {
+   "claim": "\"Because of the negligence, the hasty and incompetent withdrawal led by this commander in chief, all of the $85 billion dollar’s worth of equipment has been left behind and fallen into the hands of the Taliban.\"",
+   "claimant": "Jim Banks",
+   "date": "2021-08-30",
+   "publisher": "FactCheck.org",
+   "rating": "Exaggerates",
+   "url": "https://www.factcheck.org/2021/09/republicans-inflate-cost-of-taliban-seized-u-s-military-equipment/"
+  },
+  {
+   "claim": "\"Nancy Pelosi, the speaker of the House, has more control and authority and responsibility over the leadership of the Capitol Police than anyone else in the United States Capitol. So ... she is ultimately responsible for the breakdown of security at the Capitol that happened on January 6th.\"",
+   "claimant": "Jim Banks",
+   "date": "2021-07-29",
+   "publisher": "FactCheck.org",
+   "rating": "Distorts the Facts",
+   "url": "https://www.factcheck.org/2021/07/republicans-shaky-no-evidence-attempt-to-cast-blame-on-pelosi-for-jan-6/"
+  },
+  {
+   "claim": "“The problem isn’t guns and it isn’t COVID either. It’s violent rioting and the Defund the Police movement, both of which were supported, financially and rhetorically, by the Biden admin.”",
+   "claimant": "Jim Banks",
+   "date": "2021-06-29",
+   "publisher": "The Washington Post",
+   "rating": "Four Pinocchios",
+   "url": "https://www.washingtonpost.com/politics/2021/06/29/continuing-gop-fiction-that-president-biden-supports-defunding-police/"
+  }
+ ]
+}

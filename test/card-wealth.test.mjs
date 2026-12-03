@@ -39,7 +39,22 @@ test('Big Money Independence on the cards: the records the profile reads, trimme
   assert.deepEqual(b.snapshot.assets.map(a=>a.name),['Apple Inc. (AAPL)','Microsoft Corp'],'stocks only');
   assert.deepEqual(b.trades,{rows:[['2025-03-01',1001,15000,null]],covered:true,why:null},'this cycle\'s official trades');
   assert.match(cardBmi(own,{chamber:'S',job:{status:'ready',stale:true},cycle:2026}).trades.why,/hasn't finished/);
+  // A complete read stays counted for two weeks while the daily re-read waits, runs or fails, with the day it was read.
+  const day=n=>new Date(Date.now()-n*864e5).toISOString();
+  const recent=cardBmi(own,{chamber:'S',job:{status:'pending',stale:true,last_success:day(3)},cycle:2026}).trades;
+  assert.equal(recent.covered,true);assert.equal(recent.asOf,day(3).slice(0,10));
+  assert.equal(cardBmi(own,{chamber:'S',job:{status:'error',stale:true,last_success:day(5),error:'eFD refused'},cycle:2026}).trades.covered,true);
+  assert.match(cardBmi(own,{chamber:'S',job:{status:'error',stale:true,last_success:day(20),error:'eFD refused'},cycle:2026}).trades.why,/eFD refused/);
+  assert.match(cardBmi(own,{chamber:'S',job:{status:'pending',stale:true,last_success:day(20)},cycle:2026}).trades.why,/last read in full on .*, over 14 days ago/);
   assert.match(cardBmi({},{chamber:'H',job,cycle:2026}).trades.why,/haven't been read/);
   assert.match(cardBmi({'trades-house':{rows:[],unread:['x','y']}},{chamber:'H',job,cycle:2026}).trades.why,/2 trade reports were filed on paper/);
   assert.equal(cardBmi({},{chamber:'H'}).snapshot,null);
+});
+test('a report that couldn\'t be read is never a $0 net worth, on the card or as the year before',async()=>{
+  const paper=annual({low:0,high:0,assets:[],debts:[],unreadable:true,history:[{year:2025,low:0,high:0,unreadable:true},{year:2024,low:0,high:0,unreadable:true}]});
+  assert.deepEqual(cardWealth({'net-worth-house':paper},{cycle:2026}).netWorth,{year:2025,unreadable:true,url:'https://efdsearch.senate.gov/x'});
+  const w=cardWealth({'net-worth-house':annual({history:[{year:2025,low:1100000,high:3600000},{year:2024,low:0,high:0,unreadable:true},{year:2023,low:800000,high:2000000}]})},{cycle:2026});
+  assert.deepEqual(w.netWorth.was,{year:2023,low:800000,high:2000000},'an unreadable year is skipped');
+  const app=(await import('node:fs')).readFileSync(new URL('../public/app.js',import.meta.url),'utf8');
+  assert.match(app,/:nw\?\.unreadable\?na\('Can\\'t read','Net worth'/);
 });

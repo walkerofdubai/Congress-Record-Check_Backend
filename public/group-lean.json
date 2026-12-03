@@ -1,6 +1,6 @@
 {
  "about": "Each group's lean, from which party its PAC gifts and campaign spending helped (FEC bulk files). See scripts/build-group-lean.mjs.",
- "built": "2026-11-17",
+ "built": "2026-12-01",
  "cycles": [
   "2022",
   "2024",
@@ -30,12 +30,12 @@
    "lean": "democrat",
    "rShare": 0,
    "R": 0,
-   "D": 426000
+   "D": 2026767
   },
   "cfg": {
    "lean": "republican",
    "rShare": 99.3,
-   "R": 66391689,
+   "R": 66461639,
    "D": 477766
   },
   "chamber": {
@@ -60,7 +60,7 @@
    "lean": "democrat",
    "rShare": 0,
    "R": 650,
-   "D": 87461327
+   "D": 87537706
   },
   "nfib": {
    "lean": "republican",
@@ -84,13 +84,13 @@
    "lean": "democrat",
    "rShare": 0,
    "R": 24,
-   "D": 15558584
+   "D": 19019952
   },
   "rffa": {
    "lean": "democrat",
    "rShare": 0,
    "R": 0,
-   "D": 3685708
+   "D": 3859853
   },
   "scf": {
    "lean": "republican",
@@ -106,28 +106,28 @@
   },
   "heritage": {
    "lean": "republican",
-   "rShare": 99.1,
-   "R": 26011694,
+   "rShare": 99.2,
+   "R": 31144769,
    "D": 235910
   },
   "fairshake": {
    "lean": "bipartisan",
    "rShare": 100,
    "why": "Only its Republican-side super PAC (Defend American Jobs) is tracked here; the Fairshake network also runs Protect Progress, which backs Democrats.",
-   "R": 88819016,
+   "R": 113158176,
    "D": 0
   },
   "edf": {
    "lean": "democrat",
-   "rShare": 2.8,
-   "R": 512703,
-   "D": 17630350
+   "rShare": 2.7,
+   "R": 752309,
+   "D": 26687297
   },
   "nrdc": {
    "lean": "democrat",
    "rShare": 0,
    "R": 0,
-   "D": 6072878
+   "D": 10547806
   },
   "cffe": {
    "lean": "democrat",
@@ -139,7 +139,7 @@
    "lean": "democrat",
    "rShare": 0,
    "R": 0,
-   "D": 54632148
+   "D": 57411881
   },
   "acu": {
    "lean": "bipartisan",
@@ -155,15 +155,15 @@
   },
   "aha": {
    "lean": "bipartisan",
-   "rShare": 50.4,
-   "R": 4300544,
-   "D": 4225279
+   "rShare": 50.1,
+   "R": 4327044,
+   "D": 4318279
   },
   "ama": {
    "lean": "bipartisan",
    "rShare": 41.1,
-   "R": 1589000,
-   "D": 2278563
+   "R": 1664500,
+   "D": 2389563
   },
   "aba": {
    "lean": "bipartisan",
@@ -173,9 +173,9 @@
   },
   "mba": {
    "lean": "bipartisan",
-   "rShare": 55.6,
-   "R": 1867750,
-   "D": 1492247
+   "rShare": 55.3,
+   "R": 1932750,
+   "D": 1560747
   },
   "icba": {
    "lean": "bipartisan",
@@ -229,15 +229,15 @@
  "ratings": {
   "heritage": {
    "lean": "republican",
-   "rShare": 99.1,
-   "R": 26011694,
+   "rShare": 99.2,
+   "R": 31144769,
    "D": 235910,
    "same": "heritage"
   },
   "clubforgrowth": {
    "lean": "republican",
    "rShare": 99.3,
-   "R": 66391689,
+   "R": 66461639,
    "D": 477766,
    "same": "cfg"
   },
@@ -285,16 +285,16 @@
   },
   "edf": {
    "lean": "democrat",
-   "rShare": 2.8,
-   "R": 512703,
-   "D": 17630350,
+   "rShare": 2.7,
+   "R": 752309,
+   "D": 26687297,
    "same": "edf"
   },
   "nrdc": {
    "lean": "democrat",
    "rShare": 0,
    "R": 0,
-   "D": 6072878,
+   "D": 10547806,
    "same": "nrdc"
   },
   "aflcio": {
@@ -350,7 +350,7 @@
    "lean": "democrat",
    "rShare": 0,
    "R": 24,
-   "D": 15558584,
+   "D": 19019952,
    "same": "ppaf"
   },
   "hrc": {
@@ -376,14 +376,14 @@
    "lean": "democrat",
    "rShare": 0,
    "R": 650,
-   "D": 87461327,
+   "D": 87537706,
    "same": "lcv"
   },
   "rfa": {
    "lean": "democrat",
    "rShare": 0,
    "R": 0,
-   "D": 3685708,
+   "D": 3859853,
    "same": "rffa"
   },
   "goa": {
@@ -400,7 +400,7 @@
    "lean": "democrat",
    "rShare": 0,
    "R": 0,
-   "D": 426000,
+   "D": 2026767,
    "same": "ara"
   },
   "nssf": {

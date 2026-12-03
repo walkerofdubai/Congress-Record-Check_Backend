@@ -2,7 +2,7 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "alme",
  "name": "Kurt Alme",
- "built": "2026-11-06",
+ "built": "2026-12-01",
  "sites": [
   "https://almeforsenate.com/"
  ],
@@ -14,9 +14,34 @@
    "year": 2026,
    "electionDay": "2026-11-03",
    "site": "https://almeforsenate.com/",
-   "saved": false,
-   "error": "The operation was aborted due to timeout",
-   "pages": [],
+   "saved": true,
+   "capture": {
+    "date": "2026-11-02",
+    "url": "https://web.archive.org/web/20261102173838/https://almeforsenate.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20261102173838/https://almeforsenate.com/",
+     "original": "https://almeforsenate.com/",
+     "date": "2026-11-02",
+     "title": "Home - Alme for Senate",
+     "text": "Meet Kurt Alme\nKurt was born in Great Falls and graduated from high school in Miles City. Growing up across Montana taught him the values of hard work, faith, and service. Kurt spent his career serving Montanans as a prosecutor, budget watchdog, and public servant. Over the years that's meant balancing the state's budget, cutting taxes for working families, cracking down on crime, and defending our values.\nMontana is his home. Now he's running for U.S. Senate to make life more affordable, keep our communities safe, and protect our Montana way of life. Get to know the man behind the record. Learn more about Kurt Alme.\nProudly Endorsed By:\n## There is no strife\nIt is for these reasons that I regard the decision last year to shift our efforts in space from low to high gear as among the most important decisions that will be made during my incumbency in the office of the Presidency.\n## There is no strife\nIt is for these reasons that I regard the decision last year to shift our efforts in space from low to high gear as among the most important decisions that will be made during my incumbency in the office of the Presidency.\n## There is no strife\nIt is for these reasons that I regard the decision last year to shift our efforts in space from low to high gear as among the most important decisions that will be made during my incumbency in the office of the Presidency.\n## There is no strife\nIt is for these reasons that I regard the decision last year to shift our efforts in space from low to high gear as among the most important decisions that will be made during my incumbency in the office of the Presidency.\nSee All Priorities\nUpdates from Kurt\nAlme leads by 16 as Bodnar consolidates\nOctober 19, 2026\nKurt Alme Raises More than $1.8 Million in Third Quarter\nOctober 16, 2026\nPresident Trump in Montana with Kurt Alme\nOctober 14, 2026"
+    },
+    {
+     "url": "https://web.archive.org/web/20261029104746/https://almeforsenate.com/priorities/",
+     "original": "https://almeforsenate.com/priorities/",
+     "date": "2026-10-29",
+     "title": "Priorities - Alme for Senate",
+     "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.\nSed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora incidunt ut labore et dolore magnam aliquam quaerat voluptatem.\n## Placeholder Text\nLorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.\n## Placeholder Text\nLorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.\n## Placeholder Text\nLorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.\n## Placeholder Text\nLorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur."
+    },
+    {
+     "url": "https://web.archive.org/web/20261003120408/https://almeforsenate.com/.well-known/dnt-policy.txt",
+     "original": "https://almeforsenate.com/.well-known/dnt-policy.txt",
+     "date": "2026-10-03",
+     "title": "One moment, please...",
+     "text": "Please wait while your request is being verified..."
+    }
+   ],
    "posts": []
   }
  ]

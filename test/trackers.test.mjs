@@ -1,24 +1,26 @@
 // The trackers (public/trackers.js): the seven approved lobbies, how a campaign's money from each is counted for the
-// Tracking Major Super PACs box (✕ took / ✓ none / … waiting), and the super PACs around each, plus where they show.
+// Tracking Lobby Money box (✕ took / ✓ none / … waiting), and the super PACs around each, plus where they show.
+import {withRemovedResearch} from './fixtures/with-removed.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {TRACKERS,TRACKER,isTrackerPac,researchPacLines,mergePacLines,trackerMoney,lookouts,trackerSuperPacs,isOwnSuperPac,trackerOutside,ownSuperPacSpending,bulkUnread} from '../public/trackers.js';
 import {bundledBox} from '../public/money-map.js';
 
-const research=JSON.parse(fs.readFileSync(new URL('../public/research.json',import.meta.url),'utf8'));
+const research=withRemovedResearch(JSON.parse(fs.readFileSync(new URL('../public/research.json',import.meta.url),'utf8')));
 const read=f=>fs.readFileSync(new URL(f,import.meta.url),'utf8');
 const line=(name,amount,cid=null)=>({cid,name,amount});
 const caught=(key,name)=>isTrackerPac(TRACKER[key],{name});
 
-test('eight trackers in the approved order, each with its PACs on file and none shared',()=>{
-  assert.deepEqual(TRACKERS.map(t=>t.key),['aipac','pharma','insurers','oil','tech','crypto','defense','wallstreet']);
-  assert.deepEqual(TRACKERS.map(t=>t.name),['Pro-Israel Lobby','Big Pharma','Health Insurers + PBMs','Big Oil','Big Tech + AI','Crypto','Big Defense','Wall Street']);
+test('eight lobbies and three cause groups in the approved order, each lobby with its PACs on file and none shared',()=>{
+  assert.deepEqual(TRACKERS.map(t=>t.key),['aipac','pharma','insurers','oil','tech','crypto','defense','wallstreet','union','environment','peace']);
+  assert.deepEqual(TRACKERS.map(t=>t.name),['Pro-Israel Lobby','Big Pharma','Health Insurers + PBMs','Big Oil','Big Tech + AI','Crypto','Big Defense','Wall Street','Pro-Union','Pro-Environment','Pro-Peace / Two-State + Palestine']);
+  assert.deepEqual(TRACKERS.filter(t=>t.cause).map(t=>t.key),['union','environment','peace'],'the cause groups (approved 2026-11-28)');
   const ids=TRACKERS.flatMap(t=>t.pacIds);
   assert.equal(new Set(ids).size,ids.length,'no committee counts for two trackers by ID');
   // (and no drugmaker's or insurer's PAC is caught by the other health tracker's patterns)
   for(const id of [...TRACKER.pharma.pacIds,...TRACKER.insurers.pacIds])assert.equal(['pharma','insurers'].filter(k=>TRACKER[k].patterns.some(r=>r.test(research.pacCommittees[id][0]))).length,1,id);
-  for(const t of TRACKERS)for(const id of t.pacIds){
+  for(const t of TRACKERS.filter(x=>!x.cause))for(const id of t.pacIds){
     const c=research.pacCommittees[id];assert.ok(c,`${t.key}: ${id} is on file`);
     assert.ok(t.patterns.some(r=>r.test(c[0])),`${t.key}: ${c[0]} matches its own patterns too`);
   }
@@ -162,11 +164,12 @@ test('super PACs: its own by name, and those its companies gave to, with spendin
 test('where they show: the lookouts beside the score, the tracker tabs, the Trackers page, and the bundled box keeps AIPAC',()=>{
   const app=read('../public/app.js'),html=read('../public/index.html'),css=read('../public/remake.css');
   assert.match(app,/from '\.\/trackers\.js'/);
-  assert.match(app,/<h3>Tracking Major Super PACs<\/h3>/);
+  assert.match(app,/<h3>Tracking Lobby Money<\/h3>/);
   assert.ok(!/Summary of Major Lookouts<\/h3>/.test(app),'the old name is gone from the page');
-  assert.match(app,/No PAC money or gifts from \$\{esc\(x\.name\)\}/);
-  assert.match(app,/bundledBox\(s,mm\)\+lookoutsBox\(/,'the lookouts go right under "Bundled through groups"');
-  assert.match(app,/else if\(m\[1\]==='trackers'\)\{renderTrackers\(/);
+  assert.match(app,/data-tracker-open="\$\{x\.key\}">\$\{esc\(x\.name\)\}/,'each row named for its tracker, under the two column heads');
+  assert.match(app,/const sideFor=d=>s\.office\?'':bundledBox\(s,mm\);/,'"Bundled through groups" beside the score');
+  assert.ok(app.includes("under:s.office?'':unboughtTrendHTML(s,live,trend,period)+lobbyFor(d)"),'Tracking Lobby Money in the main column, under the score over time');
+  assert.match(app,/else if\(m\[1\]==='trackers'\)\{(?:if\(m\[2\]==='about'\)renderTrackerAbout\(\);else )?renderTrackers\(/);
   assert.match(app,/<th class="r">PAC checks<\/th><th class="r">Gifts routed<\/th>/,'every tracker has the Gifts routed column');
   assert.match(app,/'<span class="muted small">Not updated yet<\/span>'/,'blank, saying so, where routed gifts aren\'t read yet');
   assert.doesNotMatch(app,/function industryCard\(/,'the old crypto and AI card is replaced by the Crypto and Tech + AI trackers');
@@ -202,6 +205,6 @@ test('the super PAC line (AIPAC, Big Tech + AI and Crypto): their own super PACs
   // It never changes the mark.
   assert.equal(trackerMoney(TRACKER.crypto,{pacLines:[]}).status,'none');
   const app=read('../public/app.js'),css=read('../public/remake.css');
-  assert.match(app,/class="lk-sp">Its super PAC spending/);assert.match(app,/t\.superPacLine\?inp\.superPac/);
+  assert.match(app,/const h=helpOf\(s,t\),o=inp\.superPac\?\.\[x\.key\]/,'the second column: the race file, else the line read for the profile');
   assert.ok(css.includes('.lk-sp'));
 });

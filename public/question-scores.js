@@ -24,6 +24,20 @@ export const QPOINTS={statement:3,statementWithRecord:1,ratingMax:3,s:1.5,act:1.
 export const MIN_POINTS=3;
 export const IDEOLOGY_MIN_CATEGORIES=3;
 export const IMPORTANCE=[[1,'Least'],[2,'Less'],[3,'Somewhat'],[4,'More'],[5,'Most']];
+// My alignment's key questions (approved Nov. 25, 2026): in a category with more than KEY_PER_CATEGORY questions, the ones
+// with the most bills, amendments and roll calls coded to them (coded: public/question-stances.json "coded"), ties in the
+// file's order; the rest are under "Other". A smaller category's questions are all key. Which questions are shown first only;
+// an answer to any question counts the same.
+export const KEY_PER_CATEGORY=10;
+export function keyQuestions(questions,coded={},n=KEY_PER_CATEGORY){
+  const byCat=new Map();(questions||[]).forEach((q,i)=>(byCat.get(q.cat)||byCat.set(q.cat,[]).get(q.cat)).push({q,i}));
+  const key=new Set();
+  for(const list of byCat.values()){
+    const top=list.length>n?[...list].sort((a,b)=>(coded?.[b.q.id]||0)-(coded?.[a.q.id]||0)||a.i-b.i).slice(0,n):list;
+    for(const x of top)key.add(x.q.id);
+  }
+  return key;
+}
 const VOTE_KINDS=new Set(['y','n','vote','state']);
 export const isVoteKind=k=>VOTE_KINDS.has(k);
 const day=d=>String(d||'').slice(0,10);
@@ -149,11 +163,21 @@ export function ideologyLeans(stances,questions,categories){
   const scored=cats.filter(c=>c.lean!=null),m=mean(scored.map(c=>c.lean));
   return {categories:cats,scored:scored.length,lean:scored.length>=IDEOLOGY_MIN_CATEGORIES&&m!=null?Math.round(m):null};
 }
-// The compass: economic (across) and social (up and down) leans, from the questions on each axis.
+// The compass, the Political Compass way (approved Nov. 25, 2026): economic left (−100) to right (+100) across, from the
+// questions with axis 'econ', and libertarian (−100) to authoritarian (+100) up and down, from those with axis 'auth'. On
+// each question, a stance toward its axisSide (the economic-left side, or the authoritarian side) points that way; a
+// question with axisWeight 0.5 counts half. An axis needs a stance on at least COMPASS_MIN_QUESTIONS of its questions.
+export const COMPASS_MIN_QUESTIONS=3;
+export function axisLean(s,q){
+  if(s==null||!q?.axis||q.axisSide==null)return null;
+  const toward=q.axisSide===0?s:-s;               // +1: all the way to axisSide
+  return Math.round(100*(q.axis==='econ'?-toward:toward));
+}
 export function compassFrom(stances,questions){
-  const on=axis=>(questions||[]).filter(q=>q.axis===axis).map(q=>questionLean(stances?.[q.id]?.s??null,q)).filter(v=>v!=null);
-  const ex=on('econ'),so=on('social'),mx=mean(ex),my=mean(so);
-  return {x:mx==null?null:Math.round(mx),y:my==null?null:Math.round(my),nx:ex.length,ny:so.length};
+  const on=axis=>(questions||[]).filter(q=>q.axis===axis).map(q=>({v:axisLean(stances?.[q.id]?.s??null,q),w:q.axisWeight??1})).filter(x=>x.v!=null);
+  const avg=L=>L.length<COMPASS_MIN_QUESTIONS?null:Math.round(L.reduce((t,x)=>t+x.v*x.w,0)/L.reduce((t,x)=>t+x.w,0));
+  const ex=on('econ'),au=on('auth');
+  return {x:avg(ex),y:avg(au),nx:ex.length,ny:au.length};
 }
 // Your match: agreement on each question = (1 + your side × their stance) ÷ 2 (your side +1 for sides[0], −1 for
 // sides[1]), weighted by the importance you set (1–5), over the questions where you both have a position. As before
@@ -207,16 +231,25 @@ export function taggedStatements(said){
     title:where||'Statement',why:`"${String(quote).replace(/^[\s"“”]+|[\s"“”]+$/g,'')}"`,src:url?{u:url,t:/^Campaign website/.test(where||'')?'The saved campaign page':/post/i.test(where||'')?'The post':'Source'}:null,tagged:true}));
   return out;
 }
+// What they did in a state legislature, tagged to the questions (public/question-state.json: {question: [[side, kind,
+// date, bill, link, what they did]]}, since Nov. 26, 2026), as record items counted like Congress's (QPOINTS: sponsored
+// 1.5, cosponsored 1, a state vote 1; one credit per bill).
+export function stateItems(state){
+  const out={};
+  for(const [qid,list] of Object.entries(state||{}))out[qid]=(list||[]).filter(x=>(x?.[0]===0||x?.[0]===1)&&QPOINTS[x[1]]).map(([side,kind,date,title,url,why])=>({
+    ref:`state:${title}${kind==='state'?`#${date||''}`:''}`,kind,date:date||null,side,title,why,src:url?{u:url,t:'The bill'}:null}));
+  return out;
+}
 // One person's stance on every question: their row in public/question-stances.json (rec: {question: [a, b, firstA,
 // lastA, firstB, lastB]}), their carried-over evidence, what they said (said: their rows in
 // public/question-statements.json; statements fall under the contradiction rule) and the group ratings on each question
 // (ratings: their rows in public/group-ratings.json; questions: public/questions.json's list). A carried-over statement
 // with the same link as a tagged one on the question counts once.
-export function personStances(rec,evidence,{ratings=null,questions=null,said=null}={}){
-  const legacy=legacyEvidence(evidence,{hasRecord:!!rec}),rated=ratingItems(ratings,questions),tagged=taggedStatements(said),out={};
-  for(const qid of new Set([...Object.keys(rec||{}),...Object.keys(legacy),...Object.keys(rated),...Object.keys(tagged)])){
+export function personStances(rec,evidence,{ratings=null,questions=null,said=null,state=null}={}){
+  const legacy=legacyEvidence(evidence,{hasRecord:!!rec}),rated=ratingItems(ratings,questions),tagged=taggedStatements(said),inState=stateItems(state),out={};
+  for(const qid of new Set([...Object.keys(rec||{}),...Object.keys(legacy),...Object.keys(rated),...Object.keys(tagged),...Object.keys(inState)])){
     const r=rec?.[qid],L0=legacy[qid]||{items:[],statements:[]},T=tagged[qid]||[],links=new Set(T.map(x=>x.src?.u).filter(Boolean));
-    const L={items:L0.items,statements:[...T,...L0.statements.filter(x=>!x.src?.u||!links.has(x.src.u))]};
+    const L={items:[...L0.items,...(inState[qid]||[])],statements:[...T,...L0.statements.filter(x=>!x.src?.u||!links.has(x.src.u))]};
     const base=r?{a:r[0],b:r[1],firstA:r[2]||'',lastA:r[3]||'',firstB:r[4]||'',lastB:r[5]||''}:{a:0,b:0,firstA:'',lastA:'',firstB:'',lastB:''};
     const lp=recordPoints(L.items),dates={firstA:[base.firstA,lp.firstA].filter(Boolean).sort()[0]||'',lastA:[base.lastA,lp.lastA].filter(Boolean).sort().at(-1)||'',
       firstB:[base.firstB,lp.firstB].filter(Boolean).sort()[0]||'',lastB:[base.lastB,lp.lastB].filter(Boolean).sort().at(-1)||''};

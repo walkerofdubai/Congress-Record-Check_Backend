@@ -1,0 +1,968 @@
+{
+ "about": "State bills tagged to the alignment questions once by bill, for approval (batch state-5: Texas and Iowa landmark bills). {bill key: {tags: [[question, the side passing the bill takes]], what, title, people: who on the site acted on it}}. Once approved, each goes under bills in data/question-state-acts.json and counts for everyone who sponsored or voted on it (npm run state:acts). Picked by hand from the bills matching a question's topic; loose keyword matches left out; held to the same standard for both parties.",
+ "status": "approved 2026-12-03: 72 tags on 71 bills moved under bills in data/question-state-acts.json",
+ "bills": {
+  "TX-SB8-2021": {
+   "tags": [
+    [
+     "abortion",
+     0
+    ]
+   ],
+   "what": "Bans abortion once a heartbeat is detected, enforced by private lawsuits (the 2021 Texas Heartbeat Act).",
+   "title": "Relating to abortion, including abortions after detection of an unborn child's heartbeat; authorizing a private civil right of action.",
+   "people": [
+    "talarico (voted no)",
+    "toth (cosponsor, voted yes)"
+   ]
+  },
+  "TX-HB1280-2021": {
+   "tags": [
+    [
+     "abortion",
+     0
+    ]
+   ],
+   "what": "Bans abortion once Roe v. Wade is overturned (the trigger law).",
+   "title": "Relating to prohibition of abortion; providing a civil penalty; creating a criminal offense.",
+   "people": [
+    "talarico (voted no)",
+    "toth (cosponsor, voted yes)"
+   ]
+  },
+  "TX-HB16-2019": {
+   "tags": [
+    [
+     "abortion",
+     0
+    ]
+   ],
+   "what": "Born-Alive Act: penalties for not treating an infant born alive after an abortion.",
+   "title": "Relating to the enforcement of the rights of a living unborn child after an abortion; providing a civil penalty; creating a criminal offense.",
+   "people": [
+    "talarico (voted no)",
+    "toth (cosponsor, voted yes)"
+   ]
+  },
+  "TX-SB14-2023": {
+   "tags": [
+    [
+     "minors-transition-care",
+     1
+    ]
+   ],
+   "what": "Bans gender-transition treatment for people under 18.",
+   "title": "Relating to prohibitions on the provision to certain children of procedures and treatments for gender transitioning, gender reassignment, or gender dysphoria an",
+   "people": [
+    "talarico (voted no)",
+    "toth (sponsor, voted no, voted yes)"
+   ]
+  },
+  "TX-SB15-2023": {
+   "tags": [
+    [
+     "gender-identity-protections",
+     1
+    ]
+   ],
+   "what": "College athletes must compete by biological sex.",
+   "title": "Relating to requiring public institution of higher education students who compete in intercollegiate athletic competitions to compete based on biological sex.",
+   "people": [
+    "talarico (voted no)",
+    "toth (cosponsor, voted no, voted yes)"
+   ]
+  },
+  "TX-HB25-2021": {
+   "tags": [
+    [
+     "gender-identity-protections",
+     1
+    ]
+   ],
+   "what": "School athletes must compete by biological sex.",
+   "title": "Relating to requiring public school students to compete in interscholastic athletic competitions based on biological sex.",
+   "people": [
+    "talarico (voted no)",
+    "toth (cosponsor, voted yes)"
+   ]
+  },
+  "TX-HB900-2023": {
+   "tags": [
+    [
+     "remove-library-books",
+     0
+    ]
+   ],
+   "what": "READER Act: ratings and removal of sexually explicit school library books.",
+   "title": "Relating to the regulation of library materials sold to or included in public school libraries.",
+   "people": [
+    "talarico (voted no)",
+    "toth (cosponsor, voted no, voted yes)"
+   ]
+  },
+  "TX-SB2-2025": {
+   "tags": [
+    [
+     "school-vouchers",
+     0
+    ]
+   ],
+   "what": "Education savings accounts: public money for private school (the 2025 voucher law).",
+   "title": "Relating to the establishment of an education savings account program.",
+   "people": [
+    "toth (cosponsor, voted yes, voted no)"
+   ]
+  },
+  "TX-HB2102-2023": {
+   "tags": [
+    [
+     "charter-schools",
+     0
+    ]
+   ],
+   "what": "Lets certain charter holders open new campuses.",
+   "title": "Relating to the establishment of a new open-enrollment charter school campus by certain charter holders and to the expansion of an open-enrollment charter schoo",
+   "people": [
+    "talarico (voted no)",
+    "toth (voted yes)"
+   ]
+  },
+  "TX-HB1900-2021": {
+   "tags": [
+    [
+     "police-funding-shift",
+     1
+    ]
+   ],
+   "what": "Penalizes large cities that cut police budgets.",
+   "title": "Relating to municipalities that adopt budgets that defund municipal police departments.",
+   "people": [
+    "talarico (voted no)",
+    "toth (cosponsor, voted no, voted yes)"
+   ]
+  },
+  "TX-HB1925-2021": {
+   "tags": [
+    [
+     "homeless-encampments",
+     1
+    ]
+   ],
+   "what": "Statewide ban on camping in public places.",
+   "title": "Relating to prohibitions on camping in a public place and to a political subdivision's designation of property for camping by homeless individuals; creating a c",
+   "people": [
+    "talarico (voted no)",
+    "toth (cosponsor, voted no, voted yes)"
+   ]
+  },
+  "TX-HB9-2021": {
+   "tags": [
+    [
+     "border-security",
+     0
+    ]
+   ],
+   "what": "About $1.8 billion more for border security (2021 second special session).",
+   "title": "Relating to making supplemental appropriations relating to border security and giving direction regarding those appropriations.",
+   "people": [
+    "talarico (voted no)",
+    "toth (cosponsor, voted yes, voted no)"
+   ]
+  },
+  "TX-HB3782-2023": {
+   "tags": [
+    [
+     "border-security",
+     0
+    ]
+   ],
+   "what": "Creates the Border Security Advisory Council and Border Protection Task Force.",
+   "title": "Relating to establishing the Border Security Advisory Council and the Border Protection Task Force.",
+   "people": [
+    "talarico (voted no)",
+    "toth (voted yes)"
+   ]
+  },
+  "TX-HB6-2023": {
+   "tags": [
+    [
+     "border-wall",
+     0
+    ]
+   ],
+   "what": "Money to build, run and maintain border barriers.",
+   "title": "Relating to making an appropriation for the construction, operation, and maintenance of border barrier infrastructure.",
+   "people": [
+    "talarico (voted no)",
+    "toth (cosponsor, voted yes, voted no)"
+   ]
+  },
+  "TX-SB784-2023": {
+   "tags": [
+    [
+     "climate-regulations",
+     1
+    ]
+   ],
+   "what": "Only the state may regulate greenhouse gas emissions; cities and counties can't.",
+   "title": "Relating to the exclusive jurisdiction of the state to regulate greenhouse gas emissions in this state and the express preemption of local regulation of those e",
+   "people": [
+    "talarico (voted no)",
+    "toth (voted yes)"
+   ]
+  },
+  "TX-HB544-2023": {
+   "tags": [
+    [
+     "gun-purchase-limits",
+     0
+    ]
+   ],
+   "what": "Sends more court orders and convictions to the federal background-check system.",
+   "title": "Relating to the reporting of certain orders and convictions to the Department of Public Safety and Federal Bureau of Investigation for use with the National Ins",
+   "people": [
+    "talarico (voted yes)",
+    "toth (voted no)"
+   ]
+  },
+  "TX-SB728-2023": {
+   "tags": [
+    [
+     "gun-purchase-limits",
+     0
+    ]
+   ],
+   "what": "Sends juvenile mental health adjudications to the background-check system (after Uvalde).",
+   "title": "Relating to the reporting of mental health and intellectual disability information with respect to certain children for purposes of a federal firearm background",
+   "people": [
+    "talarico (voted yes)",
+    "toth (voted no)"
+   ]
+  },
+  "TX-HB12-2023": {
+   "tags": [
+    [
+     "medicaid-funding",
+     0
+    ]
+   ],
+   "what": "Medicaid for 12 months after a pregnancy, up from 2.",
+   "title": "Relating to the duration of services provided under Medicaid to women following a pregnancy.",
+   "people": [
+    "talarico (voted yes)",
+    "toth (voted no)"
+   ]
+  },
+  "TX-HB744-2019": {
+   "tags": [
+    [
+     "medicaid-funding",
+     0
+    ]
+   ],
+   "what": "Longer Medicaid eligibility for women after a pregnancy.",
+   "title": "Relating to the Medicaid eligibility of certain women after a pregnancy.",
+   "people": [
+    "talarico (voted yes)",
+    "toth (voted no)"
+   ]
+  },
+  "TX-HB290-2021": {
+   "tags": [
+    [
+     "medicaid-funding",
+     0
+    ]
+   ],
+   "what": "Longer continuous Medicaid eligibility for children.",
+   "title": "Relating to the period of continuous eligibility and a periodic eligibility review for a child for Medicaid.",
+   "people": [
+    "talarico (voted yes)",
+    "toth (voted no)"
+   ]
+  },
+  "TX-HB1599-2023": {
+   "tags": [
+    [
+     "medicaid-funding",
+     0
+    ]
+   ],
+   "what": "Express-lane enrollment of eligible children in Medicaid and CHIP.",
+   "title": "Relating to implementation of an express lane option for determining eligibility and enrolling certain individuals in Medicaid or the child health plan program.",
+   "people": [
+    "talarico (voted yes)",
+    "toth (voted no)"
+   ]
+  },
+  "TX-HB1614-2023": {
+   "tags": [
+    [
+     "universal-preschool",
+     0
+    ]
+   ],
+   "what": "Grants for free public pre-K.",
+   "title": "Relating to a grant program to provide free public school prekindergarten programs to certain children who are eligible for the subsidized child-care program ad",
+   "people": [
+    "talarico (voted yes)",
+    "toth (voted no)"
+   ]
+  },
+  "TX-HB15-2023": {
+   "tags": [
+    [
+     "mental-health-funding",
+     0
+    ]
+   ],
+   "what": "Creates the Mental Health and Brain Research Institute of Texas.",
+   "title": "Relating to the creation of the Mental Health and Brain Research Institute of Texas.",
+   "people": [
+    "talarico (voted yes)",
+    "toth (voted no)"
+   ]
+  },
+  "TX-HB441-2021": {
+   "tags": [
+    [
+     "marijuana",
+     0
+    ]
+   ],
+   "what": "Lowers the penalty for possessing a small amount of marijuana.",
+   "title": "Relating to the criminal and licensing consequences of certain marihuana possession and drug paraphernalia possession offenses; imposing a fee.",
+   "people": [
+    "talarico (voted yes)",
+    "toth (sponsor)"
+   ]
+  },
+  "TX-HB1535-2021": {
+   "tags": [
+    [
+     "marijuana",
+     0
+    ]
+   ],
+   "what": "Expands medical low-THC cannabis.",
+   "title": "Relating to the medical use of low-THC cannabis by patients with certain medical conditions and the establishment of compassionate-use institutional review boar",
+   "people": [
+    "talarico (cosponsor, voted yes)",
+    "toth (cosponsor, voted yes, voted no)"
+   ]
+  },
+  "TX-HB4-2023": {
+   "tags": [
+    [
+     "data-privacy",
+     0
+    ]
+   ],
+   "what": "Texas Data Privacy and Security Act: limits on how companies use personal data.",
+   "title": "Relating to the regulation of the collection, use, processing, and treatment of consumers' personal data by certain business entities; imposing a civil penalty.",
+   "people": [
+    "toth (cosponsor, voted yes)"
+   ]
+  },
+  "IA-HF442-2023": {
+   "tags": [
+    [
+     "marijuana",
+     0
+    ]
+   ],
+   "what": "Legalizes recreational marijuana.",
+   "title": "relating to marijuana, including the manufacture, delivery, and possession of marijuana, the licensure of retail marijuana, and medical cannabis, providing fees",
+   "people": [
+    "jamesia (sponsor)",
+    "turek (sponsor)"
+   ]
+  },
+  "IA-HF2130-2024": {
+   "tags": [
+    [
+     "gun-purchase-limits",
+     0
+    ]
+   ],
+   "what": "Background checks for all gun sales and transfers.",
+   "title": "relating to criminal history background checks for the sale or transfer of firearms, providing penalties, and including applicability provisions.",
+   "people": [
+    "jamesia (sponsor)"
+   ]
+  },
+  "IA-HF283-2025": {
+   "tags": [
+    [
+     "minimum-wage",
+     0
+    ]
+   ],
+   "what": "Raises the state minimum wage and indexes it.",
+   "title": "increasing the state minimum hourly wage and providing for subsequent increases by the same percentage as the increase in federal social security benefits.",
+   "people": [
+    "jamesia (sponsor)"
+   ]
+  },
+  "IA-HF2378-2026": {
+   "tags": [
+    [
+     "minimum-wage",
+     0
+    ]
+   ],
+   "what": "Raises the state minimum wage and indexes it.",
+   "title": "increasing the state minimum hourly wage and providing for subsequent increases by the same percentage as the increase in federal social security benefits.",
+   "people": [
+    "jamesia (sponsor)"
+   ]
+  },
+  "IA-HF188-2021": {
+   "tags": [
+    [
+     "equal-pay",
+     0
+    ]
+   ],
+   "what": "Stronger penalties for wage discrimination; an equal pay task force.",
+   "title": "relating to wage discrimination under the Iowa civil rights Act of 1965 and in state contracting, making penalties applicable, and establishing an equal pay tas",
+   "people": [
+    "jamesia (sponsor)"
+   ]
+  },
+  "IA-SF139-2021": {
+   "tags": [
+    [
+     "equal-pay",
+     0
+    ]
+   ],
+   "what": "Stronger penalties for wage discrimination; an equal pay task force.",
+   "title": "relating to wage discrimination under the Iowa civil rights Act of 1965, making penalties applicable, and establishing an equal pay task force.",
+   "people": [
+    "tronegarriott (sponsor)"
+   ]
+  },
+  "IA-HF690-2023": {
+   "tags": [
+    [
+     "medicaid-funding",
+     0
+    ]
+   ],
+   "what": "Medicaid for 12 months after a pregnancy.",
+   "title": "relating to the Medicaid extended postpartum coverage option, making an appropriation, and including effective date provisions.",
+   "people": [
+    "jamesia (sponsor)"
+   ]
+  },
+  "IA-SF2005-2022": {
+   "tags": [
+    [
+     "medicaid-funding",
+     0
+    ]
+   ],
+   "what": "Medicaid for 12 months after a pregnancy.",
+   "title": "relating to the Medicaid extended postpartum coverage option.",
+   "people": [
+    "tronegarriott (sponsor)"
+   ]
+  },
+  "IA-SF137-2021": {
+   "tags": [
+    [
+     "paid-leave",
+     0
+    ]
+   ],
+   "what": "A paid family and medical leave insurance program.",
+   "title": "relating to a family leave and medical leave insurance program that provides for paid, job-protected leave for certain family leave and medical leave reasons fo",
+   "people": [
+    "tronegarriott (sponsor)"
+   ]
+  },
+  "IA-SF95-2023": {
+   "tags": [
+    [
+     "paid-leave",
+     0
+    ]
+   ],
+   "what": "A paid family and medical leave insurance program.",
+   "title": "relating to a family leave and medical leave insurance program that provides for paid, job-protected leave for certain family leave and medical leave reasons fo",
+   "people": [
+    "tronegarriott (sponsor)"
+   ]
+  },
+  "IA-HF179-2021": {
+   "tags": [
+    [
+     "union-rights",
+     0
+    ]
+   ],
+   "what": "Restores the public-employee bargaining rights cut in 2017.",
+   "title": "concerning employment matters involving public employees including collective bargaining, educator employment matters, personnel records and settlement agreemen",
+   "people": [
+    "jamesia (sponsor)"
+   ]
+  },
+  "IA-SF141-2021": {
+   "tags": [
+    [
+     "union-rights",
+     0
+    ]
+   ],
+   "what": "Restores the public-employee bargaining rights cut in 2017.",
+   "title": "concerning employment matters involving public employees including collective bargaining, educator employment matters, and city civil service requirements, and ",
+   "people": [
+    "tronegarriott (sponsor)"
+   ]
+  },
+  "IA-HF672-2025": {
+   "tags": [
+    [
+     "union-rights",
+     0
+    ]
+   ],
+   "what": "Widens what public employees can bargain over.",
+   "title": "relating to mandatory subjects of negotiation for public employee collective bargaining and including applicability provisions.",
+   "people": [
+    "jamesia (sponsor)"
+   ]
+  },
+  "IA-HJR5-2021": {
+   "tags": [
+    [
+     "abortion",
+     0
+    ]
+   ],
+   "what": "Constitutional amendment: no state constitutional right to abortion.",
+   "title": "A joint resolution proposing an amendment to the Constitution of the State of Iowa that the Constitution of the State of Iowa does not recognize, grant, or secu",
+   "people": [
+    "tronegarriott (voted no)"
+   ]
+  },
+  "IA-HF594-2019": {
+   "tags": [
+    [
+     "abortion",
+     0
+    ]
+   ],
+   "what": "A 24-hour waiting period before an abortion (2020).",
+   "title": "relating to medical procedures including abortion and limitations regarding the withdrawal of a life-sustaining procedure from a minor child. (Formerly HF 233.)",
+   "people": [
+    "jamesia (voted no)"
+   ]
+  },
+  "IA-SF496-2023": {
+   "tags": [
+    [
+     "remove-library-books",
+     0
+    ]
+   ],
+   "what": "Removes school library books with sexual content; bans gender identity instruction through grade 6.",
+   "title": "relating to children and students, including establishing a parent's or guardian's right to make decisions affecting the parent's or guardian's child, authorizi",
+   "people": [
+    "tronegarriott (voted no)"
+   ]
+  },
+  "IA-SF615-2025": {
+   "tags": [
+    [
+     "medicaid-work",
+     0
+    ],
+    [
+     "welfare-restrictions",
+     0
+    ]
+   ],
+   "what": "Work requirements for Iowa's Medicaid expansion and other aid.",
+   "title": "relating to work requirements for the Iowa health and wellness plan, public assistance programs, an information technology fund, the public assistance moderniza",
+   "people": [
+    "jamesia (voted no)",
+    "turek (voted no)"
+   ]
+  },
+  "TX-HB1686-2023": {
+   "tags": [
+    [
+     "minors-transition-care",
+     1
+    ]
+   ],
+   "what": "Bans gender-transition treatment for people under 18 (the House version of SB 14).",
+   "title": "Relating to prohibitions on the provision to certain children of procedures and treatments for gender transitioning, gender reassignment, or gender dysphoria an",
+   "people": [
+    "toth (sponsor)"
+   ]
+  },
+  "TX-HB1752-2023": {
+   "tags": [
+    [
+     "minors-transition-care",
+     1
+    ]
+   ],
+   "what": "Makes providers liable for gender-transition treatment given to minors.",
+   "title": "Relating to liability for the provision to certain children of procedures and treatments for gender transitioning, gender reassignment, or gender dysphoria; pro",
+   "people": [
+    "toth (sponsor)"
+   ]
+  },
+  "TX-HB41-2023": {
+   "tags": [
+    [
+     "minors-transition-care",
+     1
+    ]
+   ],
+   "what": "Bans gender-transition treatment for minors and its coverage by malpractice insurance.",
+   "title": "Relating to professional liability insurance coverage for and prohibitions on the provision to certain children of procedures and treatments for gender transiti",
+   "people": [
+    "toth (sponsor)"
+   ]
+  },
+  "TX-HB122-2023": {
+   "tags": [
+    [
+     "minors-transition-care",
+     1
+    ]
+   ],
+   "what": "Bans gender-transition treatment for minors and its coverage by malpractice insurance.",
+   "title": "Relating to professional liability insurance coverage for and prohibitions on providing to certain children procedures and treatments for gender transitioning, ",
+   "people": [
+    "toth (sponsor)"
+   ]
+  },
+  "TX-HB23-2023": {
+   "tags": [
+    [
+     "gender-identity-protections",
+     1
+    ]
+   ],
+   "what": "School athletes must compete by biological sex, with a right to sue.",
+   "title": "Relating to participation in athletic activities based on biological sex; providing a civil right to action for K-12 athletes and college athletes.",
+   "people": [
+    "toth (cosponsor)"
+   ]
+  },
+  "TX-HB84-2021": {
+   "tags": [
+    [
+     "gender-identity-protections",
+     1
+    ]
+   ],
+   "what": "School and college athletes must compete by biological sex.",
+   "title": "Relating to requiring public school and public institution of higher education students to compete in interscholastic athletic competitions based on biological ",
+   "people": [
+    "toth (cosponsor)"
+   ]
+  },
+  "TX-HB274-2021": {
+   "tags": [
+    [
+     "gender-identity-protections",
+     1
+    ]
+   ],
+   "what": "School and college athletes must compete by biological sex.",
+   "title": "Relating to requiring public school and public institution of higher education students to compete in interscholastic athletic competitions based on biological ",
+   "people": [
+    "toth (cosponsor)"
+   ]
+  },
+  "TX-SB602-2023": {
+   "tags": [
+    [
+     "border-security",
+     0
+    ]
+   ],
+   "what": "Gives federal Border Patrol agents state arrest powers.",
+   "title": "Relating to the law enforcement authority of federal border patrol agents.",
+   "people": [
+    "talarico (voted no)",
+    "toth (voted yes)"
+   ]
+  },
+  "TX-SB1484-2023": {
+   "tags": [
+    [
+     "border-security",
+     0
+    ]
+   ],
+   "what": "A border operations training program for local police.",
+   "title": "Relating to a border operations training program for peace officers employed by local law enforcement agencies.",
+   "people": [
+    "talarico (voted no)",
+    "toth (voted yes)"
+   ]
+  },
+  "TX-HB7-2023": {
+   "tags": [
+    [
+     "border-security",
+     0
+    ]
+   ],
+   "what": "Measures against transnational crime at the border, including a border protection unit.",
+   "title": "Relating to measures to address public safety threats in this state presented by transnational criminal activity, including by establishing a Texas Border Force",
+   "people": [
+    "toth (cosponsor, voted yes)"
+   ]
+  },
+  "TX-SB1403-2023": {
+   "tags": [
+    [
+     "border-wall",
+     0
+    ]
+   ],
+   "what": "An interstate compact for border security, including building a border wall.",
+   "title": "Relating to an interstate compact for border security, including building a border wall and sharing state intelligence and resources.",
+   "people": [
+    "talarico (voted no)",
+    "toth (cosponsor, voted yes, voted no)"
+   ]
+  },
+  "TX-HB82-2023": {
+   "tags": [
+    [
+     "border-wall",
+     0
+    ]
+   ],
+   "what": "An interstate compact for border security, including building a border wall.",
+   "title": "Relating to an interstate compact for border security, including building a border wall and sharing state intelligence and resources.",
+   "people": [
+    "toth (cosponsor)"
+   ]
+  },
+  "TX-HB2622-2021": {
+   "tags": [
+    [
+     "gun-purchase-limits",
+     1
+    ]
+   ],
+   "what": "Second Amendment Sanctuary State Act: state agencies may not enforce new federal gun rules.",
+   "title": "Relating to the enforcement of certain federal laws regulating firearms, firearm accessories, and firearm ammunition within the State of Texas.",
+   "people": [
+    "toth (cosponsor, voted no, voted yes)"
+   ]
+  },
+  "TX-HB3-2025": {
+   "tags": [
+    [
+     "school-vouchers",
+     0
+    ]
+   ],
+   "what": "Education savings accounts: public money for private school (House version).",
+   "title": "Relating to the establishment of an education savings account program.",
+   "people": [
+    "toth (cosponsor)"
+   ]
+  },
+  "TX-HB1805-2023": {
+   "tags": [
+    [
+     "marijuana",
+     0
+    ]
+   ],
+   "what": "Expands medical low-THC cannabis.",
+   "title": "Relating to the medical use of low-THC cannabis by patients with certain medical conditions.",
+   "people": [
+    "talarico (voted yes)",
+    "toth (cosponsor, voted yes)"
+   ]
+  },
+  "TX-HB1365-2019": {
+   "tags": [
+    [
+     "marijuana",
+     0
+    ]
+   ],
+   "what": "Expands medical cannabis to more conditions and producers.",
+   "title": "Relating to authorizing the possession, use, cultivation, processing, distribution, transportation, research, testing, and delivery of low-THC cannabis for medi",
+   "people": [
+    "talarico (cosponsor, voted yes)",
+    "toth (cosponsor, voted yes)"
+   ]
+  },
+  "TX-HB63-2019": {
+   "tags": [
+    [
+     "marijuana",
+     0
+    ]
+   ],
+   "what": "Lowers the penalty for possessing a small amount of marijuana.",
+   "title": "Relating to the criminal and licensing consequences of certain marihuana possession and drug paraphernalia possession offenses; imposing a fee.",
+   "people": [
+    "talarico (cosponsor, voted yes)",
+    "toth (voted yes)"
+   ]
+  },
+  "IA-HF2293-2024": {
+   "tags": [
+    [
+     "minimum-wage",
+     0
+    ]
+   ],
+   "what": "Raises the state minimum wage.",
+   "title": "increasing the state minimum hourly wage.",
+   "people": [
+    "jamesia (sponsor)"
+   ]
+  },
+  "IA-HF2297-2024": {
+   "tags": [
+    [
+     "gun-purchase-limits",
+     0
+    ]
+   ],
+   "what": "Extreme risk protective orders (a red flag law).",
+   "title": "relating to the creation of an extreme risk protective order against a person in possession of a firearm who presents a significant danger to the person’s self ",
+   "people": [
+    "jamesia (sponsor)"
+   ]
+  },
+  "IA-HF694-2023": {
+   "tags": [
+    [
+     "drug-prices",
+     0
+    ]
+   ],
+   "what": "Caps insulin copays.",
+   "title": "relating to insurance coverage for prescription insulin drugs.",
+   "people": [
+    "jamesia (sponsor)",
+    "turek (sponsor)"
+   ]
+  },
+  "IA-HF658-2025": {
+   "tags": [
+    [
+     "drug-prices",
+     0
+    ]
+   ],
+   "what": "Caps insulin copays.",
+   "title": "relating to insurance coverage for prescription insulin drugs.",
+   "people": [
+    "jamesia (sponsor)"
+   ]
+  },
+  "IA-HJR9-2023": {
+   "tags": [
+    [
+     "abortion",
+     1
+    ]
+   ],
+   "what": "Constitutional amendment: a right to reproductive care.",
+   "title": "A joint resolution proposing an amendment to the Constitution of the State of Iowa relating to the right to reproductive care.",
+   "people": [
+    "jamesia (sponsor)"
+   ]
+  },
+  "IA-HF691-2023": {
+   "tags": [
+    [
+     "contraception",
+     0
+    ]
+   ],
+   "what": "Lets pharmacists prescribe and dispense hormonal birth control.",
+   "title": "relating to the prescribing and dispensing of self-administered hormonal contraceptives.",
+   "people": [
+    "jamesia (sponsor)"
+   ]
+  },
+  "IA-HF2108-2024": {
+   "tags": [
+    [
+     "medicaid-funding",
+     0
+    ]
+   ],
+   "what": "Money to end the waiting lists for Medicaid home and community-based services.",
+   "title": "providing an appropriation to eliminate the current waiting lists for the Medicaid home and community-based services waivers.",
+   "people": [
+    "jamesia (sponsor)",
+    "turek (sponsor)"
+   ]
+  },
+  "IA-HF2264-2026": {
+   "tags": [
+    [
+     "medicaid-funding",
+     0
+    ]
+   ],
+   "what": "A higher minimum wage for home health aides paid by Medicaid, with the money for it.",
+   "title": "relating to the minimum per hour wage provided to home health aides under the Medicaid program, and making an appropriation.",
+   "people": [
+    "jamesia (sponsor)"
+   ]
+  },
+  "IA-HF304-2023": {
+   "tags": [
+    [
+     "ev-support",
+     0
+    ]
+   ],
+   "what": "A tax credit for buying a used electric vehicle.",
+   "title": "creating a used electric vehicle tax credit available against the individual and corporate income taxes, and including applicability provisions.",
+   "people": [
+    "jamesia (sponsor)"
+   ]
+  },
+  "IA-HF2468-2024": {
+   "tags": [
+    [
+     "universal-preschool",
+     0
+    ]
+   ],
+   "what": "More hours and funding for the statewide voluntary preschool program.",
+   "title": "relating to statewide voluntary preschool programs, including minimum hours of instruction and funding.",
+   "people": [
+    "jamesia (sponsor)"
+   ]
+  },
+  "IA-HF692-2023": {
+   "tags": [
+    [
+     "mental-health-funding",
+     0
+    ]
+   ],
+   "what": "Money for mental health professionals in schools.",
+   "title": "relating to the staffing of brain health professionals in primary and secondary schools and making appropriations.",
+   "people": [
+    "jamesia (sponsor)",
+    "turek (sponsor)"
+   ]
+  }
+ }
+}

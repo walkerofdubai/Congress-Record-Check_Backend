@@ -4,7 +4,7 @@
 // Response formats follow each source's published documentation; live responses need your keys and are not verified
 // here. Every adapter checks the identity and shape of what comes back and refuses to publish anything else.
 import {SourceError,requestSource,cleanURL,fecNext,list,day,unzipFile,parseXML,addCookies,cookieHeader,partyTally,normalizeCampaign} from './sources.mjs';
-import {houseAnnualSchedules,efdAnnualSchedules} from './schedules.mjs';
+import {houseAnnualSchedules,efdAnnualSchedules,houseSections,spaced,SCHEDULES_READER} from './schedules.mjs';
 import {pdfText} from './pdf.mjs';
 import {billKey} from '../public/grades.js';
 import {sectorForSic} from '../public/sectors.js';
@@ -36,16 +36,20 @@ const NICKNAMES=[['mike','michael'],['andy','andrew'],['kathy','kathleen','kathe
   ['jeff','jeffrey'],['greg','gregory'],['matt','matthew'],['nick','nicholas'],['sam','samuel','samantha'],['ben','benjamin'],['dave','david'],
   ['liz','elizabeth'],['beth','elizabeth'],['sue','susan'],['kate','katherine'],['josh','joshua'],['zach','zachary'],['jon','jonathan'],['peggy','margaret'],
   ['manny','manuel'],['jamie','james'],['charlie','charles'],['jack','john'],['larry','lawrence'],['jerry','gerald','jerome'],['terry','terrence','theresa']];
+// The initials a person goes by ("jd" for J. D. Ford), or null when their first name is a name.
+const initialsOf=p=>{const w=p.name.replace(/,?\s+(Jr\.?|Sr\.?|III|II|IV)$/i,'').split(/\s+/).slice(0,-1);return w.length&&w.every(x=>/^[A-Z]\.?$/i.test(x))||/^([A-Z]\.){2,}$/i.test(w[0]||'')?fold(w.join('')).replace(/[^a-z]/g,''):null;};
 export function firstNames(p){
   const f=fold(firstName(p)),out=new Set([f,...(p.nicknames||[]).map(fold)]);
   for(const g of NICKNAMES)if(g.includes(f))for(const x of g)out.add(x);
   return [...out];
 }
 // The person an official list's row names: the same last name (or one word of a two-word one: Gluesenkamp Perez), and
-// a first name that is one of theirs; the list's first-name field can hold middle names too.
+// a first name that is one of theirs; the list's first-name field can hold middle names too. A person known by initials
+// (J. D. Ford) matches the same initials however they're written (J.D., JD).
 export function sameName(first,last,p){
   const l=fold(last).replace(/[^a-z\s-]/g,'').trim(),sur=fold(surname(p));
   if(!(l===sur||l.split(/\s+/).includes(sur)))return false;
+  const ini=initialsOf(p);if(ini&&fold(first).replace(/[^a-z]/g,'')===ini)return true;
   const words=fold(first).split(/[\s.,]+/).filter(w=>w.length>1);
   // One of their first names exactly, or one a prefix of the other (Chris, Christopher); Michelle is not Michael.
   return firstNames(p).some(n=>words.some(w=>w===n||(w.length>=3&&n.startsWith(w))||(n.length>=3&&w.startsWith(n))));
@@ -62,6 +66,9 @@ const https=u=>{try{const x=new URL(u);return x.protocol==='https:'?x.href:null;
 const cut=(t,n)=>t&&t.length>n?t.slice(0,n-1)+'…':t||null;
 const state=c=>c?JSON.parse(c):null;
 const profiled=c=>c.people.filter(p=>p.ids);
+// Who the state legislative feeds read: the profiled people who served in a state legislature, and the House
+// members-elect who did (elect: true in data/config.json, scripts/build-members-elect.mjs; since Nov. 19, 2026).
+const stateLegislators=c=>c.people.filter(p=>(p.ids||p.elect)&&p.stateLeg);
 const congressOf=year=>Math.floor((year-1789)/2)+1;
 const BILL_PATH={HR:'house-bill',S:'senate-bill',HJRES:'house-joint-resolution',SJRES:'senate-joint-resolution',HCONRES:'house-concurrent-resolution',SCONRES:'senate-concurrent-resolution',HRES:'house-resolution',SRES:'senate-resolution'};
 const billPage=(congress,type,number)=>`https://www.congress.gov/bill/${congress}th-congress/${BILL_PATH[String(type).toUpperCase()]}/${number}`;
@@ -269,7 +276,7 @@ export const FEEDS={
     summarize:(rows,a)=>{const bills=rows.filter(r=>r.measure),m=rows.find(r=>r.id==='scan:full');
       return {...history(bills,30),congress:a.congress,since:m?.since||null,bills:[...new Set(bills.map(r=>r.bill).filter(Boolean))],byCongress:countBy(bills,r=>r.id.split('-')[0])};}},
 
-  // Key bills: the People First bills and the bills behind the selected votes (config.keyBills).
+  // Key bills: the Working Families First bills and the bills behind the selected votes (config.keyBills).
   bill:{host:'api.congress.gov',label:'Bill details',tab:'match',
     jobs:c=>(c.keyBills||[]).filter(k=>!/-[sh]amdt-/.test(k)).map(k=>({id:`bill:${k}`,subject:k,args:{bill:k}})),
     async page(job,a,env){
@@ -373,7 +380,7 @@ export const FEEDS={
   // State legislative records, from Open States and LegiScan together (merged by state bill number when read).
   // configArgs: the job's details come only from data/config.json, so a check made before they changed is updated.
   'state-openstates':{host:'v3.openstates.org',label:'State bills (Open States)',tab:'match',configArgs:true,
-    jobs:c=>profiled(c).filter(p=>p.stateLeg).map(p=>({id:`state-openstates:${p.id}`,subject:p.id,args:{state:p.stateLeg.toLowerCase(),name:p.name,first:firstName(p),last:surname(p),nicknames:p.nicknames||[],years:p.stateLegYears||null,openstates:p.openstates||null}})),
+    jobs:c=>stateLegislators(c).map(p=>({id:`state-openstates:${p.id}`,subject:p.id,args:{state:p.stateLeg.toLowerCase(),name:p.name,first:firstName(p),last:surname(p),nicknames:p.nicknames||[],years:p.stateLegYears||null,openstates:p.openstates||null}})),
     async page(job,a,env){
       const nc=stateNotCovered(a);if(nc)return {rows:[{id:STATE_COVERAGE,notCovered:nc}],next:null};
       let c=state(job.cursor);
@@ -413,7 +420,7 @@ export const FEEDS={
   // The person's LegiScan ID is looked up once and kept in the published snapshot, so each later weekly check spends one
   // query (their sponsored bills) instead of repeating the session and people lookups, which LegiScan asks users to avoid.
   'state-legiscan':{host:'api.legiscan.com',label:'State bills (LegiScan)',tab:'match',every:WEEK,configArgs:true,
-    jobs:c=>profiled(c).filter(p=>p.stateLeg).map(p=>({id:`state-legiscan:${p.id}`,subject:p.id,args:{state:p.stateLeg.toUpperCase(),name:p.name,first:firstName(p),last:surname(p),nicknames:p.nicknames||[],years:p.stateLegYears||null,legiscan:p.legiscan||null}})),
+    jobs:c=>stateLegislators(c).map(p=>({id:`state-legiscan:${p.id}`,subject:p.id,args:{state:p.stateLeg.toUpperCase(),name:p.name,first:firstName(p),last:surname(p),nicknames:p.nicknames||[],years:p.stateLegYears||null,legiscan:p.legiscan||null}})),
     async page(job,a,env){
       const nc=stateNotCovered(a);if(nc)return {rows:[{id:STATE_COVERAGE,notCovered:nc}],next:null};
       const ask=(op,extra)=>requestSource(`https://api.legiscan.com/?op=${op}&${extra}`,env);
@@ -740,13 +747,18 @@ export const FEEDS={
         need(reports.length,'No annual report in the House disclosure index yet');
         // The years read before are carried; a report not read yet (a new year, or an amendment) is read, newest first.
         // A year kept only as a summary (saved before every year's assets were kept) is read again for its asset list.
-        // A report read before its income, positions, agreements, gifts and travel were read (src/schedules.mjs) is read again.
-        const before=annualRows(await lastPayload(env,job.id)),done=new Set(before.filter(r=>Array.isArray(r.assets)&&r.schedules).map(r=>String(r.id)));
+        // A report read before its income, positions, agreements, gifts and travel were read (src/schedules.mjs), or read by
+        // an earlier version of that reader (SCHEDULES_READER), is read again.
+        const before=annualRows(await lastPayload(env,job.id)),done=new Set(before.filter(r=>Array.isArray(r.assets)&&(r.schedules?.v||0)>=SCHEDULES_READER).map(r=>String(r.id)));
         const todo=reports.filter(f=>!done.has(String(f.id))).slice(0,12).map(({id,year,filed,url,type})=>({id,year,filed,url,type}));
         return {rows:before,next:todo.length?JSON.stringify({todo,i:0}):null};
       }
-      const f=c.todo[c.i],text=await pdfText(await requestSource(f.url,env,{as:'bytes'}));
-      return {rows:[{id:f.id,...holdingsSnapshot(f,{...houseAnnualHoldings(text),schedules:houseAnnualSchedules(text)})}],
+      // A report that can't be fetched fails the check (it's tried again); one fetched but that the reader fails on is saved
+      // as unreadable, with the reason, so one bad file doesn't start the member's reports over each time.
+      const f=c.todo[c.i],bytes=await requestSource(f.url,env,{as:'bytes'});let text='',readError=null;
+      try{text=await pdfText(bytes);}catch(e){readError=String(e?.message||e).slice(0,200);}
+      const schedules=houseAnnualSchedules(text);
+      return {rows:[{id:f.id,...holdingsSnapshot(f,{...houseAnnualHoldings(text),schedules:readError?{...schedules,readError}:schedules})}],
         next:c.i+1<c.todo.length?JSON.stringify({...c,i:c.i+1}):null};
     },
     summarize:annualSummary},
@@ -1058,7 +1070,7 @@ export const FEEDS={
     }}),
     summarize:rows=>history(periodRows(rows),60)},
   // Lobbying reports that name a key bill (LDA.gov), in the two years of its Congress: how many there are, and of the
-  // reports read (up to 100 a year), how many were filed for unions. Shown with the People First bill scores as
+  // reports read (up to 100 a year), how many were filed for unions. Shown with the Working Families First bill scores as
   // context, never scored: a report says a client lobbied on the bill, not which side it was on.
   'bill-lobbying':{host:'lda.gov',label:'Lobbying on key bills',tab:'pvp',scope:'global',every:WEEK,
     jobs:c=>(c.keyBills||[]).filter(k=>BILL_ABBR[k.split('-')[1]]).map(k=>({id:`bill-lobbying:${k}`,subject:k,args:{bill:k}})),
@@ -1383,12 +1395,21 @@ const FD_VALUE=String.raw`(?:Spouse\/DC\s+Over\s+\$[\d,]+|Over\s+\$[\d,]+|\$[\d,
 const section=(t,from,to)=>{const a=t.search(from);if(a<0)return '';const rest=t.slice(a+1),b=rest.search(to);return b<0?rest:rest.slice(0,b);};
 // An electronically filed House annual (or candidate) report's text: Schedule A's assets, each anchored on its [ST]-style
 // code with the owner code and the value right after it (the income ranges that follow are left out), and Schedule D's
-// liabilities, each ending on its amount. A report filed on paper has no text, so nothing is read.
+// liabilities, each ending on its amount. A report filed on paper has no text, so nothing is read. The newer reports set
+// the headings in small capitals that come out as "S A :" (src/schedules.mjs reads those), and a code can hold a digit
+// ([5P], a 529 plan); a name the form wrapped above its code is taken from the line before.
 export function houseAnnualHoldings(text){
-  const t=String(text||''),a=section(t,/Schedule\s*A\b/i,/Schedule\s*B\b/i),d=section(t,/Schedule\s*D\b/i,/Schedule\s*E\b/i);
-  const assets=[...a.matchAll(new RegExp(String.raw`([^\n\[]*)\[([A-Z]{2})\]\s*(?:(SP|JT|DC)\s+)?(${FD_VALUE})`,'g'))].map(m=>({name:m[1].replace(/\s+/g,' ').trim().replace(/^(SP|JT|DC)\s+/,'')||null,code:m[2],
-    owner:m[3]?HOUSE_OWNER[m[3]]:'self',value:m[4].replace(/\s+/g,' ').trim()}));
-  const debts=/None\s+disclosed/i.test(d)&&!/\$[\d,]+/.test(d)?[]:[...d.matchAll(/([^\n]*?)(Over\s+\$[\d,]+|\$[\d,]+\s*-\s*\$[\d,]+)\s*$/gm)].filter(m=>!/^(Owner|Creditor)\b/i.test(m[1].trim()))
+  const t=String(text||''),sec=houseSections(t);
+  const a=section(t,/Schedule\s*A\b/i,/Schedule\s*B\b/i)||sec.A||'',d=section(t,/Schedule\s*D\b/i,/Schedule\s*E\b/i)||sec.D||'';
+  const assets=[...a.matchAll(new RegExp(String.raw`([^\n\[]*)\[([A-Z0-9]{2})\]\s*(?:(SP|JT|DC)\s+)?(${FD_VALUE})`,'g'))].map(m=>{
+    let name=m[1].replace(/\s+/g,' ').trim().replace(/^(SP|JT|DC)\s+/,'');
+    if(!name){const above=a.slice(0,m.index).replace(/\n$/,'').split('\n').pop()||'';if(!/\$|\[[A-Z0-9]{2}\]/.test(above))name=above.replace(/\s+/g,' ').trim();}
+    return {name:name||null,code:m[2],owner:m[3]?HOUSE_OWNER[m[3]]:'self',value:m[4].replace(/\s+/g,' ').trim()};});
+  // A debt's row ends on its amount; its creditor and terms can wrap onto lines above it. Headings and notes are skipped.
+  const rows=[];let cur='';
+  for(const raw of d.split('\n')){const l=raw.trim();if(!l||spaced(l)||/^C\s*:/.test(l)||/^S?chedule\s*D\b|^(Owner|Creditor)\b|^Liability$|^Filing ID\b/i.test(l))continue;
+    cur=cur?cur+' '+l:l;if(/(Over\s+\$[\d,]+|\$[\d,]+\s*-\s*\$[\d,]+)\s*$/.test(cur)){rows.push(cur);cur='';}}
+  const debts=/None\s+disclosed/i.test(d)&&!/\$[\d,]+/.test(d)?[]:rows.map(r=>r.match(/^(.*?)(Over\s+\$[\d,]+|\$[\d,]+\s*-\s*\$[\d,]+)\s*$/))
     .map(m=>{const l=m[1].replace(/\s+/g,' ').trim(),owner=l.match(/^(SP|JT|DC)\s+/);return {creditor:l.replace(/^(SP|JT|DC)\s+/,'')||null,owner:owner?HOUSE_OWNER[owner[1]]:'self',amount:m[2].replace(/\s+/g,' ').trim()};});
   return {assets,debts};
 }
@@ -1419,8 +1440,9 @@ export function annualSummary(rows){
   for(const r of rows||[]){
     if(!r||r.year==null&&!r.filed)continue;
     const k=String(r.year??String(r.filed).slice(0,4)),o=byYear.get(k),f=String(r.filed||''),g=String(o?.filed||'');
-    // The same report twice (carried, and read again): the one with its asset list, then the one with its other parts.
-    if(!o||f>g||f===g&&(Array.isArray(r.assets)&&!Array.isArray(o.assets)||Array.isArray(r.assets)===Array.isArray(o.assets)&&r.schedules&&!o.schedules))byYear.set(k,r);
+    // The same report twice (carried, and read again): the one with its asset list, then the one with its other parts,
+    // then the one read by the newer reader (SCHEDULES_READER).
+    if(!o||f>g||f===g&&(Array.isArray(r.assets)&&!Array.isArray(o.assets)||Array.isArray(r.assets)===Array.isArray(o.assets)&&(r.schedules&&!o.schedules||(r.schedules?.v||0)>(o.schedules?.v||0))))byYear.set(k,r);
   }
   const list=[...byYear.values()].sort((a,b)=>(Number(b.year)||0)-(Number(a.year)||0)||String(b.filed||'').localeCompare(String(a.filed||'')));
   if(!list.length)return {};
@@ -1488,9 +1510,10 @@ async function efdReports(env,{jar},a){
     found.push(...d.data.filter(r=>Array.isArray(r)&&fold(r[1])===fold(a.last)));
     if(start+100>=Number(d.recordsFiltered??d.recordsTotal??0))break;
   }
-  // Another senator with the same last name: keep the rows whose first name matches.
+  // Another senator with the same last name: keep the rows whose first name matches. Candidates come from every state,
+  // so for them the first name always has to match.
   const firsts=new Set(found.map(r=>fold(r[0]).split(/\s+/)[0]));
-  const rows=firsts.size>1?found.filter(r=>[a.first].flat().some(f=>fold(r[0]).startsWith(fold(f).slice(0,3)))):found;
+  const rows=firsts.size>1||a.candidate?found.filter(r=>[a.first].flat().some(f=>fold(r[0]).startsWith(fold(f).slice(0,3)))):found;
   const out=[];
   for(const r of rows){
     const href=String(r[3]).match(/href=["']([^"']+)["']/)?.[1],m=href?.match(/^\/search\/view\/(ptr|annual|paper)\/([0-9a-f-]{8,40})\/?$/i);
@@ -1636,5 +1659,7 @@ export const RESHAPED_FEEDS=['trades-eulerpool'];
 export const FEED_KINDS=Object.keys(FEEDS).filter(k=>!RETIRED_FEEDS.includes(k));
 // Raised when what existing checks read changes, so ensureFeeds (src/refresh.mjs) updates them: 2 = state legislators'
 // years and names, and House members matched by legal first names; 3 = House candidates in the House disclosure index
-// and its net-worth check; 4 = every year's annual report kept with each member's net worth (read once each).
-export const FEEDS_VERSION=6;
+// and its net-worth check; 4 = every year's annual report kept with each member's net worth (read once each); 7 = the House
+// Clerk's newer annual reports (2025 on: encrypted, with their own fonts) read again for their assets, debts and other parts;
+// 8 = the same, with the full profiles' reports read before the basic profiles'.
+export const FEEDS_VERSION=8;

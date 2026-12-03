@@ -1,11 +1,14 @@
 // A portable view of the same reviewed scores shown on the profile. No scoring is done here.
 const PALETTES={D:{accent:'#70acff',party:'Democrat'},R:{accent:'#ff969c',party:'Republican'},I:{accent:'#bbc2cc',party:'Independent'}};
 // The five letter grades, in the order the profile shows them (Ideology is a position, not a grade).
-const LABELS=['Keeps Their Word','Shows Up','Big Money Independence','Plays by the Rules','People First'];
+const LABELS=['Trustworthy','Effectiveness','Big Money Independence','Ethics Record','Working Families First'];
 const xml=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&apos;'}[c]));
 const finite=value=>typeof value==='number'&&Number.isFinite(value);
-const amount=value=>finite(value)?new Intl.NumberFormat('en-US',{style:'currency',currency:'USD',notation:'compact',maximumFractionDigits:2}).format(value):typeof value==='string'&&value.trim()?value:'Not available';
+const amount=value=>finite(value)?new Intl.NumberFormat('en-US',{style:'currency',currency:'USD',notation:'compact',minimumFractionDigits:0,maximumFractionDigits:2}).format(value):typeof value==='string'&&value.trim()?value:'Not available';
 const letter=value=>value>=90?'A':value>=80?'B':value>=70?'C':value>=60?'D':'F';
+// The grade as shown, with a plus or minus (GRADE_SCALE in public/grades.js, copied so this file stands alone); the color
+// still goes by letter().
+const gradeMark=v=>[[97,'A+'],[93,'A'],[90,'A−'],[87,'B+'],[83,'B'],[80,'B−'],[77,'C+'],[73,'C'],[70,'C−'],[67,'D+'],[63,'D'],[60,'D−']].find(([m])=>Math.min(100,v)>=m)?.[1]||'F';
 const pct1=value=>`${(Math.round(value*10)/10).toFixed(1)}%`;
 // The card's two box colors (and the outline), the gray text on each, and the grade colors dark enough to read on paper.
 const INK='#121519',PAPER='#f3efe6',SUB='#4a525e',SUB_DARK='#b9b3a6';
@@ -51,13 +54,13 @@ function arc(cx,cy,ro,ri,a0,a1){
   return `M${pt(ro,a0)}A${ro} ${ro} 0 ${large} 1 ${pt(ro,a1)}L${pt(ri,a1)}A${ri} ${ri} 0 ${large} 0 ${pt(ri,a0)}Z`;
 }
 
-// Tracking Major Super PACs under the funding overview: each tracker's PAC checks and gifts routed through it this cycle
+// Tracking Lobby Money under the funding overview: each tracker's PAC checks and gifts routed through it this cycle
 // (✕ took some, ✓ none, ? not read yet), and its super PACs' spending for or against them when there is some.
 const money=n=>n>=1e6?'$'+(n/1e6).toFixed(n>=1e7?1:2).replace(/\.0+$/,'')+'M':'$'+Math.round(n).toLocaleString('en-US');
 function lookoutRow(items,fx,y0,fw){
   const MARK={took:['#e0535f','M-3.5-3.5l7 7M3.5-3.5l-7 7'],none:['#18a35f','M-4 0l3 3L4-3.5'],waiting:['#8b95a5','']},cw=(fw-52)/items.length,spW=items.length>6?18:items.length>5?23:28;
   return `<path d="M${fx+1.5} ${y0}H${fx+fw-1.5}" stroke="#3a4250" stroke-width="1.5"/>
-    ${text('TRACKING MAJOR SUPER PACS · PAC CHECKS AND GIFTS ROUTED THROUGH EACH, THIS CYCLE',fx+26,y0+22,{size:11,color:SUB_DARK,width:90,max:1,family:MONO})}
+    ${text('TRACKING LOBBY MONEY · PAC CHECKS AND GIFTS ROUTED THROUGH EACH, THIS CYCLE',fx+26,y0+22,{size:11,color:SUB_DARK,width:90,max:1,family:MONO})}
     ${items.map((x,i)=>{const X=fx+26+i*cw,[c,d]=MARK[x.status]||MARK.waiting,o=x.superPac;
       const sp=o&&(o.for>0||o.against>0)?['SUPER PAC:',o.for>0?money(o.for)+' FOR':'',o.against>0?money(o.against)+' AGAINST':''].filter(Boolean).join(' '):'';
       const e=x.emoji,tx=X+(e?26:22);
@@ -70,9 +73,9 @@ function lookoutRow(items,fx,y0,fw){
 }
 /** Produce a standalone SVG containing no remote image links, scripts or foreignObject: a 1000 × 1250 card (an Instagram
  * post's 4:5) on the party's color, in boxes. Row 1: the photo; the name with state, party and chamber; the five grades
- * with bars. Row 2: Big Money Independence's Bonuses and Pledges and bills as a checklist; six money boxes (Raised, Cash
+ * with bars. Row 2: Big Money Independence's Independence Bonuses and Reform Pledges as a checklist; six money boxes (Raised, Cash
  * on hand, Spent; Net worth, Stocks held, Stock trades). Row 3, the funding overview: each source's share of what they
- * raised, the individuals' money by gift size, a donut, and Tracking Major Super PACs (each tracker's PAC checks and routed
+ * raised, the individuals' money by gift size, a donut, and Tracking Lobby Money (each tracker's PAC checks and routed
  * gifts this cycle). The research date and the reminder go in the bottom strip; without a campaign total, the evidence
  * note takes row 3's place. A card without a checklist (basic profiles) or without net worth (a president) closes up
  * around what it has.
@@ -106,7 +109,7 @@ export function renderScorecardSvg(model,portraitDataUrl=''){
     return `${text(g.label.toUpperCase(),R.x+26,y,{size:15,color:INK,weight:700,width:26,max:1,family:SANS})}
       <rect x="${R.x+250}" y="${y-13}" width="176" height="14" rx="3" fill="#d9d3c6"/>
       ${graded?`<rect x="${R.x+250}" y="${y-13}" width="${Math.max(4,Math.round(176*g.value/100))}" height="14" rx="3" fill="${c}"/>
-      ${text(l,R.x+440,y+4,{size:30,color:c,weight:700,width:2,max:1,family:SANS})}${text(pct1(g.value),R.x+530,y,{size:13,color:SUB,weight:700,width:6,max:1,family:MONO,anchor:'end'})}`
+      ${text(gradeMark(g.value),R.x+440,y+4,{size:30,color:c,weight:700,width:2,max:1,family:SANS})}${text(pct1(g.value),R.x+530,y,{size:13,color:SUB,weight:700,width:6,max:1,family:MONO,anchor:'end'})}`
         :text('NOT GRADED',R.x+530,y,{size:12,color:SUB,weight:700,width:12,max:1,family:MONO,anchor:'end'})}`;
   }).join('');
   const gradesBox=`${box(R.x,242,R.w,310,PAPER)}
@@ -114,15 +117,16 @@ export function renderScorecardSvg(model,portraitDataUrl=''){
     ${text('PERCENT · FROM REVIEWED RECORDS',R.x+530,280,{size:11,color:SUB,width:40,family:MONO,anchor:'end'})}
     ${gradeRows}`;
   // Row 2, left: the bonuses and the pledges and bills, as a checklist (✓ earned, ✕ not, ? a record not read yet).
-  const MARK={yes:['#18a35f','M-5 0l3.5 3.5L5-4'],no:['#e0535f','M-4-4l8 8M4-4l-8 8'],waiting:['#8b95a5','']};
+  // (partly: a badge with two halves, one earned: No corporate PAC or lobby money, since Nov. 28, 2026, shows ½ and "1 OF 2")
+  const MARK={yes:['#18a35f','M-5 0l3.5 3.5L5-4'],no:['#e0535f','M-4-4l8 8M4-4l-8 8'],waiting:['#8b95a5',''],partly:['#c98500','']};
   const lists=(Array.isArray(model.lists)?model.lists:[]).slice(0,2);
   let ly=612;
   const listSvg=lists.map(x=>{
     const head=text(String(x.title||'').toUpperCase(),L.x+22,ly,{size:18,color:PAPER,weight:700,width:30,max:1,family:SANS});ly+=16;
     const items=(Array.isArray(x.items)?x.items:[]);
     const rows=items.length?items.map(it=>{
-      const [c,d]=MARK[it.status]||MARK.no,label=(it.emoji?it.emoji+' ':'')+String(it.label||'').toUpperCase(),LW=it.emoji?34:30,n=lines(label,LW,2).length,y=ly+18;ly+=n*17+10;
-      return `<circle cx="${L.x+34}" cy="${y-5}" r="11" fill="${c}"/>${d?`<path d="${d}" transform="translate(${L.x+34} ${y-5})" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>`:text('?',L.x+34,y,{size:14,color:'#fff',weight:700,width:2,anchor:'middle',family:SANS})}
+      const [c,d]=MARK[it.status]||MARK.no,label=(it.emoji?it.emoji+' ':'')+String(it.label||'').toUpperCase()+(it.parts&&it.status==='partly'?` · ${it.parts.filter(p=>p.status==='yes').length} OF ${it.parts.length}`:''),LW=it.emoji?34:30,n=lines(label,LW,2).length,y=ly+18;ly+=n*17+10;
+      return `<circle cx="${L.x+34}" cy="${y-5}" r="11" fill="${c}"/>${d?`<path d="${d}" transform="translate(${L.x+34} ${y-5})" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>`:text(it.status==='partly'?'½':'?',L.x+34,y,{size:14,color:'#fff',weight:700,width:2,anchor:'middle',family:SANS})}
         ${text(label,L.x+56,y,{size:13,color:it.status==='yes'?PAPER:SUB_DARK,weight:it.status==='yes'?700:400,width:LW,max:2,lineHeight:17,family:MONO})}`;
     }).join(''):(ly+=34,text(x.empty||'None on file',L.x+22,ly-8,{size:13,color:SUB_DARK,width:40,family:MONO}));
     ly+=24;return head+rows;
@@ -175,13 +179,13 @@ export function renderScorecardSvg(model,portraitDataUrl=''){
   const nh=Math.max(150,by-20-ny),nt=ny+Math.round(nh/2)-22;
   const note=F?'':`${box(L.x,ny,W-56,nh,PAPER)}
     ${text('SEE THE EVIDENCE, NOT JUST THE LETTER.',L.x+24,nt,{size:24,color:INK,weight:700,width:60,family:SANS})}
-    ${text(`${!model.reviewedAt?'':/not reviewed/i.test(model.reviewedAt)?'Research not reviewed yet. ':'Research snapshot: '+model.reviewedAt+'. '}Based on reviewed records; coverage varies. A grade is not a clearance. Missing data is not zero.`,L.x+24,nt+40,{size:15,color:SUB,width:94,max:2,lineHeight:20,family:MONO})}`;
+    ${text(`${!model.reviewedAt?'':/not reviewed/i.test(model.reviewedAt)?'Research not reviewed yet. ':'Research reviewed: '+model.reviewedAt+'. '}Based on reviewed records; coverage varies. A grade is not a clearance. Missing data is not zero.`,L.x+24,nt+40,{size:15,color:SUB,width:94,max:2,lineHeight:20,family:MONO})}`;
   const bottom=`<rect x="0" y="${by}" width="${W}" height="54" fill="${PAPER}"/><path d="M0 ${by}H${W}" stroke="${INK}" stroke-width="3"/>
-    ${F?`${text(`PUBLIC LEDGER · ${!model.reviewedAt?'':/not reviewed/i.test(model.reviewedAt)?'RESEARCH NOT REVIEWED YET':'RESEARCH SNAPSHOT: '+String(model.reviewedAt).toUpperCase()}`,28,by+32,{size:12,color:INK,weight:700,width:70,family:MONO})}${text('A GRADE IS NOT A CLEARANCE. MISSING DATA IS NOT ZERO.',972,by+32,{size:12,color:SUB,width:70,family:MONO,anchor:'end'})}`
+    ${F?`${text(`PUBLIC LEDGER · ${!model.reviewedAt?'':/not reviewed/i.test(model.reviewedAt)?'RESEARCH NOT REVIEWED YET':'RESEARCH REVIEWED: '+String(model.reviewedAt).toUpperCase()}`,28,by+32,{size:12,color:INK,weight:700,width:70,family:MONO})}${text('A GRADE IS NOT A CLEARANCE. MISSING DATA IS NOT ZERO.',972,by+32,{size:12,color:SUB,width:70,family:MONO,anchor:'end'})}`
       :`${text('PUBLIC LEDGER',28,by+32,{size:13,color:INK,weight:700,width:30,family:MONO})}${text('FOLLOW THE EVIDENCE',972,by+32,{size:13,color:SUB,width:30,family:MONO,anchor:'end'})}`}`;
   const desc=[`Raised ${amount(model.raised)}, cash on hand ${amount(model.cash)}, spent ${amount(model.spent)}`,...(wealth.length?[wealth.map(x=>`${x.label} ${x.value||'Not read yet'}`).join(', ')]:[]),
-    ...lists.map(x=>`${x.title}: ${(x.items||[]).map(it=>`${it.label} (${it.status==='yes'?'yes':it.status==='waiting'?'not read yet':'no'})`).join(', ')||x.empty||'none on file'}`),
-    ...grades.map(g=>`${g.label}: ${g.value===null?'Not graded yet':letter(g.value)+' '+pct1(g.value)}`)].join('. ');
+    ...lists.map(x=>`${x.title}: ${(x.items||[]).map(it=>`${it.label} (${it.status==='yes'?'yes':it.status==='partly'?`${it.parts.filter(p=>p.status==='yes').length} of ${it.parts.length}: ${it.why}`:it.status==='waiting'?'not read yet':'no'})`).join(', ')||x.empty||'none on file'}`),
+    ...grades.map(g=>`${g.label}: ${g.value===null?'Not graded yet':gradeMark(g.value)+' '+pct1(g.value)}`)].join('. ');
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-labelledby="title desc">
     <title id="title">${xml(name)} — Public Ledger report card</title>
     <desc id="desc">${xml(desc)}. Reporting periods and evidence coverage are shown on the card.</desc>

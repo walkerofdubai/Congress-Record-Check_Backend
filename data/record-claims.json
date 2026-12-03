@@ -1,0 +1,1436 @@
+{
+ "about": "What people said about how they voted, checked by a reviewer against the roll calls, for Trustworthy's Truthful Statements (since Dec. 2, 2026; npm run truth:find lists candidates and npm run truth:votes looks up their votes). Only vote claims count (the owner's call, Dec. 2, 2026): \"I introduced…\" or \"I cosponsored…\" is nearly always true and would only pad the score. {people: {person id: [{type: 'vote', claim (their words), date, url (where they said it), where, record: {text (how they voted, on which roll call), url (the roll call)}, matches (true or false), note, reviewed (YYYY-MM-DD)}]}}. npm run truth:build counts each: matches 1, doesn't 0.",
+ "people": {
+  "adams": [
+   {
+    "type": "vote",
+    "claim": "Adams also voted for H.R. 6833, the Affordable Insulin Now Act, to cap out-of-pocket costs for insulin at no more than $35 a month.",
+    "date": "2022-11-04",
+    "url": "https://web.archive.org/web/20221104215907/https://almaadamsforcongress.com/issues/",
+    "where": "Campaign website, 2022: Issues - Alma Adams, US Congress, North Carolina's 12th District",
+    "bill": "the Affordable Insulin Now Act",
+    "record": {
+     "text": "Voted yes on passage of H.R. 6833 (117th Congress; House, March 31, 2022).",
+     "url": "https://voteview.com/rollcall/RH1170549",
+     "votes": [
+      {
+       "bill": "117-hr-6833",
+       "chamber": "H",
+       "roll": 549,
+       "date": "2022-03-31",
+       "cast": "Yea",
+       "url": "https://voteview.com/rollcall/RH1170549"
+      }
+     ]
+    },
+    "matches": true,
+    "note": null,
+    "reviewed": "2026-12-02"
+   }
+  ],
+  "amodei": [
+   {
+    "type": "vote",
+    "claim": "Under President Trump and Republican control of the House, Mark voted for the Tax Cuts and Jobs Act to foster economic growth, job creation, and innovation .",
+    "date": "2022-11-08",
+    "url": "https://web.archive.org/web/20221108094422/https://amodeifornevada.com/",
+    "where": "Campaign website, 2022: Amodei for Nevada | Mark Delivers",
+    "bill": "the Tax Cuts and Jobs Act",
+    "record": {
+     "text": "Voted yes on passage of H.R. 1 (115th Congress; House, Nov. 16, 2017); voted yes on the final (conference) version of H.R. 1 (115th Congress; House, Dec. 19, 2017).",
+     "url": "https://voteview.com/rollcall/RH1150636",
+     "votes": [
+      {
+       "bill": "115-hr-1",
+       "chamber": "H",
+       "roll": 636,
+       "date": "2017-11-16",
+       "cast": "Yea",
+       "url": "https://voteview.com/rollcall/RH1150636"
+      },
+      {
+       "bill": "115-hr-1",
+       "chamber": "H",
+       "roll": 691,
+       "date": "2017-12-19",
+       "cast": "Yea",
+       "url": "https://voteview.com/rollcall/RH1150691"
+      }
+     ]
+    },
+    "matches": true,
+    "note": null,
+    "reviewed": "2026-12-02"
+   }
+  ],
+  "baldwin": [
+   {
+    "type": "vote",
+    "claim": "Tammy voted to pass the American Rescue Plan which helped Wisconsin invest nearly $100 million in public safety and crime control, including $19 million directly for law enforcement so they have the tools and resources they need to combat the opioid epidemic, protect our neighborhoods and keep Wisconsinites safe.",
+    "date": "2024-10-06",
+    "url": "https://web.archive.org/web/20241006041834/https://www.tammybaldwin.com/issues/safe-neighborhoods/",
+    "where": "Campaign website, 2024: Keeping our Neighborhoods Safe - Tammy Baldwin",
+    "bill": "the American Rescue Plan",
+    "record": {
+     "text": "Voted yes on passage of H.R. 1319 (117th Congress; Senate, March 6, 2021).",
+     "url": "https://voteview.com/rollcall/RS1170110",
+     "votes": [
+      {
+       "bill": "117-hr-1319",
+       "chamber": "S",
+       "roll": 110,
+       "date": "2021-03-06",
+       "cast": "Yea",
+       "url": "https://voteview.com/rollcall/RS1170110"
+      }
+     ]
+    },
+    "matches": true,
+    "note": null,
+    "reviewed": "2026-12-02"
+   },
+   {
+    "type": "vote",
+    "claim": "Tammy voted to pass the CHIPS and Science Act which will encourage companies to make computer chips in America again, and not in China or Taiwan.",
+    "date": "2024-10-06",
+    "url": "https://web.archive.org/web/20241006042038/https://www.tammybaldwin.com/issues/china/",
+    "where": "Campaign website, 2024: Winning the Competition With China - Tammy Baldwin",
+    "bill": "the CHIPS and Science Act",
+    "record": {
+     "text": "Voted yes on the Senate's final vote on H.R. 4346 (117th Congress; Senate, July 27, 2022), which carried the CHIPS and Science Act.",
+     "url": "https://voteview.com/rollcall/RS1170799",
+     "votes": [
+      {
+       "bill": "117-hr-4346",
+       "chamber": "S",
+       "roll": 799,
+       "date": "2022-07-27",
+       "cast": "Yea",
+       "url": "https://voteview.com/rollcall/RS1170799"
+      }
+     ]
+    },
+    "matches": true,
+    "note": null,
+    "reviewed": "2026-12-02"
+   }
+  ],
+  "beyer": [
+   {
+    "type": "vote",
+    "claim": "In the House, I voted for H.R. 6, to enable many Dreamers to get lawful permanent resident status for 10 years.",
+    "date": "2022-09-30",
+    "url": "https://web.archive.org/web/20220930093102/https://friendsofdonbeyer.com/issues/immigration/",
+    "where": "Campaign website, 2022",
+    "bill": "the American Dream and Promise Act",
+    "record": {
+     "text": "Voted yes on passage of H.R. 6 (117th Congress; House, March 18, 2021).",
+     "url": "https://voteview.com/rollcall/RH1170090",
+     "votes": [
+      {
+       "bill": "117-hr-6",
+       "chamber": "H",
+       "roll": 90,
+       "date": "2021-03-18",
+       "cast": "Yea",
+       "url": "https://voteview.com/rollcall/RH1170090"
+      }
+     ]
+    },
+    "matches": true,
+    "note": null,
+    "reviewed": "2026-12-02"
+   }
+  ],
+  "cole": [
+   {
+    "type": "vote",
+    "claim": "Tom voted in favor of the One Big Beautiful Bill which rushed historic resources to President Trump and helped deliver the most secure border in our nation’s history.",
+    "date": "2026-11-03",
+    "url": "https://web.archive.org/web/20261103133545/https://tomcoleforcongress.com/issues/securingourborder/",
+    "where": "Campaign website, 2026: Securing Our Border - Tom Cole",
+    "bill": "the One Big Beautiful Bill Act",
+    "record": {
+     "text": "Voted yes on passage of H.R. 1 (119th Congress; House, May 22, 2025); voted yes on agreeing to the Senate's version of H.R. 1 (119th Congress; House, July 3, 2025).",
+     "url": "https://voteview.com/rollcall/RH1190144",
+     "votes": [
+      {
+       "bill": "119-hr-1",
+       "chamber": "H",
+       "roll": 144,
+       "date": "2025-05-22",
+       "cast": "Yea",
+       "url": "https://voteview.com/rollcall/RH1190144"
+      },
+      {
+       "bill": "119-hr-1",
+       "chamber": "H",
+       "roll": 189,
+       "date": "2025-07-03",
+       "cast": "Yea",
+       "url": "https://voteview.com/rollcall/RH1190189"
+      }
+     ]
+    },
+    "matches": true,
+    "note": "The same sentence is on his main issues page; counted once.",
+    "reviewed": "2026-12-02"
+   }
+  ],
+  "craig": [
+   {
+    "type": "vote",
+    "claim": "I voted to cap seniors’ drugs costs at $2,000 a year as part of the Inflation Reduction Act.",
+    "date": "2022-11-05",
+    "url": "https://web.archive.org/web/20221105111702/https://angiecraig.com/issues/seniors/",
+    "where": "Campaign website, 2022",
+    "bill": "the Inflation Reduction Act",
+    "record": {
+     "text": "Voted yes on agreeing to the Senate's version of H.R. 5376 (117th Congress; House, Aug. 12, 2022).",
+     "url": "https://voteview.com/rollcall/RH1170867",
+     "votes": [
+      {
+       "bill": "117-hr-5376",
+       "chamber": "H",
+       "roll": 867,
+       "date": "2022-08-12",
+       "cast": "Yea",
+       "url": "https://voteview.com/rollcall/RH1170867"
+      }
+     ]
+    },
+    "matches": true,
+    "note": "Her economy page says the same; counted once.",
+    "reviewed": "2026-12-02"
+   }
+  ],
+  "crapo": [
+   {
+    "type": "vote",
+    "claim": "I voted for the 2017 Tax Cuts and Jobs Act (TCJA) that simplified the tax code by increasing the standard deduction, expanding family tax credits, and reducing tax rates for businesses and individuals.",
+    "date": "2022-11-07",
+    "url": "https://web.archive.org/web/20221107164140/https://crapoforsenate.com/the-issues/",
+    "where": "Campaign website, 2022: Issues | Mike Crapo for U.S. Senate",
+    "bill": "the Tax Cuts and Jobs Act",
+    "record": {
+     "text": "Voted yes on passage of H.R. 1 (115th Congress; Senate, Dec. 2, 2017).",
+     "url": "https://voteview.com/rollcall/RS1150303",
+     "votes": [
+      {
+       "bill": "115-hr-1",
+       "chamber": "S",
+       "roll": 303,
+       "date": "2017-12-02",
+       "cast": "Yea",
+       "url": "https://voteview.com/rollcall/RS1150303"
+      }
+     ]
+    },
+    "matches": true,
+    "note": null,
+    "reviewed": "2026-12-02"
+   }
+  ],
+  "davids": [
+   {
+    "type": "vote",
+    "claim": "This is all why I voted for the bipartisan infrastructure law, which the U.S. Chamber of Commerce called it the most fiscally responsible infrastructure bill in at least a decade.",
+    "date": "2026-11-03",
+    "url": "https://web.archive.org/web/20261103073254/https://shariceforcongress.com/priorities/",
+    "where": "Campaign website, 2026: Priorities | Sharice Davids for U.S. Congress",
+    "bill": "the Infrastructure Investment and Jobs Act",
+    "record": {
+     "text": "Voted yes on agreeing to the Senate's version of H.R. 3684 (117th Congress; House, Nov. 5, 2021).",
+     "url": "https://voteview.com/rollcall/RH1170368",
+     "votes": [
+      {
+       "bill": "117-hr-3684",
+       "chamber": "H",
+       "roll": 368,
+       "date": "2021-11-05",
+       "cast": "Yea",
+       "url": "https://voteview.com/rollcall/RH1170368"
+      }
+     ]
+    },
+    "matches": true,
+    "note": null,
+    "reviewed": "2026-12-02"
+   }
+  ],
+  "dean": [
+   {
+    "type": "vote",
+    "claim": "Madeleine voted against Congressional Republicans’ so-called One Big Beautiful Bill — immoral legislation that included the largest cut to Medicaid in our nation’s history.",
+    "date": "2026-11-03",
+    "url": "https://web.archive.org/web/20261103060745/https://mad4pa.com/issues/healthcare/",
+    "where": "Campaign website, 2026: HEALTHCARE - Madeleine Dean for Congress",
+    "bill": "the One Big Beautiful Bill Act",
+    "record": {
+     "text": "Voted no on passage of H.R. 1 (119th Congress; House, May 22, 2025); voted no on agreeing to the Senate's version of H.R. 1 (119th Congress; House, July 3, 2025).",
+     "url": "https://voteview.com/rollcall/RH1190144",
+     "votes": [
+      {
+       "bill": "119-hr-1",
+       "chamber": "H",
+       "roll": 144,
+       "date": "2025-05-22",
+       "cast": "Nay",
+       "url": "https://voteview.com/rollcall/RH1190144"
+      },
+      {
+       "bill": "119-hr-1",
+       "chamber": "H",
+       "roll": 189,
+       "date": "2025-07-03",
+       "cast": "Nay",
+       "url": "https://voteview.com/rollcall/RH1190189"
+      }
+     ]
+    },
+    "matches": true,
+    "note": null,
+    "reviewed": "2026-12-02"
+   },
+   {
+    "type": "vote",
+    "claim": "Madeleine voted to pass the Bipartisan Safer Communities Act that would close gun loopholes, require stricter licensing, and prevent bad actors from avoiding background checks.",
+    "date": "2026-11-03",
+    "url": "https://web.archive.org/web/20261103060742/https://mad4pa.com/issues/gun-violence/",
+    "where": "Campaign website, 2026: GUN VIOLENCE PREVENTION - Madeleine Dean for Congress",
+    "bill": "the Bipartisan Safer Communities Act",
+    "record": {
+     "text": "Voted yes on agreeing to the Senate's version of S. 2938 (117th Congress; House, June 24, 2022).",
+     "url": "https://voteview.com/rollcall/RH1170746",
+     "votes": [
+      {
+       "bill": "117-s-2938",
+       "chamber": "H",
+       "roll": 746,
+       "date": "2022-06-24",
+       "cast": "Yea",
+       "url": "https://voteview.com/rollcall/RH1170746"
+      }
+     ]
+    },
+    "matches": true,
+    "note": "S. 2938 carried the act as the Senate's amendment; the House agreed to it June 24, 2022.",
+    "reviewed": "2026-12-02"
+   },
+   {
+    "type": "vote",
+    "claim": "One of the first bills Madeleine voted in favor of in Congress was H.R. 9, which would require the President to re-enter the United States into the Paris Climate Accords to achieve the climate targets.",
+    "date": "2026-11-03",
+    "url": "https://web.archive.org/web/20261103060746/https://mad4pa.com/issues/protecting-our-planet/",
+    "where": "Campaign website, 2026: THE ENVIRONMENT - Madeleine Dean for Congress",
+    "bill": "the Climate Action Now Act",
+    "record": {
+     "text": "Voted yes on passage of H.R. 9 (116th Congress; House, May 2, 2019).",
+     "url": "https://voteview.com/rollcall/RH1160183",
+     "votes": [
+      {
+       "bill": "116-hr-9",
+       "chamber": "H",
+       "roll": 183,
+       "date": "2019-05-02",
+       "cast": "Yea",
+       "url": "https://voteview.com/rollcall/RH1160183"
+      }
+     ]
+    },
+    "matches": true,
+    "note": "Her 2020 site says the same; counted once. She took office in January 2019.",
+    "reviewed": "2026-12-02"
+   }
+  ],
+  "delbene": [
+   {
+    "type": "vote",
+    "claim": "That’s why I voted to pass the Inflation Reduction Act, which is allowing the Biden administration to negotiate lower prescription drug prices in Medicare, caps insulin prices in Medicare at $35 per month and will cap out-of-pocket drug costs for seniors at $2,000 annually.",
+    "date": "2024-11-04",
+    "url": "https://web.archive.org/web/20241104222814/https://delbeneforcongress.com/issues/health-care/",
+    "where": "Campaign website, 2024: Health Care - Delbene For Congress",
+    "bill": "the Inflation Reduction Act",
+    "record": {
+     "text": "Voted yes on agreeing to the Senate's version of H.R. 5376 (117th Congress; House, Aug. 12, 2022).",
+     "url": "https://voteview.com/rollcall/RH1170867",
+     "votes": [
+      {
+       "bill": "117-hr-5376",
+       "chamber": "H",
+       "roll": 867,
+       "date": "2022-08-12",
+       "cast": "Yea",
+       "url": "https://voteview.com/rollcall/RH1170867"
+      }
+     ]
+    },
+    "matches": true,
+    "note": null,
+    "reviewed": "2026-12-02"
+   }
+  ],
+  "fleischmann": [
+   {
+    "type": "vote",
+    "claim": "That is why I voted in favor of H.R. 2117, which repealed many over-reaching regulations of the Department of Education.",
+    "date": "2018-10-24",
+    "url": "https://web.archive.org/web/20181024031951/https://www.chuckforcongress.com/issues",
+    "where": "Campaign website, 2018: Issues - Chuck Fleischmann for Congress",
+    "bill": "the Protecting Academic Freedom in Higher Education Act",
+    "record": {
+     "text": "Voted yes on passage of H.R. 2117 (112th Congress; House, Feb. 28, 2012).",
+     "url": "https://voteview.com/rollcall/RH1121023",
+     "votes": [
+      {
+       "bill": "112-hr-2117",
+       "chamber": "H",
+       "roll": 1023,
+       "date": "2012-02-28",
+       "cast": "Yea",
+       "url": "https://voteview.com/rollcall/RH1121023"
+      }
+     ]
+    },
+    "matches": true,
+    "note": null,
+    "reviewed": "2026-12-02"
+   },
+   {
+    "type": "vote",
+    "claim": "For that reason, I voted in favor of H. Con. Res. 13, which encourages display of \"In God We Trust\" in public buildings and schools.",
+    "date": "2018-10-24",
+    "url": "https://web.archive.org/web/20181024031951/https://www.chuckforcongress.com/issues",
+    "where": "Campaign website, 2018: Issues - Chuck Fleischmann for Congress",
+    "bill": "the resolution reaffirming “In God We Trust” as the national motto",
+    "record": {
+     "text": "Voted yes on adoption of H.Con.Res. 13 (112th Congress; House, Nov. 1, 2011).",
+     "url": "https://voteview.com/rollcall/RH1120812",
+     "votes": [
+      {
+       "bill": "112-hconres-13",
+       "chamber": "H",
+       "roll": 812,
+       "date": "2011-11-01",
+       "cast": "Yea",
+       "url": "https://voteview.com/rollcall/RH1120812"
+      }
+     ]
+    },
+    "matches": true,
+    "note": null,
+    "reviewed": "2026-12-02"
+   }
+  ],
+  "foster": [
+   {
+    "type": "vote",
+    "claim": "In the 117th Congress, Bill proudly voted to pass HR 1, the For the People Act , which would:",
+    "date": "2026-10-22",
+    "url": "https://web.archive.org/web/20261022110916/https://www.billfoster.com/issue/defending-the-constitution/",
+    "where": "Campaign website, 2026: Defending the Constitution - Bill Foster for Congress",
+    "bill": "the For the People Act",
+    "record": {
+     "text": "Voted yes on passage of H.R. 1 (117th Congress; House, March 3, 2021).",
+     "url": "https://voteview.com/rollcall/RH1170061",
+     "votes": [
+      {
+       "bill": "117-hr-1",
+       "chamber": "H",
+       "roll": 61,
+       "date": "2021-03-03",
+       "cast": "Yea",
+       "url": "https://voteview.com/rollcall/RH1170061"
+      }
+     ]
+    },
+    "matches": true,
+    "note": "He also voted for the 2019 version (116th Congress); his older pages saying so are counted in this one.",
+    "reviewed": "2026-12-02"
+   },
+   {
+    "type": "vote",
+    "claim": "I proudly voted for H.R. 8 and H.R. 1112 which would close loopholes in purchasing firearms and ensure we have universal background checks.",
+    "date": "2020-10-21",
+    "url": "https://web.archive.org/web/20201021211416/https://billfoster.com/issue/reducing-gun-violence/",
+    "where": "Campaign website, 2020: Reducing Gun Violence - Bill Foster for Congress",
+    "bill": "the Bipartisan Background Checks Act and the Enhanced Background Checks Act",
+    "record": {
+     "text": "Voted yes on passage of H.R. 8 (116th Congress; House, Feb. 27, 2019); voted yes on passage of H.R. 1112 (116th Congress; House, Feb. 28, 2019).",
+     "url": "https://voteview.com/rollcall/RH1160098",
+     "votes": [
+      {
+       "bill": "116-hr-8",
+       "chamber": "H",
+       "roll": 98,
+       "date": "2019-02-27",
+       "cast": "Yea",
+       "url": "https://voteview.com/rollcall/RH1160098"
+      },
+      {
+       "bill": "116-hr-1112",
+       "chamber": "H",
+       "roll": 102,
+       "date": "2019-02-28",
+       "cast": "Yea",
+       "url": "https://voteview.com/rollcall/RH1160102"
+      }
+     ]
+    },
+    "matches": true,
+    "note": null,
+    "reviewed": "2026-12-02"
+   }
+  ],
+  "green": [
+   {
+    "type": "vote",
+    "claim": "No imminent threat, which is one of the reasons why I voted against H. Res. 1099--I believe that is the number for it--because it had in there that Iran is a threat to the United States.",
+    "date": "2026-03-05",
+    "url": "https://www.govinfo.gov/content/pkg/CREC-2026-03-05/html/CREC-2026-03-05-pt1-PgH2455-3.htm",
+    "where": "Floor speech, Congressional Record: ISSUES OF THE DAY",
+    "bill": "H. Res. 1099 (Iran as the largest state sponsor of terrorism)",
+    "record": {
+     "text": "Voted no on adoption of H.Res. 1099 (119th Congress; House, March 5, 2026).",
+     "url": "https://voteview.com/rollcall/RH1190444",
+     "votes": [
+      {
+       "bill": "119-hres-1099",
+       "chamber": "H",
+       "roll": 444,
+       "date": "2026-03-05",
+       "cast": "Nay",
+       "url": "https://voteview.com/rollcall/RH1190444"
+      }
+     ]
+    },
+    "matches": true,
+    "note": "He said in the same speech he wasn't sure of the number; it is right.",
+    "reviewed": "2026-12-02"
+   }
+  ],
+  "guthrie": [
+   {
+    "type": "vote",
+    "claim": "Brett voted for a Balanced Budget Amendment to the U.S. Constitution (H J Res 2, 11/18/11, Roll Call 858) , and he voted for the “Cut, Cap, and Balance” plan (HR 2560, 7/19/11, Roll Call 606,) which capped federal spending and made real progress toward balancing the budget.",
+    "date": "2016-10-19",
+    "url": "https://web.archive.org/web/20161019165302/http://www.brettguthrie.com/issues/",
+    "where": "Campaign website, 2016: Brett Guthrie - Issues",
+    "bill": "the Balanced Budget Amendment and the Cut, Cap, and Balance Act",
+    "record": {
+     "text": "Voted yes on passage of H.J.Res. 2 (112th Congress; House, Nov. 18, 2011); voted yes on passage of H.R. 2560 (112th Congress; House, July 19, 2011).",
+     "url": "https://voteview.com/rollcall/RH1120854",
+     "votes": [
+      {
+       "bill": "112-hjres-2",
+       "chamber": "H",
+       "roll": 854,
+       "date": "2011-11-18",
+       "cast": "Yea",
+       "url": "https://voteview.com/rollcall/RH1120854"
+      },
+      {
+       "bill": "112-hr-2560",
+       "chamber": "H",
+       "roll": 603,
+       "date": "2011-07-19",
+       "cast": "Yea",
+       "url": "https://voteview.com/rollcall/RH1120603"
+      }
+     ]
+    },
+    "matches": true,
+    "note": "His page gives the Clerk's roll call numbers (858 and 606); Voteview numbers them without quorum calls (854 and 603). Same votes, same dates.",
+    "reviewed": "2026-12-02"
+   }
+  ],
+  "hayes": [
+   {
+    "type": "vote",
+    "claim": "Combating Voter Suppression: I voted for H.R. 4, the Voting Rights Enhancement Act, which would ensure that access to the polls are not inhibited by state or local practices meant to target minority or low-income Americans.",
+    "date": "2022-11-05",
+    "url": "https://web.archive.org/web/20221105123517/https://jahanahayes.com/issues/equity-social-justice/",
+    "where": "Campaign website, 2022: Equity & Social Justice | Jahana Hayes for Congress",
+    "bill": "the John R. Lewis Voting Rights Advancement Act",
+    "record": {
+     "text": "Voted yes on passage of H.R. 4 (117th Congress; House, Aug. 24, 2021).",
+     "url": "https://voteview.com/rollcall/RH1170259",
+     "votes": [
+      {
+       "bill": "117-hr-4",
+       "chamber": "H",
+       "roll": 259,
+       "date": "2021-08-24",
+       "cast": "Yea",
+       "url": "https://voteview.com/rollcall/RH1170259"
+      }
+     ]
+    },
+    "matches": true,
+    "note": "Her 2020 page says the same about the 2019 version, which she also voted for; counted once.",
+    "reviewed": "2026-12-02"
+   },
+   {
+    "type": "vote",
+    "claim": "Most recently, I voted for the Inflation Reduction Act, historic legislation which allows Medicare to negotiate drug prices directly with pharmaceutical companies, caps annual Medicare Part D out of pocket costs at $2,000, and caps Medicare covered insulin costs at $35 a month.",
+    "date": "2022-11-05",
+    "url": "https://web.archive.org/web/20221105123517/https://jahanahayes.com/issues/health-care/",
+    "where": "Campaign website, 2022: Health Care | Jahana Hayes for Congress",
+    "bill": "the Inflation Reduction Act",
+    "record": {
+     "text": "Voted yes on agreeing to the Senate's version of H.R. 5376 (117th Congress; House, Aug. 12, 2022).",
+     "url": "https://voteview.com/rollcall/RH1170867",
+     "votes": [
+      {
+       "bill": "117-hr-5376",
+       "chamber": "H",
+       "roll": 867,
+       "date": "2022-08-12",
+       "cast": "Yea",
+       "url": "https://voteview.com/rollcall/RH1170867"
+      }
+     ]
+    },
+    "matches": true,
+    "note": "Her environment page says the same; counted once.",
+    "reviewed": "2026-12-02"
+   },
+   {
+    "type": "vote",
+    "claim": "Solving the Multi-Employer Pension Crisis: I voted for the American Rescue Plan, which prevented the insolvency of 100 multiemployer pension plans that were expected to run out of money necessary to pay benefits to workers, including plans that were expected to go insolvent by 2025.",
+    "date": "2022-11-05",
+    "url": "https://web.archive.org/web/20221105123517/https://jahanahayes.com/issues/economy/",
+    "where": "Campaign website, 2022: Economy | Jahana Hayes for Congress",
+    "bill": "the American Rescue Plan",
+    "record": {
+     "text": "Voted yes on agreeing to the Senate's version of H.R. 1319 (117th Congress; House, March 10, 2021).",
+     "url": "https://voteview.com/rollcall/RH1170071",
+     "votes": [
+      {
+       "bill": "117-hr-1319",
+       "chamber": "H",
+       "roll": 71,
+       "date": "2021-03-10",
+       "cast": "Yea",
+       "url": "https://voteview.com/rollcall/RH1170071"
+      }
+     ]
+    },
+    "matches": true,
+    "note": null,
+    "reviewed": "2026-12-02"
+   },
+   {
+    "type": "vote",
+    "claim": "I voted to pass H.R. 8015, the Delivering for America Act .",
+    "date": "2022-11-05",
+    "url": "https://web.archive.org/web/20221105123517/https://jahanahayes.com/issues/covid-19-response/",
+    "where": "Campaign website, 2022: COVID-19 Response | Jahana Hayes for Congress",
+    "bill": "the Delivering for America Act",
+    "record": {
+     "text": "Voted yes on passage of H.R. 8015 (116th Congress; House, Aug. 22, 2020).",
+     "url": "https://voteview.com/rollcall/RH1160881",
+     "votes": [
+      {
+       "bill": "116-hr-8015",
+       "chamber": "H",
+       "roll": 881,
+       "date": "2020-08-22",
+       "cast": "Yea",
+       "url": "https://voteview.com/rollcall/RH1160881"
+      }
+     ]
+    },
+    "matches": true,
+    "note": null,
+    "reviewed": "2026-12-02"
+   },
+   {
+    "type": "vote",
+    "claim": "I voted for the Bipartisan Safer Communities Act – the first major gun violence prevention legislation in decades.",
+    "date": "2022-11-05",
+    "url": "https://web.archive.org/web/20221105123517/https://jahanahayes.com/issues/gun-violence/",
+    "where": "Campaign website, 2022: Gun Violence | Jahana Hayes for Congress",
+    "bill": "the Bipartisan Safer Communities Act",
+    "record": {
+     "text": "Voted yes on agreeing to the Senate's version of S. 2938 (117th Congress; House, June 24, 2022).",
+     "url": "https://voteview.com/rollcall/RH1170746",
+     "votes": [
+      {
+       "bill": "117-s-2938",
+       "chamber": "H",
+       "roll": 746,
+       "date": "2022-06-24",
+       "cast": "Yea",
+       "url": "https://voteview.com/rollcall/RH1170746"
+      }
+     ]
+    },
+    "matches": true,
+    "note": null,
+    "reviewed": "2026-12-02"
+   }
+  ],
+  "hern": [
+   {
+    "type": "vote",
+    "claim": "I voted against the Democrats so-called For the People Act (H.R.1) which would interject more Washington cronyism between voters and the ballot box, restrict their first amendment rights, and limit our states’ authority to administer their own electoral process.",
+    "date": "2026-10-29",
+    "url": "https://web.archive.org/web/20261029040729/https://hernforsenate.com/promises-kept/",
+    "where": "Campaign website, 2026: Promises Kept - Kevin Hern",
+    "bill": "the For the People Act",
+    "record": {
+     "text": "Voted no on passage of H.R. 1 (117th Congress; House, March 3, 2021); voted no on passage of H.R. 1 (116th Congress; House, March 8, 2019).",
+     "url": "https://voteview.com/rollcall/RH1170061",
+     "votes": [
+      {
+       "bill": "117-hr-1",
+       "chamber": "H",
+       "roll": 61,
+       "date": "2021-03-03",
+       "cast": "Nay",
+       "url": "https://voteview.com/rollcall/RH1170061"
+      },
+      {
+       "bill": "116-hr-1",
+       "chamber": "H",
+       "roll": 117,
+       "date": "2019-03-08",
+       "cast": "Nay",
+       "url": "https://voteview.com/rollcall/RH1160117"
+      }
+     ]
+    },
+    "matches": true,
+    "note": "Voted no on both versions (2019 and 2021). His 2020 page says the same; counted once.",
+    "reviewed": "2026-12-02"
+   },
+   {
+    "type": "vote",
+    "claim": "To protect our nation’s security and sovereignty, I voted to fund the border wall (H.R.695), and I cosponsored the No Funding for Sanctuary Campuses Act (H.R.768) to stop public funding for colleges that do not follow federal immigration law.",
+    "date": "2020-08-17",
+    "url": "https://web.archive.org/web/20200817044316/https://www.hernforcongress.com/promises-kept/",
+    "where": "Campaign website, 2020: Promises Kept",
+    "bill": "the December 2018 spending bill with border wall money (H.R. 695)",
+    "record": {
+     "text": "Voted yes on agreeing to the Senate's version of H.R. 695 (115th Congress; House, Dec. 20, 2018).",
+     "url": "https://voteview.com/rollcall/RH1151179",
+     "votes": [
+      {
+       "bill": "115-hr-695",
+       "chamber": "H",
+       "roll": 1179,
+       "date": "2018-12-20",
+       "cast": "Yea",
+       "url": "https://voteview.com/rollcall/RH1151179"
+      }
+     ]
+    },
+    "matches": true,
+    "note": "The House added $5.7 billion for the wall to H.R. 695 on Dec. 20, 2018; he had taken office Nov. 13.",
+    "reviewed": "2026-12-02"
+   },
+   {
+    "type": "vote",
+    "claim": "I cosponsored the Concealed Carry Reciprocity Act (HR 38) to expand the recognition of concealed carry licenses for gun owners across the country, and I voted against the Democrats’ misguided gun control bills, H.R.8 and H.R.1112.",
+    "date": "2020-08-17",
+    "url": "https://web.archive.org/web/20200817044316/https://www.hernforcongress.com/promises-kept/",
+    "where": "Campaign website, 2020: Promises Kept",
+    "bill": "H.R. 8 and H.R. 1112 (background checks)",
+    "record": {
+     "text": "Voted no on passage of H.R. 8 (116th Congress; House, Feb. 27, 2019); voted no on passage of H.R. 1112 (116th Congress; House, Feb. 28, 2019).",
+     "url": "https://voteview.com/rollcall/RH1160098",
+     "votes": [
+      {
+       "bill": "116-hr-8",
+       "chamber": "H",
+       "roll": 98,
+       "date": "2019-02-27",
+       "cast": "Nay",
+       "url": "https://voteview.com/rollcall/RH1160098"
+      },
+      {
+       "bill": "116-hr-1112",
+       "chamber": "H",
+       "roll": 102,
+       "date": "2019-02-28",
+       "cast": "Nay",
+       "url": "https://voteview.com/rollcall/RH1160102"
+      }
+     ]
+    },
+    "matches": true,
+    "note": "Only the vote part is checked; cosponsoring isn't counted.",
+    "reviewed": "2026-12-02"
+   }
+  ],
+  "hill": [
+   {
+    "type": "vote",
+    "claim": "Additionally, I voted for H.R. 2810, the National Defense Authorization Act, which passed the House of Representatives and is an important measure that funds our national defense priorities at home and abroad.",
+    "date": "2018-10-23",
+    "url": "https://web.archive.org/web/20181023214159/https://www.electfrench.com/issues",
+    "where": "Campaign website, 2018: Issues - Elect French Hill",
+    "bill": "the 2018 defense authorization (H.R. 2810)",
+    "record": {
+     "text": "Voted yes on passage of H.R. 2810 (115th Congress; House, July 14, 2017).",
+     "url": "https://voteview.com/rollcall/RH1150377",
+     "votes": [
+      {
+       "bill": "115-hr-2810",
+       "chamber": "H",
+       "roll": 377,
+       "date": "2017-07-14",
+       "cast": "Yea",
+       "url": "https://voteview.com/rollcall/RH1150377"
+      }
+     ]
+    },
+    "matches": true,
+    "note": null,
+    "reviewed": "2026-12-02"
+   },
+   {
+    "type": "vote",
+    "claim": "In addition, I voted for H.R. 4909, the National Defense Authorization Act, which passed the House of Representatives and is an important measure that funds our national defense priorities at home and abroad, gives our troops the resources they need at home and abroad, and simplifies healthcare options to fit the healthcare needs of our active duty troops.",
+    "date": "2016-10-29",
+    "url": "https://web.archive.org/web/20161029001214/http://electfrench.com/issues/",
+    "where": "Campaign website, 2016: Issues - French Hill for Congress",
+    "bill": "the 2017 defense authorization (H.R. 4909)",
+    "record": {
+     "text": "Voted yes on passage of H.R. 4909 (114th Congress; House, May 18, 2016).",
+     "url": "https://voteview.com/rollcall/RH1140916",
+     "votes": [
+      {
+       "bill": "114-hr-4909",
+       "chamber": "H",
+       "roll": 916,
+       "date": "2016-05-18",
+       "cast": "Yea",
+       "url": "https://voteview.com/rollcall/RH1140916"
+      }
+     ]
+    },
+    "matches": true,
+    "note": null,
+    "reviewed": "2026-12-02"
+   }
+  ],
+  "hoyle": [
+   {
+    "type": "vote",
+    "claim": "Mr. Speaker, last week, I voted no on H.R. 30, the so-called ``Preventing Violence Against Women By Illegal Aliens Act.'' Let me be clear: none of us are interested in protecting domestic abusers or predators.",
+    "date": "2025-01-22",
+    "url": "https://www.govinfo.gov/content/pkg/CREC-2025-01-22/html/CREC-2025-01-22-pt1-PgE58-2.htm",
+    "where": "Floor speech, Congressional Record: OPPOSITION TO H.R. 30, PREVENTING VIOLENCE AGAINST WOMEN BY ILLEGAL ALIENS ACT",
+    "bill": "the Preventing Violence Against Women by Illegal Aliens Act",
+    "record": {
+     "text": "Voted no on passage of H.R. 30 (119th Congress; House, Jan. 16, 2025).",
+     "url": "https://voteview.com/rollcall/RH1190016",
+     "votes": [
+      {
+       "bill": "119-hr-30",
+       "chamber": "H",
+       "roll": 16,
+       "date": "2025-01-16",
+       "cast": "Nay",
+       "url": "https://voteview.com/rollcall/RH1190016"
+      }
+     ]
+    },
+    "matches": true,
+    "note": null,
+    "reviewed": "2026-12-02"
+   }
+  ],
+  "kim": [
+   {
+    "type": "vote",
+    "claim": "I voted for the Inflation Reduction Act for a lot of reasons, one of them was that it’s the largest investment in American energy independence, job creation in new, green sectors, and it combats climate change through:",
+    "date": "2024-11-05",
+    "url": "https://web.archive.org/web/20241105162424/https://www.andykim.com/issues/environment/",
+    "where": "Campaign website, 2024: Protecting Our Environment | Andy Kim for New Jersey - Restoring Integrity to the US Senate",
+    "bill": "the Inflation Reduction Act",
+    "record": {
+     "text": "Voted yes on agreeing to the Senate's version of H.R. 5376 (117th Congress; House, Aug. 12, 2022).",
+     "url": "https://voteview.com/rollcall/RH1170867",
+     "votes": [
+      {
+       "bill": "117-hr-5376",
+       "chamber": "H",
+       "roll": 867,
+       "date": "2022-08-12",
+       "cast": "Yea",
+       "url": "https://voteview.com/rollcall/RH1170867"
+      }
+     ]
+    },
+    "matches": true,
+    "note": null,
+    "reviewed": "2026-12-02"
+   },
+   {
+    "type": "vote",
+    "claim": "- I voted for the American Rescue Plan that provided $6 billion in funding for New Jersey, including assistance for restaurants , funds for small business , financing for impacted businesses owned by people from marginalized communities, and funding to keep essential workers on the job",
+    "date": "2022-11-04",
+    "url": "https://web.archive.org/web/20221104220804/https://www.andykim.com/issues/jobs/",
+    "where": "Campaign website, 2022: Supporting Small Businesses & Creating Jobs | Andy Kim for Congress",
+    "bill": "the American Rescue Plan",
+    "record": {
+     "text": "Voted yes on agreeing to the Senate's version of H.R. 1319 (117th Congress; House, March 10, 2021).",
+     "url": "https://voteview.com/rollcall/RH1170071",
+     "votes": [
+      {
+       "bill": "117-hr-1319",
+       "chamber": "H",
+       "roll": 71,
+       "date": "2021-03-10",
+       "cast": "Yea",
+       "url": "https://voteview.com/rollcall/RH1170071"
+      }
+     ]
+    },
+    "matches": true,
+    "note": "His families page says the same; counted once.",
+    "reviewed": "2026-12-02"
+   }
+  ],
+  "lucas": [
+   {
+    "type": "vote",
+    "claim": "In 2017, I voted for President Trump’s Tax Cuts and Jobs Act which brought historic tax reform to America’s economy and cut taxes for my fellow neighbors- guaranteeing more take-home pay for Oklahomans at the end of a long day’s work.",
+    "date": "2020-10-28",
+    "url": "https://web.archive.org/web/20201028144148/https://frankdlucas.com/frank-lucas-a-product-of-oklahoma-values-conservative-voice-of-reason/",
+    "where": "Campaign website, 2020: Frank Lucas: A Product of Oklahoma Values & Conservative Voice of Reason – Frank Lucas",
+    "bill": "the Tax Cuts and Jobs Act",
+    "record": {
+     "text": "Voted yes on passage of H.R. 1 (115th Congress; House, Nov. 16, 2017); voted yes on the final (conference) version of H.R. 1 (115th Congress; House, Dec. 19, 2017).",
+     "url": "https://voteview.com/rollcall/RH1150636",
+     "votes": [
+      {
+       "bill": "115-hr-1",
+       "chamber": "H",
+       "roll": 636,
+       "date": "2017-11-16",
+       "cast": "Yea",
+       "url": "https://voteview.com/rollcall/RH1150636"
+      },
+      {
+       "bill": "115-hr-1",
+       "chamber": "H",
+       "roll": 691,
+       "date": "2017-12-19",
+       "cast": "Yea",
+       "url": "https://voteview.com/rollcall/RH1150691"
+      }
+     ]
+    },
+    "matches": true,
+    "note": null,
+    "reviewed": "2026-12-02"
+   }
+  ],
+  "mace": [
+   {
+    "type": "vote",
+    "claim": "I voted NO on #HR1 in the House and am glad to see the Senate sees it for what it is — a partisan power play to tilt scales in favor of the Left.",
+    "date": "2022-11-04",
+    "url": "https://web.archive.org/web/20221104214820/https://nancymace.org/issues/",
+    "where": "Campaign website, 2022: Issues Archive - Nancy Mace for Congress",
+    "bill": "the For the People Act",
+    "record": {
+     "text": "Voted no on passage of H.R. 1 (117th Congress; House, March 3, 2021).",
+     "url": "https://voteview.com/rollcall/RH1170061",
+     "votes": [
+      {
+       "bill": "117-hr-1",
+       "chamber": "H",
+       "roll": 61,
+       "date": "2021-03-03",
+       "cast": "Nay",
+       "url": "https://voteview.com/rollcall/RH1170061"
+      }
+     ]
+    },
+    "matches": true,
+    "note": null,
+    "reviewed": "2026-12-02"
+   }
+  ],
+  "malliotakis": [
+   {
+    "type": "vote",
+    "claim": "- Nicole voted for bipartisan infrastructure legislation that included more than $2.3 billion for New York City to expand our sewer system, upgrade the Staten Island Ferry and subway stations, rehabilitate local bridges and expressways, harbor dredging and shoreline protection and purchase new school buses.",
+    "date": "2026-11-03",
+    "url": "https://web.archive.org/web/20261103123006/https://nicolemalliotakis.com/accomplishments/",
+    "where": "Campaign website, 2026: Accomplishments | Nicole Malliotakis for Congress",
+    "bill": "the Infrastructure Investment and Jobs Act",
+    "record": {
+     "text": "Voted yes on agreeing to the Senate's version of H.R. 3684 (117th Congress; House, Nov. 5, 2021).",
+     "url": "https://voteview.com/rollcall/RH1170368",
+     "votes": [
+      {
+       "bill": "117-hr-3684",
+       "chamber": "H",
+       "roll": 368,
+       "date": "2021-11-05",
+       "cast": "Yea",
+       "url": "https://voteview.com/rollcall/RH1170368"
+      }
+     ]
+    },
+    "matches": true,
+    "note": "She voted no on the House's first version (July 1, 2021) and yes on the final bill (Nov. 5, 2021), which is the one her page describes. Her 2024 page says the same; counted once.",
+    "reviewed": "2026-12-02"
+   },
+   {
+    "type": "vote",
+    "claim": "- Nicole voted for H.R.6703 – Lower Health Care Premiums for All Americans Act, which is expected to lower healthcare premiums by 11% for all Americans, expand access for employees of small businesses & force PBMs to be more transparent.",
+    "date": "2026-11-03",
+    "url": "https://web.archive.org/web/20261103123006/https://nicolemalliotakis.com/accomplishments/",
+    "where": "Campaign website, 2026: Accomplishments | Nicole Malliotakis for Congress",
+    "bill": "the Lower Health Care Premiums for All Americans Act",
+    "record": {
+     "text": "Voted yes on passage of H.R. 6703 (119th Congress; House, Dec. 17, 2025).",
+     "url": "https://voteview.com/rollcall/RH1190348",
+     "votes": [
+      {
+       "bill": "119-hr-6703",
+       "chamber": "H",
+       "roll": 348,
+       "date": "2025-12-17",
+       "cast": "Yea",
+       "url": "https://voteview.com/rollcall/RH1190348"
+      }
+     ]
+    },
+    "matches": true,
+    "note": null,
+    "reviewed": "2026-12-02"
+   }
+  ],
+  "matsui": [
+   {
+    "type": "vote",
+    "claim": "I voted to pass the Inflation Reduction Act which closed tax loopholes, imposed a minimum tax on all large corporations with profits over $1 billion, and created a new tax on all stock buybacks.",
+    "date": "2024-11-05",
+    "url": "https://web.archive.org/web/20241105080111/https://www.matsuiforcongress.com/issues/jobs-and-economic-security/",
+    "where": "Campaign website, 2024: JOBS AND ECONOMIC SECURITY – Doris Matsui for Congress",
+    "bill": "the Inflation Reduction Act",
+    "record": {
+     "text": "Voted yes on agreeing to the Senate's version of H.R. 5376 (117th Congress; House, Aug. 12, 2022).",
+     "url": "https://voteview.com/rollcall/RH1170867",
+     "votes": [
+      {
+       "bill": "117-hr-5376",
+       "chamber": "H",
+       "roll": 867,
+       "date": "2022-08-12",
+       "cast": "Yea",
+       "url": "https://voteview.com/rollcall/RH1170867"
+      }
+     ]
+    },
+    "matches": true,
+    "note": null,
+    "reviewed": "2026-12-02"
+   }
+  ],
+  "mccollum": [
+   {
+    "type": "vote",
+    "claim": "I voted No on H.R. 2096, the Protecting Our Nation's Capital Emergency Act, because it would repeal part of a local D.C. law to give the police department increased authority to address incidents of serious misconduct and discipline officers.",
+    "date": "2025-06-17",
+    "url": "https://www.govinfo.gov/content/pkg/CREC-2025-06-17/html/CREC-2025-06-17-pt1-PgE584-5.htm",
+    "where": "Floor speech, Congressional Record: OPPOSITION TO H.R. 884, H.R. 2056, AND H.R. 2096",
+    "bill": "the Protecting Our Nation's Capital Emergency Act",
+    "record": {
+     "text": "Voted no on passage of H.R. 2096 (119th Congress; House, June 10, 2025).",
+     "url": "https://voteview.com/rollcall/RH1190161",
+     "votes": [
+      {
+       "bill": "119-hr-2096",
+       "chamber": "H",
+       "roll": 161,
+       "date": "2025-06-10",
+       "cast": "Nay",
+       "url": "https://voteview.com/rollcall/RH1190161"
+      }
+     ]
+    },
+    "matches": true,
+    "note": null,
+    "reviewed": "2026-12-02"
+   },
+   {
+    "type": "vote",
+    "claim": "I voted No on H.R. 2056 because we shouldn't be nullifying a local law to tell an individual police department where they must divert their resources and how they can best serve their community, including residents who are immigrants.",
+    "date": "2025-06-17",
+    "url": "https://www.govinfo.gov/content/pkg/CREC-2025-06-17/html/CREC-2025-06-17-pt1-PgE584-5.htm",
+    "where": "Floor speech, Congressional Record: OPPOSITION TO H.R. 884, H.R. 2056, AND H.R. 2096",
+    "bill": "the District of Columbia Federal Immigration Compliance Act",
+    "record": {
+     "text": "Voted no on passage of H.R. 2056 (119th Congress; House, June 12, 2025).",
+     "url": "https://voteview.com/rollcall/RH1190170",
+     "votes": [
+      {
+       "bill": "119-hr-2056",
+       "chamber": "H",
+       "roll": 170,
+       "date": "2025-06-12",
+       "cast": "Nay",
+       "url": "https://voteview.com/rollcall/RH1190170"
+      }
+     ]
+    },
+    "matches": true,
+    "note": null,
+    "reviewed": "2026-12-02"
+   }
+  ],
+  "mharris": [
+   {
+    "type": "vote",
+    "claim": "Congressman Harris also voted for the One Big Beautiful Bill, which provided the largest tax cut in American history.",
+    "date": "2026-11-03",
+    "url": "https://web.archive.org/web/20261103091921/https://www.markharrisforcongress.org/accomplishments",
+    "where": "Campaign website, 2026: Legislative Accomplishments | Mark Harris for Congress",
+    "bill": "the One Big Beautiful Bill Act",
+    "record": {
+     "text": "Voted yes on passage of H.R. 1 (119th Congress; House, May 22, 2025); voted yes on agreeing to the Senate's version of H.R. 1 (119th Congress; House, July 3, 2025).",
+     "url": "https://voteview.com/rollcall/RH1190144",
+     "votes": [
+      {
+       "bill": "119-hr-1",
+       "chamber": "H",
+       "roll": 144,
+       "date": "2025-05-22",
+       "cast": "Yea",
+       "url": "https://voteview.com/rollcall/RH1190144"
+      },
+      {
+       "bill": "119-hr-1",
+       "chamber": "H",
+       "roll": 189,
+       "date": "2025-07-03",
+       "cast": "Yea",
+       "url": "https://voteview.com/rollcall/RH1190189"
+      }
+     ]
+    },
+    "matches": true,
+    "note": null,
+    "reviewed": "2026-12-02"
+   }
+  ],
+  "moore": [
+   {
+    "type": "vote",
+    "claim": "Barry voted for the One Big Beautiful Bill that provided $45 billion to ICE to deport the 10 million+ illegal immigrants that have entered since 2020.",
+    "date": "2026-10-31",
+    "url": "https://web.archive.org/web/20261031042809/https://barrymooreforalabama.com/issues/",
+    "where": "Campaign website, 2026: Issues - Barry Moore for Alabama",
+    "bill": "the One Big Beautiful Bill Act",
+    "record": {
+     "text": "Voted yes on passage of H.R. 1 (119th Congress; House, May 22, 2025); voted yes on agreeing to the Senate's version of H.R. 1 (119th Congress; House, July 3, 2025).",
+     "url": "https://voteview.com/rollcall/RH1190144",
+     "votes": [
+      {
+       "bill": "119-hr-1",
+       "chamber": "H",
+       "roll": 144,
+       "date": "2025-05-22",
+       "cast": "Yea",
+       "url": "https://voteview.com/rollcall/RH1190144"
+      },
+      {
+       "bill": "119-hr-1",
+       "chamber": "H",
+       "roll": 189,
+       "date": "2025-07-03",
+       "cast": "Yea",
+       "url": "https://voteview.com/rollcall/RH1190189"
+      }
+     ]
+    },
+    "matches": true,
+    "note": null,
+    "reviewed": "2026-12-02"
+   }
+  ],
+  "mrvan": [
+   {
+    "type": "vote",
+    "claim": "Frank voted for the Bipartisan Infrastructure Law, which made much needed investments in our ports, airports, waterways, roads, bridges, railways, and broadband internet.",
+    "date": "2024-11-05",
+    "url": "https://web.archive.org/web/20241105054644/https://mrvanforcongress.com/issues/",
+    "where": "Campaign website, 2024: Issues - Frank Mrvan",
+    "bill": "the Infrastructure Investment and Jobs Act",
+    "record": {
+     "text": "Voted yes on agreeing to the Senate's version of H.R. 3684 (117th Congress; House, Nov. 5, 2021).",
+     "url": "https://voteview.com/rollcall/RH1170368",
+     "votes": [
+      {
+       "bill": "117-hr-3684",
+       "chamber": "H",
+       "roll": 368,
+       "date": "2021-11-05",
+       "cast": "Yea",
+       "url": "https://voteview.com/rollcall/RH1170368"
+      }
+     ]
+    },
+    "matches": true,
+    "note": null,
+    "reviewed": "2026-12-02"
+   }
+  ],
+  "ossoff": [
+   {
+    "type": "vote",
+    "claim": "Madam President; today, I voted that the Senate should proceed to consider H.R. 3755, the Womens Health Protection Act, which would codify in Federal law the privacy of women's reproductive healthcare established by the Supreme Court's Roe v. Wade decision.",
+    "date": "2022-02-28",
+    "url": "https://www.govinfo.gov/app/details/CREC-2022-02-28/CREC-2022-02-28-pt1-PgS832-3",
+    "where": "Floor speech, Congressional Record: Women'S Health Protection Act",
+    "bill": "the Women's Health Protection Act",
+    "record": {
+     "text": "Voted yes on cloture on the motion to proceed of H.R. 3755 (117th Congress; Senate, Feb. 28, 2022).",
+     "url": "https://voteview.com/rollcall/RS1170593",
+     "votes": [
+      {
+       "bill": "117-hr-3755",
+       "chamber": "S",
+       "roll": 593,
+       "date": "2022-02-28",
+       "cast": "Yea",
+       "url": "https://voteview.com/rollcall/RS1170593"
+      }
+     ]
+    },
+    "matches": true,
+    "note": null,
+    "reviewed": "2026-12-02"
+   }
+  ],
+  "raskin": [
+   {
+    "type": "vote",
+    "claim": "I voted for passing the Paycheck Fairness Act (HR 7) and the Raise the Wage Act (HR 582) –– I advocate raising the minimum wage to $15 an hour, and am fighting to defend the right to organize and collective bargaining.",
+    "date": "2020-10-28",
+    "url": "https://web.archive.org/web/20201028053546/https://jamieraskin.com/record",
+    "where": "Campaign website, 2020: Record | Jamie Raskin for Congress",
+    "bill": "the Paycheck Fairness Act and the Raise the Wage Act",
+    "record": {
+     "text": "Voted yes on passage of H.R. 7 (116th Congress; House, March 27, 2019); voted yes on passage of H.R. 582 (116th Congress; House, July 18, 2019).",
+     "url": "https://voteview.com/rollcall/RH1160133",
+     "votes": [
+      {
+       "bill": "116-hr-7",
+       "chamber": "H",
+       "roll": 133,
+       "date": "2019-03-27",
+       "cast": "Yea",
+       "url": "https://voteview.com/rollcall/RH1160133"
+      },
+      {
+       "bill": "116-hr-582",
+       "chamber": "H",
+       "roll": 495,
+       "date": "2019-07-18",
+       "cast": "Yea",
+       "url": "https://voteview.com/rollcall/RH1160495"
+      }
+     ]
+    },
+    "matches": true,
+    "note": null,
+    "reviewed": "2026-12-02"
+   }
+  ],
+  "ross": [
+   {
+    "type": "vote",
+    "claim": "I proudly voted to pass the Bipartisan Infrastructure Law, a transformational investment in our nation’s aging infrastructure which is already creating good-paying jobs in North Carolina.",
+    "date": "2024-11-05",
+    "url": "https://web.archive.org/web/20241105061450/https://deborahross.com/priorities/infrastructure/",
+    "where": "Campaign website, 2024: Infrastructure - Deborah K. Ross",
+    "bill": "the Infrastructure Investment and Jobs Act",
+    "record": {
+     "text": "Voted yes on agreeing to the Senate's version of H.R. 3684 (117th Congress; House, Nov. 5, 2021).",
+     "url": "https://voteview.com/rollcall/RH1170368",
+     "votes": [
+      {
+       "bill": "117-hr-3684",
+       "chamber": "H",
+       "roll": 368,
+       "date": "2021-11-05",
+       "cast": "Yea",
+       "url": "https://voteview.com/rollcall/RH1170368"
+      }
+     ]
+    },
+    "matches": true,
+    "note": "Her 2022 page says the same; counted once.",
+    "reviewed": "2026-12-02"
+   },
+   {
+    "type": "vote",
+    "claim": "I voted to pass the Bipartisan Safer Communities Act, an historic, commonsense package to reduce the threat of gun violence across the country and protect America’s children and schools.",
+    "date": "2022-11-04",
+    "url": "https://web.archive.org/web/20221104215637/https://deborahross.com/priorities/",
+    "where": "Campaign website, 2022: Priorities - Deborah K. Ross",
+    "bill": "the Bipartisan Safer Communities Act",
+    "record": {
+     "text": "Voted yes on agreeing to the Senate's version of S. 2938 (117th Congress; House, June 24, 2022).",
+     "url": "https://voteview.com/rollcall/RH1170746",
+     "votes": [
+      {
+       "bill": "117-s-2938",
+       "chamber": "H",
+       "roll": 746,
+       "date": "2022-06-24",
+       "cast": "Yea",
+       "url": "https://voteview.com/rollcall/RH1170746"
+      }
+     ]
+    },
+    "matches": true,
+    "note": null,
+    "reviewed": "2026-12-02"
+   },
+   {
+    "type": "vote",
+    "claim": "I also voted to pass President Biden’s American Rescue Plan which included $7.25 billion in additional funding for PPP and expanded eligibility to 501(c) nonprofits of all sizes and types.",
+    "date": "2022-11-04",
+    "url": "https://web.archive.org/web/20221104215637/https://deborahross.com/priorities/",
+    "where": "Campaign website, 2022: Priorities - Deborah K. Ross",
+    "bill": "the American Rescue Plan",
+    "record": {
+     "text": "Voted yes on agreeing to the Senate's version of H.R. 1319 (117th Congress; House, March 10, 2021).",
+     "url": "https://voteview.com/rollcall/RH1170071",
+     "votes": [
+      {
+       "bill": "117-hr-1319",
+       "chamber": "H",
+       "roll": 71,
+       "date": "2021-03-10",
+       "cast": "Yea",
+       "url": "https://voteview.com/rollcall/RH1170071"
+      }
+     ]
+    },
+    "matches": true,
+    "note": null,
+    "reviewed": "2026-12-02"
+   }
+  ],
+  "sbrown": [
+   {
+    "type": "vote",
+    "claim": "- Less than 48 hours after being sworn in last November, Rep. Brown voted for the Bipartisan Infrastructure Bill.",
+    "date": "2022-11-04",
+    "url": "https://web.archive.org/web/20221104214437/https://shontelbrown.com/accomplishments/",
+    "where": "Campaign website, 2022: Accomplishments | Shontel Brown For Congress",
+    "bill": "the Infrastructure Investment and Jobs Act",
+    "record": {
+     "text": "Voted yes on agreeing to the Senate's version of H.R. 3684 (117th Congress; House, Nov. 5, 2021).",
+     "url": "https://voteview.com/rollcall/RH1170368",
+     "votes": [
+      {
+       "bill": "117-hr-3684",
+       "chamber": "H",
+       "roll": 368,
+       "date": "2021-11-05",
+       "cast": "Yea",
+       "url": "https://voteview.com/rollcall/RH1170368"
+      }
+     ]
+    },
+    "matches": true,
+    "note": "She was sworn in Nov. 4, 2021; the vote was late on Nov. 5.",
+    "reviewed": "2026-12-02"
+   }
+  ],
+  "tillis": [
+   {
+    "type": "vote",
+    "claim": "I suspect we are going to find out there are some things that we are going to regret, some second- and third-order effects, and I suspect that when we do, we will have to come back and fix it, similar to what I am trying to do with a bill I voted against a couple of weeks ago, the so-called Big Beautiful Bill that I think we are going to have to go back and work on.",
+    "date": "2025-07-16",
+    "url": "https://www.govinfo.gov/content/pkg/CREC-2025-07-16/html/CREC-2025-07-16-pt1-PgS4381-6.htm",
+    "where": "Floor speech, Congressional Record: LEGISLATIVE SESSION",
+    "bill": "the One Big Beautiful Bill Act",
+    "record": {
+     "text": "Voted no on passage of H.R. 1 (119th Congress; Senate, July 1, 2025).",
+     "url": "https://voteview.com/rollcall/RS1190372",
+     "votes": [
+      {
+       "bill": "119-hr-1",
+       "chamber": "S",
+       "roll": 372,
+       "date": "2025-07-01",
+       "cast": "Nay",
+       "url": "https://voteview.com/rollcall/RS1190372"
+      }
+     ]
+    },
+    "matches": true,
+    "note": null,
+    "reviewed": "2026-12-02"
+   }
+  ],
+  "wicker": [
+   {
+    "type": "vote",
+    "claim": "Throughout my public service, I have consistently voted for market-driven policies aimed at growing the economy and creating jobs, like the historic “Tax Cuts and Jobs Act” which has provided Americans with tax reform not seen since the days of President Reagan.",
+    "date": "2023-05-29",
+    "url": "https://web.archive.org/web/20230529014736/https://www.wickerforsenate.com/issues",
+    "where": "Campaign website, 2024: issues - Roger Wicker for Senate",
+    "bill": "the Tax Cuts and Jobs Act",
+    "record": {
+     "text": "Voted yes on passage of H.R. 1 (115th Congress; Senate, Dec. 2, 2017).",
+     "url": "https://voteview.com/rollcall/RS1150303",
+     "votes": [
+      {
+       "bill": "115-hr-1",
+       "chamber": "S",
+       "roll": 303,
+       "date": "2017-12-02",
+       "cast": "Yea",
+       "url": "https://voteview.com/rollcall/RS1150303"
+      }
+     ]
+    },
+    "matches": true,
+    "note": null,
+    "reviewed": "2026-12-02"
+   }
+  ],
+  "ykim": [
+   {
+    "type": "vote",
+    "claim": "- Congresswoman Kim voted in favor of Honoring our PACT Act to expand and improve benefits for veterans exposed to burn pits and other dangerous toxins.",
+    "date": "2024-11-05",
+    "url": "https://web.archive.org/web/20241105073220/https://youngkimforcongress.com/working-for-you-in-congress/",
+    "where": "Campaign website, 2024: Working for YOU in Congress - Young Kim for Congress",
+    "bill": "the Honoring our PACT Act",
+    "record": {
+     "text": "Voted yes on passage of S. 3373 (117th Congress; House, July 13, 2022).",
+     "url": "https://voteview.com/rollcall/RH1170756",
+     "votes": [
+      {
+       "bill": "117-s-3373",
+       "chamber": "H",
+       "roll": 756,
+       "date": "2022-07-13",
+       "cast": "Yea",
+       "url": "https://voteview.com/rollcall/RH1170756"
+      }
+     ]
+    },
+    "matches": true,
+    "note": null,
+    "reviewed": "2026-12-02"
+   }
+  ]
+ }
+}
