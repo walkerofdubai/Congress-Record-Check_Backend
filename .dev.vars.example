@@ -42,6 +42,9 @@ DISCLOSED_CAPITOL_API_KEY=
 # https://www.courtlistener.com/help/api/rest/
 COURTLISTENER_API_TOKEN=
 
+# Tavily: finds campaign websites the FEC doesn't list (npm run campaign:find). https://app.tavily.com
+TAVILY_API_KEY=
+
 # Google: published fact-checks and officials' YouTube videos
 # (turn on the Fact Check Tools API and the YouTube Data API for this key)
 # https://developers.google.com/fact-check-tools

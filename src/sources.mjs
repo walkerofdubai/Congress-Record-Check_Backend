@@ -51,6 +51,8 @@ export const HOSTS = {
   // an entry of its own), used for their press-release feeds. The feed job counts against this one limit.
   'official-sites':{name:'Official member websites',site:true,perRun:10},
   'web.archive.org':{name:'Wayback Machine',perRun:3},
+  // Tavily: the search npm run campaign:find uses for campaign websites the config and the FEC don't give (not refreshed).
+  'api.tavily.com':{name:'Tavily',keys:['TAVILY_API_KEY'],header:'Authorization',prefix:'Bearer '},
   'www.justice.gov':{name:'Justice Department'},
   'projects.propublica.org':{name:'ProPublica Nonprofit Explorer'},
   'www.sec.gov':{name:'SEC EDGAR',agent:'SEC_USER_AGENT',perRun:10},

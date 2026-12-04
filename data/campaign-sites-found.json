@@ -1,0 +1,491 @@
+{
+ "about": "Campaign websites found by a Tavily search for people with no campaign website from data/config.json or the FEC, written only when every check in scripts/find-campaign-sites.mjs passed. npm run campaign:collect reads these with the config's. site: null means nothing passed when last searched.",
+ "people": {
+  "armstrong": {
+   "name": "Alan Armstrong",
+   "searched": "2026-12-03",
+   "site": null,
+   "query": "Alan Armstrong for U.S. Senate Oklahoma campaign website",
+   "tried": []
+  },
+  "beanil": {
+   "name": "Melissa Bean",
+   "searched": "2026-12-03",
+   "site": "https://melissabeanforcongress.com/",
+   "query": "Melissa Bean for Congress Illinois campaign website",
+   "evidence": {
+    "name": true,
+    "state": true,
+    "campaign": true,
+    "paidFor": true,
+    "homepageRead": true
+   }
+  },
+  "broderick": {
+   "name": "Victoria Broderick",
+   "searched": "2026-12-03",
+   "site": "https://victoria4tennessee.org/",
+   "query": "Victoria Broderick for Congress Tennessee campaign website",
+   "evidence": {
+    "name": true,
+    "state": true,
+    "campaign": true,
+    "paidFor": true,
+    "homepageRead": true
+   }
+  },
+  "capito": {
+   "name": "Shelley Moore Capito",
+   "searched": "2026-12-03",
+   "site": "https://shelleymoorecapito.com/",
+   "query": "Shelley Moore Capito for U.S. Senate West Virginia campaign website",
+   "evidence": {
+    "name": true,
+    "state": true,
+    "campaign": true,
+    "paidFor": true,
+    "homepageRead": true
+   }
+  },
+  "carson": {
+   "name": "André Carson",
+   "searched": "2026-12-03",
+   "site": "https://andrecarson.com/",
+   "query": "André Carson for Congress Indiana campaign website",
+   "evidence": {
+    "name": true,
+    "state": true,
+    "campaign": true,
+    "paidFor": true,
+    "homepageRead": true
+   }
+  },
+  "clarkga": {
+   "name": "Jasmine Clark",
+   "searched": "2026-12-03",
+   "site": "https://jasmine4ga.com/",
+   "query": "Jasmine Clark for Congress Georgia campaign website",
+   "evidence": {
+    "name": true,
+    "state": true,
+    "campaign": true,
+    "paidFor": true,
+    "homepageRead": true
+   }
+  },
+  "crane": {
+   "name": "Elijah Crane",
+   "searched": "2026-12-03",
+   "site": null,
+   "query": "Elijah Crane for Congress Arizona campaign website",
+   "tried": [
+    {
+     "host": "eliforarizona.com",
+     "name": false,
+     "state": true,
+     "campaign": true,
+     "paidFor": false,
+     "homepageRead": false
+    }
+   ]
+  },
+  "ernst": {
+   "name": "Joni Ernst",
+   "searched": "2026-12-03",
+   "site": "https://joniernst.com/",
+   "query": "Joni Ernst for U.S. Senate Iowa campaign website",
+   "evidence": {
+    "name": true,
+    "state": true,
+    "campaign": true,
+    "paidFor": true,
+    "homepageRead": true
+   }
+  },
+  "ford": {
+   "name": "La Shawn Ford",
+   "searched": "2026-12-03",
+   "site": "https://fordforcongress.com/",
+   "query": "La Shawn Ford for Congress Illinois campaign website",
+   "evidence": {
+    "name": true,
+    "state": true,
+    "campaign": true,
+    "paidFor": true,
+    "homepageRead": true
+   }
+  },
+  "fordin": {
+   "name": "J. D. Ford",
+   "searched": "2026-12-03",
+   "site": null,
+   "query": "J. D. Ford for Congress Indiana campaign website",
+   "tried": [
+    {
+     "host": "electjdford.com",
+     "name": false,
+     "state": true,
+     "campaign": true,
+     "paidFor": false,
+     "homepageRead": true
+    },
+    {
+     "host": "senatorjdford.com",
+     "name": false,
+     "state": true,
+     "campaign": true,
+     "paidFor": false,
+     "homepageRead": true
+    }
+   ]
+  },
+  "hamawy": {
+   "name": "Adam Hamawy",
+   "searched": "2026-12-03",
+   "site": "https://hamawyfornj.com/",
+   "query": "Adam Hamawy for Congress New Jersey campaign website",
+   "evidence": {
+    "name": true,
+    "state": true,
+    "campaign": true,
+    "paidFor": true,
+    "homepageRead": true
+   }
+  },
+  "haynesiii": {
+   "name": "Frederick Haynes III",
+   "searched": "2026-12-03",
+   "site": "https://haynesforcongress.com/",
+   "query": "Frederick Haynes III for Congress Texas campaign website",
+   "evidence": {
+    "name": true,
+    "state": true,
+    "campaign": true,
+    "paidFor": true,
+    "homepageRead": true
+   }
+  },
+  "jones": {
+   "name": "Eric Jones",
+   "searched": "2026-12-03",
+   "site": "https://ericjones.us/",
+   "query": "Eric Jones for Congress California campaign website",
+   "evidence": {
+    "name": true,
+    "state": true,
+    "campaign": true,
+    "paidFor": true,
+    "homepageRead": true
+   }
+  },
+  "keating": {
+   "name": "William R. Keating",
+   "searched": "2026-12-03",
+   "site": "https://keatingforcongress.com/",
+   "query": "William R. Keating for Congress Massachusetts campaign website",
+   "evidence": {
+    "name": true,
+    "state": true,
+    "campaign": true,
+    "paidFor": true,
+    "homepageRead": true
+   }
+  },
+  "kinghinds": {
+   "name": "Kimberlyn King-Hinds",
+   "searched": "2026-12-03",
+   "site": null,
+   "query": "Kimberlyn King-Hinds for Congress Northern Mariana campaign website",
+   "tried": []
+  },
+  "kingston": {
+   "name": "Jim Kingston",
+   "searched": "2026-12-03",
+   "site": "https://jimkingston.org/",
+   "query": "Jim Kingston for Congress Georgia campaign website",
+   "evidence": {
+    "name": true,
+    "state": true,
+    "campaign": true,
+    "paidFor": true,
+    "homepageRead": true
+   }
+  },
+  "lander": {
+   "name": "Brad Lander",
+   "searched": "2026-12-03",
+   "site": "https://bradlanderforcongress.com/",
+   "query": "Brad Lander for Congress New York campaign website",
+   "evidence": {
+    "name": true,
+    "state": true,
+    "campaign": true,
+    "paidFor": true,
+    "homepageRead": true
+   }
+  },
+  "lasher": {
+   "name": "Micah Lasher",
+   "searched": "2026-12-03",
+   "site": "https://micahlasher.com/",
+   "query": "Micah Lasher for Congress New York campaign website",
+   "evidence": {
+    "name": true,
+    "state": true,
+    "campaign": true,
+    "paidFor": true,
+    "homepageRead": true
+   }
+  },
+  "latimer": {
+   "name": "George Latimer",
+   "searched": "2026-12-03",
+   "site": "https://latimerforny.com/",
+   "query": "George Latimer for Congress New York campaign website",
+   "evidence": {
+    "name": true,
+    "state": true,
+    "campaign": true,
+    "paidFor": true,
+    "homepageRead": true
+   }
+  },
+  "little": {
+   "name": "Matt Little",
+   "searched": "2026-12-03",
+   "site": "https://littleforcongress.com/",
+   "query": "Matt Little for Congress Minnesota campaign website",
+   "evidence": {
+    "name": true,
+    "state": true,
+    "campaign": true,
+    "paidFor": true,
+    "homepageRead": true
+   }
+  },
+  "mccormick": {
+   "name": "David McCormick",
+   "searched": "2026-12-03",
+   "site": "https://davemccormickpa.com/",
+   "query": "David McCormick for U.S. Senate Pennsylvania campaign website",
+   "evidence": {
+    "name": true,
+    "state": true,
+    "campaign": true,
+    "paidFor": true,
+    "homepageRead": true
+   }
+  },
+  "mcgowan": {
+   "name": "Chris McGowan",
+   "searched": "2026-12-03",
+   "site": "https://mcgowanforiowa.com/",
+   "query": "Chris McGowan for Congress Iowa campaign website",
+   "evidence": {
+    "name": true,
+    "state": true,
+    "campaign": true,
+    "paidFor": false,
+    "homepageRead": true
+   }
+  },
+  "mullock": {
+   "name": "Zack Mullock",
+   "searched": "2026-12-03",
+   "site": "https://mullockforcongress.com/",
+   "query": "Zack Mullock for Congress New Jersey campaign website",
+   "evidence": {
+    "name": true,
+    "state": true,
+    "campaign": true,
+    "paidFor": true,
+    "homepageRead": true
+   }
+  },
+  "sanders": {
+   "name": "Bernard Sanders",
+   "searched": "2026-12-03",
+   "site": null,
+   "query": "Bernard Sanders for U.S. Senate Vermont campaign website",
+   "tried": [
+    {
+     "host": "bsanders-astro.pages.dev",
+     "name": false,
+     "state": true,
+     "campaign": false,
+     "paidFor": false,
+     "homepageRead": false
+    }
+   ]
+  },
+  "schwartzel": {
+   "name": "Jim Schwartzel",
+   "searched": "2026-12-03",
+   "site": "https://jimforcongress.com/",
+   "query": "Jim Schwartzel for Congress Florida campaign website",
+   "evidence": {
+    "name": true,
+    "state": true,
+    "campaign": true,
+    "paidFor": true,
+    "homepageRead": true
+   }
+  },
+  "self": {
+   "name": "Keith Self",
+   "searched": "2026-12-03",
+   "site": "https://keithself.com/",
+   "query": "Keith Self for Congress Texas campaign website",
+   "evidence": {
+    "name": true,
+    "state": true,
+    "campaign": true,
+    "paidFor": false,
+    "homepageRead": true
+   }
+  },
+  "sell": {
+   "name": "Tom Sell",
+   "searched": "2026-12-03",
+   "site": "https://selltexastrue.com/",
+   "query": "Tom Sell for Congress Texas campaign website",
+   "evidence": {
+    "name": true,
+    "state": true,
+    "campaign": true,
+    "paidFor": true,
+    "homepageRead": true
+   }
+  },
+  "smith": {
+   "name": "Tina Smith",
+   "searched": "2026-12-03",
+   "site": "https://tinaforminnesota.com/",
+   "query": "Tina Smith for U.S. Senate Minnesota campaign website",
+   "evidence": {
+    "name": true,
+    "state": true,
+    "campaign": true,
+    "paidFor": true,
+    "homepageRead": true
+   }
+  },
+  "solis": {
+   "name": "Hilda Solis",
+   "searched": "2026-12-03",
+   "site": "https://hildasolis.com/",
+   "query": "Hilda Solis for Congress California campaign website",
+   "evidence": {
+    "name": true,
+    "state": true,
+    "campaign": true,
+    "paidFor": true,
+    "homepageRead": true
+   }
+  },
+  "steinmann": {
+   "name": "Jessica Steinmann",
+   "searched": "2026-12-03",
+   "site": "https://jessicasteinmann.com/",
+   "query": "Jessica Steinmann for Congress Texas campaign website",
+   "evidence": {
+    "name": true,
+    "state": true,
+    "campaign": true,
+    "paidFor": false,
+    "homepageRead": true
+   }
+  },
+  "stigall": {
+   "name": "Chris Stigall",
+   "searched": "2026-12-03",
+   "site": "https://stigallforcongress.com/",
+   "query": "Chris Stigall for Congress Missouri campaign website",
+   "evidence": {
+    "name": true,
+    "state": true,
+    "campaign": true,
+    "paidFor": true,
+    "homepageRead": true
+   }
+  },
+  "strada": {
+   "name": "Joe Strada",
+   "searched": "2026-12-03",
+   "site": "https://votestrada.com/",
+   "query": "Joe Strada for Congress Florida campaign website",
+   "evidence": {
+    "name": true,
+    "state": true,
+    "campaign": true,
+    "paidFor": true,
+    "homepageRead": true
+   }
+  },
+  "taylor": {
+   "name": "David J. Taylor",
+   "searched": "2026-12-03",
+   "site": "https://davetaylorforcongress.com/",
+   "query": "David J. Taylor for Congress Ohio campaign website",
+   "evidence": {
+    "name": true,
+    "state": true,
+    "campaign": true,
+    "paidFor": true,
+    "homepageRead": true
+   }
+  },
+  "valdez": {
+   "name": "Claire Valdez",
+   "searched": "2026-12-03",
+   "site": "https://clairevaldezforcongress.com/",
+   "query": "Claire Valdez for Congress New York campaign website",
+   "evidence": {
+    "name": true,
+    "state": true,
+    "campaign": true,
+    "paidFor": true,
+    "homepageRead": true
+   }
+  },
+  "vanepps": {
+   "name": "Matt Van Epps",
+   "searched": "2026-12-03",
+   "site": "https://mattfortn.com/",
+   "query": "Matt Van Epps for Congress Tennessee campaign website",
+   "evidence": {
+    "name": true,
+    "state": true,
+    "campaign": true,
+    "paidFor": true,
+    "homepageRead": true
+   }
+  },
+  "wiener": {
+   "name": "Scott Wiener",
+   "searched": "2026-12-03",
+   "site": "https://scottwiener.com/",
+   "query": "Scott Wiener for Congress California campaign website",
+   "evidence": {
+    "name": true,
+    "state": true,
+    "campaign": true,
+    "paidFor": true,
+    "homepageRead": true
+   }
+  },
+  "yarbrough": {
+   "name": "Jace Yarbrough",
+   "searched": "2026-12-03",
+   "site": "https://jaceforcongress.com/",
+   "query": "Jace Yarbrough for Congress Texas campaign website",
+   "evidence": {
+    "name": true,
+    "state": true,
+    "campaign": true,
+    "paidFor": true,
+    "homepageRead": true
+   }
+  }
+ }
+}

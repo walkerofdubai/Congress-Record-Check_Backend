@@ -14,7 +14,8 @@
 //                                               (the campaigns before it read earlier are kept as they were)
 // Which website: the campaign site in data/config.json ("campaignSite", and "campaignSites" for earlier addresses; a
 // site that turned out to be someone else's, such as another candidate with the same name, goes in "notCampaignSites"
-// and is never read for them, and what was saved from it is dropped: notTheirs),
+// and is never read for them, and what was saved from it is dropped: notTheirs), the site npm run campaign:find found
+// for them (data/campaign-sites-found.json, since Dec. 2, 2026),
 // and the website the person's campaign committee gave the FEC (with FEC_API_KEY in .dev.vars; its answers are kept in
 // .local/campaign-fec/ for 30 days, and when it hasn't answered, the sites found before are used, see fecLookup). Official .gov sites
 // and social media pages aren't campaign sites, so they are left out. Which elections: the years the FEC lists the
@@ -361,6 +362,8 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
   const dbFile=path.join(root,'.local','records.sqlite'),db=fs.existsSync(dbFile)?new DatabaseSync(dbFile,{readOnly:true}):null;
   if(!env.FEC_API_KEY)console.log('No FEC_API_KEY in .dev.vars: only the campaign sites in data/config.json are read, and the election years are estimated.');
   fs.mkdirSync(OUT,{recursive:true});
+  // The sites npm run campaign:find found for people with none in the config or from the FEC.
+  const found=fs.existsSync(path.join(root,'data','campaign-sites-found.json'))?read('data/campaign-sites-found.json').people||{}:{};
   const wb=wayback(env),fecs=fecLookup(env),noSite=[],skipped=[],summary=[],fecWait=[];
   console.log(`Reading the campaign websites of ${people.length} people from the Wayback Machine (about one page a second; pages read before are kept)…`);
   // A campaign read before (homepage and pages, or a sure answer that nothing was saved) is kept as it is; one that
@@ -374,7 +377,7 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
     const fec=await fecs.facts(p);
     // The FEC didn't answer in full: the sites and years found before stand in for its answer.
     const fecBusy=!!fec?.busy;if(fecBusy)fecWait.push(p.id);
-    const given=[p.campaignSite,...(p.campaignSites||[])].filter(Boolean),sites=new Map();
+    const given=[p.campaignSite,...(p.campaignSites||[]),found[p.id]?.site].filter(Boolean),sites=new Map();
     const not=notTheirs(p);
     for(const u of [...given,...(fec?.websites||[]),...(fecBusy?before?.sites||[]:[])]){const s=campaignSite(u);if(s&&!sites.has(s.host)&&!not.has(s.host))sites.set(s.host,s);}
     for(const u of given)if(!campaignSite(u))skipped.push(`${p.id}: ${u}`);
@@ -412,7 +415,7 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
   }
   const files=fs.readdirSync(OUT).filter(f=>f.endsWith('.json')).length;
   console.log(`\nWrote data/campaign-text/ (${files} people).`);
-  if(noSite.length)console.log(`No campaign website found for ${noSite.length}: ${noSite.join(', ')}. Add one as "campaignSite" (or older ones as "campaignSites": [...]) in data/config.json${env.FEC_API_KEY?'':', or add FEC_API_KEY to .dev.vars so the FEC\'s can be used'}.`);
+  if(noSite.length)console.log(`No campaign website found for ${noSite.length}: ${noSite.join(', ')}. Run npm run campaign:find to search for them${env.FEC_API_KEY?'':', or add FEC_API_KEY to .dev.vars so the FEC\'s can be used'}.`);
   if(fecWait.length)console.log(`The FEC didn't answer in full for ${fecWait.length} (its allowance is 1,000 requests an hour, shared with npm start), so they were read with the sites found before, or left as they were: ${fecWait.join(', ')}. Run npm run campaign:collect again in an hour: what the FEC did answer is kept, so it asks only about these.`);
   if(skipped.length)console.log(`Not campaign sites, so not read (official .gov sites and social media pages): ${skipped.join('; ')}.`);
   if(down)console.log(`\nStopped: ${down.message}, so it is down or busy. Everyone listed above is saved; run npm run campaign:collect again later and it carries on from there.`);
