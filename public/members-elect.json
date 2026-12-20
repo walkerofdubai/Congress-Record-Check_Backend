@@ -718,10 +718,13 @@
    },
    "race": "H-CA-06",
    "stateLeg": [
-    "California State Senate",
-    "California State Assembly"
+    "California Senate, 2014–2022",
+    "California Assembly, 2010–2014"
    ],
-   "stateLegYears": null,
+   "stateLegYears": [
+    2010,
+    2022
+   ],
    "stateLegSrc": {
     "t": "Wikipedia: Richard Pan",
     "u": "https://en.wikipedia.org/wiki/Richard_Pan"
@@ -15212,6 +15215,11 @@
      "name": "Chuck Gray",
      "party": "R",
      "fecCand": "H6WY00217"
+    },
+    {
+     "name": "Lisa Kinney",
+     "party": "D",
+     "fecCand": "H6WY01173"
     }
    ],
    "result": {
@@ -15222,7 +15230,30 @@
      "t": "Gray wins open Wyoming House seat, The Hill (newspaper), November 3, 2026",
      "u": "https://thehill.com/homenews/campaign/6181955-wyoming-chuck-gray-wins-congress/"
     },
-    "tally": null
+    "tally": {
+     "shares": {
+      "graywy": 54.22,
+      "H6WY01173": 33.48
+     },
+     "votes": {
+      "graywy": 99906,
+      "H6WY01173": 61689
+     },
+     "others": [
+      {
+       "name": "Shawn Johnson",
+       "party": "L",
+       "pct": 7.42,
+       "votes": 13667
+      }
+     ],
+     "counted": "",
+     "src": {
+      "t": "Wikipedia: 2026 United States House of Representatives elections in Wyoming, Wyoming at-large",
+      "u": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Wyoming"
+     },
+     "asof": null
+    }
    },
    "held": {
     "party": "R",

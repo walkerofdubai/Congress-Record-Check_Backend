@@ -2,7 +2,7 @@
 // FEC match when two candidates share a last name (scripts/build-members-elect.mjs).
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {districtsOn,boldWinner,matchWinner,seatOf,cleanName,seatKey} from '../scripts/build-house-seats.mjs';
+import {districtsOn,boldWinner,matchWinner,seatOf,cleanName,seatKey,keepUnfound} from '../scripts/build-house-seats.mjs';
 import {findCandidate,firstFits} from '../scripts/build-members-elect.mjs';
 
 const box=(rows,extra='')=>`{{Infobox election\n| election_name = x\n${rows.map(([n,v,p],i)=>`| nominee${i+1} = ${n}\n| party${i+1} = ${p||'Democratic Party (United States)'}\n| popular_vote${i+1} = ${v}\n| percentage${i+1} = `).join('\n')}\n${extra}}}\n`;
@@ -42,4 +42,12 @@ test('two FEC candidates of one last name in a district: the one whose first nam
   assert.equal(findCandidate(T,'TX-22','Troy Nehls','R').id,'H0TX22302');
   assert.equal(findCandidate({cands:[T.cands[0]]},'TX-22','T. Nehls','R').id,'H0TX22302','one candidate of the name: theirs, whatever the first name');
   assert.ok(firstFits('NEHLS, TREVER','Trever Nehls'));assert.ok(!firstFits('NEHLS, TROY','Trever Nehls'));
+});
+
+test('a seat the last build had that this one didn\'t find is kept as it was (Kentucky, Missouri and Vermont, Dec. 20, 2026)',()=>{
+  const last={'KY-1':{name:'James Comer',party:'R',id:'comer',via:'member'},'VT-0':{name:'Becca Balint',party:'D',id:'balint',via:'member'},'LA-5':{pending:'Runoff'}};
+  const seats={'LA-5':{name:'Pat Winner',party:'R',id:null,via:null}};
+  assert.deepEqual(keepUnfound(seats,last),['KY-1','VT-0']);
+  assert.deepEqual(seats,{...last,'LA-5':{name:'Pat Winner',party:'R',id:null,via:null}},'a seat read this time is this time\'s');
+  assert.deepEqual(keepUnfound({},{}),[]);
 });

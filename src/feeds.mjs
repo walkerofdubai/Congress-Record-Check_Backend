@@ -1670,5 +1670,5 @@ export const FEED_KINDS=Object.keys(FEEDS).filter(k=>!RETIRED_FEEDS.includes(k))
 // years and names, and House members matched by legal first names; 3 = House candidates in the House disclosure index
 // and its net-worth check; 4 = every year's annual report kept with each member's net worth (read once each); 7 = the House
 // Clerk's newer annual reports (2025 on: encrypted, with their own fonts) read again for their assets, debts and other parts;
-// 8 = the same, with the full profiles' reports read before the basic profiles'.
+// 8 = the same, with full profiles historically given a head start over basic profiles in the refresh queue.
 export const FEEDS_VERSION=8;

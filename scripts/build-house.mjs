@@ -3,9 +3,9 @@
 //   npm run house:build                 download the current files
 //   npm run house:build -- --dir <dir>  use copies already downloaded (same file names, .json)
 // Writes public/house.json, the directory of every member (the six non-voting delegates marked), and adds each member
-// with no reviewed profile in public/research.json to data/config.json, marked basic: true and light: true, so the
-// refresh collects the lighter set of records for them (src/refresh.mjs, LIGHT_KINDS). A basic member no longer in the
-// House is taken out of data/config.json, so the run after a new Congress is sworn in (January 3, 2027) swaps the
+// with no reviewed profile in public/research.json to data/config.json, marked basic: true. The refresh schedules every
+// eligible source check for them. A basic member who leaves the House is taken out of data/config.json, so the run after
+// a new Congress is sworn in (January 3, 2027) swaps the
 // departing members for the new ones. Then it fills in everyone's IDs and committee assignments, as scripts/build-ids.mjs
 // does.
 import fs from 'node:fs/promises';
@@ -40,6 +40,8 @@ export function memberEntry(x,id,profiled){
 // directory. removed: Bioguide IDs taken off the site (data/removed.json: they lost in 2026), left out though the
 // roster still lists them until they leave office.
 export function addMembers(current,config,research,removed=new Set()){
+  // `light` used to hold basic profiles back from automatic source checks. It no longer controls refresh jobs.
+  for(const p of config.people)delete p.light;
   const members=current.filter(x=>x.terms.at(-1).type==='rep'&&!removed.has(x.id.bioguide)).sort((a,b)=>a.terms.at(-1).state.localeCompare(b.terms.at(-1).state)||(Number(a.terms.at(-1).district)||0)-(Number(b.terms.at(-1).district)||0));
   const now=new Set(members.map(x=>x.id.bioguide));
   const leaving=config.people.filter(p=>p.basic&&p.chamber==='H'&&!now.has(p.bioguide));
@@ -58,7 +60,7 @@ export function addMembers(current,config,research,removed=new Set()){
   for(const x of fresh){
     const t=x.terms.at(-1),e=elect.get(x.id.bioguide);
     config.people.push({id:ids.get(x.id.bioguide),name:x.name.official_full||`${x.name.first} ${x.name.last}`,short:x.name.last,bioguide:x.id.bioguide,lis:null,
-      fecCand:houseFecId(x),fecCmte:null,chamber:'H',state:t.state,district:Number(t.district)||0,race:null,basic:true,light:true,
+      fecCand:houseFecId(x),fecCmte:null,chamber:'H',state:t.state,district:Number(t.district)||0,race:null,basic:true,
       ...(e?{stateLeg:e.stateLeg,stateLegYears:e.stateLegYears,openstates:e.openstates||null,legiscan:e.legiscan||null,...(e.nicknames?{nicknames:e.nicknames}:{})}:{})});
   }
   const idOf=x=>profiles.get(x.id.bioguide)||inConfig.get(x.id.bioguide)?.id||ids.get(x.id.bioguide);

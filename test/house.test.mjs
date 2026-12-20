@@ -1,5 +1,5 @@
-// Every member of the House (scripts/build-house.mjs): the directory, the basic members in the config, the lighter set
-// of checks the refresh makes for them, and their checks going when they leave.
+// Every member of the House (scripts/build-house.mjs): the directory, basic members in the config, all eligible refresh
+// checks for them, and their checks going when they leave.
 import {withRemovedConfig,withRemovedHouse} from './fixtures/with-removed.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -9,7 +9,8 @@ const config=withRemovedConfig(configFile);
 import houseFile from '../public/house.json' with {type:'json'};
 const house=withRemovedHouse(houseFile);
 import {addMembers,memberEntry,houseFecId,houseFecPast,seatOf,isDelegate} from '../scripts/build-house.mjs';
-import {initialize,statement,LIGHT_KINDS} from '../src/refresh.mjs';
+import {initialize,statement} from '../src/refresh.mjs';
+import {FEEDS,FEED_KINDS} from '../src/feeds.mjs';
 import {openDatabase} from '../scripts/sqlite.mjs';
 
 const migration=await fs.readFile(new URL('../migrations/0001_initial.sql',import.meta.url),'utf8');
@@ -27,28 +28,31 @@ test('the directory: every member, with their seat; the delegates marked; full p
   assert.deepEqual([seatOf('GA',5),seatOf('AK',0),isDelegate('DC'),isDelegate('TX')],['GA-5','AK at large',true,false]);
 });
 
-test('build: members without a profile join the config as basic and light; one who has left goes',()=>{
+test('build: members without a profile join as basic and old light flags are removed',()=>{
   const cfg={people:[{id:'perry',bioguide:'P000605',chamber:'H'},{id:'gone',name:'Old Member',bioguide:'X000001',chamber:'H',basic:true,light:true},{id:'smith',bioguide:'S000001',chamber:'S',basic:true}]};
   const research={members:[{id:'perry',bioguide:'P000605'}],cands:[]};
   const r=addMembers([leg('P000605','Perry','PA',10),leg('N000001','Smith','TX',7),leg('N000002','Lee','DC',0)],cfg,research);
   assert.deepEqual(r.removed,['Old Member']);assert.equal(r.added,2);
-  const added=cfg.people.filter(p=>p.light);
+  const added=cfg.people.filter(p=>p.id==='lee'||p.id==='psmith');
   assert.deepEqual(added.map(p=>[p.id,p.chamber,p.basic,p.fecCand]),[['lee','H',true,'H0DC00000'],['psmith','H',true,'H0TX07000']],'listed by state; "smith" is taken by a senator');
+  assert.ok(cfg.people.every(p=>!('light' in p)),'legacy light flags are removed');
   assert.ok(!cfg.people.some(p=>p.id==='gone'));
   assert.ok(r.members.find(m=>m.id==='perry').profiled);
   assert.equal(memberEntry(leg('N000003','Ray','AK',0),'ray',false).seat,'AK at large');
   assert.equal(houseFecId(leg('N000004','Kim','CA',3)),'H0CA03000');
 });
 
-test('refresh: a House basic profile gets only the lighter set of checks',async()=>{
+test('refresh: a basic House profile gets all eligible automatic checks',async()=>{
   const db=openDatabase(':memory:');db.exec(migration);db.exec("INSERT INTO metadata VALUES ('initialized','test')");
   await initialize(db);
-  const p=config.people.find(x=>x.light&&x.fecCand);assert.ok(p);
+  const p=config.people.find(x=>x.basic&&x.chamber==='H'&&x.fecCand);assert.ok(p);
   const kinds=new Set((await statement(db,'SELECT kind FROM jobs WHERE subject=?',p.id).all()).results.map(r=>r.kind));
-  // (the state legislative feeds only for those who served in a state legislature)
-  for(const k of LIGHT_KINDS)if((k!=='trades-house'||p.inOffice!==false)&&(!/^state-/.test(k)||p.stateLeg))assert.ok(kinds.has(k)||k==='trades-house',`${k} for ${p.id}`);
-  assert.ok(kinds.has('committee')&&kinds.has('legislation'),'campaign committee and sponsored bills');
-  for(const k of ['press','bluesky','news-gdelt','news-nyt','courts','doj','fec-legal','factcheck','outside','pac','youtube'])assert.ok(!kinds.has(k),`no ${k}`);
+  const expected=new Set(FEED_KINDS.flatMap(k=>FEEDS[k].jobs(config).filter(j=>j.subject===p.id).map(()=>k)));
+  if(p.fecCmte){expected.add('campaign');expected.add('pac');}
+  else if(p.fecCand)expected.add('committee');
+  if(p.fecCand)expected.add('outside');
+  if(p.bioguide)expected.add('legislation');
+  for(const k of expected)assert.ok(kinds.has(k),`${k} for ${p.id}`);
   // A full profile still gets everything.
   const full=new Set((await statement(db,"SELECT kind FROM jobs WHERE subject='collins'").all()).results.map(r=>r.kind));
   for(const k of ['press','news-gdelt','courts','donors'])assert.ok(full.has(k),k);

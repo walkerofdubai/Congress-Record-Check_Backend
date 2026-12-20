@@ -25,7 +25,7 @@ export async function addJob(db,id,kind,subject,args,due=0) {
 }
 async function addFinance(db,p,committee,cycle) {
   await addJob(db,`campaign:${p.id}`,'campaign',p.id,{committee,cycle});
-  if(!p.light)await addJob(db,`pac:${p.id}`,'pac',p.id,{committee,cycle});
+  await addJob(db,`pac:${p.id}`,'pac',p.id,{committee,cycle});
 }
 export const seedScope=c=>({cycle:c.cycle,congress:c.congress,session:c.session,year:c.year});
 // The bundled seed (scripts/seed-files.mjs) loaded into this database, new or not (since Dec. 20, 2026; before, only a
@@ -58,14 +58,9 @@ export async function mergeSeed(db,seed,{fresh=false}={}) {
   return taken;
 }
 // The jobs the configured sources call for, and a signature of them: when a source, a person or a key bill is added,
-// the signature changes and the missing jobs are added, without touching existing ones.
-// House members with a basic profile (light: true, scripts/build-house.mjs) get the lighter set: their cosponsored
-// bills and their House disclosures here, and their sponsored bills and campaign committee and totals in addPerson.
-// The state legislative feeds are in it too: they read only those who served in a state legislature, which for a light
-// entry is a member-elect's (elect: true, scripts/build-members-elect.mjs), their only jobs until they take office.
-export const LIGHT_KINDS=new Set(['cosponsored','trades-house','net-worth-house','state-openstates','state-legiscan']);
-const feedJobs=()=>{const light=new Set(config.people.filter(p=>p.light).map(p=>p.id));
-  return FEED_KINDS.flatMap(kind=>FEEDS[kind].jobs(config).filter(j=>!light.has(j.subject)||LIGHT_KINDS.has(kind)).map(j=>({...j,kind})));};
+// the signature changes and the missing jobs are added, without touching existing ones. Every configured person gets
+// every eligible source check; each feed decides whether it has the IDs and other details it needs for that person.
+const feedJobs=()=>FEED_KINDS.flatMap(kind=>FEEDS[kind].jobs(config).map(j=>({...j,kind})));
 const hash=text=>{let h=0;for(const c of text)h=(Math.imul(h,31)+c.charCodeAt(0))|0;return (h>>>0).toString(36);};
 // Whose positions each chamber's roll calls record: Senate votes match people by LIS ID, House votes by Bioguide ID.
 const voters=chamber=>hash(config.people.filter(p=>chamber==='S'?p.lis:p.bioguide&&p.chamber==='H').map(p=>p.id).sort().join('|'));
@@ -78,7 +73,7 @@ export function feedSignature(){
 async function addPerson(db,p,c){
   if(p.fecCmte)await addFinance(db,p,p.fecCmte,c.cycle);
   else if(p.fecCand)await addJob(db,`committee:${p.id}`,'committee',p.id,{candidate:p.fecCand,cycle:c.cycle});
-  if(p.fecCand&&!p.light)await addJob(db,`outside:${p.id}`,'outside',p.id,{candidate:p.fecCand,cycle:c.cycle});
+  if(p.fecCand)await addJob(db,`outside:${p.id}`,'outside',p.id,{candidate:p.fecCand,cycle:c.cycle});
   if(p.bioguide)await addJob(db,`legislation:${p.id}`,'legislation',p.id,{bioguide:p.bioguide,congress:c.congress,cycle:c.cycle});
 }
 async function ensureFeeds(db){
@@ -96,10 +91,7 @@ async function ensureFeeds(db){
   const version=await statement(db,"SELECT value FROM metadata WHERE key='feeds-version'").first();
   if(version?.value!==String(FEEDS_VERSION)){
     const kinds=FEED_KINDS.filter(k=>FEEDS[k].rereadOnUpgrade);
-    // The full profiles' checks first (due at 0), then the basic profiles' (due at 1, still due now): a re-read of every
-    // House member's reports takes hours at the House Clerk's pace, and the full profiles are the ones the pages grade.
-    const light=config.people.filter(p=>p.light).map(p=>p.id);
-    if(kinds.length)await statement(db,`UPDATE jobs SET next_due=CASE WHEN subject IN (SELECT value FROM json_each(?)) THEN 1 ELSE 0 END WHERE kind IN (${kinds.map(()=>'?').join(',')}) AND status!='running'`,JSON.stringify(light),...kinds).run();
+    if(kinds.length)await statement(db,`UPDATE jobs SET next_due=0 WHERE kind IN (${kinds.map(()=>'?').join(',')}) AND status!='running'`,...kinds).run();
     await statement(db,"INSERT OR REPLACE INTO metadata(key,value) VALUES('feeds-version',?)",String(FEEDS_VERSION)).run();
   }
   // A roll call is read once, with the positions of the people configured then. When someone who votes in that chamber

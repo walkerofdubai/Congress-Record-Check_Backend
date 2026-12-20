@@ -235,6 +235,19 @@ export function keepUnlisted({previous=[],previousRaces=[],rows,skip={},profiled
   }
   return {members,races};
 }
+// A district whose state page couldn't be read (unread: its districts, "WY-AL") keeps its race, and its member-elect, as
+// the last run had them: the count and the opponents come from that page, and a page not read is not news that the
+// count is gone. (On Dec. 20, 2026 Wyoming's page timed out, and the race lost its count and Lisa Kinney.) Changes members
+// and races in place; returns the districts kept.
+export function keepUnread({members,races,previous=[],previousRaces=[],unread=new Set()}){
+  const kept=[];
+  for(const district of unread){
+    const old=previousRaces.find(r=>r.district===district),i=old?races.findIndex(r=>r.id===old.id):-1;if(i<0)continue;
+    races[i]=old;kept.push(district);
+    const was=previous.find(m=>m.race===old.id),j=members.findIndex(m=>m.race===old.id);if(was&&j>=0)members[j]=was;
+  }
+  return kept;
+}
 
 // ---------- state legislative service ----------
 const BODY='(?:State\\s+)?(?:Senate|House of Representatives|House of Delegates|General Assembly|Assembly|Legislature)';
@@ -285,15 +298,20 @@ export function stateLegEntries(terms){
   return [...by.entries()].sort((a,b)=>last(b[1])-last(a[1])).map(([c,ts])=>`${c}, ${ts.map(t=>`${t.from}–${t.to??'present'}`).join(', ')}`);
 }
 // Adds stateLeg (entries), stateLegYears ([first, last], the last being this year while they serve) and stateLegSrc to
-// each member-elect whose background names their state's legislature; read: (title, cached) -> article text.
-export async function addStateLeg(members,rows,{cached=false,read=wiki,now=new Date().getUTCFullYear()}={}){
+// each member-elect whose background names their state's legislature; read: (title, cached) -> article text. A member
+// whose article can't be read keeps the service the last run found (their own, or previous: the last file's members),
+// rather than losing its years.
+const LEG=['stateLeg','stateLegYears','stateLegSrc'];
+export async function addStateLeg(members,rows,{cached=false,read=wiki,now=new Date().getUTCFullYear(),previous=[]}={}){
   const pageOf=new Map(rows.map(r=>[`${r.first} ${r.last}`.replace(/\s+/g,' '),r.page]));
   const found=[];
   for(const m of members){
-    delete m.stateLeg;delete m.stateLegYears;delete m.stateLegSrc;
+    const last=m.stateLegYears?{...m}:previous.find(p=>p.id===m.id&&p.stateLegYears);
+    for(const k of LEG)delete m[k];
     if(!stateLegBody(m.background,m.stateName).length)continue;
     const title=(pageOf.get(m.name)||m.name).replace(/ /g,'_');
-    let text='';try{text=await read(title,cached);}catch(e){console.log(`  ${m.seat} ${m.name}: ${e.message}`);}
+    let text='';try{text=await read(title,cached);}catch(e){console.log(`  ${m.seat} ${m.name}: ${e.message}${last?'; their service kept from the last run':''}`);
+      if(last){for(const k of LEG)m[k]=last[k];found.push(m);continue;}}
     const terms=stateLegTerms(text,m.stateName);
     m.stateLeg=terms.length?stateLegEntries(terms):stateLegBody(m.background,m.stateName);
     m.stateLegYears=terms.length?[Math.min(...terms.map(t=>t.from)),Math.max(...terms.map(t=>t.to??now))]:null;
@@ -302,8 +320,8 @@ export async function addStateLeg(members,rows,{cached=false,read=wiki,now=new D
   }
   return found;
 }
-// Their entries in data/config.json: elect and light, with no FEC or congressional IDs, so the refresh reads only their
-// state record (src/feeds.mjs state-openstates and state-legiscan) and their money stays the bulk files' above. Hand-set
+// Their entries in data/config.json: elect, with no FEC or congressional IDs, so the only currently eligible automatic
+// checks are their state records (src/feeds.mjs state-openstates and state-legiscan); their money stays the bulk files' above. Hand-set
 // Open States and LegiScan IDs and nicknames are kept; the entries of members-elect who left this file are dropped.
 // Returns the IDs added and dropped.
 export function electConfig(config,members){
@@ -315,7 +333,7 @@ export function electConfig(config,members){
     const i=config.people.findIndex(p=>p.id===m.id),p=config.people[i];
     if(p&&!p.elect){console.log(`  ${m.id} is already someone else's ID in data/config.json; not added`);continue;}
     const entry={id:m.id,name:m.name,short:m.short,bioguide:null,lis:null,fecCand:null,fecCmte:null,chamber:'H',state:m.state,district:m.district,race:null,
-      elect:true,light:true,stateLeg:legislatureState(m.stateLeg)||m.state,stateLegYears:m.stateLegYears,openstates:p?.openstates||null,legiscan:p?.legiscan||null,
+      elect:true,stateLeg:legislatureState(m.stateLeg)||m.state,stateLegYears:m.stateLegYears,openstates:p?.openstates||null,legiscan:p?.legiscan||null,
       ...(p?.nicknames?{nicknames:p.nicknames}:{})};
     if(p)config.people[i]=entry;else{config.people.push(entry);added.push(m.id);}
   }
@@ -323,11 +341,21 @@ export function electConfig(config,members){
 }
 
 // ---------- the run ----------
-export async function wiki(title,cached){
-  const dir=path.join(ROOT,'.local','wiki'),file=path.join(dir,`${title.replace(/[^\w–-]/g,'_')}.wiki`);
+// A page's wiki text, saved in .local/wiki. A read that fails on a dropped connection or a busy server (HTTP 429 or 5xx)
+// is tried twice more, waiting longer each time; a page that still can't be read is the copy saved last time, when there
+// is one (said so). (On Dec. 20, 2026 the reads of four state pages and an article failed, and the run wrote files
+// without Kentucky's, Missouri's and Vermont's 15 seats, Wyoming's count and Richard Pan's years in the legislature.)
+// fetch, dir and wait are for the tests.
+export async function wiki(title,cached,{fetch:get=fetch,dir=path.join(ROOT,'.local','wiki'),wait=sleep,tries=3}={}){
+  const file=path.join(dir,`${title.replace(/[^\w–-]/g,'_')}.wiki`);
   if(cached&&fs.existsSync(file))return fs.readFileSync(file,'utf8');
-  const get=async t=>{const r=await fetch(`https://en.wikipedia.org/w/index.php?title=${encodeURIComponent(t)}&action=raw`,{headers:{'User-Agent':UA}});if(!r.ok)throw new Error(`Wikipedia: ${t} (HTTP ${r.status})`);await sleep(600);return r.text();};
-  let s=await get(title);const red=/^#REDIRECT \[\[([^\]]+)\]\]/i.exec(s);if(red)s=await get(red[1].replace(/ /g,'_'));
+  const once=async t=>{const r=await get(`https://en.wikipedia.org/w/index.php?title=${encodeURIComponent(t)}&action=raw`,{headers:{'User-Agent':UA}});
+    if(!r.ok)throw Object.assign(new Error(`Wikipedia: ${t} (HTTP ${r.status})`),{again:r.status===429||r.status>=500});await wait(600);return r.text();};
+  const read=async t=>{for(let i=1;;i++){try{return await once(t);}catch(e){if(i>=tries||e.again===false)throw e;await wait(5000*i);}}};
+  let s;
+  try{s=await read(title);const red=/^#REDIRECT \[\[([^\]]+)\]\]/i.exec(s);if(red)s=await read(red[1].replace(/ /g,'_'));}
+  catch(e){if(!fs.existsSync(file))throw e;
+    console.log(`  ${e.message}: using the copy saved ${fs.statSync(file).mtime.toISOString().slice(0,10)}`);return fs.readFileSync(file,'utf8');}
   fs.mkdirSync(dir,{recursive:true});fs.writeFileSync(file,s);return s;
 }
 function bulk(name,cached){
@@ -338,8 +366,8 @@ function bulk(name,cached){
 }
 export const statePage=(st,d)=>st==='CA'?`2026_United_States_House_of_Representatives_elections_in_California_(districts_${Number(d)<=26?'1–26':'27–52'})`:`2026_United_States_House_of_Representatives_elections_in_${STATES[st].replace(/ /g,'_')}`;
 // The state legislative step on the file just built (or the current one), and the config entries it gives.
-async function stateStep(members,rows,cached){
-  const found=await addStateLeg(members,rows,{cached});
+async function stateStep(members,rows,cached,previous=[]){
+  const found=await addStateLeg(members,rows,{cached,previous});
   const file=path.join(ROOT,'data','config.json'),config=JSON.parse(fs.readFileSync(file,'utf8'));
   const {added,dropped}=electConfig(config,members);
   fs.writeFileSync(file,JSON.stringify(config,null,2));
@@ -364,17 +392,19 @@ async function main(){
   for(const r of [...D.races,...D.liteRaces])if(r.chamber==='H')profiled.set(r.id.slice(2),{covered:true});
   for(const c of D.cands)if(c.chamber==='H'&&c.district){const k=c.district.replace(/^([A-Z]{2})-(\d)$/,'$1-0$2');if(!profiled.has(k))profiled.set(k,{id:c.id,fecCand:c.fecCand,race:true});}
   const wanted=rows.filter(r=>!profiled.get(r.district)?.covered);
-  const pages={};
+  const pages={},unread=new Set();
   for(const r of wanted){const [st,d]=r.district.split('-');if(skip[r.district])continue;const t=statePage(st,d);
-    const text=await wiki(t,cached).catch(e=>{console.log(e.message);return '';});const section=districtSection(text,d);
+    const text=await wiki(t,cached).catch(e=>{console.log(e.message);unread.add(r.district);return '';});const section=districtSection(text,d);
     (pages[st]||={})[d]=section?{title:t,url:`https://en.wikipedia.org/wiki/${t}#${d==='AL'?'':`District_${Number(d)}`}`.replace(/#$/,''),section}:null;}
   const T=fecTables({weball:await bulk('weball26.zip',cached),ccl:await bulk('ccl26.zip',cached),cm:await bulk('cm26.zip',cached),summary:await bulk('committee_summary_2026.csv',cached),ie:await bulk('independent_expenditure_2026.csv',cached)});
   const taken=[...D.members,...D.cands,...(D.featured||[]),...house,...senate].map(x=>x.id);
   let previous=[],previousRaces=[];try{const p=read('public/members-elect.json');previous=p.members||[];previousRaces=p.races||[];}catch{}
   const {members,races,left}=buildMembersElect({rows:wanted,pages,T,taken,profiled,house,skip,listUrl,previous});
+  const notRead=keepUnread({members,races,previous,previousRaces,unread});
+  if(notRead.length)console.log(`Kept from the last run, their state page not read: ${notRead.join(', ')}`);
   const unlisted=keepUnlisted({previous,previousRaces,rows,skip,profiled});members.push(...unlisted.members);races.push(...unlisted.races);
   if(unlisted.members.length)console.log(`Kept from the last run, no longer on Wikipedia's list (check the list and the state page): ${unlisted.members.map(m=>`${m.seat} ${m.name}`).join(', ')}`);
-  await stateStep(members,wanted,cached);
+  await stateStep(members,wanted,cached,previous);
   const out={about:'The House members-elect of the November 3, 2026 election with no profile on the site yet, each with a basic profile and the race they won, and the races of winners profiled after the election. From scripts/build-members-elect.mjs (npm run house:elect): who won from Wikipedia\'s list of new members of the 120th Congress and the news report of each win it cites, the count from Wikipedia\'s state pages, and the money from the FEC\'s bulk files. Unofficial until each state certifies.',
     built:new Date().toISOString().slice(0,10),source:{list:listUrl,fec:'https://www.fec.gov/data/browse-data/?tab=bulk-data'},members,races};
   fs.writeFileSync(path.join(ROOT,'public','members-elect.json'),JSON.stringify(out,null,1)+'\n');

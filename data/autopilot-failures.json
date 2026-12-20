@@ -1,15 +1,6 @@
 {
  "note": "Autopilot jobs failing on the computer that runs npm start, written by scripts/autopilot.mjs. Empty when every job is working.",
  "jobs": {
-  "pulse-congress": {
-   "what": "Trustworthy: press releases and newsletters for the top 3 issues (America's Political Pulse)",
-   "failures": 1,
-   "since": "2026-12-20T09:28:59.505Z",
-   "lastFailedAt": "2026-12-20T09:28:59.505Z",
-   "error": "stopped after 2 hours, its time limit (it was still working: babin               115 with a main issue (bioguide))",
-   "step": "scripts/pulse-congress.mjs",
-   "log": "  Pulse didn't answer (fetch failed (read ECONNRESET)); trying again\n593 people with a Top 3 card; Pulse lists 539 federal officials with a bioguide ID.\nabiggs              151 with a main issue (bioguide)\nadams               169 with a main issue (bioguide)\naderholt            138 with a main issue (bioguide)\nager               not in Pulse (none)\naguilar             149 with a main issue (bioguide)\n  Pulse didn't answer (fetch failed (read ECONNRESET)); trying again\naharris             147 with a main issue (bioguide)\nalfonso            not in Pulse (none)\n  Pulse didn't answer (fetch failed (read ECONNRESET)); trying again\nalford              191 with a main issue (bioguide)\nallen               169 with a main issue (bioguide)\nallred             not in Pulse (none)\nalme               not in Pulse (none)\nalsobrooks          125 with a main issue (bioguide)\namo                 150 with a main issue (bioguide)\namodei               55 with a main issue (bioguide)\nandrews            not in Pulse (none)\nansari              110 with a main issue (bioguide)\narmstrong          not in Pulse (none)\narrington           266 with a main issue (bioguide)\nascott               72 with a main issue (bioguide)\nasmith              143 with a main issue (bioguide)\nauchincloss          73 with a main issue (bioguide)\navilachevalier     not in Pulse (none)\n  Pulse didn't answer (fetch failed (read ECONNRESET)); trying again\nbabin               115 with a main issue (bioguide)"
-  },
   "outside": {
    "what": "outside spending on the profiles",
    "failures": 1,
@@ -29,5 +20,5 @@
    "log": "    operator: 'strictEqual',\n    diff: 'simple'\n  }\ntest at test/remove-people.test.mjs:63:1\n✖ the home filters: the Senate and the House as they sit from Jan. 3, 2027, races not called yet apart, and who leaves then (24.702042ms)\n  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n  420 !== 435\n      at TestContext.<anonymous> (file://~/Documents/GitHub/CivicTrace/test/remove-people.test.mjs:82:10)\n      at Test.runInAsyncScope (node:async_hooks:226:14)\n      at Test.run (node:internal/test_runner/test:1397:25)\n      at Test.processPendingSubtests (node:internal/test_runner/test:969:18)\n      at Test.postRun (node:internal/test_runner/test:1537:19)\n      at Test.run (node:internal/test_runner/test:1462:12)\n      at async Test.processPendingSubtests (node:internal/test_runner/test:969:7) {\n    generatedMessage: true,\n    code: 'ERR_ASSERTION',\n    actual: 420,\n    expected: 435,\n    operator: 'strictEqual',\n    diff: 'simple'\n  }\ntest at test/seat-maps.test.mjs:33:1\n✖ seat maps: House, every district once, with its member, the not-called ones striped (3.873416ms)\n  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n  420 !== 435\n      at TestContext.<anonymous> (file://~/Documents/GitHub/CivicTrace/test/seat-maps.test.mjs:37:10)\n      at Test.runInAsyncScope (node:async_hooks:226:14)\n      at Test.run (node:internal/test_runner/test:1397:25)\n      at Test.processPendingSubtests (node:internal/test_runner/test:969:18)\n      at Test.postRun (node:internal/test_runner/test:1537:19)\n      at Test.run (node:internal/test_runner/test:1462:12)\n      at async Test.processPendingSubtests (node:internal/test_runner/test:969:7) {\n    generatedMessage: true,\n    code: 'ERR_ASSERTION',\n    actual: 420,\n    expected: 435,\n    operator: 'strictEqual',\n    diff: 'simple'\n  }\nStopped: npm test --silent did not finish. Nothing was deployed."
   }
  },
- "updated": "2026-12-20T16:36:35.498Z"
+ "updated": "2026-12-20T18:14:45.444Z"
 }

@@ -2,7 +2,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import {districtOf,newMembers,electionBox,districtSection,nameFits,outOf,campOf,keepUnlisted} from '../scripts/build-members-elect.mjs';
+import os from 'node:os';
+import path from 'node:path';
+import {districtOf,newMembers,electionBox,districtSection,nameFits,outOf,campOf,keepUnlisted,keepUnread,wiki} from '../scripts/build-members-elect.mjs';
 const read=f=>JSON.parse(fs.readFileSync(new URL(`../${f}`,import.meta.url),'utf8'));
 const E=read('public/members-elect.json'),D=read('public/research.json'),house=read('public/house.json').members,senate=read('public/senate.json').senators;
 const app=fs.readFileSync(new URL('../public/app.js',import.meta.url),'utf8');
@@ -71,4 +73,32 @@ test('a member-elect whose row drops off Wikipedia\'s list is kept, unless their
   assert.deepEqual(keepUnlisted({previous,previousRaces,rows}),{members:[ted],races:[previousRaces[0]]},'Rabb is rebuilt from the list; Tedford is kept');
   assert.deepEqual(keepUnlisted({previous,previousRaces,rows,skip:{'OK-01':'Recount'}}).members,[],'a race put back on the skip list');
   assert.deepEqual(keepUnlisted({previous,previousRaces,rows,profiled:new Map([['OK-01',{covered:true}]])}).members,[],'a race the site now profiles');
+});
+
+test('a district whose state page isn\'t read keeps its race and member-elect as the last run had them (Wyoming, Dec. 20, 2026)',()=>{
+  const gray={id:'graywy',name:'Chuck Gray',seat:'WY-AL',race:'H-WY-AL',out:{n:2}},rabb={id:'rabb',name:'Chris Rabb',seat:'PA-3',race:'H-PA-03'};
+  const was={id:'H-WY-AL',district:'WY-AL',nominees:[{name:'Chuck Gray'},{name:'Lisa Kinney'}],result:{tally:{shares:{graywy:54.22}}}};
+  const members=[{...gray,out:{n:0}},rabb],races=[{id:'H-WY-AL',district:'WY-AL',nominees:[{name:'Chuck Gray'}],result:{tally:null}},{id:'H-PA-03',district:'PA-03'}];
+  assert.deepEqual(keepUnread({members,races,previous:[gray],previousRaces:[was],unread:new Set(['WY-AL'])}),['WY-AL']);
+  assert.equal(races[0],was,'the race with its count and both nominees');assert.equal(members[0],gray,'and its member-elect');assert.equal(members[1],rabb);
+  const none=[{id:'H-OK-01',district:'OK-01'}];
+  assert.deepEqual(keepUnread({members:[],races:none,previousRaces:[],unread:new Set(['OK-01'])}),[],'nothing from the last run: built as read');
+  assert.deepEqual(keepUnread({members:[],races:[],previousRaces:[was],unread:new Set(['WY-AL'])}),[],'a race this run left out (skipped or profiled) is not put back');
+});
+
+test('Wikipedia: a dropped connection or a busy server is read again; a page still not read is the copy saved last time',async()=>{
+  const dir=fs.mkdtempSync(path.join(os.tmpdir(),'wiki-')),opts=f=>({fetch:f,dir,wait:async()=>{}});
+  const ok=text=>({ok:true,status:200,text:async()=>text});
+  try{
+    let n=0;
+    const flaky=async()=>{n++;if(n===1)throw new TypeError('terminated');if(n===2)return {ok:false,status:503};return ok('== District 1 ==');};
+    assert.equal(await wiki('Kentucky',false,opts(flaky)),'== District 1 ==');assert.equal(n,3,'twice more');
+    assert.equal(fs.readFileSync(path.join(dir,'Kentucky.wiki'),'utf8'),'== District 1 ==','saved');
+    n=0;const down=async()=>{n++;throw new TypeError('terminated');};
+    assert.equal(await wiki('Kentucky',false,opts(down)),'== District 1 ==','the saved copy');assert.equal(n,3);
+    await assert.rejects(wiki('Vermont',false,opts(down)),/terminated/,'no saved copy: the read fails');
+    n=0;await assert.rejects(wiki('Nowhere',false,opts(async()=>{n++;return {ok:false,status:404};})),/HTTP 404/);assert.equal(n,1,'a missing page is not read again');
+    const redirect=async u=>ok(/Old_name/.test(u)?'#REDIRECT [[New name]]':'moved here');
+    assert.equal(await wiki('Old_name',false,opts(redirect)),'moved here','a redirect is followed');
+  }finally{fs.rmSync(dir,{recursive:true,force:true});}
 });

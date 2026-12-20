@@ -92,7 +92,7 @@ test('the step: each member-elect who served gets their service and its source; 
   assert.deepEqual(members[0].stateLegYears,[2005,2026]);
   assert.deepEqual(members[0].stateLegSrc,{t:'Wikipedia: Pat Example (politician)',u:'https://en.wikipedia.org/wiki/Pat_Example_(politician)'});
   assert.equal(members[1].stateLeg,undefined);
-  // Config: added as elect and light with no FEC or congressional IDs; a hand-set Open States ID stays; a member-elect who
+  // Config: added as elect with no FEC or congressional IDs; a hand-set Open States ID stays; a member-elect who
   // left the file is dropped; someone else's ID is never taken over.
   const cfg={people:[{id:'example',elect:true,openstates:'ocd-person/x',nicknames:['Patty']},{id:'gone',elect:true},{id:'collins',name:'Susan Collins'}]};
   const extra={id:'collins',name:'Pat Collins',short:'Collins',state:'MI',stateName:'Michigan',district:5,seat:'MI-5',stateLeg:['Michigan Senate, 2019–2023'],stateLegYears:[2019,2023]};
@@ -100,9 +100,23 @@ test('the step: each member-elect who served gets their service and its source; 
   assert.deepEqual(r,{added:[],dropped:['gone']});
   const e=cfg.people.find(p=>p.id==='example');
   assert.deepEqual(e,{id:'example',name:'Pat Example',short:'Example',bioguide:null,lis:null,fecCand:null,fecCmte:null,chamber:'H',state:'MI',district:11,race:null,
-    elect:true,light:true,stateLeg:'MI',stateLegYears:[2005,2026],openstates:'ocd-person/x',legiscan:null,nicknames:['Patty']});
+    elect:true,stateLeg:'MI',stateLegYears:[2005,2026],openstates:'ocd-person/x',legiscan:null,nicknames:['Patty']});
   assert.equal(cfg.people.find(p=>p.id==='collins').name,'Susan Collins');
   assert.deepEqual(electConfig({people:[]},members),{added:['example'],dropped:[]});
+});
+
+test('an article that can\'t be read keeps the service the last run found (Richard Pan, Dec. 20, 2026)',async()=>{
+  const rows=[{first:'Richard',last:'Pan',page:'Richard Pan'}];
+  const service={stateLeg:['California Senate, 2014–2022','California Assembly, 2010–2014'],stateLegYears:[2010,2022],stateLegSrc:{t:'Wikipedia: Richard Pan',u:'https://en.wikipedia.org/wiki/Richard_Pan'}};
+  const pan=()=>({id:'pan',name:'Richard Pan',state:'CA',stateName:'California',seat:'CA-6',background:'California State Senate ; California State Assembly'});
+  const fail=async()=>{throw new Error('Wikipedia: Richard_Pan (HTTP 503)');};
+  const fresh=[pan()];
+  assert.equal((await addStateLeg(fresh,rows,{read:fail,previous:[{id:'pan',...service}]})).length,1);
+  assert.deepEqual([fresh[0].stateLeg,fresh[0].stateLegYears,fresh[0].stateLegSrc],[service.stateLeg,service.stateLegYears,service.stateLegSrc],'from the last file');
+  const own=[{...pan(),...service}];await addStateLeg(own,rows,{read:fail});
+  assert.deepEqual(own[0].stateLegYears,[2010,2022],'--state-only: their own entry');
+  const first=[pan()];await addStateLeg(first,rows,{read:fail});
+  assert.deepEqual([first[0].stateLeg,first[0].stateLegYears],[['California State Senate','California State Assembly'],null],'never read: the chambers their background names');
 });
 
 test('the files: every member-elect who served has their entry, with the same state and years; nobody else is marked elect',()=>{
@@ -112,7 +126,7 @@ test('the files: every member-elect who served has their entry, with the same st
   for(const m of served){
     const p=elect.find(x=>x.id===m.id);
     assert.equal(p.stateLeg,m.state,m.id);assert.deepEqual(p.stateLegYears,m.stateLegYears,m.id);
-    assert.ok(p.light&&!p.fecCand&&!p.fecCmte&&!p.bioguide&&!p.ids,m.id);
+    assert.ok(!('light' in p)&&!p.fecCand&&!p.fecCmte&&!p.bioguide&&!p.ids,m.id);
     assert.match(m.stateLegSrc.u,/^https:\/\/en\.wikipedia\.org\/wiki\//);
     for(const e of m.stateLeg)assert.match(e,/, \d{4}–(\d{4}|present)/,m.id);
   }
@@ -149,8 +163,8 @@ test('names written as initials match however a list writes them',()=>{
 test('once the new House is read, a member-elect\'s entry becomes their basic profile with the same ID and state record',()=>{
   const leg=(bio,first,last,state,district)=>({id:{bioguide:bio,fec:[`H6${state}0${district}000`]},name:{first,last,official_full:`${first} ${last}`},
     terms:[{type:'rep',state,district,party:'Democrat',start:'2027-01-03',end:'2029-01-03',url:'https://x.house.gov'}]});
-  const cfg={people:[{id:'moss',name:'Jeremy Moss',short:'Moss',bioguide:null,chamber:'H',state:'MI',district:11,elect:true,light:true,stateLeg:'MI',stateLegYears:[2015,2026],openstates:'ocd-person/m',legiscan:null},
-    {id:'mossx',name:'Other Moss',bioguide:'M000009',chamber:'H',state:'TX',district:1,basic:true,light:true}]};
+  const cfg={people:[{id:'moss',name:'Jeremy Moss',short:'Moss',bioguide:null,chamber:'H',state:'MI',district:11,elect:true,stateLeg:'MI',stateLegYears:[2015,2026],openstates:'ocd-person/m',legiscan:null},
+    {id:'mossx',name:'Other Moss',bioguide:'M000009',chamber:'H',state:'TX',district:1,basic:true}]};
   const r=addMembers([leg('M000001','Jeremy','Moss','MI',11),leg('M000009','Other','Moss','TX',1),leg('N000001','Kim','Moss','CA',3)],cfg,{members:[],cands:[]});
   const moss=cfg.people.filter(p=>p.state==='MI');
   assert.equal(moss.length,1,'the elect entry is replaced');

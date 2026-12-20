@@ -73,8 +73,19 @@ export function seatOf({seat,sec,skip,listed,ctx}){
     :{pending:`No result on Wikipedia's page yet${st?'':''}`};
 }
 
+// A seat the last build had that this one didn't find (its state's page wasn't read, or no districts were found on it)
+// is kept as the last build had it: a page not read is not news that the seat is empty. (On Dec. 20, 2026 the pages of
+// Kentucky, Missouri and Vermont timed out, and the file lost their 15 seats.) Changes seats in place; returns the seats
+// kept.
+export function keepUnfound(seats,last={}){
+  const kept=Object.keys(last).filter(k=>!(k in seats));
+  for(const k of kept)seats[k]=last[k];
+  return kept;
+}
+
 async function main(){
   const cached=process.argv.includes('--cached'),read=f=>JSON.parse(fs.readFileSync(path.join(ROOT,f),'utf8'));
+  let last={};try{last=read('public/house-seats.json').seats||{};}catch{}
   const E=read('public/members-elect.json'),house=read('public/house.json').members,D=read('public/research.json');
   const skip=read('data/members-elect-skip.json').skip||{};
   // Reviewed House profiles: their seat from their race (a profiled race "H-VA-02", or their own district).
@@ -86,10 +97,12 @@ async function main(){
   const ctx={elect:E.members,profiles,house},seats={};
   for(const st of Object.keys(STATES)){
     let text='';try{text=await wiki(statePage(st,'1'),cached);}catch(e){console.log(`  ${st}: ${e.message}`);}
-    if(st==='CA')text+='\n'+await wiki(statePage('CA','40'),cached).catch(()=>'');
+    if(st==='CA')text+='\n'+await wiki(statePage('CA','40'),cached).catch(e=>{console.log(`  CA: ${e.message}`);return '';});
     const ds=districtsOn(text);if(!ds.length){console.log(`  ${st}: no districts found`);continue;}
     for(const d of ds){const seat=seatKey(st,d);seats[seat]=seatOf({seat,sec:districtSection(text,d),skip:skip[`${st}-${d}`],listed:listed.get(seat),ctx});}
   }
+  const kept=keepUnfound(seats,last);
+  if(kept.length)console.log(`Kept from the last build, not found on the pages this time: ${kept.join(', ')}`);
   const out={about:'Who won each House seat on Nov. 3, 2026, matched to the site\'s people (id; via: member, elect or profile), for the home page\'s count of the House from Jan. 3, 2027. unconfirmed: a member counted as returning because their state\'s page had no result yet and no new member is listed for the seat. pending: a seat without a winner yet, and why. From scripts/build-house-seats.mjs (npm run house:seats), reading Wikipedia\'s 2026 House election pages and its list of new members.',
     built:new Date().toISOString().slice(0,10),source:{pages:'https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections',list:`https://en.wikipedia.org/wiki/${LIST}`},
     seats:Object.fromEntries(Object.entries(seats).sort(([a],[b])=>a.localeCompare(b,'en',{numeric:true})))};
