@@ -518,34 +518,43 @@
     <div class="container">
         <div class="row margin-bottom-md">
             <div class="col-xs-24 col-md-15">
-<div class="section-header">CURRENT GRADES & ELECTIONS COMING SOON</div>
+<div class="section-header">CURRENT ELECTIONS</div>
 <div class="row margin-bottom-md">
-    <div class="map-container col-sm-8">
-        <form role="form" class="margin-bottom-lg">
-            <div class="form-group">
-                <label for='election-year'>ELECTION YEAR</label>
-                <div class='styled-select'>
-                    <select id='election-year' class='form-control'>
-                        <option value='current'>Select Election Year</option>
-                    </select>
-                </div>
-            </div>
-            <div class="form-group">
-                <label for="election-state">ELECTION STATE</label>
-                <div class="styled-select">
-                    <select id="election-state" class="form-control"></select>
-                </div>
-            </div>
-        </form>
+	<div class="map-container col-sm-8">
+		<form role="form" class="margin-bottom-lg">
+			<div class="form-group">
+				<label for='election-year'>ELECTION YEAR</label>
+				<div class='styled-select'>
+					<select id='election-year' class='form-control'>
+                        <option class="current_elections" value='current'>Current Elections</option>
+					</select>
+				</div>
+			</div>
+			<div class="form-group">
+				<label for="election-state">ELECTION STATE</label>
+				<div class="styled-select">
+					<select id="election-state" class="form-control"></select>
+				</div>		
+			</div>
+		</form>
         <div class="advanced-search-btn-container">
             <div id="advanced-search-btn" class="btn btn-danger">Advanced Search</div>
         </div>
-    </div>
-    <div class="col-sm-16 map-img">
-        <div style="display:none;" class="map section js-map"></div>
-        <div class="no_election"><img src="/images/desktop_skin/global/no_current_elections_banner.jpg" alt="No Current Elections" style="width: 100%;"></div>
-        <div class='map_alert'></div>
-    </div>
+        <div class="map-legend-container">
+		    <div class="map-legend-item clearfix">
+			    <div class="map-legend map-legend-green pull-left">&nbsp;</div> 
+			    <div>GRADES &amp; ENDORSEMENTS POSTED</div>
+		    </div>
+		    <div class="map-legend-item clearfix">
+			    <div class="map-legend map-legend-gray pull-left">&nbsp;</div> 
+			    <div>GRADES &amp; ENDORSEMENTS NOT YET POSTED</div>
+		    </div>
+        </div>
+	</div>
+	<div class="col-sm-16 map-img">
+		<div class="map section js-map"></div>
+		<div class='map_alert'></div>
+	</div>				
 </div>
                 <div class="section-header" id="latest-news">NRA-PVF NEWS</div>
 <div class="filter-container">
@@ -618,10 +627,10 @@
 				<div class="styled-select">
 					<select id="article-filter-dates">
                             <option value="&amp;startDate=&amp;endDate=" selected>All Dates</option>
-                            <option value="&amp;startDate=20261107&amp;endDate=20261108" >Past 24 Hours</option>
-                            <option value="&amp;startDate=20261101&amp;endDate=20261108" >Past Week</option>
-                            <option value="&amp;startDate=20261008&amp;endDate=20261108" >Past Month</option>
-                            <option value="&amp;startDate=20251108&amp;endDate=20261108" >Past Year</option>
+                            <option value="&amp;startDate=20261209&amp;endDate=20261210" >Past 24 Hours</option>
+                            <option value="&amp;startDate=20261203&amp;endDate=20261210" >Past Week</option>
+                            <option value="&amp;startDate=20261110&amp;endDate=20261210" >Past Month</option>
+                            <option value="&amp;startDate=20251210&amp;endDate=20261210" >Past Year</option>
 					</select>
 				</div>
             </div>
@@ -789,7 +798,7 @@
             </div>
             <div class="col-xs-1"></div>
             <div id="sidebar" class="col-xs-24 col-md-8 hidden-print">
-<div class="ads"><div class="ad"><a href="/donate/" title="Support Our Efforts 7" target="_parent"><img src="https://www.nrapvf.org/remote.axd?https://shared.nrapvf.org/sharedmedia/1507044/_0087_donate_duckhunter.jpg?preset=full" class="full-width-ad" alt="Support Our Efforts 7" /></a></div><div class="ad"><a href="https://www.triggerthevote.org/find-my-polling-place/" title="PVF300x250PollingPlace" target="_blank"><img src="https://www.nrapvf.org/remote.axd?https://shared.nrapvf.org/sharedmedia/1511970/pollingplace.jpg?preset=full" class="full-width-ad" alt="PVF300x250PollingPlace" /></a></div><div class="ad"><a href="https://readytoregister.org/?utm_source=NRA" title="PVF300x250Registration" target="_blank"><img src="https://www.nrapvf.org/remote.axd?https://shared.nrapvf.org/sharedmedia/1511971/registration.jpg?preset=full" class="full-width-ad" alt="PVF300x250Registration" /></a></div><div class="ad"><a href="https://membership.nrahq.org/5245/default.aspx?src=camo&ek=Y5HPVFJN" title="PVF 300x250 Join" target="_blank"><img src="https://www.nrapvf.org/remote.axd?https://shared.nrapvf.org/sharedmedia/1511969/joinnra.jpg?preset=full" class="full-width-ad" alt="PVF 300x250 Join" /></a></div></div>
+<div class="ads"><div class="ad"><a href="/donate/" title="Support Our Efforts 5" target="_parent"><img src="https://www.nrapvf.org/remote.axd?https://shared.nrapvf.org/sharedmedia/1507042/_0085_donate_sittingman.jpg?preset=full" class="full-width-ad" alt="Support Our Efforts 5" /></a></div><div class="ad"><a href="https://www.triggerthevote.org/find-my-polling-place/" title="PVF300x250PollingPlace" target="_blank"><img src="https://www.nrapvf.org/remote.axd?https://shared.nrapvf.org/sharedmedia/1511970/pollingplace.jpg?preset=full" class="full-width-ad" alt="PVF300x250PollingPlace" /></a></div><div class="ad"><a href="https://readytoregister.org/?utm_source=NRA" title="PVF300x250Registration" target="_blank"><img src="https://www.nrapvf.org/remote.axd?https://shared.nrapvf.org/sharedmedia/1511971/registration.jpg?preset=full" class="full-width-ad" alt="PVF300x250Registration" /></a></div><div class="ad"><a href="https://membership.nrahq.org/5245/default.aspx?src=camo&ek=Y5HPVFJN" title="PVF 300x250 Join" target="_blank"><img src="https://www.nrapvf.org/remote.axd?https://shared.nrapvf.org/sharedmedia/1511969/joinnra.jpg?preset=full" class="full-width-ad" alt="PVF 300x250 Join" /></a></div></div>
             </div>
         </div>
     </div>

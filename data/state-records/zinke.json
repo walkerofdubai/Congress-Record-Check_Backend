@@ -1,0 +1,2200 @@
+{
+ "about": "The state legislature bills this person sponsored or cosponsored, with their votes on them, from Open States and LegiScan as the local refresh collected them, and (with --legiscan, since Dec. 2, 2026) the other bills on the issue questions they voted on (role null), with the votes that decided them. Written by npm run state:export (scripts/export-state-records.mjs); matched to the alignment questions with npm run state:acts.",
+ "person": "zinke",
+ "name": "Ryan K. Zinke",
+ "built": "2026-12-11",
+ "counts": {
+  "bills": 90,
+  "votes": 157
+ },
+ "bills": [
+  {
+   "state": "MT",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "SB329",
+   "title": "Generally revise K-12 laws",
+   "role": "sponsor",
+   "date": "2011-05-13",
+   "url": "https://legiscan.com/MT/bill/SB329/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-02-23",
+     "motion": "(S) 2nd Reading Passed",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-03-15",
+     "motion": "(S) 2nd Reading Passed",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-03-16",
+     "motion": "(S) 3rd Reading Passed",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-04-28",
+     "motion": "(S) 2nd Reading Free Conference Committee Report Adopted",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-04-28",
+     "motion": "(S) 3rd Reading Free Conference Committee Report Adopted",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MT-SB329-2011"
+  },
+  {
+   "state": "MT",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "SB202",
+   "title": "Shift serving hours of small breweries",
+   "role": "sponsor",
+   "date": "2011-04-28",
+   "url": "https://legiscan.com/MT/bill/SB202/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MT-SB202-2011"
+  },
+  {
+   "state": "MT",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "SB243",
+   "title": "General revision of workers' compensation law",
+   "role": "sponsor",
+   "date": "2011-04-28",
+   "url": "https://legiscan.com/MT/bill/SB243/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MT-SB243-2011"
+  },
+  {
+   "state": "MT",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "SB291",
+   "title": "Disclosure of state publications and media expenses",
+   "role": "sponsor",
+   "date": "2011-04-28",
+   "url": "https://legiscan.com/MT/bill/SB291/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-02-23",
+     "motion": "(S) 2nd Reading Passed",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-02-24",
+     "motion": "(S) 3rd Reading Passed",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MT-SB291-2011"
+  },
+  {
+   "state": "MT",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "SB378",
+   "title": "Notice required for recording instrument affecting title to real property",
+   "role": "sponsor",
+   "date": "2011-04-28",
+   "url": "https://legiscan.com/MT/bill/SB378/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MT-SB378-2011"
+  },
+  {
+   "state": "MT",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "HB 627",
+   "title": "Referendum to revise parental notice of abortion and judicial bypass",
+   "role": null,
+   "date": "2011-04-26",
+   "url": "https://laws.leg.mt.gov/laws11/LAW0210W$BSIV.ActionQuery?P_BILL_NO1=627&P_BLTP_BILL_TYP_CD=HB&Z_ACTION=Find",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-04-20",
+     "motion": "(S) 2nd Reading Concurred",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-04-26",
+     "motion": "(S) 3rd Reading Concurred",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MT-HB627-2011"
+  },
+  {
+   "state": "MT",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "HB 198",
+   "title": "Generally revise eminent domain laws",
+   "role": null,
+   "date": "2011-04-20",
+   "url": "https://laws.leg.mt.gov/laws11/LAW0210W$BSIV.ActionQuery?P_BILL_NO1=198&P_BLTP_BILL_TYP_CD=HB&Z_ACTION=Find",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-04-19",
+     "motion": "(S) 2nd Reading Concurred",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-04-20",
+     "motion": "(S) 3rd Reading Concurred",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MT-HB198-2011"
+  },
+  {
+   "state": "MT",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "SJ 20",
+   "title": "Study resolution on implementation of privatization of Medicaid administration",
+   "role": null,
+   "date": "2011-04-20",
+   "url": "https://laws.leg.mt.gov/laws11/LAW0210W$BSIV.ActionQuery?P_BILL_NO1=20&P_BLTP_BILL_TYP_CD=SJ&Z_ACTION=Find",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-04-04",
+     "motion": "(S) 2nd Reading Passed",
+     "option": "no",
+     "result": "pass"
+    },
+    {
+     "date": "2011-04-05",
+     "motion": "(S) 3rd Reading Passed",
+     "option": "no",
+     "result": "pass"
+    },
+    {
+     "date": "2011-04-20",
+     "motion": "(S) 2nd Reading House Amendments Concurred",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MT-SJ20-2011"
+  },
+  {
+   "state": "MT",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "SR13",
+   "title": "Confirm certain Governor appointees to Boards of Regents and Public Education",
+   "role": "sponsor",
+   "date": "2011-04-19",
+   "url": "https://legiscan.com/MT/bill/SR13/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-04-07",
+     "motion": "(S) Resolution Adopted",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MT-SR13-2011"
+  },
+  {
+   "state": "MT",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "SB 379",
+   "title": "Generally revise county zoning laws",
+   "role": null,
+   "date": "2011-04-18",
+   "url": "https://laws.leg.mt.gov/laws11/LAW0210W$BSIV.ActionQuery?P_BILL_NO1=379&P_BLTP_BILL_TYP_CD=SB&Z_ACTION=Find",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-03-04",
+     "motion": "(S) 2nd Reading Passed",
+     "option": "no",
+     "result": "pass"
+    },
+    {
+     "date": "2011-03-05",
+     "motion": "(S) 3rd Reading Passed",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-04-13",
+     "motion": "(S) 2nd Reading House Amendments Concur Motion Failed",
+     "option": "no",
+     "result": "fail"
+    },
+    {
+     "date": "2011-04-18",
+     "motion": "(S) 2nd Reading House Amendments Concurred",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MT-SB379-2011"
+  },
+  {
+   "state": "MT",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "SJ 29",
+   "title": "Request interim study of restorative justice",
+   "role": null,
+   "date": "2011-04-18",
+   "url": "https://laws.leg.mt.gov/laws11/LAW0210W$BSIV.ActionQuery?P_BILL_NO1=29&P_BLTP_BILL_TYP_CD=SJ&Z_ACTION=Find",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-04-13",
+     "motion": "(S) 2nd Reading Passed",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-04-18",
+     "motion": "(S) 3rd Reading Passed",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "MT-SJ29-2011"
+  },
+  {
+   "state": "MT",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "SB223",
+   "title": "Revise volunteer firefighter pensions",
+   "role": "sponsor",
+   "date": "2011-04-15",
+   "url": "https://legiscan.com/MT/bill/SB223/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-02-11",
+     "motion": "(S) 2nd Reading Passed",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-02-12",
+     "motion": "(S) 3rd Reading Passed",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MT-SB223-2011"
+  },
+  {
+   "state": "MT",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "SB275",
+   "title": "Revise laws relating to public cemeteries",
+   "role": "sponsor",
+   "date": "2011-04-15",
+   "url": "https://legiscan.com/MT/bill/SB275/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-02-18",
+     "motion": "(S) 2nd Reading Passed",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-02-19",
+     "motion": "(S) 3rd Reading Passed",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "MT-SB275-2011"
+  },
+  {
+   "state": "MT",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "SB290",
+   "title": "Exclude independent contractor as employee under Human Rights Act",
+   "role": "sponsor",
+   "date": "2011-04-15",
+   "url": "https://legiscan.com/MT/bill/SB290/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-02-22",
+     "motion": "(S) 2nd Reading Passed",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-02-23",
+     "motion": "(S) 3rd Reading Passed",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MT-SB290-2011"
+  },
+  {
+   "state": "MT",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "HB 358",
+   "title": "Revise Montana medical savings account contribution limits",
+   "role": null,
+   "date": "2011-04-13",
+   "url": "https://laws.leg.mt.gov/laws11/LAW0210W$BSIV.ActionQuery?P_BILL_NO1=358&P_BLTP_BILL_TYP_CD=HB&Z_ACTION=Find",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-04-12",
+     "motion": "(S) 2nd Reading Concurred",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-04-13",
+     "motion": "(S) 3rd Reading Concurred",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MT-HB358-2011"
+  },
+  {
+   "state": "MT",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "HB 518",
+   "title": "Create a mental health care advance directive",
+   "role": null,
+   "date": "2011-04-13",
+   "url": "https://laws.leg.mt.gov/laws11/LAW0210W$BSIV.ActionQuery?P_BILL_NO1=518&P_BLTP_BILL_TYP_CD=HB&Z_ACTION=Find",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-04-11",
+     "motion": "(S) 2nd Reading Concurred as Amended",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-04-13",
+     "motion": "(S) 3rd Reading Concurred",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MT-HB518-2011"
+  },
+  {
+   "state": "MT",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "HB 638",
+   "title": "Referendum to require proof of citizenship to receive state service",
+   "role": null,
+   "date": "2011-04-13",
+   "url": "https://laws.leg.mt.gov/laws11/LAW0210W$BSIV.ActionQuery?P_BILL_NO1=638&P_BLTP_BILL_TYP_CD=HB&Z_ACTION=Find",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-04-11",
+     "motion": "(S) 2nd Reading Concurred as Amended",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-04-13",
+     "motion": "(S) 3rd Reading Concurred",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MT-HB638-2011"
+  },
+  {
+   "state": "MT",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "HB 492",
+   "title": "Prohibit immigration sanctuary policies by local governments",
+   "role": null,
+   "date": "2011-04-12",
+   "url": "https://laws.leg.mt.gov/laws11/LAW0210W$BSIV.ActionQuery?P_BILL_NO1=492&P_BLTP_BILL_TYP_CD=HB&Z_ACTION=Find",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-04-11",
+     "motion": "(S) 2nd Reading Concurred",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-04-12",
+     "motion": "(S) 3rd Reading Concurred",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MT-HB492-2011"
+  },
+  {
+   "state": "MT",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "HB 574",
+   "title": "Constitutional referendum to specify no right to abortion or its public funding",
+   "role": null,
+   "date": "2011-04-12",
+   "url": "https://laws.leg.mt.gov/laws11/LAW0210W$BSIV.ActionQuery?P_BILL_NO1=574&P_BLTP_BILL_TYP_CD=HB&Z_ACTION=Find",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-04-12",
+     "motion": "(S) 2nd Reading Concurred",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "MT-HB574-2011"
+  },
+  {
+   "state": "MT",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "HB 83",
+   "title": "Create prescription drug registry",
+   "role": null,
+   "date": "2011-04-08",
+   "url": "https://laws.leg.mt.gov/laws11/LAW0210W$BSIV.ActionQuery?P_BILL_NO1=83&P_BLTP_BILL_TYP_CD=HB&Z_ACTION=Find",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-04-07",
+     "motion": "(S) 2nd Reading Concurred",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-04-08",
+     "motion": "(S) 3rd Reading Concurred",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MT-HB83-2011"
+  },
+  {
+   "state": "MT",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "SB 156",
+   "title": "Revise tribal use of TANF maintenance of effort funds",
+   "role": null,
+   "date": "2011-04-05",
+   "url": "https://laws.leg.mt.gov/laws11/LAW0210W$BSIV.ActionQuery?P_BILL_NO1=156&P_BLTP_BILL_TYP_CD=SB&Z_ACTION=Find",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-04-05",
+     "motion": "(S) 2nd Reading House Amendments Not Concurred",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MT-SB156-2011"
+  },
+  {
+   "state": "MT",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "SB 201",
+   "title": "Require small business impact analyses prior to adoption of administrative rule",
+   "role": null,
+   "date": "2011-04-05",
+   "url": "https://laws.leg.mt.gov/laws11/LAW0210W$BSIV.ActionQuery?P_BILL_NO1=201&P_BLTP_BILL_TYP_CD=SB&Z_ACTION=Find",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-02-04",
+     "motion": "(S) 3rd Reading Passed",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-04-05",
+     "motion": "(S) 2nd Reading House Amendments Concurred",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MT-SB201-2011"
+  },
+  {
+   "state": "MT",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "SB 241",
+   "title": "Revise calculation of physician reimbursement for Medicaid services",
+   "role": null,
+   "date": "2011-04-05",
+   "url": "https://laws.leg.mt.gov/laws11/LAW0210W$BSIV.ActionQuery?P_BILL_NO1=241&P_BLTP_BILL_TYP_CD=SB&Z_ACTION=Find",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-02-23",
+     "motion": "(S) 2nd Reading Passed",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-02-24",
+     "motion": "(S) 3rd Reading Passed",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-04-05",
+     "motion": "(S) 2nd Reading House Amendments Concurred",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MT-SB241-2011"
+  },
+  {
+   "state": "MT",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "SB 311",
+   "title": "Clarify laws relating to term limits",
+   "role": null,
+   "date": "2011-04-05",
+   "url": "https://laws.leg.mt.gov/laws11/LAW0210W$BSIV.ActionQuery?P_BILL_NO1=311&P_BLTP_BILL_TYP_CD=SB&Z_ACTION=Find",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-02-19",
+     "motion": "(S) 2nd Reading Passed",
+     "option": "no",
+     "result": "pass"
+    },
+    {
+     "date": "2011-02-21",
+     "motion": "(S) 3rd Reading Passed",
+     "option": "no",
+     "result": "pass"
+    },
+    {
+     "date": "2011-04-05",
+     "motion": "(S) 2nd Reading House Amendments Concurred",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MT-SB311-2011"
+  },
+  {
+   "state": "MT",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "SB 97",
+   "title": "Revise parental notice of abortion and judicial bypass",
+   "role": null,
+   "date": "2011-04-05",
+   "url": "https://laws.leg.mt.gov/laws11/LAW0210W$BSIV.ActionQuery?P_BILL_NO1=97&P_BLTP_BILL_TYP_CD=SB&Z_ACTION=Find",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-02-17",
+     "motion": "(S) 2nd Reading Passed",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-02-18",
+     "motion": "(S) 3rd Reading Passed",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-04-05",
+     "motion": "(S) 2nd Reading House Amendments Not Concurred",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MT-SB97-2011"
+  },
+  {
+   "state": "MT",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "SB 28",
+   "title": "Clarify mental health diversion grant awards are based on admissions to MSH",
+   "role": null,
+   "date": "2011-04-02",
+   "url": "https://laws.leg.mt.gov/laws11/LAW0210W$BSIV.ActionQuery?P_BILL_NO1=28&P_BLTP_BILL_TYP_CD=SB&Z_ACTION=Find",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-01-24",
+     "motion": "(S) 2nd Reading Passed",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-01-25",
+     "motion": "(S) 3rd Reading Passed",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-04-02",
+     "motion": "(S) 2nd Reading House Amendments Concurred",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MT-SB28-2011"
+  },
+  {
+   "state": "MT",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "SB 307",
+   "title": "Revising the privatization plan review process and public comment",
+   "role": null,
+   "date": "2011-04-02",
+   "url": "https://laws.leg.mt.gov/laws11/LAW0210W$BSIV.ActionQuery?P_BILL_NO1=307&P_BLTP_BILL_TYP_CD=SB&Z_ACTION=Find",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-02-18",
+     "motion": "(S) 2nd Reading Passed",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-02-19",
+     "motion": "(S) 3rd Reading Passed",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-04-02",
+     "motion": "(S) 2nd Reading House Amendments Concurred",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MT-SB307-2011"
+  },
+  {
+   "state": "MT",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "SB 52",
+   "title": "Add requirement for Legislative Audit employees to have background check",
+   "role": null,
+   "date": "2011-04-02",
+   "url": "https://laws.leg.mt.gov/laws11/LAW0210W$BSIV.ActionQuery?P_BILL_NO1=52&P_BLTP_BILL_TYP_CD=SB&Z_ACTION=Find",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-01-25",
+     "motion": "(S) 2nd Reading Passed",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-01-26",
+     "motion": "(S) 3rd Reading Passed",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-04-02",
+     "motion": "(S) 2nd Reading House Amendments Concurred",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MT-SB52-2011"
+  },
+  {
+   "state": "MT",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "SJ 21",
+   "title": "Study of eminent domain and just compensation for property",
+   "role": null,
+   "date": "2011-04-02",
+   "url": "https://laws.leg.mt.gov/laws11/LAW0210W$BSIV.ActionQuery?P_BILL_NO1=21&P_BLTP_BILL_TYP_CD=SJ&Z_ACTION=Find",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-04-01",
+     "motion": "(S) 2nd Reading Passed",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-04-02",
+     "motion": "(S) 3rd Reading Passed",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MT-SJ21-2011"
+  },
+  {
+   "state": "MT",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "SJ 24",
+   "title": "Joint resolution to study issue of national popular vote for president",
+   "role": null,
+   "date": "2011-04-02",
+   "url": "https://laws.leg.mt.gov/laws11/LAW0210W$BSIV.ActionQuery?P_BILL_NO1=24&P_BLTP_BILL_TYP_CD=SJ&Z_ACTION=Find",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-04-01",
+     "motion": "(S) 2nd Reading Passed",
+     "option": "no",
+     "result": "pass"
+    },
+    {
+     "date": "2011-04-02",
+     "motion": "(S) 3rd Reading Passed",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "MT-SJ24-2011"
+  },
+  {
+   "state": "MT",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "HB 161",
+   "title": "Repeal medical marijuana law",
+   "role": null,
+   "date": "2011-04-01",
+   "url": "https://laws.leg.mt.gov/laws11/LAW0210W$BSIV.ActionQuery?P_BILL_NO1=161&P_BLTP_BILL_TYP_CD=HB&Z_ACTION=Find",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-03-31",
+     "motion": "(S) 2nd Reading Concurred",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-04-01",
+     "motion": "(S) 3rd Reading Concurred",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MT-HB161-2011"
+  },
+  {
+   "state": "MT",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "HB 180",
+   "title": "Revise close of voter registration",
+   "role": null,
+   "date": "2011-04-01",
+   "url": "https://laws.leg.mt.gov/laws11/LAW0210W$BSIV.ActionQuery?P_BILL_NO1=180&P_BLTP_BILL_TYP_CD=HB&Z_ACTION=Find",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-03-31",
+     "motion": "(S) 2nd Reading Concurred",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-04-01",
+     "motion": "(S) 3rd Reading Concurred",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MT-HB180-2011"
+  },
+  {
+   "state": "MT",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "HB 330",
+   "title": "Require voter registration forms provide option for subsequent absentee ballots",
+   "role": null,
+   "date": "2011-04-01",
+   "url": "https://laws.leg.mt.gov/laws11/LAW0210W$BSIV.ActionQuery?P_BILL_NO1=330&P_BLTP_BILL_TYP_CD=HB&Z_ACTION=Find",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-03-31",
+     "motion": "(S) 2nd Reading Concurred",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-04-01",
+     "motion": "(S) 3rd Reading Concurred",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MT-HB330-2011"
+  },
+  {
+   "state": "MT",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "HB 366",
+   "title": "Revise county interim zoning law",
+   "role": null,
+   "date": "2011-04-01",
+   "url": "https://laws.leg.mt.gov/laws11/LAW0210W$BSIV.ActionQuery?P_BILL_NO1=366&P_BLTP_BILL_TYP_CD=HB&Z_ACTION=Find",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-03-31",
+     "motion": "(S) 2nd Reading Concurred",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-04-01",
+     "motion": "(S) 3rd Reading Concurred",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MT-HB366-2011"
+  },
+  {
+   "state": "MT",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "HB 530",
+   "title": "Allow counties to prepare mail ballots before election day",
+   "role": null,
+   "date": "2011-04-01",
+   "url": "https://laws.leg.mt.gov/laws11/LAW0210W$BSIV.ActionQuery?P_BILL_NO1=530&P_BLTP_BILL_TYP_CD=HB&Z_ACTION=Find",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-03-31",
+     "motion": "(S) 2nd Reading Concurred",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-04-01",
+     "motion": "(S) 3rd Reading Concurred",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MT-HB530-2011"
+  },
+  {
+   "state": "MT",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "HB 167",
+   "title": "Criminalize offense involving death to an unborn child",
+   "role": null,
+   "date": "2011-03-31",
+   "url": "https://laws.leg.mt.gov/laws11/LAW0210W$BSIV.ActionQuery?P_BILL_NO1=167&P_BLTP_BILL_TYP_CD=HB&Z_ACTION=Find",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-03-30",
+     "motion": "(S) 2nd Reading Concurred",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-03-31",
+     "motion": "(S) 3rd Reading Concurred",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MT-HB167-2011"
+  },
+  {
+   "state": "MT",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "HB 249",
+   "title": "Limit shareholder liability for corporation's acts and debts",
+   "role": null,
+   "date": "2011-03-31",
+   "url": "https://laws.leg.mt.gov/laws11/LAW0210W$BSIV.ActionQuery?P_BILL_NO1=249&P_BLTP_BILL_TYP_CD=HB&Z_ACTION=Find",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-03-30",
+     "motion": "(S) 2nd Reading Concurred",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-03-31",
+     "motion": "(S) 3rd Reading Concurred",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MT-HB249-2011"
+  },
+  {
+   "state": "MT",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "HB 318",
+   "title": "Ensure county oversight in movement of publicly-owned wild buffalo or bison",
+   "role": null,
+   "date": "2011-03-31",
+   "url": "https://laws.leg.mt.gov/laws11/LAW0210W$BSIV.ActionQuery?P_BILL_NO1=318&P_BLTP_BILL_TYP_CD=HB&Z_ACTION=Find",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-03-30",
+     "motion": "(S) 2nd Reading Concurred",
+     "option": "no",
+     "result": "pass"
+    },
+    {
+     "date": "2011-03-31",
+     "motion": "(S) 3rd Reading Concurred",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "MT-HB318-2011"
+  },
+  {
+   "state": "MT",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "HB 354",
+   "title": "Residential landlord tenant law - eliminate carbon monoxide detector requirement",
+   "role": null,
+   "date": "2011-03-31",
+   "url": "https://laws.leg.mt.gov/laws11/LAW0210W$BSIV.ActionQuery?P_BILL_NO1=354&P_BLTP_BILL_TYP_CD=HB&Z_ACTION=Find",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-03-31",
+     "motion": "(S) 2nd Reading Concur Motion Failed",
+     "option": "yes",
+     "result": "fail"
+    }
+   ],
+   "key": "MT-HB354-2011"
+  },
+  {
+   "state": "MT",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "SB 423",
+   "title": "Generally revise laws relating to use of marijuana",
+   "role": null,
+   "date": "2011-03-31",
+   "url": "https://laws.leg.mt.gov/laws11/LAW0210W$BSIV.ActionQuery?P_BILL_NO1=423&P_BLTP_BILL_TYP_CD=SB&Z_ACTION=Find",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-03-31",
+     "motion": "(S) 3rd Reading Passed",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MT-SB423-2011"
+  },
+  {
+   "state": "MT",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "HB 185",
+   "title": "Ban synthetic marijuana",
+   "role": null,
+   "date": "2011-03-28",
+   "url": "https://laws.leg.mt.gov/laws11/LAW0210W$BSIV.ActionQuery?P_BILL_NO1=185&P_BLTP_BILL_TYP_CD=HB&Z_ACTION=Find",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-03-26",
+     "motion": "(S) 2nd Reading Concurred",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-03-28",
+     "motion": "(S) 3rd Reading Concurred",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MT-HB185-2011"
+  },
+  {
+   "state": "MT",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "HB 295",
+   "title": "Defining and recording wind energy rights",
+   "role": null,
+   "date": "2011-03-28",
+   "url": "https://laws.leg.mt.gov/laws11/LAW0210W$BSIV.ActionQuery?P_BILL_NO1=295&P_BLTP_BILL_TYP_CD=HB&Z_ACTION=Find",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-03-26",
+     "motion": "(S) 2nd Reading Concurred",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-03-28",
+     "motion": "(S) 3rd Reading Concurred",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MT-HB295-2011"
+  },
+  {
+   "state": "MT",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "HB 593",
+   "title": "Revising clean air act mercury rules",
+   "role": null,
+   "date": "2011-03-28",
+   "url": "https://laws.leg.mt.gov/laws11/LAW0210W$BSIV.ActionQuery?P_BILL_NO1=593&P_BLTP_BILL_TYP_CD=HB&Z_ACTION=Find",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-03-26",
+     "motion": "(S) 2nd Reading Concurred",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-03-28",
+     "motion": "(S) 3rd Reading Concurred",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MT-HB593-2011"
+  },
+  {
+   "state": "MT",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "HB 431",
+   "title": "Eliminate state election day as a legal holiday",
+   "role": null,
+   "date": "2011-03-26",
+   "url": "https://laws.leg.mt.gov/laws11/LAW0210W$BSIV.ActionQuery?P_BILL_NO1=431&P_BLTP_BILL_TYP_CD=HB&Z_ACTION=Find",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-03-26",
+     "motion": "(S) 2nd Reading Concur Motion Failed",
+     "option": "yes",
+     "result": "fail"
+    }
+   ],
+   "key": "MT-HB431-2011"
+  },
+  {
+   "state": "MT",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "HB 43",
+   "title": "Clarifying employer's rights related to employee use of medical marijuana",
+   "role": null,
+   "date": "2011-03-25",
+   "url": "https://laws.leg.mt.gov/laws11/LAW0210W$BSIV.ActionQuery?P_BILL_NO1=43&P_BLTP_BILL_TYP_CD=HB&Z_ACTION=Find",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-03-24",
+     "motion": "(S) 2nd Reading Concurred",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-03-25",
+     "motion": "(S) 3rd Reading Concurred",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MT-HB43-2011"
+  },
+  {
+   "state": "MT",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "SB203",
+   "title": "Allow non-brewery sale of beer in growlers for off premises consumption",
+   "role": "sponsor",
+   "date": "2011-03-25",
+   "url": "https://legiscan.com/MT/bill/SB203/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-01-27",
+     "motion": "(S) 2nd Reading Passed",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-01-28",
+     "motion": "(S) 3rd Reading Passed",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MT-SB203-2011"
+  },
+  {
+   "state": "MT",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "SB289",
+   "title": "Increasing amount of liquor a microdistillery may sell a retail customer",
+   "role": "sponsor",
+   "date": "2011-03-25",
+   "url": "https://legiscan.com/MT/bill/SB289/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-02-21",
+     "motion": "(S) 2nd Reading Passed",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-02-22",
+     "motion": "(S) 3rd Reading Passed",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MT-SB289-2011"
+  },
+  {
+   "state": "MT",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "HB 250",
+   "title": "Repeal 46-13-109 to conform with Montana Supreme Court opinion",
+   "role": null,
+   "date": "2011-03-21",
+   "url": "https://laws.leg.mt.gov/laws11/LAW0210W$BSIV.ActionQuery?P_BILL_NO1=250&P_BLTP_BILL_TYP_CD=HB&Z_ACTION=Find",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-03-19",
+     "motion": "(S) 2nd Reading Concurred",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-03-21",
+     "motion": "(S) 3rd Reading Concurred",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MT-HB250-2011"
+  },
+  {
+   "state": "MT",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "HB 402",
+   "title": "Revise zoning laws for sand and gravel",
+   "role": null,
+   "date": "2011-03-21",
+   "url": "https://laws.leg.mt.gov/laws11/LAW0210W$BSIV.ActionQuery?P_BILL_NO1=402&P_BLTP_BILL_TYP_CD=HB&Z_ACTION=Find",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-03-21",
+     "motion": "(S) 2nd Reading Concur as Amended Motion Failed",
+     "option": "no",
+     "result": "fail"
+    }
+   ],
+   "key": "MT-HB402-2011"
+  },
+  {
+   "state": "MT",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "HB 432",
+   "title": "Allow banks to offer debt cancellation programs-exempting from insurance law",
+   "role": null,
+   "date": "2011-03-21",
+   "url": "https://laws.leg.mt.gov/laws11/LAW0210W$BSIV.ActionQuery?P_BILL_NO1=432&P_BLTP_BILL_TYP_CD=HB&Z_ACTION=Find",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-03-19",
+     "motion": "(S) 2nd Reading Concurred",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-03-21",
+     "motion": "(S) 3rd Reading Concurred",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MT-HB432-2011"
+  },
+  {
+   "state": "MT",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "HB 531",
+   "title": "Revise civil liability for multiple defendants",
+   "role": null,
+   "date": "2011-03-21",
+   "url": "https://laws.leg.mt.gov/laws11/LAW0210W$BSIV.ActionQuery?P_BILL_NO1=531&P_BLTP_BILL_TYP_CD=HB&Z_ACTION=Find",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-03-19",
+     "motion": "(S) 2nd Reading Concurred",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-03-21",
+     "motion": "(S) 3rd Reading Concurred",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MT-HB531-2011"
+  },
+  {
+   "state": "MT",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "HB 568",
+   "title": "Privatize state-owned cataract dam project",
+   "role": null,
+   "date": "2011-03-21",
+   "url": "https://laws.leg.mt.gov/laws11/LAW0210W$BSIV.ActionQuery?P_BILL_NO1=568&P_BLTP_BILL_TYP_CD=HB&Z_ACTION=Find",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-03-19",
+     "motion": "(S) 2nd Reading Concurred",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-03-21",
+     "motion": "(S) 3rd Reading Concurred",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MT-HB568-2011"
+  },
+  {
+   "state": "MT",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "HB 95",
+   "title": "Gen revise MT Human Rights Act-Indian preference-subpoenas-attorney fees",
+   "role": null,
+   "date": "2011-03-21",
+   "url": "https://laws.leg.mt.gov/laws11/LAW0210W$BSIV.ActionQuery?P_BILL_NO1=95&P_BLTP_BILL_TYP_CD=HB&Z_ACTION=Find",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-03-19",
+     "motion": "(S) 2nd Reading Concurred",
+     "option": "no",
+     "result": "pass"
+    },
+    {
+     "date": "2011-03-21",
+     "motion": "(S) 3rd Reading Concurred",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-03-21",
+     "motion": "(S) 3rd Reading Concurred",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MT-HB95-2011"
+  },
+  {
+   "state": "MT",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "HB 181",
+   "title": "Allow condo unit to be individually counted towards municipal zoning protest",
+   "role": null,
+   "date": "2011-03-18",
+   "url": "https://laws.leg.mt.gov/laws11/LAW0210W$BSIV.ActionQuery?P_BILL_NO1=181&P_BLTP_BILL_TYP_CD=HB&Z_ACTION=Find",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-03-17",
+     "motion": "(S) 2nd Reading Concurred",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-03-18",
+     "motion": "(S) 3rd Reading Concurred",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MT-HB181-2011"
+  },
+  {
+   "state": "MT",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "HB 42",
+   "title": "Transfer fund balance from coal bed methane account to guarantee account",
+   "role": null,
+   "date": "2011-03-18",
+   "url": "https://laws.leg.mt.gov/laws11/LAW0210W$BSIV.ActionQuery?P_BILL_NO1=42&P_BLTP_BILL_TYP_CD=HB&Z_ACTION=Find",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-03-16",
+     "motion": "(S) 2nd Reading Concurred as Amended",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-03-18",
+     "motion": "(S) 3rd Reading Concurred",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MT-HB42-2011"
+  },
+  {
+   "state": "MT",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "HB 446",
+   "title": "Address homeless prevention for people under Dept. of Corrections supervision",
+   "role": null,
+   "date": "2011-03-18",
+   "url": "https://laws.leg.mt.gov/laws11/LAW0210W$BSIV.ActionQuery?P_BILL_NO1=446&P_BLTP_BILL_TYP_CD=HB&Z_ACTION=Find",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-03-17",
+     "motion": "(S) 2nd Reading Concurred",
+     "option": "no",
+     "result": "pass"
+    },
+    {
+     "date": "2011-03-18",
+     "motion": "(S) 3rd Reading Failed",
+     "option": "no",
+     "result": "fail"
+    }
+   ],
+   "key": "MT-HB446-2011"
+  },
+  {
+   "state": "MT",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "HB 484",
+   "title": "Clarify receipt of absentee ballots for subsequent elections is not permanent",
+   "role": null,
+   "date": "2011-03-18",
+   "url": "https://laws.leg.mt.gov/laws11/LAW0210W$BSIV.ActionQuery?P_BILL_NO1=484&P_BLTP_BILL_TYP_CD=HB&Z_ACTION=Find",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-03-17",
+     "motion": "(S) 2nd Reading Concurred",
+     "option": "no",
+     "result": "pass"
+    },
+    {
+     "date": "2011-03-18",
+     "motion": "(S) 3rd Reading Concurred",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "MT-HB484-2011"
+  },
+  {
+   "state": "MT",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "HB 99",
+   "title": "Generally revise laws relating to absentee ballots and mail ballots",
+   "role": null,
+   "date": "2011-03-17",
+   "url": "https://laws.leg.mt.gov/laws11/LAW0210W$BSIV.ActionQuery?P_BILL_NO1=99&P_BLTP_BILL_TYP_CD=HB&Z_ACTION=Find",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-03-16",
+     "motion": "(S) 2nd Reading Concurred",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-03-17",
+     "motion": "(S) 3rd Reading Concurred",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MT-HB99-2011"
+  },
+  {
+   "state": "MT",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "HB 61",
+   "title": "Allow local jurisdictions to set lower speed limits on unpaved roads",
+   "role": null,
+   "date": "2011-03-16",
+   "url": "https://laws.leg.mt.gov/laws11/LAW0210W$BSIV.ActionQuery?P_BILL_NO1=61&P_BLTP_BILL_TYP_CD=HB&Z_ACTION=Find",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-03-15",
+     "motion": "(S) 2nd Reading Concurred",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-03-16",
+     "motion": "(S) 3rd Reading Concurred",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MT-HB61-2011"
+  },
+  {
+   "state": "MT",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "HB 82",
+   "title": "Require reporting of complaints on physician practices related to med marijuana",
+   "role": null,
+   "date": "2011-03-11",
+   "url": "https://laws.leg.mt.gov/laws11/LAW0210W$BSIV.ActionQuery?P_BILL_NO1=82&P_BLTP_BILL_TYP_CD=HB&Z_ACTION=Find",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-03-11",
+     "motion": "(S) 2nd Reading Concurred",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MT-HB82-2011"
+  },
+  {
+   "state": "MT",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "HB 94",
+   "title": "Revise professional and occupational licensing laws",
+   "role": null,
+   "date": "2011-03-11",
+   "url": "https://laws.leg.mt.gov/laws11/LAW0210W$BSIV.ActionQuery?P_BILL_NO1=94&P_BLTP_BILL_TYP_CD=HB&Z_ACTION=Find",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-03-10",
+     "motion": "(S) 2nd Reading Concurred",
+     "option": "no",
+     "result": "pass"
+    },
+    {
+     "date": "2011-03-11",
+     "motion": "(S) 3rd Reading Concurred",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "MT-HB94-2011"
+  },
+  {
+   "state": "MT",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "HB 19",
+   "title": "Clarify that the Clean Indoor Air Act applies to smoking of medical marijuana",
+   "role": null,
+   "date": "2011-03-04",
+   "url": "https://laws.leg.mt.gov/laws11/LAW0210W$BSIV.ActionQuery?P_BILL_NO1=19&P_BLTP_BILL_TYP_CD=HB&Z_ACTION=Find",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-03-02",
+     "motion": "(S) 2nd Reading Concurred as Amended",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-03-04",
+     "motion": "(S) 3rd Reading Concurred",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MT-HB19-2011"
+  },
+  {
+   "state": "MT",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "SB 244",
+   "title": "Allow school districts to charge certain preschool fees",
+   "role": null,
+   "date": "2011-03-04",
+   "url": "https://laws.leg.mt.gov/laws11/LAW0210W$BSIV.ActionQuery?P_BILL_NO1=244&P_BLTP_BILL_TYP_CD=SB&Z_ACTION=Find",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-03-03",
+     "motion": "(S) 2nd Reading Passed",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-03-04",
+     "motion": "(S) 3rd Reading Passed",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MT-SB244-2011"
+  },
+  {
+   "state": "MT",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "HB 74",
+   "title": "Allow for expedited relative notification in foster care cases",
+   "role": null,
+   "date": "2011-03-03",
+   "url": "https://laws.leg.mt.gov/laws11/LAW0210W$BSIV.ActionQuery?P_BILL_NO1=74&P_BLTP_BILL_TYP_CD=HB&Z_ACTION=Find",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-03-02",
+     "motion": "(S) 2nd Reading Concurred",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-03-03",
+     "motion": "(S) 3rd Reading Concurred",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MT-HB74-2011"
+  },
+  {
+   "state": "MT",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "SB 298",
+   "title": "Revise land use laws regarding wildland urban interface",
+   "role": null,
+   "date": "2011-02-23",
+   "url": "https://laws.leg.mt.gov/laws11/LAW0210W$BSIV.ActionQuery?P_BILL_NO1=298&P_BLTP_BILL_TYP_CD=SB&Z_ACTION=Find",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-02-22",
+     "motion": "(S) 2nd Reading Passed",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-02-23",
+     "motion": "(S) 3rd Reading Passed",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MT-SB298-2011"
+  },
+  {
+   "state": "MT",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "SB 254",
+   "title": "Provide state eminent domain authority for federal lands",
+   "role": null,
+   "date": "2011-02-22",
+   "url": "https://laws.leg.mt.gov/laws11/LAW0210W$BSIV.ActionQuery?P_BILL_NO1=254&P_BLTP_BILL_TYP_CD=SB&Z_ACTION=Find",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-02-21",
+     "motion": "(S) 2nd Reading Passed",
+     "option": "no",
+     "result": "pass"
+    },
+    {
+     "date": "2011-02-22",
+     "motion": "(S) 3rd Reading Passed",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "MT-SB254-2011"
+  },
+  {
+   "state": "MT",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "SB 183",
+   "title": "Revise interim zoning laws",
+   "role": null,
+   "date": "2011-02-21",
+   "url": "https://laws.leg.mt.gov/laws11/LAW0210W$BSIV.ActionQuery?P_BILL_NO1=183&P_BLTP_BILL_TYP_CD=SB&Z_ACTION=Find",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-02-19",
+     "motion": "(S) 2nd Reading Passed",
+     "option": "no",
+     "result": "pass"
+    },
+    {
+     "date": "2011-02-21",
+     "motion": "(S) 3rd Reading Passed",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "MT-SB183-2011"
+  },
+  {
+   "state": "MT",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "SJ 4",
+   "title": "Urge Congress to support Constitutional Amendment on balanced budget",
+   "role": null,
+   "date": "2011-02-21",
+   "url": "https://laws.leg.mt.gov/laws11/LAW0210W$BSIV.ActionQuery?P_BILL_NO1=4&P_BLTP_BILL_TYP_CD=SJ&Z_ACTION=Find",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-02-19",
+     "motion": "(S) 2nd Reading Passed",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-02-21",
+     "motion": "(S) 3rd Reading Passed",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MT-SJ4-2011"
+  },
+  {
+   "state": "MT",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "SB 114",
+   "title": "Federal law enforcement officers should communicate with sheriff",
+   "role": null,
+   "date": "2011-02-19",
+   "url": "https://laws.leg.mt.gov/laws11/LAW0210W$BSIV.ActionQuery?P_BILL_NO1=114&P_BLTP_BILL_TYP_CD=SB&Z_ACTION=Find",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-02-18",
+     "motion": "(S) 2nd Reading Passed",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-02-19",
+     "motion": "(S) 3rd Reading Passed",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MT-SB114-2011"
+  },
+  {
+   "state": "MT",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "SB 285",
+   "title": "Revise geologic carbon sequestration laws to comply with federal regulations",
+   "role": null,
+   "date": "2011-02-19",
+   "url": "https://laws.leg.mt.gov/laws11/LAW0210W$BSIV.ActionQuery?P_BILL_NO1=285&P_BLTP_BILL_TYP_CD=SB&Z_ACTION=Find",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-02-18",
+     "motion": "(S) 2nd Reading Passed",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-02-19",
+     "motion": "(S) 3rd Reading Passed",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MT-SB285-2011"
+  },
+  {
+   "state": "MT",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "SJ 10",
+   "title": "Resolution urging Congress to prevent EPA from regulating greenhouse gases",
+   "role": null,
+   "date": "2011-02-19",
+   "url": "https://laws.leg.mt.gov/laws11/LAW0210W$BSIV.ActionQuery?P_BILL_NO1=10&P_BLTP_BILL_TYP_CD=SJ&Z_ACTION=Find",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-02-18",
+     "motion": "(S) 2nd Reading Passed",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-02-19",
+     "motion": "(S) 3rd Reading Passed",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MT-SJ10-2011"
+  },
+  {
+   "state": "MT",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "SB 268",
+   "title": "Referendum to require election of supreme court justices from districts",
+   "role": null,
+   "date": "2011-02-18",
+   "url": "https://laws.leg.mt.gov/laws11/LAW0210W$BSIV.ActionQuery?P_BILL_NO1=268&P_BLTP_BILL_TYP_CD=SB&Z_ACTION=Find",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-02-17",
+     "motion": "(S) 2nd Reading Passed",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-02-18",
+     "motion": "(S) 3rd Reading Passed",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MT-SB268-2011"
+  },
+  {
+   "state": "MT",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "SB 185",
+   "title": "Abolish death penalty and replace with life in prison w/o parole",
+   "role": null,
+   "date": "2011-02-15",
+   "url": "https://laws.leg.mt.gov/laws11/LAW0210W$BSIV.ActionQuery?P_BILL_NO1=185&P_BLTP_BILL_TYP_CD=SB&Z_ACTION=Find",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-02-14",
+     "motion": "(S) 2nd Reading Passed",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-02-15",
+     "motion": "(S) 3rd Reading Passed",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MT-SB185-2011"
+  },
+  {
+   "state": "MT",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "SB 217",
+   "title": "Revise award of costs to enforce constitutional right-to-know",
+   "role": null,
+   "date": "2011-02-10",
+   "url": "https://laws.leg.mt.gov/laws11/LAW0210W$BSIV.ActionQuery?P_BILL_NO1=217&P_BLTP_BILL_TYP_CD=SB&Z_ACTION=Find",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-02-09",
+     "motion": "(S) 2nd Reading Passed",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-02-10",
+     "motion": "(S) 3rd Reading Passed",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MT-SB217-2011"
+  },
+  {
+   "state": "MT",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "SJ 9",
+   "title": "Resolution for a parental rights amendment",
+   "role": null,
+   "date": "2011-02-10",
+   "url": "https://laws.leg.mt.gov/laws11/LAW0210W$BSIV.ActionQuery?P_BILL_NO1=9&P_BLTP_BILL_TYP_CD=SJ&Z_ACTION=Find",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-02-09",
+     "motion": "(S) 2nd Reading Passed",
+     "option": "no",
+     "result": "pass"
+    },
+    {
+     "date": "2011-02-10",
+     "motion": "(S) 3rd Reading Passed",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "MT-SJ9-2011"
+  },
+  {
+   "state": "MT",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "SB 176",
+   "title": "Prohibit qualified health plans from covering abortion services through exchange",
+   "role": null,
+   "date": "2011-02-07",
+   "url": "https://laws.leg.mt.gov/laws11/LAW0210W$BSIV.ActionQuery?P_BILL_NO1=176&P_BLTP_BILL_TYP_CD=SB&Z_ACTION=Find",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-02-05",
+     "motion": "(S) 2nd Reading Passed",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-02-07",
+     "motion": "(S) 3rd Reading Passed",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MT-SB176-2011"
+  },
+  {
+   "state": "MT",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "SJ 6",
+   "title": "Resolution regarding federal land use policy",
+   "role": null,
+   "date": "2011-02-04",
+   "url": "https://laws.leg.mt.gov/laws11/LAW0210W$BSIV.ActionQuery?P_BILL_NO1=6&P_BLTP_BILL_TYP_CD=SJ&Z_ACTION=Find",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-02-03",
+     "motion": "(S) 2nd Reading Passed",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-02-04",
+     "motion": "(S) 3rd Reading Passed",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MT-SJ6-2011"
+  },
+  {
+   "state": "MT",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "SB 186",
+   "title": "Provide initial limit of up to $15,000 for funeral insurance",
+   "role": null,
+   "date": "2011-01-25",
+   "url": "https://laws.leg.mt.gov/laws11/LAW0210W$BSIV.ActionQuery?P_BILL_NO1=186&P_BLTP_BILL_TYP_CD=SB&Z_ACTION=Find",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-01-24",
+     "motion": "(S) 2nd Reading Passed",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-01-25",
+     "motion": "(S) 3rd Reading Passed",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MT-SB186-2011"
+  },
+  {
+   "state": "MT",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "SB 4",
+   "title": "Provide immunity from civil liability for sports officials",
+   "role": null,
+   "date": "2011-01-19",
+   "url": "https://laws.leg.mt.gov/laws11/LAW0210W$BSIV.ActionQuery?P_BILL_NO1=4&P_BLTP_BILL_TYP_CD=SB&Z_ACTION=Find",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-01-18",
+     "motion": "(S) 2nd Reading Passed",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-01-19",
+     "motion": "(S) 3rd Reading Passed",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MT-SB4-2011"
+  },
+  {
+   "state": "MT",
+   "session": "2009 Regular Session",
+   "year": "2009",
+   "identifier": "SB167",
+   "title": "Increase penalties for equine abandonment",
+   "role": "sponsor",
+   "date": "2009-04-28",
+   "url": "https://legiscan.com/MT/bill/SB167/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MT-SB167-2009"
+  },
+  {
+   "state": "MT",
+   "session": "2009 Regular Session",
+   "year": "2009",
+   "identifier": "SB168",
+   "title": "Revise highway and transportation laws",
+   "role": "sponsor",
+   "date": "2009-04-28",
+   "url": "https://legiscan.com/MT/bill/SB168/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MT-SB168-2009"
+  },
+  {
+   "state": "MT",
+   "session": "2009 Regular Session",
+   "year": "2009",
+   "identifier": "SB315",
+   "title": "Revise class eight business equipment tax",
+   "role": "sponsor",
+   "date": "2009-04-28",
+   "url": "https://legiscan.com/MT/bill/SB315/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MT-SB315-2009"
+  },
+  {
+   "state": "MT",
+   "session": "2009 Regular Session",
+   "year": "2009",
+   "identifier": "SB398",
+   "title": "Revise work comp and unemployment law",
+   "role": "sponsor",
+   "date": "2009-04-28",
+   "url": "https://legiscan.com/MT/bill/SB398/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MT-SB398-2009"
+  },
+  {
+   "state": "MT",
+   "session": "2009 Regular Session",
+   "year": "2009",
+   "identifier": "SB429",
+   "title": "General fund transfers to legislative branch for retirement and computer reserve",
+   "role": "sponsor",
+   "date": "2009-04-28",
+   "url": "https://legiscan.com/MT/bill/SB429/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MT-SB429-2009"
+  },
+  {
+   "state": "MT",
+   "session": "2009 Regular Session",
+   "year": "2009",
+   "identifier": "SJ30",
+   "title": "Study work comp rates and state fund",
+   "role": "sponsor",
+   "date": "2009-04-28",
+   "url": "https://legiscan.com/MT/bill/SJ30/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MT-SJ30-2009"
+  },
+  {
+   "state": "MT",
+   "session": "2009 Regular Session",
+   "year": "2009",
+   "identifier": "SB356",
+   "title": "Licensure for manufactured housing dealers",
+   "role": "sponsor",
+   "date": "2009-04-27",
+   "url": "https://legiscan.com/MT/bill/SB356/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MT-SB356-2009"
+  },
+  {
+   "state": "MT",
+   "session": "2009 Regular Session",
+   "year": "2009",
+   "identifier": "SB192",
+   "title": "Small business work comp relief",
+   "role": "sponsor",
+   "date": "2009-04-15",
+   "url": "https://legiscan.com/MT/bill/SB192/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MT-SB192-2009"
+  },
+  {
+   "state": "MT",
+   "session": "2009 Regular Session",
+   "year": "2009",
+   "identifier": "SJ22",
+   "title": "Governor's office to study and determine replacement schedule for state aircraft",
+   "role": "sponsor",
+   "date": "2009-03-26",
+   "url": "https://legiscan.com/MT/bill/SJ22/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MT-SJ22-2009"
+  },
+  {
+   "state": "MT",
+   "session": "2009 Regular Session",
+   "year": "2009",
+   "identifier": "SB120",
+   "title": "Revise the controlled groundwater area petition laws",
+   "role": "sponsor",
+   "date": "2009-03-25",
+   "url": "https://legiscan.com/MT/bill/SB120/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MT-SB120-2009"
+  },
+  {
+   "state": "MT",
+   "session": "2009 Regular Session",
+   "year": "2009",
+   "identifier": "SJ13",
+   "title": "Commemorate Glacier Park's centennial",
+   "role": "sponsor",
+   "date": "2009-03-09",
+   "url": "https://legiscan.com/MT/bill/SJ13/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MT-SJ13-2009"
+  }
+ ]
+}

@@ -2,10 +2,10 @@
  "about": "The state legislature bills this person sponsored or cosponsored, with their votes on them, from Open States and LegiScan as the local refresh collected them, and (with --legiscan, since Dec. 2, 2026) the other bills on the issue questions they voted on (role null), with the votes that decided them. Written by npm run state:export (scripts/export-state-records.mjs); matched to the alignment questions with npm run state:acts.",
  "person": "climer",
  "name": "Wes Climer",
- "built": "2026-12-03",
+ "built": "2026-12-17",
  "counts": {
-  "bills": 625,
-  "votes": 239
+  "bills": 701,
+  "votes": 323
  },
  "bills": [
   {
@@ -159,6 +159,26 @@
   },
   {
    "state": "SC",
+   "session": "126th General Assembly",
+   "year": "2025",
+   "identifier": "H 4591",
+   "title": "Stop Harm from Addictive Social Media",
+   "role": null,
+   "date": "2026-05-14",
+   "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=4591&session=126&summary=B",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2026-05-14",
+     "motion": "Senate: 3rd Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "SC-H4591-2025"
+  },
+  {
+   "state": "SC",
    "session": "2025-2026",
    "year": "2026",
    "identifier": "S 1196",
@@ -218,6 +238,92 @@
   },
   {
    "state": "SC",
+   "session": "126th General Assembly",
+   "year": "2025",
+   "identifier": "S 222",
+   "title": "Utility terrain vehicle",
+   "role": null,
+   "date": "2026-05-13",
+   "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=0222&session=126&summary=B",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2026-05-05",
+     "motion": "Senate: 3rd Reading",
+     "option": "no",
+     "result": "pass"
+    },
+    {
+     "date": "2026-05-13",
+     "motion": "Senate: To Concur",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "SC-S222-2025"
+  },
+  {
+   "state": "SC",
+   "session": "126th General Assembly",
+   "year": "2025",
+   "identifier": "H 5122",
+   "title": "Internet and Communications Service Providers Equipment",
+   "role": null,
+   "date": "2026-05-12",
+   "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=5122&session=126&summary=B",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2026-05-12",
+     "motion": "Senate: 3rd Reading",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "SC-H5122-2025"
+  },
+  {
+   "state": "SC",
+   "session": "126th General Assembly",
+   "year": "2025",
+   "identifier": "H 4163",
+   "title": "South Carolina High School Athletic Association",
+   "role": null,
+   "date": "2026-05-07",
+   "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=4163&session=126&summary=B",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2026-05-07",
+     "motion": "Senate: 3rd Reading",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "SC-H4163-2025"
+  },
+  {
+   "state": "SC",
+   "session": "126th General Assembly",
+   "year": "2025",
+   "identifier": "H 5006",
+   "title": "Taxes",
+   "role": null,
+   "date": "2026-05-07",
+   "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=5006&session=126&summary=B",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2026-05-07",
+     "motion": "Senate: 3rd Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "SC-H5006-2025"
+  },
+  {
+   "state": "SC",
    "session": "2025-2026",
    "year": "2026",
    "identifier": "S 1133",
@@ -268,6 +374,26 @@
     }
    ],
    "key": "SC-H3387-2025"
+  },
+  {
+   "state": "SC",
+   "session": "126th General Assembly",
+   "year": "2025",
+   "identifier": "H 5179",
+   "title": "School Mapping Data Program",
+   "role": null,
+   "date": "2026-05-06",
+   "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=5179&session=126&summary=B",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2026-05-06",
+     "motion": "Senate: 3rd Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "SC-H5179-2025"
   },
   {
    "state": "SC",
@@ -409,6 +535,46 @@
   },
   {
    "state": "SC",
+   "session": "126th General Assembly",
+   "year": "2025",
+   "identifier": "S 688",
+   "title": "DEW UI Tax Code",
+   "role": null,
+   "date": "2026-04-01",
+   "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=0688&session=126&summary=B",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2026-04-01",
+     "motion": "Senate: 3rd Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "SC-S688-2025"
+  },
+  {
+   "state": "SC",
+   "session": "126th General Assembly",
+   "year": "2025",
+   "identifier": "S 694",
+   "title": "Polling Places in Aiken County",
+   "role": null,
+   "date": "2026-04-01",
+   "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=0694&session=126&summary=B",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2026-04-01",
+     "motion": "Senate: To Concur",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "SC-S694-2025"
+  },
+  {
+   "state": "SC",
    "session": "2025-2026",
    "year": "2026",
    "identifier": "S 1085",
@@ -458,6 +624,26 @@
    "source": "Open States",
    "votes": [],
    "key": "SC-S1088-2026"
+  },
+  {
+   "state": "SC",
+   "session": "126th General Assembly",
+   "year": "2025",
+   "identifier": "H 4756",
+   "title": "South Carolina Student Physical Privacy Act",
+   "role": null,
+   "date": "2026-03-26",
+   "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=4756&session=126&summary=B",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2026-03-26",
+     "motion": "Senate: 3rd Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "SC-H4756-2025"
   },
   {
    "state": "SC",
@@ -552,6 +738,46 @@
   },
   {
    "state": "SC",
+   "session": "126th General Assembly",
+   "year": "2025",
+   "identifier": "S 823",
+   "title": "Child Welfare",
+   "role": null,
+   "date": "2026-03-24",
+   "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=0823&session=126&summary=B",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2026-03-24",
+     "motion": "Senate: 3rd Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "SC-S823-2025"
+  },
+  {
+   "state": "SC",
+   "session": "126th General Assembly",
+   "year": "2025",
+   "identifier": "S 922",
+   "title": "Appointments",
+   "role": null,
+   "date": "2026-03-24",
+   "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=0922&session=126&summary=B",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2026-03-24",
+     "motion": "Senate: 3rd Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "SC-S922-2025"
+  },
+  {
+   "state": "SC",
    "session": "2025-2026",
    "year": "2026",
    "identifier": "S 1039",
@@ -562,6 +788,46 @@
    "source": "Open States",
    "votes": [],
    "key": "SC-S1039-2026"
+  },
+  {
+   "state": "SC",
+   "session": "126th General Assembly",
+   "year": "2025",
+   "identifier": "S 829",
+   "title": "Joint System Governance",
+   "role": null,
+   "date": "2026-03-19",
+   "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=0829&session=126&summary=B",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2026-03-19",
+     "motion": "Senate: 3rd Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "SC-S829-2025"
+  },
+  {
+   "state": "SC",
+   "session": "126th General Assembly",
+   "year": "2025",
+   "identifier": "S 831",
+   "title": "SCDOT Modernization",
+   "role": null,
+   "date": "2026-03-19",
+   "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=0831&session=126&summary=B",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2026-03-19",
+     "motion": "Senate: 3rd Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "SC-S831-2025"
   },
   {
    "state": "SC",
@@ -588,6 +854,26 @@
    "source": "Open States",
    "votes": [],
    "key": "SC-S964-2026"
+  },
+  {
+   "state": "SC",
+   "session": "126th General Assembly",
+   "year": "2025",
+   "identifier": "H 3585",
+   "title": "Employee leave for school functions",
+   "role": null,
+   "date": "2026-03-05",
+   "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3585&session=126&summary=B",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2026-03-05",
+     "motion": "Senate: 3rd Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "SC-H3585-2025"
   },
   {
    "state": "SC",
@@ -621,6 +907,46 @@
     }
    ],
    "key": "SC-S723-2026"
+  },
+  {
+   "state": "SC",
+   "session": "126th General Assembly",
+   "year": "2025",
+   "identifier": "S 853",
+   "title": "Abandoned Buildings Tax Credit",
+   "role": null,
+   "date": "2026-02-25",
+   "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=0853&session=126&summary=B",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2026-02-25",
+     "motion": "Senate: 3rd Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "SC-S853-2025"
+  },
+  {
+   "state": "SC",
+   "session": "126th General Assembly",
+   "year": "2025",
+   "identifier": "S 70",
+   "title": "School Board Ethics",
+   "role": null,
+   "date": "2026-02-24",
+   "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=0070&session=126&summary=B",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2026-02-24",
+     "motion": "Senate: 3rd Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "SC-S70-2025"
   },
   {
    "state": "SC",
@@ -974,6 +1300,26 @@
   },
   {
    "state": "SC",
+   "session": "126th General Assembly",
+   "year": "2025",
+   "identifier": "S 136",
+   "title": "Dismissal of pending gun possession charges",
+   "role": null,
+   "date": "2025-05-28",
+   "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=0136&session=126&summary=B",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-28",
+     "motion": "Senate: To Override The Veto",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "SC-S136-2025"
+  },
+  {
+   "state": "SC",
    "session": "2025-2026",
    "year": "2025",
    "identifier": "S 681",
@@ -1190,6 +1536,72 @@
   },
   {
    "state": "SC",
+   "session": "126th General Assembly",
+   "year": "2025",
+   "identifier": "H 3309",
+   "title": "Electrical Utilities",
+   "role": null,
+   "date": "2025-05-07",
+   "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3309&session=126&summary=B",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-04-03",
+     "motion": "Senate: 3rd Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2025-05-07",
+     "motion": "Senate: To Concur",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "SC-H3309-2025"
+  },
+  {
+   "state": "SC",
+   "session": "126th General Assembly",
+   "year": "2025",
+   "identifier": "H 3431",
+   "title": "South Carolina Social Media Regulation Act",
+   "role": null,
+   "date": "2025-05-06",
+   "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3431&session=126&summary=B",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-06",
+     "motion": "Senate: 3rd Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "SC-H3431-2025"
+  },
+  {
+   "state": "SC",
+   "session": "126th General Assembly",
+   "year": "2025",
+   "identifier": "H 3571",
+   "title": "Underground Facility Damage Prevention",
+   "role": null,
+   "date": "2025-05-06",
+   "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3571&session=126&summary=B",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-06",
+     "motion": "Senate: 3rd Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "SC-H3571-2025"
+  },
+  {
+   "state": "SC",
    "session": "2025-2026",
    "year": "2025",
    "identifier": "S 650",
@@ -1200,6 +1612,26 @@
    "source": "Open States",
    "votes": [],
    "key": "SC-S650-2025"
+  },
+  {
+   "state": "SC",
+   "session": "126th General Assembly",
+   "year": "2025",
+   "identifier": "H 3127",
+   "title": "Failure to stop a motor vehicle",
+   "role": null,
+   "date": "2025-05-01",
+   "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3127&session=126&summary=B",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-01",
+     "motion": "Senate: 3rd Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "SC-H3127-2025"
   },
   {
    "state": "SC",
@@ -1369,16 +1801,16 @@
      "result": "pass"
     },
     {
-     "date": "2025-03-18",
-     "motion": "to recede for 15 minutes",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
      "date": "2025-03-06",
      "motion": "to lay on the table",
      "option": "yes",
      "result": "fail"
+    },
+    {
+     "date": "2025-03-18",
+     "motion": "to recede for 15 minutes",
+     "option": "yes",
+     "result": "pass"
     },
     {
      "date": "2025-02-27",
@@ -1704,6 +2136,26 @@
   },
   {
    "state": "SC",
+   "session": "126th General Assembly",
+   "year": "2025",
+   "identifier": "S 62",
+   "title": "Education Scholarship Trust Fund",
+   "role": null,
+   "date": "2025-02-04",
+   "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=0062&session=126&summary=B",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-02-04",
+     "motion": "Senate: 3rd Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "SC-S62-2025"
+  },
+  {
+   "state": "SC",
    "session": "2025-2026",
    "year": "2025",
    "identifier": "S 294",
@@ -1911,6 +2363,32 @@
   },
   {
    "state": "SC",
+   "session": "125th General Assembly",
+   "year": "2023",
+   "identifier": "S 1166",
+   "title": "Dismissal of pending handgun possession charges",
+   "role": null,
+   "date": "2024-06-26",
+   "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=1166&session=125&summary=B",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2024-05-09",
+     "motion": "Senate: To Concur",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2024-06-26",
+     "motion": "Senate: To Override The Veto",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "SC-S1166-2023"
+  },
+  {
+   "state": "SC",
    "session": "2023-2024",
    "year": "2024",
    "identifier": "S 1371",
@@ -2017,6 +2495,66 @@
    "state": "SC",
    "session": "125th General Assembly",
    "year": "2023",
+   "identifier": "H 4087",
+   "title": "Income tax credits",
+   "role": null,
+   "date": "2024-05-08",
+   "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=4087&session=125&summary=B",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2024-05-08",
+     "motion": "Senate: 3rd Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "SC-H4087-2023"
+  },
+  {
+   "state": "SC",
+   "session": "125th General Assembly",
+   "year": "2023",
+   "identifier": "H 4957",
+   "title": "Intercollegiate athlete name, image, and likeness compensation",
+   "role": null,
+   "date": "2024-05-08",
+   "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=4957&session=125&summary=B",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2024-05-08",
+     "motion": "Senate: 3rd Reading",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "SC-H4957-2023"
+  },
+  {
+   "state": "SC",
+   "session": "125th General Assembly",
+   "year": "2023",
+   "identifier": "H 5118",
+   "title": "Electrical Utilities, Electricity Regulation, and Economic Development",
+   "role": null,
+   "date": "2024-05-08",
+   "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=5118&session=125&summary=B",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2024-05-08",
+     "motion": "Senate: 3rd Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "SC-H5118-2023"
+  },
+  {
+   "state": "SC",
+   "session": "125th General Assembly",
+   "year": "2023",
    "identifier": "H 5236",
    "title": "Medicaid",
    "role": null,
@@ -2058,6 +2596,46 @@
    "source": "LegiScan",
    "votes": [],
    "key": "SC-S1340-2023"
+  },
+  {
+   "state": "SC",
+   "session": "125th General Assembly",
+   "year": "2023",
+   "identifier": "H 4674",
+   "title": "License plates",
+   "role": null,
+   "date": "2024-05-07",
+   "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=4674&session=125&summary=B",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2024-05-07",
+     "motion": "Senate: 3rd Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "SC-H4674-2023"
+  },
+  {
+   "state": "SC",
+   "session": "125th General Assembly",
+   "year": "2023",
+   "identifier": "H 4624",
+   "title": "Gender Reassignment Procedures",
+   "role": null,
+   "date": "2024-05-02",
+   "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=4624&session=125&summary=B",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2024-05-02",
+     "motion": "Senate: 3rd Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "SC-H4624-2023"
   },
   {
    "state": "SC",
@@ -2123,6 +2701,26 @@
    "state": "SC",
    "session": "125th General Assembly",
    "year": "2023",
+   "identifier": "S 994",
+   "title": "Vapor products",
+   "role": null,
+   "date": "2024-04-02",
+   "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=0994&session=125&summary=B",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2024-04-02",
+     "motion": "Senate: 3rd Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "SC-S994-2023"
+  },
+  {
+   "state": "SC",
+   "session": "125th General Assembly",
+   "year": "2023",
    "identifier": "S1213",
    "title": "South Carolina Student Physical Privacy Act",
    "role": "sponsor",
@@ -2131,6 +2729,46 @@
    "source": "LegiScan",
    "votes": [],
    "key": "SC-S1213-2023"
+  },
+  {
+   "state": "SC",
+   "session": "125th General Assembly",
+   "year": "2023",
+   "identifier": "S 1074",
+   "title": "CMA",
+   "role": null,
+   "date": "2024-03-26",
+   "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=1074&session=125&summary=B",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2024-03-26",
+     "motion": "Senate: 3rd Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "SC-S1074-2023"
+  },
+  {
+   "state": "SC",
+   "session": "125th General Assembly",
+   "year": "2023",
+   "identifier": "S 995",
+   "title": "MPIC",
+   "role": null,
+   "date": "2024-03-26",
+   "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=0995&session=125&summary=B",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2024-03-26",
+     "motion": "Senate: 3rd Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "SC-S995-2023"
   },
   {
    "state": "SC",
@@ -2151,6 +2789,26 @@
     }
    ],
    "key": "SC-S1017-2023"
+  },
+  {
+   "state": "SC",
+   "session": "125th General Assembly",
+   "year": "2023",
+   "identifier": "S 954",
+   "title": "Electronic Records",
+   "role": null,
+   "date": "2024-03-21",
+   "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=0954&session=125&summary=B",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2024-03-21",
+     "motion": "Senate: 3rd Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "SC-S954-2023"
   },
   {
    "state": "SC",
@@ -2313,6 +2971,26 @@
    "state": "SC",
    "session": "125th General Assembly",
    "year": "2023",
+   "identifier": "S 915",
+   "title": "Executive Office of Health Policy",
+   "role": null,
+   "date": "2024-02-21",
+   "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=0915&session=125&summary=B",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2024-02-21",
+     "motion": "Senate: 3rd Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "SC-S915-2023"
+  },
+  {
+   "state": "SC",
+   "session": "125th General Assembly",
+   "year": "2023",
    "identifier": "S1049",
    "title": "Accountants",
    "role": "sponsor",
@@ -2321,6 +2999,52 @@
    "source": "LegiScan",
    "votes": [],
    "key": "SC-S1049-2023"
+  },
+  {
+   "state": "SC",
+   "session": "125th General Assembly",
+   "year": "2023",
+   "identifier": "S 245",
+   "title": "Booster Clubs",
+   "role": null,
+   "date": "2024-02-14",
+   "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=0245&session=125&summary=B",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2023-03-02",
+     "motion": "Senate: 3rd Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2024-02-14",
+     "motion": "Senate: To Concur",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "SC-S245-2023"
+  },
+  {
+   "state": "SC",
+   "session": "125th General Assembly",
+   "year": "2023",
+   "identifier": "S 423",
+   "title": "Compassionate Care Act",
+   "role": null,
+   "date": "2024-02-14",
+   "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=0423&session=125&summary=B",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2024-02-14",
+     "motion": "Senate: 3rd Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "SC-S423-2023"
   },
   {
    "state": "SC",
@@ -2373,6 +3097,26 @@
    "source": "Open States",
    "votes": [],
    "key": "SC-S1022-2024"
+  },
+  {
+   "state": "SC",
+   "session": "125th General Assembly",
+   "year": "2023",
+   "identifier": "H 3594",
+   "title": "Constitutional Carry",
+   "role": null,
+   "date": "2024-02-01",
+   "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3594&session=125&summary=B",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2024-02-01",
+     "motion": "Senate: 3rd Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "SC-H3594-2023"
   },
   {
    "state": "SC",
@@ -2443,7 +3187,14 @@
    "date": "2024-01-16",
    "url": "https://openstates.org/sc/bills/2023-2024/S171/",
    "source": "Open States",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2025-05-06",
+     "motion": "Senate: To Concur",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "SC-S171-2024"
   },
   {
@@ -2913,6 +3664,46 @@
    "state": "SC",
    "session": "125th General Assembly",
    "year": "2023",
+   "identifier": "H 3728",
+   "title": "Transparency and Integrity in Education Act",
+   "role": null,
+   "date": "2023-05-10",
+   "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3728&session=125&summary=B",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2023-05-10",
+     "motion": "Senate: 3rd Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "SC-H3728-2023"
+  },
+  {
+   "state": "SC",
+   "session": "125th General Assembly",
+   "year": "2023",
+   "identifier": "H 4023",
+   "title": "First Steps",
+   "role": null,
+   "date": "2023-05-10",
+   "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=4023&session=125&summary=B",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2023-05-10",
+     "motion": "Senate: 3rd Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "SC-H4023-2023"
+  },
+  {
+   "state": "SC",
+   "session": "125th General Assembly",
+   "year": "2023",
    "identifier": "S 252",
    "title": "Law Enforcement and Judicial Personal Info Protection",
    "role": null,
@@ -2931,6 +3722,32 @@
   },
   {
    "state": "SC",
+   "session": "125th General Assembly",
+   "year": "2023",
+   "identifier": "S 549",
+   "title": "Auto Dealers",
+   "role": null,
+   "date": "2023-05-10",
+   "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=0549&session=125&summary=B",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2023-03-30",
+     "motion": "Senate: 3rd Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2023-05-10",
+     "motion": "Senate: To Concur",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "SC-S549-2023"
+  },
+  {
+   "state": "SC",
    "session": "2023-2024",
    "year": "2023",
    "identifier": "S 790",
@@ -2941,6 +3758,26 @@
    "source": "Open States",
    "votes": [],
    "key": "SC-S790-2023"
+  },
+  {
+   "state": "SC",
+   "session": "125th General Assembly",
+   "year": "2023",
+   "identifier": "S 120",
+   "title": "Executions",
+   "role": null,
+   "date": "2023-05-04",
+   "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=0120&session=125&summary=B",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2023-05-04",
+     "motion": "Senate: To Concur",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "SC-S120-2023"
   },
   {
    "state": "SC",
@@ -2974,6 +3811,26 @@
     }
    ],
    "key": "SC-S342-2023"
+  },
+  {
+   "state": "SC",
+   "session": "125th General Assembly",
+   "year": "2023",
+   "identifier": "S 739",
+   "title": "SC Housing Tax Credit",
+   "role": null,
+   "date": "2023-05-03",
+   "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=0739&session=125&summary=B",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2023-05-03",
+     "motion": "Senate: 3rd Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "SC-S739-2023"
   },
   {
    "state": "SC",
@@ -3039,6 +3896,26 @@
    "source": "Open States",
    "votes": [],
    "key": "SC-S733-2023"
+  },
+  {
+   "state": "SC",
+   "session": "125th General Assembly",
+   "year": "2023",
+   "identifier": "H 3532",
+   "title": "Bond Reform",
+   "role": null,
+   "date": "2023-04-12",
+   "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3532&session=125&summary=B",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2023-04-12",
+     "motion": "Senate: 3rd Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "SC-H3532-2023"
   },
   {
    "state": "SC",
@@ -3182,6 +4059,26 @@
    "state": "SC",
    "session": "125th General Assembly",
    "year": "2023",
+   "identifier": "S 138",
+   "title": "LIFE Scholarship eligibility",
+   "role": null,
+   "date": "2023-03-15",
+   "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=0138&session=125&summary=B",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2023-03-15",
+     "motion": "Senate: 3rd Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "SC-S138-2023"
+  },
+  {
+   "state": "SC",
+   "session": "125th General Assembly",
+   "year": "2023",
    "identifier": "S0634",
    "title": "ESG",
    "role": "cosponsor",
@@ -3190,6 +4087,26 @@
    "source": "LegiScan",
    "votes": [],
    "key": "SC-S0634-2023"
+  },
+  {
+   "state": "SC",
+   "session": "125th General Assembly",
+   "year": "2023",
+   "identifier": "S 418",
+   "title": "Read to Succeed Endorsements",
+   "role": null,
+   "date": "2023-03-14",
+   "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=0418&session=125&summary=B",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2023-03-14",
+     "motion": "Senate: 3rd Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "SC-S418-2023"
   },
   {
    "state": "SC",
@@ -4380,6 +5297,26 @@
    "state": "SC",
    "session": "124th General Assembly",
    "year": "2021",
+   "identifier": "S 1103",
+   "title": "Child identification kits",
+   "role": null,
+   "date": "2022-05-11",
+   "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=1103&session=124&summary=B",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2022-05-11",
+     "motion": "Senate: To Concur",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "SC-S1103-2021"
+  },
+  {
+   "state": "SC",
+   "session": "124th General Assembly",
+   "year": "2021",
    "identifier": "S1327",
    "title": "Abortions; prohibit performance or induction of abortions",
    "role": "cosponsor",
@@ -4401,6 +5338,46 @@
    "source": "LegiScan",
    "votes": [],
    "key": "SC-S1315-2021"
+  },
+  {
+   "state": "SC",
+   "session": "124th General Assembly",
+   "year": "2021",
+   "identifier": "H 4075",
+   "title": "SLED, conformity for registration requirements",
+   "role": null,
+   "date": "2022-05-04",
+   "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=4075&session=124&summary=B",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2022-05-04",
+     "motion": "Senate: 3rd Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "SC-H4075-2021"
+  },
+  {
+   "state": "SC",
+   "session": "124th General Assembly",
+   "year": "2021",
+   "identifier": "S 1059",
+   "title": "Medication provision in certain facilities",
+   "role": null,
+   "date": "2022-05-04",
+   "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=1059&session=124&summary=B",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2022-05-04",
+     "motion": "Senate: To Concur",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "SC-S1059-2021"
   },
   {
    "state": "SC",
@@ -4674,6 +5651,26 @@
    "state": "SC",
    "session": "124th General Assembly",
    "year": "2021",
+   "identifier": "S 945",
+   "title": "School Board Meetings",
+   "role": null,
+   "date": "2022-04-06",
+   "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=0945&session=124&summary=B",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2022-04-06",
+     "motion": "Senate: 3rd Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "SC-S945-2021"
+  },
+  {
+   "state": "SC",
+   "session": "124th General Assembly",
+   "year": "2021",
    "identifier": "S0923",
    "title": "Youth Patriotic Societies",
    "role": "cosponsor",
@@ -4901,6 +5898,46 @@
    "state": "SC",
    "session": "124th General Assembly",
    "year": "2021",
+   "identifier": "S 2",
+   "title": "Create Department of Behavioral and Public Health",
+   "role": null,
+   "date": "2022-03-17",
+   "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=0002&session=124&summary=B",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2022-03-17",
+     "motion": "Senate: 3rd Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "SC-S2-2021"
+  },
+  {
+   "state": "SC",
+   "session": "124th General Assembly",
+   "year": "2021",
+   "identifier": "S 862",
+   "title": "Hampton County School District",
+   "role": null,
+   "date": "2022-03-16",
+   "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=0862&session=124&summary=B",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2022-03-16",
+     "motion": "Senate: To Override The Veto",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "SC-S862-2021"
+  },
+  {
+   "state": "SC",
+   "session": "124th General Assembly",
+   "year": "2021",
    "identifier": "S1150",
    "title": "Petroleum and natural gas",
    "role": "cosponsor",
@@ -4935,6 +5972,26 @@
    "source": "LegiScan",
    "votes": [],
    "key": "SC-S1145-2021"
+  },
+  {
+   "state": "SC",
+   "session": "124th General Assembly",
+   "year": "2021",
+   "identifier": "H 3821",
+   "title": "SC Uniform Transfers to Minors Act",
+   "role": null,
+   "date": "2022-03-08",
+   "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3821&session=124&summary=B",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2022-03-08",
+     "motion": "Senate: 3rd Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "SC-H3821-2021"
   },
   {
    "state": "SC",
@@ -5118,6 +6175,26 @@
    "source": "LegiScan",
    "votes": [],
    "key": "SC-S1065-2021"
+  },
+  {
+   "state": "SC",
+   "session": "124th General Assembly",
+   "year": "2021",
+   "identifier": "S 836",
+   "title": "Local Government - Memorial Day",
+   "role": null,
+   "date": "2022-02-03",
+   "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=0836&session=124&summary=B",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2022-02-03",
+     "motion": "Senate: To Override The Veto",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "SC-S836-2021"
   },
   {
    "state": "SC",
@@ -5631,6 +6708,26 @@
    "state": "SC",
    "session": "124th General Assembly",
    "year": "2021",
+   "identifier": "S 200",
+   "title": "Executions",
+   "role": null,
+   "date": "2021-05-12",
+   "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=0200&session=124&summary=B",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-05-12",
+     "motion": "Senate: To Concur",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "SC-S200-2021"
+  },
+  {
+   "state": "SC",
+   "session": "124th General Assembly",
+   "year": "2021",
    "identifier": "S0799",
    "title": "Henry Minis",
    "role": "cosponsor",
@@ -5652,6 +6749,46 @@
    "source": "LegiScan",
    "votes": [],
    "key": "SC-S0803-2021"
+  },
+  {
+   "state": "SC",
+   "session": "124th General Assembly",
+   "year": "2021",
+   "identifier": "H 3094",
+   "title": "Open Carry with Training Act",
+   "role": null,
+   "date": "2021-05-06",
+   "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3094&session=124&summary=B",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-05-06",
+     "motion": "Senate: 3rd Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "SC-H3094-2021"
+  },
+  {
+   "state": "SC",
+   "session": "124th General Assembly",
+   "year": "2021",
+   "identifier": "S 435",
+   "title": "Limited lines of travel insurance",
+   "role": null,
+   "date": "2021-05-06",
+   "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=0435&session=124&summary=B",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-05-06",
+     "motion": "Senate: To Concur",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "SC-S435-2021"
   },
   {
    "state": "SC",
@@ -5756,6 +6893,26 @@
     }
    ],
    "key": "SC-S0028-2021"
+  },
+  {
+   "state": "SC",
+   "session": "124th General Assembly",
+   "year": "2021",
+   "identifier": "S 351",
+   "title": "Prisoners, parolees, pardons and probationers",
+   "role": null,
+   "date": "2021-04-08",
+   "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=0351&session=124&summary=B",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-04-08",
+     "motion": "Senate: 3rd Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "SC-S351-2021"
   },
   {
    "state": "SC",
@@ -6444,6 +7601,32 @@
    "state": "SC",
    "session": "123rd General Assembly",
    "year": "2019",
+   "identifier": "S 993",
+   "title": "Alcohol",
+   "role": null,
+   "date": "2020-09-23",
+   "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=0993&session=123&summary=B",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2020-09-22",
+     "motion": "Senate: To Concur",
+     "option": "no",
+     "result": "pass"
+    },
+    {
+     "date": "2020-09-23",
+     "motion": "Senate: To Concur",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "SC-S993-2019"
+  },
+  {
+   "state": "SC",
+   "session": "123rd General Assembly",
+   "year": "2019",
    "identifier": "S1275",
    "title": "Honorable John W. Matthews, Jr.",
    "role": "cosponsor",
@@ -6517,6 +7700,26 @@
    "source": "LegiScan",
    "votes": [],
    "key": "SC-S1282-2019"
+  },
+  {
+   "state": "SC",
+   "session": "123rd General Assembly",
+   "year": "2019",
+   "identifier": "H 3485",
+   "title": "Archives and history, fees for certifying historic rehabilitation tax credit",
+   "role": null,
+   "date": "2020-09-16",
+   "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3485&session=123&summary=B",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2020-09-16",
+     "motion": "Senate: To Concur",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "SC-H3485-2019"
   },
   {
    "state": "SC",
@@ -7011,6 +8214,26 @@
    "state": "SC",
    "session": "123rd General Assembly",
    "year": "2019",
+   "identifier": "S 419",
+   "title": "SC Career Opportunity and Access for All Act",
+   "role": null,
+   "date": "2020-03-05",
+   "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=0419&session=123&summary=B",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2020-03-05",
+     "motion": "Senate: 3rd Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "SC-S419-2019"
+  },
+  {
+   "state": "SC",
+   "session": "123rd General Assembly",
+   "year": "2019",
    "identifier": "S1143",
    "title": "Landis D. Price",
    "role": "cosponsor",
@@ -7032,6 +8255,26 @@
    "source": "LegiScan",
    "votes": [],
    "key": "SC-S1135-2019"
+  },
+  {
+   "state": "SC",
+   "session": "123rd General Assembly",
+   "year": "2019",
+   "identifier": "S 867",
+   "title": "Election notices",
+   "role": null,
+   "date": "2020-02-20",
+   "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=0867&session=123&summary=B",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2020-02-20",
+     "motion": "Senate: 3rd Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "SC-S867-2019"
   },
   {
    "state": "SC",
@@ -7415,6 +8658,26 @@
    "state": "SC",
    "session": "123rd General Assembly",
    "year": "2019",
+   "identifier": "H 3035",
+   "title": "Poll managers and assistants",
+   "role": null,
+   "date": "2019-05-08",
+   "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3035&session=123&summary=B",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-05-08",
+     "motion": "Senate: 3rd Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "SC-H3035-2019"
+  },
+  {
+   "state": "SC",
+   "session": "123rd General Assembly",
+   "year": "2019",
    "identifier": "S0794",
    "title": "2019 District Teachers of the Year",
    "role": "cosponsor",
@@ -7462,6 +8725,26 @@
    "source": "LegiScan",
    "votes": [],
    "key": "SC-S0774-2019"
+  },
+  {
+   "state": "SC",
+   "session": "123rd General Assembly",
+   "year": "2019",
+   "identifier": "H 3420",
+   "title": "Youth Access to Tobacco Prevention Act of 2006",
+   "role": null,
+   "date": "2019-04-11",
+   "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3420&session=123&summary=B",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-04-11",
+     "motion": "Senate: To Concur",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "SC-H3420-2019"
   },
   {
    "state": "SC",
@@ -7533,6 +8816,66 @@
    "state": "SC",
    "session": "123rd General Assembly",
    "year": "2019",
+   "identifier": "S 203",
+   "title": "School districts",
+   "role": null,
+   "date": "2019-04-10",
+   "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=0203&session=123&summary=B",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-04-10",
+     "motion": "Senate: 3rd Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "SC-S203-2019"
+  },
+  {
+   "state": "SC",
+   "session": "123rd General Assembly",
+   "year": "2019",
+   "identifier": "S 276",
+   "title": "Weapons",
+   "role": null,
+   "date": "2019-04-10",
+   "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=0276&session=123&summary=B",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-04-10",
+     "motion": "Senate: 3rd Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "SC-S276-2019"
+  },
+  {
+   "state": "SC",
+   "session": "123rd General Assembly",
+   "year": "2019",
+   "identifier": "S 342",
+   "title": "Responsible Alcohol Server Training Act",
+   "role": null,
+   "date": "2019-04-10",
+   "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=0342&session=123&summary=B",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-04-10",
+     "motion": "Senate: 3rd Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "SC-S342-2019"
+  },
+  {
+   "state": "SC",
+   "session": "123rd General Assembly",
+   "year": "2019",
    "identifier": "S 480",
    "title": "Fingerprint background checks",
    "role": null,
@@ -7588,6 +8931,26 @@
     }
    ],
    "key": "SC-S0666-2019"
+  },
+  {
+   "state": "SC",
+   "session": "123rd General Assembly",
+   "year": "2019",
+   "identifier": "S 530",
+   "title": "Procurement Code",
+   "role": null,
+   "date": "2019-04-02",
+   "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=0530&session=123&summary=B",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-04-02",
+     "motion": "Senate: 3rd Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "SC-S530-2019"
   },
   {
    "state": "SC",
@@ -7777,6 +9140,26 @@
     }
    ],
    "key": "SC-S0191-2019"
+  },
+  {
+   "state": "SC",
+   "session": "123rd General Assembly",
+   "year": "2019",
+   "identifier": "S 335",
+   "title": "Election of the Commissioners of the Bath, Langley, and Clearwater Water and Sewer Districts",
+   "role": null,
+   "date": "2019-02-27",
+   "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=0335&session=123&summary=B",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-02-27",
+     "motion": "Senate: To Override The Veto",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "SC-S335-2019"
   },
   {
    "state": "SC",
@@ -8316,6 +9699,26 @@
    "state": "SC",
    "session": "122nd General Assembly",
    "year": "2017",
+   "identifier": "H 3055",
+   "title": "Stop the School House to Jail House Pipeline Act",
+   "role": null,
+   "date": "2018-05-10",
+   "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3055&session=122&summary=B",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-10",
+     "motion": "Senate: 3rd Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "SC-H3055-2017"
+  },
+  {
+   "state": "SC",
+   "session": "122nd General Assembly",
+   "year": "2017",
    "identifier": "H 4479",
    "title": "Law Enforcement Training Council, hearings, misconduct",
    "role": null,
@@ -8357,6 +9760,26 @@
    "source": "LegiScan",
    "votes": [],
    "key": "SC-S1263-2017"
+  },
+  {
+   "state": "SC",
+   "session": "122nd General Assembly",
+   "year": "2017",
+   "identifier": "S 928",
+   "title": "Special purpose districts, transfer of art to nonprofits",
+   "role": null,
+   "date": "2018-05-10",
+   "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=0928&session=122&summary=B",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-10",
+     "motion": "Senate: To Concur",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "SC-S928-2017"
   },
   {
    "state": "SC",
@@ -8603,6 +10026,26 @@
    "state": "SC",
    "session": "122nd General Assembly",
    "year": "2017",
+   "identifier": "H 4656",
+   "title": "Reinsurance credits",
+   "role": null,
+   "date": "2018-03-29",
+   "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=4656&session=122&summary=B",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-03-29",
+     "motion": "Senate: 3rd Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "SC-H4656-2017"
+  },
+  {
+   "state": "SC",
+   "session": "122nd General Assembly",
+   "year": "2017",
    "identifier": "S1033",
    "title": "Torture of a child",
    "role": "cosponsor",
@@ -8795,6 +10238,26 @@
     }
    ],
    "key": "SC-S0587-2017"
+  },
+  {
+   "state": "SC",
+   "session": "122nd General Assembly",
+   "year": "2017",
+   "identifier": "S 841",
+   "title": "Animal cruelty and care",
+   "role": null,
+   "date": "2018-02-06",
+   "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=0841&session=122&summary=B",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-02-06",
+     "motion": "Senate: 3rd Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "SC-S841-2017"
   },
   {
    "state": "SC",
@@ -9036,6 +10499,72 @@
    "state": "SC",
    "session": "122nd General Assembly",
    "year": "2017",
+   "identifier": "S 179",
+   "title": "Drug or Alcohol-Related Overdose Medical Treatment",
+   "role": null,
+   "date": "2017-05-11",
+   "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=0179&session=122&summary=B",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-05-11",
+     "motion": "Senate: To Concur",
+     "option": "no",
+     "result": "fail"
+    }
+   ],
+   "key": "SC-S179-2017"
+  },
+  {
+   "state": "SC",
+   "session": "122nd General Assembly",
+   "year": "2017",
+   "identifier": "S 353",
+   "title": "Commissioners of the Bath, Langley, and Clearwater water and sewer districts",
+   "role": null,
+   "date": "2017-05-10",
+   "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=0353&session=122&summary=B",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-05-10",
+     "motion": "Senate: To Concur",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "SC-S353-2017"
+  },
+  {
+   "state": "SC",
+   "session": "122nd General Assembly",
+   "year": "2017",
+   "identifier": "S 411",
+   "title": "Central Carolina Technical College Commission",
+   "role": null,
+   "date": "2017-05-10",
+   "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=0411&session=122&summary=B",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-09",
+     "motion": "Senate: 3rd Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-05-10",
+     "motion": "Senate: To Concur",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "SC-S411-2017"
+  },
+  {
+   "state": "SC",
+   "session": "122nd General Assembly",
+   "year": "2017",
    "identifier": "S0715",
    "title": "Mayor A. Douglas Echols",
    "role": "sponsor",
@@ -9109,6 +10638,26 @@
    "source": "LegiScan",
    "votes": [],
    "key": "SC-S0674-2017"
+  },
+  {
+   "state": "SC",
+   "session": "122nd General Assembly",
+   "year": "2017",
+   "identifier": "S 568",
+   "title": "Williamsburg County School District Board of Trustees",
+   "role": null,
+   "date": "2017-04-27",
+   "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=0568&session=122&summary=B",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-27",
+     "motion": "Senate: To Override The Veto",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "SC-S568-2017"
   },
   {
    "state": "SC",
@@ -9376,6 +10925,26 @@
    "source": "LegiScan",
    "votes": [],
    "key": "SC-S0504-2017"
+  },
+  {
+   "state": "SC",
+   "session": "122nd General Assembly",
+   "year": "2017",
+   "identifier": "S 394",
+   "title": "SC Retirement system",
+   "role": null,
+   "date": "2017-03-02",
+   "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=0394&session=122&summary=B",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-02",
+     "motion": "Senate: 3rd Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "SC-S394-2017"
   },
   {
    "state": "SC",

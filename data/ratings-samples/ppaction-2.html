@@ -2,8 +2,8 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <link rel="preload" href="/static/build/web-components.esm.b84141ff8c27.js" as="script" crossorigin="anonymous" />
-  <link rel="preload" href="/static/build/web-components.762347a52226.css" as="style" />
+  <link rel="preload" href="/static/build/web-components.esm.6b8ff3400ba5.js" as="script" crossorigin="anonymous" />
+  <link rel="preload" href="/static/build/web-components.604fa8c58d59.css" as="style" />
   <meta charset="utf-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -21,8 +21,8 @@
   <meta name="twitter:creator" content="Planned Parenthood">
   <meta name="twitter:title" content="">
   <meta name="twitter:description" content="">
-  <link rel="stylesheet" href="/static/css/ppaction.c37ffd77414e.css"/>
-  <link rel="stylesheet" href="/static/build/web-components.762347a52226.css"></link>
+  <link rel="stylesheet" href="/static/css/ppaction.1e323887b01c.css"/>
+  <link rel="stylesheet" href="/static/build/web-components.604fa8c58d59.css"></link>
   <link rel="preconnect" href="https://cdn.fonts.net">
 <link rel="shortcut icon" href="/static/assets/favicons/pp-pink-favicon.f2784b8a56e4.ico" type="image/x-icon"/>
 <link rel="icon" href="/static/assets/favicons/pp-pink-favicon.f2784b8a56e4.ico" type="image/x-icon"/>
@@ -41,6 +41,7 @@
   data-affiliate-internalid=""
   class=" theme-pink theme-c4"
 >
+<div class="system-message" style="display: none;">The system is being updated, please log out now!</div>
   <a class="show-on-focus" href="#site-main">Go to Content</a>
   <header
     class="site-header "
@@ -64,11 +65,11 @@
           href="/"
           class="site-logo top-level-nav-link"
           data-logo="PPAction">
-            <svg aria-labelledby="home-link-svg-title" class="menu-not-expanded">
+            <svg viewBox="0 0 762.3 123.3" aria-labelledby="home-link-svg-title" class="menu-not-expanded">
               <title id="home-link-svg-title">Planned Parenthood Action home</title>
               <use xlink:href="/static/icons/sprite.1d585ec9e2de.svg#planned-parenthood-action-horizontal"></use>
             </svg>
-            <svg aria-labelledby="home-link-svg-title" class="menu-expanded">
+            <svg viewBox="0 0 762.3 123.3" aria-labelledby="home-link-svg-title" class="menu-expanded">
               <title id="home-link-svg-title">Planned Parenthood Action home</title>
               <use xlink:href="/static/icons/sprite.1d585ec9e2de.svg#planned-parenthood-action-horizontal-action-pink"></use>
             </svg>
@@ -1057,12 +1058,14 @@ data-header-category="Donate">
     data-media-queries="small,smedium"
     >
 <li>
-    <a class="site-footer-nav-heading"
-       href="/sitemap"
-       rel="
-            "
-       data-footer-category="SITEMAP"
-       data-test="footer-nav-link">SITEMAP</a>
+  <h2 class="site-footer-nav-heading-wrapper">
+      <a class="site-footer-nav-heading"
+        href="/sitemap"
+        rel="
+              "
+        data-footer-category="SITEMAP"
+        data-test="footer-nav-link">SITEMAP</a>
+  </h2>
   <a
     href="#"
     class="site-footer-nav-toggler">Toggle Navigation</a>
@@ -1137,12 +1140,14 @@ data-header-category="Donate">
   </ul>
 </li>
 <li>
-    <a class="site-footer-nav-heading"
-       href="/issues"
-       rel="
-            "
-       data-footer-category="Issues"
-       data-test="footer-nav-link">Issues</a>
+  <h2 class="site-footer-nav-heading-wrapper">
+      <a class="site-footer-nav-heading"
+        href="/issues"
+        rel="
+              "
+        data-footer-category="Issues"
+        data-test="footer-nav-link">Issues</a>
+  </h2>
   <a
     href="#"
     class="site-footer-nav-toggler">Toggle Navigation</a>
@@ -1225,12 +1230,14 @@ data-header-category="Donate">
   </ul>
 </li>
 <li>
-    <a class="site-footer-nav-heading"
-       href="/communities"
-       rel="
-            "
-       data-footer-category="Communities"
-       data-test="footer-nav-link">Communities</a>
+  <h2 class="site-footer-nav-heading-wrapper">
+      <a class="site-footer-nav-heading"
+        href="/communities"
+        rel="
+              "
+        data-footer-category="Communities"
+        data-test="footer-nav-link">Communities</a>
+  </h2>
   <a
     href="#"
     class="site-footer-nav-toggler">Toggle Navigation</a>
@@ -1265,12 +1272,14 @@ data-header-category="Donate">
   </ul>
 </li>
 <li>
-    <a class="site-footer-nav-heading"
-       href="/act"
-       rel="
-            "
-       data-footer-category="Take Action"
-       data-test="footer-nav-link">Take Action</a>
+  <h2 class="site-footer-nav-heading-wrapper">
+      <a class="site-footer-nav-heading"
+        href="/act"
+        rel="
+              "
+        data-footer-category="Take Action"
+        data-test="footer-nav-link">Take Action</a>
+  </h2>
   <a
     href="#"
     class="site-footer-nav-toggler">Toggle Navigation</a>
@@ -1327,7 +1336,7 @@ data-header-category="Donate">
         <div class="site-footer-aux-inner">
 <nav class="site-footer-aux-nav" aria-label="Auxilary Navigation">
   <ul>
-    <li id="footerConsentLink"><a>Cookie Settings</a></li>
+      <li id="footerConsentLink"><a>Cookie Settings</a></li>
 <li>
   <a class=""
      rel="

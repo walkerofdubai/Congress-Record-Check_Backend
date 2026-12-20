@@ -2,15 +2,28 @@
  "about": "What this person said that the local refresh collected (floor speeches in their own words, press releases, Bluesky and Threads posts), keeping only the sentences that name an alignment question's search phrases, for tagging to the questions (data/question-statements.json). From scripts/export-statements.mjs.",
  "person": "booker",
  "name": "Cory A. Booker",
- "built": "2026-12-01",
+ "built": "2026-12-20",
  "since": 2016,
  "counts": {
-  "floor": 165,
+  "floor": 166,
   "press": 0,
-  "bluesky": 21,
+  "bluesky": 20,
   "threads": 0
  },
  "statements": [
+  {
+   "date": "2026-12-03",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: Home School Graduation Recognition Act",
+   "url": "https://www.govinfo.gov/app/details/CREC-2026-12-03/CREC-2026-12-03-pt1-PgS5944",
+   "sentences": [
+    "Artificial Intelligence Madam President, I am so grateful for the generosity and grace of the Presiding Officer, and I am going to jump into my remarks.",
+    "In September, I stood here and called for something unusual but that has happened multiple times in our history--a special session of the U.S. Congress--it would be the first special session of Congress since 1948--to address the risks posed by the advance of artificial intelligence systems.",
+    "We are heading toward a period where encryption could imaginably be a thing of the past.",
+    "These systems today are solving complex math problems that have vexed human beings for generations, and they are discovering algorithms that could, at least in principle, threaten an encrypted system that our modern society relies upon.",
+    "The batteries in the cell phones you are holding in your hand must meet Federal safety requirements before they can be shipped."
+   ]
+  },
   {
    "date": "2026-11-18",
    "source": "bluesky",
@@ -386,15 +399,6 @@
    "url": "https://bsky.app/profile/booker.senate.gov/post/3mjzpcz4b322p",
    "sentences": [
     "The Trump administration's tariffs on imported produce are driving up prices for everyday staples like fresh tomatoes."
-   ]
-  },
-  {
-   "date": "2026-04-15",
-   "source": "bluesky",
-   "where": "Bluesky post",
-   "url": "https://bsky.app/profile/booker.senate.gov/post/3mjkhcmkiqc2x",
-   "sentences": [
-    "Another large corporate merger tightening its grip on the food system."
    ]
   },
   {

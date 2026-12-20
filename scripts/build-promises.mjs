@@ -8,15 +8,16 @@
 // What they did afterward is their record on the same questions (public/question-evidence/<bioguide>.json: each bill
 // they sponsored or cosponsored and each deciding vote, with the side it takes), dated after the promise. Earlier
 // actions are background. A bill failing doesn't count against them; only their own vote or (co)sponsorship does.
-//   kept         every action after the promise went its way, on at least 2 bills
+//   kept         every action after the promise went its way, on at least 2 bills; or a clear majority: at least 5 bills
+//                its way and at least 80% of the bills (rule clear-majority)
 //   broken       their own votes went against it: every action after the promise did (on at least 2 bills), or a reversal (after acting its
 //                way, at least 2 later bills went against it and none its way since)
 //   alleged      allegedly broken: no bill introduced, (co)sponsored or voted on in the GRACE_MONTHS they held office
 //                after the promise (or after taking office, for a promise made as a candidate), while others in their
 //                chamber acted on the question (activityIndex: every member's question evidence). It counts the same as
 //                broken; the reason says whether they have said anything on it since.
-//   unclear      some actions each way (often a bill that mixed several things); or no action from them when nobody
-//                else in their chamber acted on it either in the records read: a reviewer decides
+//   unclear      some actions each way (often a bill that mixed several things): a reviewer decides
+//   (kept also: rule joined-this-congress, rule B; not-tested also: rule no-record, rule A, when nobody else in their chamber acted either)
 //   no-action    in office, nothing on it yet, and the grace months haven't run out (the date they do is shown)
 //   not-tested   not in Congress (a candidate, a member-elect, or out of office) while the promise could be acted on
 //                or only one bill on it since the promise, every action on it the same way (rule one-bill)
@@ -37,6 +38,10 @@ import {sentences,commitmentIn} from '../src/promise-finder.mjs';
 
 const ROOT=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 export const GRACE_MONTHS=6;
+export const CLEAR_SHARE=0.8;
+export const JOINED_MIN=2;
+// The day this Congress began: the Jan. 3 of the latest odd year on or before today.
+export const congressStart=today=>{const y=+String(today||'').slice(0,4);if(!y)return '9999-12-31';const odd=y%2?y:y-1;return `${odd}-01-03`;};
 export const STATUSES=['kept','partly','broken','alleged','unclear','no-action','not-tested'];
 const MERGED={step:'partly',compromise:'partly'};
 const REVIEWABLE=new Set([...STATUSES,...Object.keys(MERGED),'not-a-promise','promise']);
@@ -96,6 +101,14 @@ export function stateEvidence(items){
     (out[q]||=[]).push([`state:${bill}`,kind==='s'||kind==='c'?kind:/^Voted no/i.test(why||'')?'n':'y',date,side,{t:bill,u:link||null}]);}
   return out;
 }
+// A new Congress starts on Jan. 3: the next Jan. 3 on or after today.
+export const takesOfficeOn=today=>{const y=+String(today).slice(0,4),d=`${y}-01-03`;return today<=d?d:`${y+1}-01-03`;};
+// How many possible promises wait for a first review, by person: commitments found in their statements
+// (data/promise-queue.json) and pledges read out of their campaign text (data/promise-extractions-queue.json). None of
+// them is listed or counted yet, so the profile says the list isn't complete.
+export function waitingReview(...queues){
+  const n={};for(const q of queues)for(const it of q?.items||[])if(it?.person)n[it.person]=(n[it.person]||0)+1;return n;
+}
 export function officeWindow(person,{dirs,evidence,elect,today}){
   const acts=Object.values(evidence||{}).flat(),dates=acts.map(a=>a[2]).filter(Boolean).sort();
   const dir=person?.bioguide&&dirs?.get(person.bioguide),takes=elect?{takes:true}:{};
@@ -131,21 +144,34 @@ export function judge(promise,acts,office,{today,grace=GRACE_MONTHS,review=null,
     if(!yes.length)return {...base,status:'broken',rule:'all-against',why:all('against it')};
     const lastYes=yes.at(-1)[3],later=no.filter(a=>a[3]>lastYes);
     if(later.length>=2&&later.length===no.length)return {...base,status:'broken',rule:'reversal',why:`Their actions on ${plural(yes.length,'bill')} went its way until ${fmt(lastYes)}; then ${plural(later.length,'bill')} went against it and none its way since: a reversal.`};
+    // Clear majority (since Dec. 6, 2026, the owner's call): at least 5 bills its way and at least 80% of the bills, so the
+    // few the other way (usually an amendment or a bill that bundled other things) don't hold it for a reviewer.
+    if(yes.length>=5&&yes.length/counted.length>=CLEAR_SHARE)return {...base,status:'kept',rule:'clear-majority',why:`${yes.length} of ${counted.length} bills after the promise went its way (${Math.round(yes.length/counted.length*100)}%), and ${plural(no.length,'bill')} went the other way, often an amendment or a bill that bundled other things.`};
     return {...base,status:'unclear',rule:'mixed',why:`Their actions on ${plural(yes.length,'bill')} went its way and on ${no.length} against it. A reviewer decides, often because a bill mixed it with other things.`};
   }
   const won='Won in 2026; checked once they take office.';
-  if(!office.from)return {...base,status:'not-tested',rule:'not-in-office',why:office.takes?won:'Not in Congress, so there is no vote or bill of theirs to check yet.'};
+  // Someone who won and hasn't taken office yet (since Dec. 6, 2026): the day they do, when the record starts, so the
+  // profile can show the promise as not yet due rather than untested.
+  const elect=office.takes&&today?{starts:takesOfficeOn(today)}:{};
+  if(!office.from)return {...base,...elect,status:'not-tested',rule:'not-in-office',why:office.takes?won:'Not in Congress, so there is no vote or bill of theirs to check yet.'};
   const start=promise.date>office.from?promise.date:office.from,end=office.current?today:office.to;
-  if(start>end)return {...base,status:'not-tested',rule:'not-in-office',why:office.takes?won:office.state?`Made after their last action on file in the state legislature (${fmt(office.to)}), so nothing of theirs after it can be checked yet.`:`Made after they left Congress (their last action on file is from ${fmt(office.to)}).`};
+  if(start>end)return {...base,...elect,status:'not-tested',rule:'not-in-office',why:office.takes?won:office.state?`Made after their last action on file in the state legislature (${fmt(office.to)}), so nothing of theirs after it can be checked yet.`:`Made after they left Congress (their last action on file is from ${fmt(office.to)}).`};
   if(promise.reactive)return {...base,status:'not-tested',rule:'nothing-to-oppose',why:'A promise to oppose or defend against something, and nothing on it has come up for them to act on.'};
+  // Rule B (since Dec. 16, 2026, the owner's call): no action after the promise, but this Congress they already sponsored or
+  // cosponsored at least 2 bills coded to the question on the promise's side, and none coded the other way: kept. A vote
+  // doesn't count here, only putting their name on a bill. Adds kept promises only, never broken ones.
+  const since=congressStart(today),inCongress=acts.filter(a=>a[3]>=since),joined=new Set(inCongress.filter(a=>a[4]===sideOf.get(a[0])&&(a[2]==='s'||a[2]==='c')).map(a=>a[1].split('#')[0]));
+  if(today&&joined.size>=JOINED_MIN&&!inCongress.some(a=>a[4]!==sideOf.get(a[0])))
+    return {...base,status:'kept',rule:'joined-this-congress',why:`They sponsored or cosponsored ${joined.size} bills on its side since ${fmt(since)}, the start of this Congress, and none went against it.`};
   const deadline=addMonths(start,grace),house=office.chamber==='S'?'Senate':'House';
   if(deadline<=end){const m=monthsBetween(start,end),span=m>=24?`${Math.floor(m/12)} years`:plural(m,'month');
     const others=activity?activity(promise.qs.map(([q])=>q),office.chamber,start,end):null;
-    if(others===0)return {...base,status:'unclear',rule:'no-record',why:`No bill or vote on it from them in ${span} in office after the promise, but none from anyone else in the ${house} either in the records read, so whether there was a bill to join is for a reviewer.`};
+    // Rule A (since Dec. 16, 2026, the owner's call): nobody in their chamber acted on it either, so there was nothing to join or vote on.
+    if(others===0)return {...base,status:'not-tested',rule:'no-record',why:`No bill or vote on it from them in ${span} in office after the promise, and none from anyone else in the ${house} either in the records read, so nothing on it has come up to act on yet.`};
     const said=spoke?` They last spoke on it on ${fmt(spoke)}.`:' Nothing they said on it since is on file.';
     return {...base,status:'alleged',rule:'no-action',why:`No bill on it introduced, sponsored or cosponsored, and no vote on it, in ${span} in ${office.state?'the state legislature':'office'} after the promise${others?`, while other members of the ${house} acted on it ${others===1?'once':`${others.toLocaleString('en-US')} times`}`:''}.${said}`};}
   if(office.current)return {...base,status:'no-action',rule:'grace',deadline,why:`Nothing on it yet. Counted as allegedly broken if there's still no bill or vote on it by ${fmt(deadline)}.`};
-  return {...base,status:'not-tested',rule:'left-office',why:office.takes?won:`They left ${office.state?'the state legislature':'Congress'} within ${grace} months of the promise.`};
+  return {...base,...elect,status:'not-tested',rule:'left-office',why:office.takes?won:`They left ${office.state?'the state legislature':'Congress'} within ${grace} months of the promise.`};
 }
 
 // Every member's actions on each question by chamber, sorted by date: activity(questions, chamber, from, to, except)
@@ -201,7 +227,7 @@ export function buildPromises({statements,people,evidence,campaign,dirs,elect,re
       const spoke=g.qs.flatMap(([q])=>(tags[q]||[]).map(t=>t[2])).filter(d=>d>g.date).sort().at(-1)||null;
       const v=judge({...g,reactive:!!words?.reactive},acts,office,{today,review:review?.status==='promise'?null:review,activity:others,spoke});
       const p={key,qs:g.qs,quote:g.quote,...(sentence?{sentence}:{}),date:g.date,url:g.url,where:g.where,kind:kindOf(g.where),
-        status:v.status,rule:v.rule,why:v.why,...(v.deadline?{deadline:v.deadline}:{}),...(v.reviewed?{reviewed:v.reviewed}:{}),
+        status:v.status,rule:v.rule,why:v.why,...(v.deadline?{deadline:v.deadline}:{}),...(v.starts?{starts:v.starts}:{}),...(v.reviewed?{reviewed:v.reviewed}:{}),
         forN:v.forN,againstN:v.againstN,acts:v.acts,before:v.before.sort((a,b)=>b[3].localeCompare(a[3])).slice(0,3),beforeN:v.before.length};
       mine.push(p);if(v.status==='unclear'&&v.rule!=='reviewed')queue.push(`${person.id} ${key}`);
     }
@@ -237,8 +263,9 @@ function main(){
   const dir=path.join(ROOT,PROMISE_DIR);fs.rmSync(dir,{recursive:true,force:true});fs.mkdirSync(dir,{recursive:true});
   for(const id of Object.keys(out))if(basicIds.has(id)){
     fs.writeFileSync(path.join(dir,`${id}.json`),JSON.stringify({person:id,built:today,promises:out[id]}));out[id]=out[id].map(compactPromise);}
-  fs.writeFileSync(path.join(ROOT,'public','promises.json'),JSON.stringify({about:'Each profiled politician\'s promises to voters and whether they kept them: {person id: [{key, qs: [[question, side]], quote, sentence (the full sentence a short quote was cut from), date, url, where, kind (campaign, office, or implied: a position they ran on and were backed for, approved by a reviewer, with its signal, break and reaction), status (kept, partly (partially kept), broken, alleged (allegedly broken: no action while others acted), unclear, no-action, not-tested), rule (all-for, all-against, reversal, mixed, one-bill, no-action, grace, not-in-office, left-office, reviewed), why, deadline, forN, againstN, acts: [[question, bill, kind, date, side]] after the promise, before: the latest 3 earlier ones, beforeN}]}. Written by scripts/build-promises.mjs from data/question-statements.json, public/question-evidence/ and data/promise-reviews.json.',
-    built:today,graceMonths:GRACE_MONTHS,people:out}));
+  fs.writeFileSync(path.join(ROOT,'public','promises.json'),JSON.stringify({about:'Each profiled politician\'s promises to voters and whether they kept them: {person id: [{key, qs: [[question, side]], quote, sentence (the full sentence a short quote was cut from), date, url, where, kind (campaign, office, or implied: a position they ran on and were backed for, approved by a reviewer, with its signal, break and reaction), status (kept, partly (partially kept), broken, alleged (allegedly broken: no action while others acted), unclear, no-action, not-tested), rule (all-for, all-against, reversal, mixed, one-bill, no-action, grace, not-in-office, left-office, reviewed), why, deadline, starts (the day someone who won takes office), forN, againstN, acts: [[question, bill, kind, date, side]] after the promise, before: the latest 3 earlier ones, beforeN}]}. waitingReview: {person id: possible promises waiting for a first review, not listed or counted}. Written by scripts/build-promises.mjs from data/question-statements.json, public/question-evidence/ and data/promise-reviews.json.',
+    built:today,graceMonths:GRACE_MONTHS,people:out,
+    waitingReview:waitingReview(...['data/promise-queue.json','data/promise-extractions-queue.json'].filter(has).map(read))}));
   const all=Object.values(out).flat(),n={};for(const p of all)n[p.status]=(n[p.status]||0)+1;
   console.log(`${all.length} promises for ${Object.keys(out).length} people: ${STATUSES.filter(s=>n[s]).map(s=>`${n[s]} ${s}`).join(', ')}.`);
   if(skipped.length)console.log(`${skipped.length} implied promise${skipped.length===1?'':'s'} left out (data/implied-promises.json):\n  ${skipped.join('\n  ')}`);

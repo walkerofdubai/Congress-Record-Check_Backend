@@ -1,6 +1,6 @@
 // The interest groups whose scorecards are drawn by their pages' own scripts (npm run ratings:probe finds no ratings in
 // what their sites send), opened in a browser so their readers can be written from the real thing. Nothing here is scored or shown on the site.
-//   npm install --no-save playwright && npx playwright install chromium     (once; package.json is unchanged)
+//   npm install && npx playwright install chromium     (once; playwright is a devDependency)
 //   npm run ratings:browse                                   every group below
 //   npm run ratings:browse -- --only afp                     one of them
 //   npm run ratings:browse -- --only chamber --url <address> another page of theirs (one the first run listed)
@@ -27,7 +27,6 @@ export const PAGES=[
   {key:'ntu',org:'National Taxpayers Union',urls:['https://www.ntu.org/ratecongress/']},
   {key:'ccagw',org:'Council for Citizens Against Government Waste',urls:['https://ccagwratings.org/']},
   {key:'cwa',org:'Communications Workers of America',urls:['https://scorecard.cwa-union.org/']},
-  {key:'commoncause',org:'Common Cause',urls:['https://democracyscorecard.org/']},
   {key:'ada',org:'Americans for Democratic Action',urls:['https://adaction.org/']},
   {key:'aea',org:'American Energy Alliance',urls:['https://www.americanenergyalliance.org/american-energy-scorecard/']},
   {key:'norml',org:'NORML',urls:['https://vote.norml.org/']},
@@ -60,7 +59,7 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
   if(extra&&groups.length!==1){console.log('With --url, name the one group it belongs to with --only.');process.exit(1);}
   let playwright;
   try{playwright=await import('playwright');}
-  catch{console.log('Playwright isn\'t installed here. Run once:\n  npm install --no-save playwright\n  npx playwright install chromium\nthen run this again.');process.exit(1);}
+  catch{console.log('Playwright isn\'t installed here. Run once:\n  npm install\n  npx playwright install chromium\nthen run this again.');process.exit(1);}
   const research=JSON.parse(await fs.readFile(new URL('public/research.json',root),'utf8'));
   const surnames=[...new Set([...research.members,...research.cands].map(p=>String(p.name).replace(/\b(Jr|Sr|III|II)\b\.?/g,'').trim().split(/\s+/).pop()))];
   const samples=new URL('data/ratings-samples/',root);await fs.mkdir(samples,{recursive:true});

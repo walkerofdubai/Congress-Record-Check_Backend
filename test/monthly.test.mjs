@@ -3,7 +3,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
 import {compare,buildEntry,sixFiles,previousOf,formulaOf} from '../scripts/scores-monthly.mjs';
-import {makeScorer,gradedPeople,sixContext,LOGGED_GRADES} from '../public/scoring.js';
+import {makeScorer,gradedPeople,sixContext,LOGGED_GRADES,withPresident} from '../public/scoring.js';
 const read=async f=>JSON.parse(await fs.readFile(new URL('../'+f,import.meta.url),'utf8'));
 const research=withRemovedResearch(await read('public/research.json'));
 
@@ -32,8 +32,10 @@ test('the monthly log records the grades the profiles show, for every reviewed a
   const day='2026-11-10',e=buildEntry(research,committees,sectors,null,config,day,tallies,files);
   assert.equal(e.formula,'six');assert.deepEqual(e.grades,LOGGED_GRADES);assert.match(e.research,/^[0-9a-f]{12}$/);
   // The page's own path (public/app.js and boot.js, checked below): its scorer, its context and its basic profiles.
-  const scorer=makeScorer(research,committees,sectors.committees,tallies,{statePvp:files.statePvp||null}),ctx=sixContext({...files,today:day});
-  const people=gradedPeople(research,{senate:files.senate.senators,house:files.house.members});
+  // (the page attaches the president's files in public/boot.js; the monthly entry does the same through withPresident)
+  const pageResearch=withPresident(research,files);
+  const scorer=makeScorer(pageResearch,committees,sectors.committees,tallies,{statePvp:files.statePvp||null}),ctx=sixContext({...files,today:day});
+  const people=gradedPeople(pageResearch,{senate:files.senate.senators,house:files.house.members});
   assert.equal(Object.keys(e.scores).length,people.length);
   // (a provisional Working Families First logs its number, marked provisional)
   for(const s of people){const x=scorer.six(s,ctx);for(const g of LOGGED_GRADES){assert.equal(e.scores[s.id][g].pct,x[g].pct??x[g].provisional?.pct??null,`${s.id} · ${g}`);assert.equal(!!e.scores[s.id][g].provisional,!!x[g].provisional,`${s.id} · ${g} provisional`);}}
@@ -46,14 +48,16 @@ test('the monthly log records the grades the profiles show, for every reviewed a
 test('the page scores the same way: its scorer, context and basic profiles come from public/scoring.js',async()=>{
   const app=await fs.readFile(new URL('../public/app.js',import.meta.url),'utf8'),boot=await fs.readFile(new URL('../public/boot.js',import.meta.url),'utf8');
   assert.match(app,/const SCORER=makeScorer\(DATA,COMMITTEES,COMMITTEE_SECTORS,window\.VOTE_PARTY,\{statePvp:window\.STATE_PVP\}\);/);
-  assert.match(app,/const SIX_CTX=sixContext\(\{attendance:window\.ATTENDANCE,getItDone:window\.GET_IT_DONE,across:window\.ACROSS,conflicts:window\.CONFLICTS,ratings:window\.GROUP_RATINGS,questions:QCTX,promises:window\.PROMISES,lobbying:window\.LOBBIED,truth:window\.TRUTH\}\);/);
+  assert.match(app,/const SIX_CTX=sixContext\(\{attendance:window\.ATTENDANCE,getItDone:window\.GET_IT_DONE,across:window\.ACROSS,conflicts:window\.CONFLICTS,ratings:window\.GROUP_RATINGS,questions:QCTX,promises:window\.PROMISES,lobbying:window\.LOBBIED,businessDonors:window\.BUSINESS_DONORS,truth:window\.TRUTH\}\);/);
   // (the Ideology lean comes from the alignment questions: each person's stances are worked out once, before scoring)
   assert.match(app,/const QCTX=\{list:QUESTIONS\.questions,categories:QUESTIONS\.categories\};/);
   assert.match(app,/const sixOf=s=>\{if\(!sixCache\.has\(s\.id\)\)sixCache\.set\(s\.id,SCORER\.six\(withQ\(s\),SIX_CTX\)\)/);
-  assert.match(app,/\[\.\.\.SENATE,\.\.\.HOUSE,\.\.\.ELECT\]\.filter\(x=>!byId\[x\.id\]\)\.map\(x=>\[x\.id,basicShape\(Object\.assign\(markBasic\(x\)/);
+  // (each with the automatic legal check's result, the same one gradedPeople gives: public/legal-checks.js)
+  assert.match(app,/\[\.\.\.SENATE,\.\.\.HOUSE,\.\.\.ELECT\]\.filter\(x=>!byId\[x\.id\]\)\.map\(x=>\[x\.id,applyLegalCheck\(basicShape\(Object\.assign\(markBasic\(x\)/);
+  assert.match(app,/,window\.LEGAL_CHECKS\)\]\)\);/);
   // (basicShape only adds empty money parts, so the full design's tabs can draw; it changes no scored input)
   assert.match(app,/function basicShape\(x\)\{/);
-  for(const f of ['research','committees','committee-sectors','vote-party','senate','house','attendance','get-it-done','across','conflicts','group-ratings','questions','question-stances','promises','lobbied-bills','truth'])assert.ok(boot.includes(`'/${f}.json'`),f);
+  for(const f of ['research','committees','committee-sectors','vote-party','senate','house','attendance','get-it-done','across','conflicts','group-ratings','questions','question-stances','promises','lobbied-bills','business-donors','truth'])assert.ok(boot.includes(`'/${f}.json'`),f);
   assert.match(boot,/window\.COMMITTEE_SECTORS=\(await sectors\)\?\.committees/);assert.match(boot,/window\.VOTE_PARTY=\(await voteParty\)\?\.votes/);
   assert.match(boot,/window\.SENATE=sen\?\.senators/);assert.match(boot,/window\.HOUSE=hs\?\.members/);
 });

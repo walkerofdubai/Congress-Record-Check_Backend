@@ -147,3 +147,22 @@ test('candidate totals for a campaign that moved committees leave out transfers 
   const third=await updateMoney(r2,async kind=>kind==='candidate'?fec():null,{only:new Set(['moore'])});
   assert.equal(third.changed,0);assert.ok(third.lines[0].startsWith('SAME  Barry Moore'));
 });
+
+// Since Dec. 17, 2026: the FEC timing out on some committees (after the retries) no longer fails the whole run.
+test('a committee the FEC will not answer for is listed as waiting and left as is; the rest are still read',async()=>{
+  const r=research(),timeout=()=>Object.assign(new Error('The operation was aborted due to timeout'),{name:'TimeoutError'});
+  const lookup=async(kind,id)=>{
+    if(kind==='committee'&&id==='C00718866')throw timeout();
+    if(kind==='candidate'&&id==='H2AZ02360')return {cycle:2026,receipts:9000000,last_cash_on_hand_end_period:3000000,coverage_end_date:'2026-10-14T00:00:00'};
+    return null;};
+  const before=r.members.find(p=>p.id==='ossoff').camp.end;
+  const out=await updateMoney(r,lookup);
+  assert.ok(out.lines.some(l=>/^WAIT {2}Jon Ossoff: the FEC did not answer/.test(l)));
+  assert.equal(r.members.find(p=>p.id==='ossoff').camp.end,before,'left as it was, not marked up to date');
+  assert.equal(r.liteRaces.find(x=>x.id==='H-AZ-06').nominees.find(x=>x.fecCand==='H2AZ02360').receipts,9000000);
+});
+test('if the FEC answers none of the requests the run fails, and a real error (not a timeout) still stops it',async()=>{
+  const timeout=()=>Object.assign(new Error('timeout'),{name:'TimeoutError'});
+  await assert.rejects(updateMoney(research(),async()=>{throw timeout();}),/did not answer any/);
+  await assert.rejects(updateMoney(research(),async()=>{throw Object.assign(new Error('bad key'),{statusCode:403});}),/bad key/);
+});

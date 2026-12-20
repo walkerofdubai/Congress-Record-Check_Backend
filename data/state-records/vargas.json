@@ -1,0 +1,6817 @@
+{
+ "about": "The state legislature bills this person sponsored or cosponsored, with their votes on them, from Open States and LegiScan as the local refresh collected them, and (with --legiscan, since Dec. 2, 2026) the other bills on the issue questions they voted on (role null), with the votes that decided them. Written by npm run state:export (scripts/export-state-records.mjs); matched to the alignment questions with npm run state:acts.",
+ "person": "vargas",
+ "name": "Juan Vargas",
+ "built": "2026-12-11",
+ "counts": {
+  "bills": 318,
+  "votes": 398
+ },
+ "bills": [
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB1855",
+   "title": "Employment: contractors: sufficient funds.",
+   "role": "sponsor",
+   "date": "2012-09-30",
+   "url": "https://legiscan.com/CA/bill/AB1855/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-08-21",
+     "motion": "Assembly 3rd Reading AB1855 Torres By Vargas",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1855-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB1909",
+   "title": "Foster children: placement: suspension and expulsion:",
+   "role": "sponsor",
+   "date": "2012-09-30",
+   "url": "https://legiscan.com/CA/bill/AB1909/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-06-20",
+     "motion": "Do pass, but re-refer to the Committee on Human Services Recommend \tConsent",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-08-29",
+     "motion": "Assembly 3rd Reading AB1909 Ammiano By Vargas",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1909-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB2451",
+   "title": "Workers' compensation: firefighters.",
+   "role": "sponsor",
+   "date": "2012-09-30",
+   "url": "https://legiscan.com/CA/bill/AB2451/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-08-23",
+     "motion": "Assembly 3rd Reading AB2451 John A. Pérez By Vargas",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB2451-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB889",
+   "title": "Domestic work employees.",
+   "role": "sponsor",
+   "date": "2012-09-30",
+   "url": "https://legiscan.com/CA/bill/AB889/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-08-29",
+     "motion": "Assembly 3rd Reading AB889 Ammiano By De León",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB889-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB1064",
+   "title": "Child custody: immigration.",
+   "role": "sponsor",
+   "date": "2012-09-30",
+   "url": "https://legiscan.com/CA/bill/SB1064/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-05-29",
+     "motion": "Senate 3rd Reading SB1064 De León",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-08-29",
+     "motion": "Unfinished Business SB1064 De León Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB1064-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB259",
+   "title": "Higher education: employees.",
+   "role": "sponsor",
+   "date": "2012-09-30",
+   "url": "https://legiscan.com/CA/bill/SB259/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-03-21",
+     "motion": "Do pass, but re-refer to the Committee on Appropriations",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-01-26",
+     "motion": "Senate 3rd Reading SB259 Hancock",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB259-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB411",
+   "title": "Home Care Services Act of 2012.",
+   "role": "sponsor",
+   "date": "2012-09-30",
+   "url": "https://legiscan.com/CA/bill/SB411/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-06-02",
+     "motion": "Senate 3rd Reading SB411 Price",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-08-23",
+     "motion": "Unfinished Business SB411 Price Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB411-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB9",
+   "title": "Sentencing.",
+   "role": "sponsor",
+   "date": "2012-09-30",
+   "url": "https://legiscan.com/CA/bill/SB9/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-06-01",
+     "motion": "Senate 3rd Reading SB9 Yee",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-08-20",
+     "motion": "Unfinished Business SB9 Yee Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB9-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB1805",
+   "title": "Military or overseas voters.",
+   "role": "sponsor",
+   "date": "2012-09-29",
+   "url": "https://legiscan.com/CA/bill/AB1805/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-08-27",
+     "motion": "Assembly 3rd Reading AB1805 Huffman By Correa",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1805-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB2551",
+   "title": "Infrastructure financing districts: renewable energy",
+   "role": "sponsor",
+   "date": "2012-09-29",
+   "url": "https://legiscan.com/CA/bill/AB2551/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-08-23",
+     "motion": "Assembly 3rd Reading AB2551 Hueso By Vargas",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB2551-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB1549",
+   "title": "Transportation projects: alternative project delivery",
+   "role": "sponsor",
+   "date": "2012-09-29",
+   "url": "https://legiscan.com/CA/bill/SB1549/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-05-31",
+     "motion": "Special Consent #12 SB1549 Vargas",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-08-22",
+     "motion": "Unfinished Business SB1549 Vargas Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB1549-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB1575",
+   "title": "Professions and vocations.",
+   "role": "sponsor",
+   "date": "2012-09-29",
+   "url": "https://legiscan.com/CA/bill/SB1575/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-04-23",
+     "motion": "Do pass, but re-refer to the Committee on Appropriations",
+     "option": "nv",
+     "result": "pass"
+    },
+    {
+     "date": "2012-05-14",
+     "motion": "Special Consent #10 SB1575 Committee on B.P. & E.D. (Price)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-08-27",
+     "motion": "Unfinished Business SB1575 Committee on B.P. & E.D. (Price) \tConcurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB1575-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB996",
+   "title": "County Employees Retirement Law of 1937: heart trouble",
+   "role": "sponsor",
+   "date": "2012-09-29",
+   "url": "https://legiscan.com/CA/bill/SB996/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-04-09",
+     "motion": "Do pass",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-04-16",
+     "motion": "Senate 3rd Reading SB996 Committee on P.E. & R. (Negrete M",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB996-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB1522",
+   "title": "Family law: monetary awards.",
+   "role": "sponsor",
+   "date": "2012-09-28",
+   "url": "https://legiscan.com/CA/bill/AB1522/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-08-23",
+     "motion": "Assembly 3rd Reading AB1522 Atkins By Kehoe",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1522-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB1308",
+   "title": "State human resources functions.",
+   "role": "sponsor",
+   "date": "2012-09-27",
+   "url": "https://legiscan.com/CA/bill/SB1308/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-03-26",
+     "motion": "Do pass",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-04-12",
+     "motion": "Senate 3rd Reading SB1308 Committee on P.E. & R. (Negrete M",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-08-27",
+     "motion": "Unfinished Business SB1308 Committee on P.E. & R. (Negrete M \tConcurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB1308-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB1576",
+   "title": "Professions and vocations.",
+   "role": "sponsor",
+   "date": "2012-09-27",
+   "url": "https://legiscan.com/CA/bill/SB1576/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-04-23",
+     "motion": "Do pass, but re-refer to the Committee on Appropriations",
+     "option": "nv",
+     "result": "pass"
+    },
+    {
+     "date": "2012-05-14",
+     "motion": "Special Consent #10 SB1576 Committee on B.P. & E.D. (Price)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-08-30",
+     "motion": "Unfinished Business SB1576 Committee on B.P. & E.D. (Price) \tConcurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB1576-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB978",
+   "title": "Securities transactions: exemption from qualification",
+   "role": "sponsor",
+   "date": "2012-09-27",
+   "url": "https://legiscan.com/CA/bill/SB978/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-04-11",
+     "motion": "Do pass, but re-refer to the Committee on Rules",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-04-23",
+     "motion": "Do pass, but re-refer to the Committee on Appropriations",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-05-31",
+     "motion": "Special Consent #12 SB978 Vargas",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-08-23",
+     "motion": "Unfinished Business SB978 Vargas Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB978-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB1235",
+   "title": "Pupils: suspension.",
+   "role": "sponsor",
+   "date": "2012-09-26",
+   "url": "https://legiscan.com/CA/bill/SB1235/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-04-11",
+     "motion": "Do pass as amended, and re-refer to the Committee on Appropriations",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-05-30",
+     "motion": "Senate 3rd Reading SB1235 Steinberg",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-08-31",
+     "motion": "Unfinished Business SB1235 Steinberg Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB1235-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB980",
+   "title": "Mortgage loans.",
+   "role": "sponsor",
+   "date": "2012-09-25",
+   "url": "https://legiscan.com/CA/bill/SB980/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-04-11",
+     "motion": "Do pass, but re-refer to the Committee on Judiciary",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-05-29",
+     "motion": "Special Consent #11 SB980 Vargas",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB980-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB1264",
+   "title": "Child abuse reporting: mandated reporters.",
+   "role": "sponsor",
+   "date": "2012-09-24",
+   "url": "https://legiscan.com/CA/bill/SB1264/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-05-31",
+     "motion": "Special Consent #12 SB1264 Vargas",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-08-29",
+     "motion": "Unfinished Business SB1264 Vargas Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB1264-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB1538",
+   "title": "Health care: mammograms.",
+   "role": "sponsor",
+   "date": "2012-09-22",
+   "url": "https://legiscan.com/CA/bill/SB1538/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-05-29",
+     "motion": "Senate 3rd Reading SB1538 Simitian",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-08-29",
+     "motion": "Unfinished Business SB1538 Simitian",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB1538-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB323",
+   "title": "California Revised Uniform Limited Liability Company Act.",
+   "role": "sponsor",
+   "date": "2012-09-21",
+   "url": "https://legiscan.com/CA/bill/SB323/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-01-26",
+     "motion": "Senate 3rd Reading SB323 Vargas",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-08-31",
+     "motion": "Unfinished Supp 4 SB323 Vargas Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB323-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "ACR165",
+   "title": "Chelsea King Memorial Bridge and the Amber Dubois",
+   "role": "sponsor",
+   "date": "2012-09-18",
+   "url": "https://legiscan.com/CA/bill/ACR165/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-08-31",
+     "motion": "Assembly 3rd Reading ACR165 Fletcher By Kehoe",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-ACR165-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AJR46",
+   "title": "Operation San Diego.",
+   "role": "sponsor",
+   "date": "2012-09-18",
+   "url": "https://legiscan.com/CA/bill/AJR46/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-08-29",
+     "motion": "Assembly 3rd Reading AJR46 Block By Vargas",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AJR46-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB661",
+   "title": "Crime: picketing.",
+   "role": "sponsor",
+   "date": "2012-09-17",
+   "url": "https://legiscan.com/CA/bill/SB661/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-01-26",
+     "motion": "Senate 3rd Reading SB661 Lieu",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-08-30",
+     "motion": "Unfinished Business SB661 Lieu Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB661-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB979",
+   "title": "Financial institutions.",
+   "role": "sponsor",
+   "date": "2012-09-17",
+   "url": "https://legiscan.com/CA/bill/SB979/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-04-18",
+     "motion": "Do pass, but re-refer to the Committee on Appropriations",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-05-31",
+     "motion": "Special Consent #12 SB979 Vargas",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-08-23",
+     "motion": "Unfinished Business SB979 Vargas Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB979-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB976",
+   "title": "Finance lenders: exemptions.",
+   "role": "sponsor",
+   "date": "2012-09-14",
+   "url": "https://legiscan.com/CA/bill/SB976/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-04-11",
+     "motion": "Do pass as amended",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-04-26",
+     "motion": "Senate 3rd Reading SB976 Vargas",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-08-23",
+     "motion": "Special Consent #16 SB976 Vargas",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB976-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SCR93",
+   "title": "Randy Sanchez Memorial Bridge and John Burton Highway.",
+   "role": "sponsor",
+   "date": "2012-09-10",
+   "url": "https://legiscan.com/CA/bill/SCR93/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-07-06",
+     "motion": "Consent Calendar 2nd SCR93 Vargas",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-08-30",
+     "motion": "Unfinished Business SCR93 Vargas Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SCR93-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SJR16",
+   "title": "Calexico West Port of Entry.",
+   "role": "sponsor",
+   "date": "2012-09-10",
+   "url": "https://legiscan.com/CA/bill/SJR16/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-06-18",
+     "motion": "Consent Calendar 2nd SJR16 Vargas",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SJR16-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "ACR100",
+   "title": "Mark Bixby Memorial Bicycle Pedestrian Path, the Ohlone",
+   "role": "sponsor",
+   "date": "2012-09-04",
+   "url": "https://legiscan.com/CA/bill/ACR100/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-08-20",
+     "motion": "Assembly 3rd Reading ACR100 Bonnie Lowenthal By Emmerson",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-ACR100-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 1186",
+   "title": "School Energy Efficiency and Greenhouse Gas Reduction",
+   "role": null,
+   "date": "2012-08-31",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_1186&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-08-31",
+     "motion": "Assembly 3rd Reading AB1186 Skinner By De León",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1186-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 1532",
+   "title": "California Global Warming Solutions Act of 2006:",
+   "role": null,
+   "date": "2012-08-31",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_1532&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-08-31",
+     "motion": "Assembly 3rd Reading AB1532 John A. Pérez By De León",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1532-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 1599",
+   "title": "Mortgages and deeds of trust: foreclosure.",
+   "role": null,
+   "date": "2012-08-31",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_1599&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-08-31",
+     "motion": "Assembly 3rd Reading AB1599 Feuer By Vargas",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1599-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AJR 47",
+   "title": "Compensation: gender pay equity.",
+   "role": null,
+   "date": "2012-08-31",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ajr_47&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-08-31",
+     "motion": "Assembly 3rd Reading AJR47 Block By Evans",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AJR47-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB 1225",
+   "title": "Intercity rail agreements.",
+   "role": null,
+   "date": "2012-08-31",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_1225&sess=1112&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-05-30",
+     "motion": "Senate 3rd Reading SB1225 Padilla",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-08-31",
+     "motion": "Unfinished Supp 4 SB1225 Padilla Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB1225-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB 35",
+   "title": "Voter registration agencies.",
+   "role": null,
+   "date": "2012-08-31",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_35&sess=1112&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-06-02",
+     "motion": "Senate 3rd Reading SB35 Padilla",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-08-31",
+     "motion": "Unfinished Business SB35 Padilla Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB35-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SCR97",
+   "title": "Senator Dave Cox Memorial Interchange.",
+   "role": "sponsor",
+   "date": "2012-08-31",
+   "url": "https://legiscan.com/CA/bill/SCR97/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-08-09",
+     "motion": "Consent Calendar 2nd SCR97 Gaines",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-08-29",
+     "motion": "Unfinished Business SCR97 Gaines Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SCR97-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SJR26",
+   "title": "The Naval Air Facility El Centro.",
+   "role": "sponsor",
+   "date": "2012-08-31",
+   "url": "https://legiscan.com/CA/bill/SJR26/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-05-31",
+     "motion": "W/O REF. TO FILE SJR26 Vargas",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-08-27",
+     "motion": "Unfinished Business SJR26 Vargas Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SJR26-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 41",
+   "title": "High-Speed Rail Authority: conflicts of interest:",
+   "role": null,
+   "date": "2012-08-30",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_41&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-09-07",
+     "motion": "Assembly 3rd Reading AB41 Hill By Lowenthal",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-08-30",
+     "motion": "Assembly 3rd Reading AB41 Hill Urgency Clause",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB41-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AJR 45",
+   "title": "Firearms: assault weapons.",
+   "role": null,
+   "date": "2012-08-30",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ajr_45&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-08-30",
+     "motion": "Assembly 3rd Reading AJR45 Feuer By DeSaulnier",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AJR45-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB 1094",
+   "title": "Land use: mitigation lands: nonprofit organizations.",
+   "role": null,
+   "date": "2012-08-30",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_1094&sess=1112&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-05-31",
+     "motion": "Senate 3rd Reading SB1094 Kehoe Urgency Clause",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-08-30",
+     "motion": "Unfinished Business SB1094 Kehoe Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB1094-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB 1329",
+   "title": "Prescription drugs: collection and distribution program.",
+   "role": null,
+   "date": "2012-08-30",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_1329&sess=1112&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-05-17",
+     "motion": "Senate 3rd Reading SB1329 Simitian",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-08-30",
+     "motion": "Unfinished Business SB1329 Simitian Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB1329-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB 1394",
+   "title": "Dwelling safety: carbon monoxide and smoke detectors.",
+   "role": null,
+   "date": "2012-08-30",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_1394&sess=1112&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-05-21",
+     "motion": "Senate 3rd Reading SB1394 Lowenthal",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-08-30",
+     "motion": "Unfinished Business SB1394 Lowenthal Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB1394-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB 379",
+   "title": "Telecommunications: universal service: regulation.",
+   "role": null,
+   "date": "2012-08-30",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_379&sess=1112&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-08-30",
+     "motion": "Unfinished Business SB379 Fuller Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB379-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB 71",
+   "title": "State agencies: boards, commissions, and reports.",
+   "role": null,
+   "date": "2012-08-30",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_71&sess=1112&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-08-30",
+     "motion": "Unfinished Business SB71 Leno Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB71-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 1699",
+   "title": "Affordable housing.",
+   "role": null,
+   "date": "2012-08-29",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_1699&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-08-29",
+     "motion": "Assembly 3rd Reading AB1699 Torres By DeSaulnier",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1699-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 1712",
+   "title": "Minors and nonminor dependents: out-of-home placement.",
+   "role": null,
+   "date": "2012-08-29",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_1712&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-08-29",
+     "motion": "Assembly 3rd Reading AB1712 Beall By Liu",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1712-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 1779",
+   "title": "Intercity rail agreements.",
+   "role": null,
+   "date": "2012-08-29",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_1779&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-08-29",
+     "motion": "Assembly 3rd Reading AB1779 Galgiani By Padilla",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1779-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 1811",
+   "title": "Charter schools: funding.",
+   "role": null,
+   "date": "2012-08-29",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_1811&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-08-29",
+     "motion": "Assembly 3rd Reading AB1811 Bonilla By Hancock",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1811-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 369",
+   "title": "Health care coverage: prescription drugs.",
+   "role": null,
+   "date": "2012-08-29",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_369&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-08-29",
+     "motion": "Assembly 3rd Reading AB369 Huffman By Price",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB369-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 796",
+   "title": "Financial assistance: Clean Energy Economy and Jobs",
+   "role": null,
+   "date": "2012-08-29",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_796&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-08-29",
+     "motion": "Assembly 3rd Reading AB796 Blumenfield By Padilla",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB796-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB 1298",
+   "title": "Vehicles: autonomous vehicles: safety and performance",
+   "role": null,
+   "date": "2012-08-29",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_1298&sess=1112&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-05-21",
+     "motion": "Senate 3rd Reading SB1298 Padilla",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-08-29",
+     "motion": "Unfinished Business SB1298 Padilla Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB1298-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB 447",
+   "title": "State agencies: communications: social security numbers.",
+   "role": null,
+   "date": "2012-08-29",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_447&sess=1112&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-01-23",
+     "motion": "Senate 3rd Reading SB447 DeSaulnier",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-08-29",
+     "motion": "Unfinished Business SB447 DeSaulnier Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB447-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB 970",
+   "title": "Health Care Reform Eligibility, Enrollment, and",
+   "role": null,
+   "date": "2012-08-29",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_970&sess=1112&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-05-31",
+     "motion": "Senate 3rd Reading SB970 De León",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-08-29",
+     "motion": "Unfinished Business SB970 De León Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB970-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SCR79",
+   "title": "Honorable Jenny Oropeza Memorial Overcrossing.",
+   "role": "sponsor",
+   "date": "2012-08-29",
+   "url": "https://legiscan.com/CA/bill/SCR79/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-05-25",
+     "motion": "Consent Calendar 2nd SCR79 Lieu",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-08-23",
+     "motion": "Unfinished Business SCR79 Lieu Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SCR79-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 145",
+   "title": "Voter registration: paid registration activities.",
+   "role": null,
+   "date": "2012-08-28",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_145&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-08-28",
+     "motion": "Assembly 3rd Reading AB145 Pan By Correa",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB145-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 16",
+   "title": "High-Speed Rail Authority.",
+   "role": null,
+   "date": "2012-08-28",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_16&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-08-28",
+     "motion": "Assembly 3rd Reading AB16 Perea By Rubio",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB16-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 2132",
+   "title": "Public postsecondary education: tenure policy.",
+   "role": null,
+   "date": "2012-08-28",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_2132&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-08-28",
+     "motion": "Assembly 3rd Reading AB2132 Lara By Vargas",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB2132-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 2200",
+   "title": "Vehicles: high-occupancy vehicle lanes.",
+   "role": null,
+   "date": "2012-08-28",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_2200&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-08-28",
+     "motion": "Assembly 3rd Reading AB2200 Ma By Simitian",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB2200-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 2488",
+   "title": "Vehicles: buses: length limitations.",
+   "role": null,
+   "date": "2012-08-28",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_2488&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-08-28",
+     "motion": "Assembly 3rd Reading AB2488 Williams By Hancock",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB2488-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 540",
+   "title": "Medi-Cal: alcohol and drug screening and brief",
+   "role": null,
+   "date": "2012-08-28",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_540&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-08-28",
+     "motion": "Assembly 3rd Reading AB540 Beall By Alquist",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB540-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 733",
+   "title": "Pupil records: privacy rights.",
+   "role": null,
+   "date": "2012-08-28",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_733&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-08-28",
+     "motion": "Assembly 3rd Reading AB733 Ma By Lowenthal",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB733-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB993",
+   "title": "School curriculum: social sciences: Bracero program.",
+   "role": "sponsor",
+   "date": "2012-08-28",
+   "url": "https://legiscan.com/CA/bill/SB993/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-04-11",
+     "motion": "Do pass",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-04-19",
+     "motion": "Senate 3rd Reading SB993 De León",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-08-13",
+     "motion": "Unfinished Business SB993 De León Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB993-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 2041",
+   "title": "Regulations: adoption: disability access.",
+   "role": null,
+   "date": "2012-08-27",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_2041&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-08-27",
+     "motion": "Assembly 3rd Reading AB2041 Swanson By De León",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB2041-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AJR 43",
+   "title": "Sexual orientation and gender identity.",
+   "role": null,
+   "date": "2012-08-27",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ajr_43&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-08-27",
+     "motion": "Assembly 3rd Reading AJR43 Lara By Negrete McLeod",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AJR43-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB 1241",
+   "title": "Land use: general plan: safety element: fire hazard",
+   "role": null,
+   "date": "2012-08-27",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_1241&sess=1112&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-05-30",
+     "motion": "Senate 3rd Reading SB1241 Kehoe",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-08-27",
+     "motion": "Unfinished Business SB1241 Kehoe Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB1241-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB 1290",
+   "title": "Charter schools: establishment, renewal, and revocation.",
+   "role": null,
+   "date": "2012-08-27",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_1290&sess=1112&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-05-30",
+     "motion": "Senate 3rd Reading SB1290 Alquist",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-08-27",
+     "motion": "Unfinished Business SB1290 Alquist Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB1290-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 1436",
+   "title": "Voter registration.",
+   "role": null,
+   "date": "2012-08-23",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_1436&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-08-23",
+     "motion": "Assembly 3rd Reading AB1436 Feuer By Calderon",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1436-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 1575",
+   "title": "Pupil fees.",
+   "role": null,
+   "date": "2012-08-23",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_1575&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-08-23",
+     "motion": "Assembly 3rd Reading AB1575 Lara By Lowenthal",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1575-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 1594",
+   "title": "Charter schools: pupil nutrition.",
+   "role": null,
+   "date": "2012-08-23",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_1594&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-08-23",
+     "motion": "Assembly 3rd Reading AB1594 Eng By Alquist",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1594-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 1706",
+   "title": "Vehicles: transit bus weight.",
+   "role": null,
+   "date": "2012-08-23",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_1706&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-08-23",
+     "motion": "Assembly 3rd Reading AB1706 Eng By DeSaulnier",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1706-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 1856",
+   "title": "Foster care services: cultural competency.",
+   "role": null,
+   "date": "2012-08-23",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_1856&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-08-23",
+     "motion": "Assembly 3rd Reading AB1856 Ammiano By Leno",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1856-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 1919",
+   "title": "Pupils: achievement data: charter schools.",
+   "role": null,
+   "date": "2012-08-23",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_1919&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-08-23",
+     "motion": "Assembly 3rd Reading AB1919 Brownley By Simitian",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1919-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 2029",
+   "title": "Bail Fugitive Recovery Persons Act.",
+   "role": null,
+   "date": "2012-08-23",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_2029&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-08-23",
+     "motion": "Assembly 3rd Reading AB2029 Ammiano By Negrete McLeod",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB2029-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 2399",
+   "title": "Mental health: state hospitals: injury and illness",
+   "role": null,
+   "date": "2012-08-23",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_2399&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-08-23",
+     "motion": "Assembly 3rd Reading AB2399 Allen By Wolk",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB2399-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 2515",
+   "title": "Indian gaming: local agencies.",
+   "role": null,
+   "date": "2012-08-23",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_2515&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-08-23",
+     "motion": "Assembly 3rd Reading AB2515 Hall By Wright",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB2515-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 2610",
+   "title": "Tenants: foreclosure and unlawful detainer.",
+   "role": null,
+   "date": "2012-08-23",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_2610&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-08-23",
+     "motion": "Assembly 3rd Reading AB2610 Skinner By Hancock",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB2610-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB 1066",
+   "title": "Coastal resources: climate change.",
+   "role": null,
+   "date": "2012-08-23",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_1066&sess=1112&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-05-30",
+     "motion": "Senate 3rd Reading SB1066 Lieu",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-08-23",
+     "motion": "Unfinished Business SB1066 Lieu Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB1066-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB 1278",
+   "title": "Planning and zoning: flood protection: Sacramento-San",
+   "role": null,
+   "date": "2012-08-23",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_1278&sess=1112&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-05-30",
+     "motion": "Senate 3rd Reading SB1278 Wolk",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-08-23",
+     "motion": "Unfinished Business SB1278 Wolk Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB1278-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 2080",
+   "title": "Vote by mail ballots.",
+   "role": null,
+   "date": "2012-08-22",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_2080&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-08-22",
+     "motion": "Assembly 3rd Reading AB2080 Gordon By Yee",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB2080-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 232",
+   "title": "Community Development Block Grant Program: funds.",
+   "role": null,
+   "date": "2012-08-22",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_232&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-08-22",
+     "motion": "Assembly 3rd Reading AB232 V. Manuel Pérez By DeSaulnier",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB232-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 2371",
+   "title": "Veterans: criminal defendants: mental health issues and",
+   "role": null,
+   "date": "2012-08-22",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_2371&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-08-22",
+     "motion": "Assembly 3rd Reading AB2371 Butler By Correa",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB2371-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 801",
+   "title": "Illegal dumping enforcement officers and code",
+   "role": null,
+   "date": "2012-08-22",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_801&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-08-22",
+     "motion": "Assembly 3rd Reading AB801 Swanson By Wright",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB801-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 1757",
+   "title": "Family law: adoption.",
+   "role": null,
+   "date": "2012-08-21",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_1757&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-08-21",
+     "motion": "Assembly 3rd Reading AB1757 Fletcher By Cannella",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1757-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "ACR 115",
+   "title": "India's Independence Day.",
+   "role": null,
+   "date": "2012-08-21",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=acr_115&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-08-21",
+     "motion": "Assembly 3rd Reading ACR115 Wieckowski By Corbett",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-ACR115-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "ACR155",
+   "title": "Justice for Janitors Day.",
+   "role": "sponsor",
+   "date": "2012-08-21",
+   "url": "https://legiscan.com/CA/bill/ACR155/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-08-13",
+     "motion": "Assembly 3rd Reading ACR155 Fuentes By Correa",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-ACR155-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB 1301",
+   "title": "Prescription drugs: 90-day supply.",
+   "role": null,
+   "date": "2012-08-21",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_1301&sess=1112&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-05-14",
+     "motion": "Senate 3rd Reading SB1301 Hernandez",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-08-21",
+     "motion": "Unfinished Business SB1301 Hernandez Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB1301-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SCR 81",
+   "title": "Voter Registration Day.",
+   "role": null,
+   "date": "2012-08-21",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=scr_81&sess=1112&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-05-07",
+     "motion": "Senate 3rd Reading SCR81 Yee",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-08-21",
+     "motion": "Unfinished Business SCR81 Yee Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SCR81-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SCR 84",
+   "title": "California Coastal Protection Week.",
+   "role": null,
+   "date": "2012-08-21",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=scr_84&sess=1112&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-05-14",
+     "motion": "Senate 3rd Reading SCR84 Kehoe",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-08-21",
+     "motion": "Unfinished Business SCR84 Kehoe Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SCR84-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 1569",
+   "title": "Community mental health services: assisted outpatient",
+   "role": null,
+   "date": "2012-08-20",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_1569&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-08-20",
+     "motion": "Assembly 3rd Reading AB1569 Allen By Yee",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1569-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 1580",
+   "title": "Health care: eligibility: enrollment.",
+   "role": null,
+   "date": "2012-08-20",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_1580&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-08-20",
+     "motion": "Assembly 3rd Reading AB1580 Bonilla By Hernandez",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1580-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 1955",
+   "title": "Public postsecondary education: campus law enforcement",
+   "role": null,
+   "date": "2012-08-20",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_1955&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-08-20",
+     "motion": "Assembly 3rd Reading AB1955 Block By Alquist",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1955-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 2054",
+   "title": "Elections: vote by mail ballots.",
+   "role": null,
+   "date": "2012-08-20",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_2054&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-08-20",
+     "motion": "Assembly 3rd Reading AB2054 Fong By Correa",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB2054-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 2388",
+   "title": "Santa Clara County Open-Space Authority: authorization",
+   "role": null,
+   "date": "2012-08-20",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_2388&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-08-20",
+     "motion": "Assembly 3rd Reading AB2388 Beall By Alquist",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB2388-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 492",
+   "title": "Public transportation agencies: administrative penalties.",
+   "role": null,
+   "date": "2012-08-20",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_492&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-08-20",
+     "motion": "Assembly 3rd Reading AB492 Galgiani By DeSaulnier",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB492-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 633",
+   "title": "California State University: acquisition or replacement",
+   "role": null,
+   "date": "2012-08-20",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_633&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-06-04",
+     "motion": "Assembly 3rd Reading AB633 Olsen Urgency Clause",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-08-20",
+     "motion": "Assembly 3rd Reading AB633 Olsen Urgency Clause",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB633-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 837",
+   "title": "Solid waste: plastic products.",
+   "role": null,
+   "date": "2012-08-20",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_837&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-08-20",
+     "motion": "Assembly 3rd Reading AB837 Nestande By Lowenthal",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB837-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SJR 30",
+   "title": "Social security: retirement benefits: public employees.",
+   "role": null,
+   "date": "2012-08-20",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sjr_30&sess=1112&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-08-20",
+     "motion": "Senate 3rd Reading SJR30 Hancock",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SJR30-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB391",
+   "title": "Secondhand dealers and pawnbrokers: electronic reporting.",
+   "role": "sponsor",
+   "date": "2012-08-17",
+   "url": "https://legiscan.com/CA/bill/AB391/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-06-14",
+     "motion": "Assembly 3rd Reading AB391 Pan Urgency Clause",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-07-02",
+     "motion": "Assembly 3rd Reading AB391 Pan Urgency Clause",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB391-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SJR10",
+   "title": "Firearms trafficking.",
+   "role": "sponsor",
+   "date": "2012-08-16",
+   "url": "https://legiscan.com/CA/bill/SJR10/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-02-02",
+     "motion": "Senate 3rd Reading SJR10 De León",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-08-13",
+     "motion": "Unfinished Business SJR10 De León Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SJR10-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 1925",
+   "title": "Real property: rent control.",
+   "role": null,
+   "date": "2012-08-13",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_1925&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-08-13",
+     "motion": "Assembly 3rd Reading AB1925 Ma By Yee",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1925-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 2019",
+   "title": "Foster care.",
+   "role": null,
+   "date": "2012-08-13",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_2019&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-08-13",
+     "motion": "Assembly 3rd Reading AB2019 Hill By Evans",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB2019-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 2169",
+   "title": "Property Acquisition Law: conservation easements.",
+   "role": null,
+   "date": "2012-08-13",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_2169&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-08-13",
+     "motion": "Assembly 3rd Reading AB2169 Chesbro By Evans",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB2169-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 2247",
+   "title": "Public transportation: offenses.",
+   "role": null,
+   "date": "2012-08-13",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_2247&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-08-13",
+     "motion": "Assembly 3rd Reading AB2247 Bonnie Lowenthal By Wright",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB2247-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 693",
+   "title": "Local government: Sonoma County Regional Climate",
+   "role": null,
+   "date": "2012-08-13",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_693&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-08-13",
+     "motion": "Assembly 3rd Reading AB693 Huffman By Leno",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB693-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB 1257",
+   "title": "Utility user tax: exemption: public transit vehicles.",
+   "role": null,
+   "date": "2012-08-13",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_1257&sess=1112&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-05-07",
+     "motion": "Senate 3rd Reading SB1257 Hernandez",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-08-13",
+     "motion": "Unfinished Business SB1257 Hernandez Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB1257-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB 825",
+   "title": "Residential tenancies: foreclosures.",
+   "role": null,
+   "date": "2012-08-13",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_825&sess=1112&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-01-19",
+     "motion": "Senate 3rd Reading SB825 Corbett",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-08-13",
+     "motion": "Unfinished Business SB825 Corbett Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB825-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 1801",
+   "title": "Land use: fees.",
+   "role": null,
+   "date": "2012-08-09",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_1801&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-08-09",
+     "motion": "Assembly 3rd Reading AB1801 Campos By Leno",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1801-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SCR91",
+   "title": "Scleroderma Awareness Month.",
+   "role": "sponsor",
+   "date": "2012-08-09",
+   "url": "https://legiscan.com/CA/bill/SCR91/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-06-25",
+     "motion": "Special Consent #13 SCR91 Runner",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-08-06",
+     "motion": "Unfinished Business SCR91 Runner Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SCR91-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 432",
+   "title": "Transit: Sacramento County.",
+   "role": null,
+   "date": "2012-08-06",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_432&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-08-06",
+     "motion": "Assembly 3rd Reading AB432 Dickinson By Steinberg",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB432-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB989",
+   "title": "Bail: extradition.",
+   "role": "sponsor",
+   "date": "2012-07-13",
+   "url": "https://legiscan.com/CA/bill/SB989/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-05-25",
+     "motion": "Senate 3rd Reading SB989 Vargas",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB989-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SCR92",
+   "title": "Navy Week Sacramento.",
+   "role": "sponsor",
+   "date": "2012-07-11",
+   "url": "https://legiscan.com/CA/bill/SCR92/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-05-31",
+     "motion": "W/O REF. TO FILE SCR92 Fuller",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-07-06",
+     "motion": "Special Consent #15 SCR92 Fuller",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SCR92-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB1436",
+   "title": "Automated external defibrillators.",
+   "role": "sponsor",
+   "date": "2012-07-09",
+   "url": "https://legiscan.com/CA/bill/SB1436/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-05-14",
+     "motion": "Special Consent #10 SB1436 Lowenthal",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB1436-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SJR 28",
+   "title": "Department of Defense budget cuts.",
+   "role": null,
+   "date": "2012-06-28",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sjr_28&sess=1112&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-06-28",
+     "motion": "Senate 3rd Reading SJR28 Emmerson",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SJR28-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB 1008",
+   "title": "Public social services: Medi-Cal.",
+   "role": null,
+   "date": "2012-06-27",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_1008&sess=1112&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-06-27",
+     "motion": "Unfinished Supp 1 SB1008 Committee on B. & F.R. (Leno) Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB1008-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB 1021",
+   "title": "Public safety.",
+   "role": null,
+   "date": "2012-06-27",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_1021&sess=1112&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-06-27",
+     "motion": "Unfinished Supp 1 SB1021 Committee on B. & F.R. (Leno) Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB1021-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB 1038",
+   "title": "State government.",
+   "role": null,
+   "date": "2012-06-27",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_1038&sess=1112&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-06-27",
+     "motion": "Unfinished Supp 1 SB1038 Committee on B. & F.R. (Leno) Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB1038-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SCR99",
+   "title": "Stephen Palmer Sr. Memorial Highway.",
+   "role": "sponsor",
+   "date": "2012-06-25",
+   "url": "https://legiscan.com/CA/bill/SCR99/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "CA-SCR99-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 389",
+   "title": "Bleeding disorders.",
+   "role": null,
+   "date": "2012-06-21",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_389&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-06-21",
+     "motion": "Assembly 3rd Reading AB389 Mitchell By Pavley",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB389-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SCR86",
+   "title": "California Peace Officers' Memorial Day.",
+   "role": "sponsor",
+   "date": "2012-06-11",
+   "url": "https://legiscan.com/CA/bill/SCR86/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-05-03",
+     "motion": "W/O REF. TO FILE SCR86 Correa",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-06-07",
+     "motion": "Unfinished Business SCR86 Correa",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SCR86-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB2523",
+   "title": "California Infrastructure and Economic Development Bank:",
+   "role": "sponsor",
+   "date": "2012-05-31",
+   "url": "https://legiscan.com/CA/bill/AB2523/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-07-02",
+     "motion": "Do pass, but re-refer to the Committee on Appropriations",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB2523-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB 1151",
+   "title": "Sustainable Economic Development and Housing Trust Fund:",
+   "role": null,
+   "date": "2012-05-31",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_1151&sess=1112&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-05-31",
+     "motion": "Senate 3rd Reading SB1151 Steinberg",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB1151-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB 1473",
+   "title": "Tenants: foreclosure and unlawful detainer.",
+   "role": null,
+   "date": "2012-05-31",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_1473&sess=1112&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-05-31",
+     "motion": "Senate 3rd Reading SB1473 Hancock",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB1473-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB 1572",
+   "title": "California Global Warming Solutions Act of 2006: AB 32",
+   "role": null,
+   "date": "2012-05-31",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_1572&sess=1112&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-05-31",
+     "motion": "Senate 3rd Reading SB1572 Pavley",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB1572-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB 1136",
+   "title": "Health: mental health: Mental Health Services Act.",
+   "role": null,
+   "date": "2012-05-30",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_1136&sess=1112&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-05-30",
+     "motion": "Senate 3rd Reading SB1136 Steinberg",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB1136-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB 1139",
+   "title": "Greenhouse gas: carbon capture and storage.",
+   "role": null,
+   "date": "2012-05-30",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_1139&sess=1112&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-05-30",
+     "motion": "Senate 3rd Reading SB1139 Rubio",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB1139-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB969",
+   "title": "Pet groomers.",
+   "role": "sponsor",
+   "date": "2012-05-30",
+   "url": "https://legiscan.com/CA/bill/SB969/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-04-23",
+     "motion": "Do pass, but re-refer to the Committee on Rules",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-05-30",
+     "motion": "Senate 3rd Reading SB969 Vargas",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB969-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SCR 78",
+   "title": "Highways: memorial designations.",
+   "role": null,
+   "date": "2012-05-30",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=scr_78&sess=1112&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-05-30",
+     "motion": "Senate 3rd Reading SCR78 La Malfa",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SCR78-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB1271",
+   "title": "School facilities: Field Act: seismic safety: workgroup.",
+   "role": "sponsor",
+   "date": "2012-05-29",
+   "url": "https://legiscan.com/CA/bill/SB1271/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-03-28",
+     "motion": "Do pass as amended, and re-refer to the Committee on Governmental \tOrganization",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-05-29",
+     "motion": "Senate 3rd Reading SB1271 Corbett",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB1271-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB 1427",
+   "title": "State contracts: electronic goods: bid preference for",
+   "role": null,
+   "date": "2012-05-29",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_1427&sess=1112&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-05-29",
+     "motion": "Senate 3rd Reading SB1427 De León",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB1427-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB 1501",
+   "title": "Open-space easements.",
+   "role": null,
+   "date": "2012-05-29",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_1501&sess=1112&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-05-29",
+     "motion": "Senate 3rd Reading SB1501 Kehoe",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB1501-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB973",
+   "title": "Environmental quality: California Environmental Quality",
+   "role": "sponsor",
+   "date": "2012-05-29",
+   "url": "https://legiscan.com/CA/bill/SB973/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-05-29",
+     "motion": "Senate 3rd Reading SB973 Vargas",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB973-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SCA22",
+   "title": "University of California: admission of out-of-state",
+   "role": "sponsor",
+   "date": "2012-05-15",
+   "url": "https://legiscan.com/CA/bill/SCA22/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "CA-SCA22-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB 1219",
+   "title": "Recycling: plastic bags.",
+   "role": null,
+   "date": "2012-05-03",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_1219&sess=1112&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-05-03",
+     "motion": "Senate 3rd Reading SB1219 Wolk",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB1219-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB 1316",
+   "title": "School attendance: early and middle college high schools.",
+   "role": null,
+   "date": "2012-05-03",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_1316&sess=1112&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-05-03",
+     "motion": "Senate 3rd Reading SB1316 Hancock",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB1316-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB 900",
+   "title": "Mortgages and deeds of trust: foreclosure.",
+   "role": null,
+   "date": "2012-04-30",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_900&sess=1112&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-05-19",
+     "motion": "Senate 3rd Reading SB900 Steinberg",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-04-30",
+     "motion": "Unfinished Business SB900 Leno Concurrence",
+     "option": "yes",
+     "result": "fail"
+    }
+   ],
+   "key": "CA-SB900-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 278",
+   "title": "Mortgages and deeds of trust: foreclosure.",
+   "role": null,
+   "date": "2012-04-19",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_278&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-04-19",
+     "motion": "Assembly 3rd Reading AB278 Hill By Vargas",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB278-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SCR 55",
+   "title": "California Runaway and Homeless Youth Month.",
+   "role": null,
+   "date": "2012-04-19",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=scr_55&sess=1112&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-09-08",
+     "motion": "Senate 3rd Reading SCR55 Liu",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-04-19",
+     "motion": "Unfinished Business SCR55 Liu Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SCR55-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SJR21",
+   "title": "Federal tax exemptions: retirement funds.",
+   "role": "sponsor",
+   "date": "2012-03-06",
+   "url": "https://legiscan.com/CA/bill/SJR21/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "CA-SJR21-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB2420",
+   "title": "Controlled substances: synthetic cannabinoids and",
+   "role": "sponsor",
+   "date": "2012-02-24",
+   "url": "https://legiscan.com/CA/bill/AB2420/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "CA-AB2420-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB2485",
+   "title": "Roadside rest areas.",
+   "role": "sponsor",
+   "date": "2012-02-24",
+   "url": "https://legiscan.com/CA/bill/AB2485/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "CA-AB2485-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB2506",
+   "title": "State government.",
+   "role": "sponsor",
+   "date": "2012-02-24",
+   "url": "https://legiscan.com/CA/bill/AB2506/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "CA-AB2506-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB1347",
+   "title": "Workers' compensation: insurance.",
+   "role": "sponsor",
+   "date": "2012-02-24",
+   "url": "https://legiscan.com/CA/bill/SB1347/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "CA-SB1347-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB1363",
+   "title": "Juveniles: solitary confinement.",
+   "role": "sponsor",
+   "date": "2012-02-24",
+   "url": "https://legiscan.com/CA/bill/SB1363/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "CA-SB1363-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB1467",
+   "title": "Business investment: tax credits.",
+   "role": "sponsor",
+   "date": "2012-02-24",
+   "url": "https://legiscan.com/CA/bill/SB1467/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "CA-SB1467-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB1551",
+   "title": "Child sexual abuse: mandated reporting.",
+   "role": "sponsor",
+   "date": "2012-02-24",
+   "url": "https://legiscan.com/CA/bill/SB1551/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "CA-SB1551-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB1224",
+   "title": "Smog check: biennial inspection: exemption.",
+   "role": "sponsor",
+   "date": "2012-02-23",
+   "url": "https://legiscan.com/CA/bill/SB1224/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "CA-SB1224-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB1261",
+   "title": "Department of Justice.",
+   "role": "sponsor",
+   "date": "2012-02-23",
+   "url": "https://legiscan.com/CA/bill/SB1261/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "CA-SB1261-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB1262",
+   "title": "Earthquake insurance: coverage.",
+   "role": "sponsor",
+   "date": "2012-02-23",
+   "url": "https://legiscan.com/CA/bill/SB1262/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "CA-SB1262-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB1263",
+   "title": "Unemployment Insurance Appeals Board: annual salary.",
+   "role": "sponsor",
+   "date": "2012-02-23",
+   "url": "https://legiscan.com/CA/bill/SB1263/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "CA-SB1263-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB1265",
+   "title": "School districts: cafeteria fund.",
+   "role": "sponsor",
+   "date": "2012-02-23",
+   "url": "https://legiscan.com/CA/bill/SB1265/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "CA-SB1265-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB 880",
+   "title": "Common interest developments: electric vehicle charging",
+   "role": null,
+   "date": "2012-02-23",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_880&sess=1112&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-02-23",
+     "motion": "Unfinished Business SB880 Corbett Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB880-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB1214",
+   "title": "Environmental quality: California Environmental Quality",
+   "role": "sponsor",
+   "date": "2012-02-22",
+   "url": "https://legiscan.com/CA/bill/SB1214/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "CA-SB1214-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB1127",
+   "title": "Volatile organic compounds: consumer products.",
+   "role": "sponsor",
+   "date": "2012-02-21",
+   "url": "https://legiscan.com/CA/bill/SB1127/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "CA-SB1127-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB994",
+   "title": "Pupil instruction: social sciences: California Latino",
+   "role": "sponsor",
+   "date": "2012-02-02",
+   "url": "https://legiscan.com/CA/bill/SB994/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-04-25",
+     "motion": "Do pass as amended, and re-refer to the Committee on Appropriations",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB994-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB995",
+   "title": "State Teachers' Retirement System.",
+   "role": "sponsor",
+   "date": "2012-02-02",
+   "url": "https://legiscan.com/CA/bill/SB995/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "CA-SB995-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB990",
+   "title": "Vehicle history report.",
+   "role": "sponsor",
+   "date": "2012-02-01",
+   "url": "https://legiscan.com/CA/bill/SB990/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "CA-SB990-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB992",
+   "title": "Public employees' retirement: employer contributions.",
+   "role": "sponsor",
+   "date": "2012-02-01",
+   "url": "https://legiscan.com/CA/bill/SB992/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "CA-SB992-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB 890",
+   "title": "Debt buyers.",
+   "role": null,
+   "date": "2012-01-31",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_890&sess=1112&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-01-31",
+     "motion": "Senate 3rd Reading SB890 Leno",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB890-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AJR23",
+   "title": "Economic development.",
+   "role": "sponsor",
+   "date": "2012-01-26",
+   "url": "https://legiscan.com/CA/bill/AJR23/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-01-26",
+     "motion": "W/O REF. TO FILE AJR23 John A. Pérez",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AJR23-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB1530",
+   "title": "Economic development: Clean Manufacturing and Job",
+   "role": "sponsor",
+   "date": "2012-01-23",
+   "url": "https://legiscan.com/CA/bill/AB1530/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "CA-AB1530-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB 172",
+   "title": "School districts: Open Enrollment Act.",
+   "role": null,
+   "date": "2012-01-19",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_172&sess=1112&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-01-19",
+     "motion": "Senate 3rd Reading SB172 Huff",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB172-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB949",
+   "title": "Cities: community benefit districts.",
+   "role": "sponsor",
+   "date": "2012-01-04",
+   "url": "https://legiscan.com/CA/bill/SB949/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "CA-SB949-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB1156",
+   "title": "Pupils: bullying.",
+   "role": "sponsor",
+   "date": "2011-10-09",
+   "url": "https://legiscan.com/CA/bill/AB1156/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-06-29",
+     "motion": "Do pass as amended, and re-refer to the Committee on Appropriations",
+     "option": "nv",
+     "result": "pass"
+    },
+    {
+     "date": "2011-09-07",
+     "motion": "Assembly 3rd Reading AB1156 Eng By Liu",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1156-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB469",
+   "title": "Land use: development project review: superstores.",
+   "role": "sponsor",
+   "date": "2011-10-09",
+   "url": "https://legiscan.com/CA/bill/SB469/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-05-31",
+     "motion": "Senate 3rd Reading SB469 Vargas",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB469-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB503",
+   "title": "Judges' retirement.",
+   "role": "sponsor",
+   "date": "2011-10-09",
+   "url": "https://legiscan.com/CA/bill/SB503/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-04-11",
+     "motion": "Do pass, but re-refer to the Committee on Appropriations Recommend \tConsent",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-05-09",
+     "motion": "Consent Calendar 2nd SB503 Vargas",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-08-22",
+     "motion": "From committee:  That the Assembly Amendments not be concurred in",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-09-08",
+     "motion": "Unfinished Business SB503 Vargas Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB503-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB53",
+   "title": "Real estate licensees.",
+   "role": "sponsor",
+   "date": "2011-10-09",
+   "url": "https://legiscan.com/CA/bill/SB53/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-04-06",
+     "motion": "Do pass as amended, and re-refer to the Committee on Business, \tProfessions and Economic Development",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-05-02",
+     "motion": "Do pass, but re-refer to the Committee on Appropriations",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-05-31",
+     "motion": "Senate 3rd Reading SB53 Calderon",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-09-08",
+     "motion": "Unfinished Business SB53 Calderon Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB53-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB583",
+   "title": "Personal income tax: voluntary contributions: ALS/Lou",
+   "role": "sponsor",
+   "date": "2011-10-09",
+   "url": "https://legiscan.com/CA/bill/SB583/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-05-19",
+     "motion": "Senate 3rd Reading SB583 Vargas",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB583-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB6",
+   "title": "Real estate: appraisal and valuation.",
+   "role": "sponsor",
+   "date": "2011-10-09",
+   "url": "https://legiscan.com/CA/bill/SB6/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-04-06",
+     "motion": "Do pass as amended, and re-refer to the Committee on Business, \tProfessions and Economic Development",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-05-02",
+     "motion": "Do pass, but re-refer to the Committee on Appropriations",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-05-23",
+     "motion": "Special Consent #3 SB6 Calderon",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-09-06",
+     "motion": "Special Consent #9 SB6 Calderon",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB6-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB833",
+   "title": "Solid waste: disposal facilities: San Diego County.",
+   "role": "sponsor",
+   "date": "2011-10-09",
+   "url": "https://legiscan.com/CA/bill/SB833/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-06-01",
+     "motion": "Senate 3rd Reading SB833 Vargas",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB833-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB450",
+   "title": "California State University: food service contracts.",
+   "role": "sponsor",
+   "date": "2011-10-08",
+   "url": "https://legiscan.com/CA/bill/AB450/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-07-06",
+     "motion": "Do pass as amended, and re-refer to the Committee on Appropriations",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-08-30",
+     "motion": "Assembly 3rd Reading AB450 Wieckowski By Lowenthal",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB450-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB815",
+   "title": "Instructional programs: State Seal of Biliteracy.",
+   "role": "sponsor",
+   "date": "2011-10-08",
+   "url": "https://legiscan.com/CA/bill/AB815/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-06-29",
+     "motion": "Do pass as amended, and re-refer to the Committee on Appropriations",
+     "option": "nv",
+     "result": "pass"
+    },
+    {
+     "date": "2011-09-07",
+     "motion": "Assembly 3rd Reading AB815 Brownley By Lowenthal",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB815-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB651",
+   "title": "Initiatives: paid circulators.",
+   "role": "sponsor",
+   "date": "2011-10-07",
+   "url": "https://legiscan.com/CA/bill/AB651/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-08-31",
+     "motion": "Assembly 3rd Reading AB651 Hueso By Vargas",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB651-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB441",
+   "title": "Elections: contributions.",
+   "role": "sponsor",
+   "date": "2011-10-07",
+   "url": "https://legiscan.com/CA/bill/SB441/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-04-11",
+     "motion": "Senate 3rd Reading SB441 Vargas",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-09-01",
+     "motion": "Unfinished Business SB441 Vargas Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB441-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB194",
+   "title": "Public postsecondary education: priority enrollment:",
+   "role": "sponsor",
+   "date": "2011-10-04",
+   "url": "https://legiscan.com/CA/bill/AB194/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-06-08",
+     "motion": "Do pass, but re-refer to the Committee on Appropriations",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-08-31",
+     "motion": "Assembly 3rd Reading AB194 Beall By Hancock",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB194-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB226",
+   "title": "Environmental quality.",
+   "role": "sponsor",
+   "date": "2011-10-04",
+   "url": "https://legiscan.com/CA/bill/SB226/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-04-14",
+     "motion": "Consent Calendar 2nd SB226 Simitian",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-09-09",
+     "motion": "Unfinished Supp 2 SB226 Simitian",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB226-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB217",
+   "title": "Mortgage loan originators: licensure.",
+   "role": "sponsor",
+   "date": "2011-10-03",
+   "url": "https://legiscan.com/CA/bill/SB217/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-04-06",
+     "motion": "Do pass, but re-refer to the Committee on Judiciary Recommend \tConsent",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-05-23",
+     "motion": "Special Consent #3 SB217 Vargas",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-09-08",
+     "motion": "From committee:  That the Assembly Amendments be concurred in",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-09-08",
+     "motion": "Unfinished Supp 1 SB217 Vargas Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB217-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB944",
+   "title": "Business and professions.",
+   "role": "sponsor",
+   "date": "2011-10-02",
+   "url": "https://legiscan.com/CA/bill/SB944/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-05-02",
+     "motion": "Do pass as amended, and re-refer to the Committee on Appropriations",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-06-02",
+     "motion": "Special Consent #4 SB944 Committee on B.P. & E.D. (Price)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-09-06",
+     "motion": "Special Consent #9 SB944 Committee on B.P. & E.D. (Price)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB944-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB718",
+   "title": "Elder and dependent adult abuse: mandated reporting.",
+   "role": "sponsor",
+   "date": "2011-09-30",
+   "url": "https://legiscan.com/CA/bill/SB718/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-05-31",
+     "motion": "Senate 3rd Reading SB718 Vargas",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-08-30",
+     "motion": "Unfinished Business SB718 Vargas Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB718-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AJR15",
+   "title": "California cut flowers.",
+   "role": "sponsor",
+   "date": "2011-09-28",
+   "url": "https://legiscan.com/CA/bill/AJR15/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-09-08",
+     "motion": "Be adopted",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-09-08",
+     "motion": "Assembly 3rd Supp 1 AJR15 Alejo By Rubio",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AJR15-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB424",
+   "title": "Pawnbrokers.",
+   "role": "sponsor",
+   "date": "2011-09-26",
+   "url": "https://legiscan.com/CA/bill/AB424/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-06-29",
+     "motion": "Do pass, but re-refer to the Committee on Judiciary Recommend \tConsent",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-08-29",
+     "motion": "Assembly 3rd Reading AB424 Eng By Vargas",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB424-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB940",
+   "title": "Education.",
+   "role": "sponsor",
+   "date": "2011-09-26",
+   "url": "https://legiscan.com/CA/bill/SB940/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-05-04",
+     "motion": "Do pass, but re-refer to the Committee on Appropriations Recommend \tConsent",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-05-23",
+     "motion": "Consent Calendar 2nd SB940 Committee on Ed. (Lowenthal)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-08-30",
+     "motion": "Unfinished Business SB940 Committee on Ed. (Lowenthal) Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB940-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB941",
+   "title": "Teachers: credentialing.",
+   "role": "sponsor",
+   "date": "2011-09-26",
+   "url": "https://legiscan.com/CA/bill/SB941/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-05-04",
+     "motion": "Do pass, but re-refer to the Committee on Appropriations Recommend \tConsent",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-05-23",
+     "motion": "Consent Calendar 2nd SB941 Committee on Ed. (Lowenthal)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-08-30",
+     "motion": "Unfinished Business SB941 Committee on Ed. (Lowenthal) Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB941-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB942",
+   "title": "Education.",
+   "role": "sponsor",
+   "date": "2011-09-26",
+   "url": "https://legiscan.com/CA/bill/SB942/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-05-04",
+     "motion": "Do pass, but re-refer to the Committee on Appropriations Recommend \tConsent",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-05-23",
+     "motion": "Consent Calendar 2nd SB942 Committee on Ed. (Lowenthal)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-08-30",
+     "motion": "Unfinished Business SB942 Committee on Ed. (Lowenthal) Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB942-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB943",
+   "title": "Healing arts.",
+   "role": "sponsor",
+   "date": "2011-09-26",
+   "url": "https://legiscan.com/CA/bill/SB943/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-05-02",
+     "motion": "Do pass, but re-refer to the Committee on Appropriations",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-05-31",
+     "motion": "Senate 3rd Reading SB943 Committee on B.P. & E.D. (Price)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-09-01",
+     "motion": "Unfinished Business SB943 Committee on B.P. & E.D. (Price)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB943-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "ACR66",
+   "title": "Deputy Probation Officer Irene Rios Memorial Highway.",
+   "role": "sponsor",
+   "date": "2011-09-22",
+   "url": "https://legiscan.com/CA/bill/ACR66/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-08-31",
+     "motion": "Assembly 3rd Reading ACR66 V. Manuel Pérez By Vargas",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-ACR66-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SCR52",
+   "title": "Caltrans Highway Maintenance Leadworker Jaime Obeso",
+   "role": "sponsor",
+   "date": "2011-09-15",
+   "url": "https://legiscan.com/CA/bill/SCR52/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-09-01",
+     "motion": "Consent Calendar 2nd SCR52 Vargas",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SCR52-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SJR13",
+   "title": "Public utilities: cross-border transmission lines.",
+   "role": "sponsor",
+   "date": "2011-09-15",
+   "url": "https://legiscan.com/CA/bill/SJR13/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-09-02",
+     "motion": "Senate 3rd Reading SJR13 Vargas",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SJR13-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 724",
+   "title": "Clean Energy Jobs and Investment Act.",
+   "role": null,
+   "date": "2011-09-10",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_724&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-09-10",
+     "motion": "Assembly 3rd Reading AB724 Bradford Urgency Clause",
+     "option": "yes",
+     "result": "fail"
+    }
+   ],
+   "key": "CA-AB724-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SBX 14",
+   "title": "Supplemental Law Enforcement Services Account.",
+   "role": null,
+   "date": "2011-09-10",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sbx1_4&sess=1112&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-09-10",
+     "motion": "W/O REF. TO FILE SB4 Committee on B. & F.R. (Leno) Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SBX14-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB 244",
+   "title": "Local government: land use: general plan: disadvantaged",
+   "role": null,
+   "date": "2011-09-09",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_244&sess=1112&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-05-31",
+     "motion": "Senate 3rd Reading SB244 Wolk",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-09-09",
+     "motion": "Unfinished Supp 1 SB244 Wolk Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB244-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB 866",
+   "title": "Health care coverage: prescription drugs.",
+   "role": null,
+   "date": "2011-09-09",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_866&sess=1112&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-06-02",
+     "motion": "Senate 3rd Reading SB866 Hernandez",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-09-09",
+     "motion": "Unfinished Business SB866 Hernandez Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB866-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 101",
+   "title": "Child care: family child care providers: bargaining",
+   "role": null,
+   "date": "2011-09-08",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_101&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-09-08",
+     "motion": "Assembly 3rd Reading AB101 John A. Pérez By Lieu",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB101-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 1220",
+   "title": "Land use and planning: cause of actions: time",
+   "role": null,
+   "date": "2011-09-08",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_1220&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-09-08",
+     "motion": "Assembly 3rd Reading AB1220 Alejo By DeSaulnier",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1220-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 136",
+   "title": "Telecommunications: universal service: speech",
+   "role": null,
+   "date": "2011-09-08",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_136&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-09-08",
+     "motion": "Assembly 3rd Reading AB136 Beall By Walters",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB136-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 325",
+   "title": "Employee's right to bereavement leave.",
+   "role": null,
+   "date": "2011-09-08",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_325&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-09-08",
+     "motion": "Assembly 3rd Reading AB325 Bonnie Lowenthal By Lieu",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB325-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 615",
+   "title": "High-speed rail.",
+   "role": null,
+   "date": "2011-09-08",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_615&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-09-08",
+     "motion": "Assembly 3rd Reading AB615 Bonnie Lowenthal By Kehoe",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB615-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 634",
+   "title": "Vertebrate pest control: carbon monoxide.",
+   "role": null,
+   "date": "2011-09-08",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_634&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-09-08",
+     "motion": "Assembly 3rd Reading AB634 Huber By Simitian",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB634-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB 436",
+   "title": "Land use: mitigation lands: nonprofit organizations.",
+   "role": null,
+   "date": "2011-09-08",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_436&sess=1112&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-09-08",
+     "motion": "Unfinished Business SB436 Kehoe Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB436-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB 567",
+   "title": "Recycling: plastic products.",
+   "role": null,
+   "date": "2011-09-08",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_567&sess=1112&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-09-08",
+     "motion": "Unfinished Business SB567 DeSaulnier Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB567-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SCR59",
+   "title": "September 11, 2001 tenth anniversary.",
+   "role": "sponsor",
+   "date": "2011-09-08",
+   "url": "https://legiscan.com/CA/bill/SCR59/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-09-08",
+     "motion": "Senate 3rd Reading SCR59 Correa",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SCR59-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 1034",
+   "title": "Charter schools.",
+   "role": null,
+   "date": "2011-09-07",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_1034&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-09-07",
+     "motion": "Assembly 3rd Reading AB1034 Gatto By Pavley",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1034-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 1296",
+   "title": "Health Care Eligibility, Enrollment, and Retention Act.",
+   "role": null,
+   "date": "2011-09-07",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_1296&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-09-07",
+     "motion": "Assembly 3rd Reading AB1296 Bonilla By Hernandez",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1296-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 1297",
+   "title": "Medi-Cal: mental health.",
+   "role": null,
+   "date": "2011-09-07",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_1297&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-09-07",
+     "motion": "Assembly 3rd Reading AB1297 Chesbro By DeSaulnier",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1297-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 1329",
+   "title": "Ken Maddy California Cancer Registry.",
+   "role": null,
+   "date": "2011-09-07",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_1329&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-09-07",
+     "motion": "Assembly 3rd Reading AB1329 Davis Urgency Clause",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1329-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 1379",
+   "title": "Economic development: public pension funds.",
+   "role": null,
+   "date": "2011-09-07",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_1379&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-09-07",
+     "motion": "Assembly 3rd Reading AB1379 Bradford By Negrete McLeod",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1379-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 1424",
+   "title": "Franchise Tax Board: delinquent tax debt.",
+   "role": null,
+   "date": "2011-09-07",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_1424&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-09-07",
+     "motion": "Assembly 3rd Reading AB1424 Perea By Hancock",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1424-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 239",
+   "title": "Crime laboratories: oversight.",
+   "role": null,
+   "date": "2011-09-07",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_239&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-09-07",
+     "motion": "Assembly 3rd Reading AB239 Ammiano By Hancock",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB239-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 687",
+   "title": "Adoption.",
+   "role": null,
+   "date": "2011-09-07",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_687&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-09-07",
+     "motion": "Assembly 3rd Reading AB687 Fletcher By Liu",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB687-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 86",
+   "title": "Charter schools: authorization: petition.",
+   "role": null,
+   "date": "2011-09-07",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_86&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-09-07",
+     "motion": "Assembly 3rd Reading AB86 Mendoza By De León",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB86-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB4",
+   "title": "Mortgages.",
+   "role": "sponsor",
+   "date": "2011-09-06",
+   "url": "https://legiscan.com/CA/bill/SB4/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-05-09",
+     "motion": "Special Consent #2 SB4 Calderon",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-08-15",
+     "motion": "Special Consent #7 SB4 Calderon",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB4-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB664",
+   "title": "Financial institutions.",
+   "role": "sponsor",
+   "date": "2011-09-06",
+   "url": "https://legiscan.com/CA/bill/SB664/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-05-04",
+     "motion": "Do pass, but re-refer to the Committee on Appropriations",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-06-02",
+     "motion": "Special Consent #4 SB664 Committee on B. & F.I. (Vargas)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB664-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB 381",
+   "title": "School attendance: residency requirements.",
+   "role": null,
+   "date": "2011-09-02",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_381&sess=1112&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-04-11",
+     "motion": "Senate 3rd Reading SB381 Pavley",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-09-02",
+     "motion": "Unfinished Business SB381 Pavley Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB381-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB 397",
+   "title": "Online voter registration.",
+   "role": null,
+   "date": "2011-09-02",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_397&sess=1112&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-06-02",
+     "motion": "Senate 3rd Reading SB397 Yee",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-09-02",
+     "motion": "Unfinished Business SB397 Yee Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB397-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 165",
+   "title": "Pupil fees.",
+   "role": null,
+   "date": "2011-09-01",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_165&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-09-01",
+     "motion": "Assembly 3rd Reading AB165 Lara By Lowenthal",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB165-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 989",
+   "title": "Mental health: children's services.",
+   "role": null,
+   "date": "2011-09-01",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_989&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-09-01",
+     "motion": "Assembly 3rd Reading AB989 Mitchell By Correa",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB989-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB 309",
+   "title": "Child day care facilities: schoolage child care centers:",
+   "role": null,
+   "date": "2011-09-01",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_309&sess=1112&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-05-31",
+     "motion": "Senate 3rd Reading SB309 Liu",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-09-01",
+     "motion": "Unfinished Business SB309 Liu Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB309-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB 930",
+   "title": "In-home supportive services: enrollment and",
+   "role": null,
+   "date": "2011-09-01",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_930&sess=1112&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-05-19",
+     "motion": "Senate 3rd Reading SB930 Evans",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-09-01",
+     "motion": "Unfinished Business SB930 Evans Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB930-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 1097",
+   "title": "Transit projects: domestic content.",
+   "role": null,
+   "date": "2011-08-31",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_1097&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-08-31",
+     "motion": "Assembly 3rd Reading AB1097 Skinner By Gaines",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1097-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 1151",
+   "title": "Public retirement systems: investments: Iran.",
+   "role": null,
+   "date": "2011-08-31",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_1151&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-08-31",
+     "motion": "Assembly 3rd Reading AB1151 Feuer By Anderson",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1151-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 1358",
+   "title": "Vehicles: misdemeanor violations: amnesty.",
+   "role": null,
+   "date": "2011-08-31",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_1358&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-08-31",
+     "motion": "Assembly 3rd Reading AB1358 Fuentes By Hancock",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1358-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 410",
+   "title": "Regulations: adoption: disability access.",
+   "role": null,
+   "date": "2011-08-31",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_410&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-08-31",
+     "motion": "Assembly 3rd Reading AB410 Swanson By Hernandez",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB410-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 47",
+   "title": "Schools: open enrollment.",
+   "role": null,
+   "date": "2011-08-31",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_47&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-08-31",
+     "motion": "Assembly 3rd Reading AB47 Huffman By Hernandez",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB47-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 559",
+   "title": "Civil actions: costs.",
+   "role": null,
+   "date": "2011-08-31",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_559&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-08-31",
+     "motion": "Assembly 3rd Reading AB559 Swanson By Evans",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB559-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 631",
+   "title": "Public utilities: electric vehicle charging stations.",
+   "role": null,
+   "date": "2011-08-31",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_631&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-08-31",
+     "motion": "Assembly 3rd Reading AB631 Ma By Simitian",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB631-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 650",
+   "title": "Blue Ribbon Task Force on Public Transportation for the",
+   "role": null,
+   "date": "2011-08-31",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_650&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-08-31",
+     "motion": "Assembly 3rd Reading AB650 Blumenfield By Lowenthal",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB650-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 673",
+   "title": "Office of Multicultural Health: LGBT communities.",
+   "role": null,
+   "date": "2011-08-31",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_673&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-08-31",
+     "motion": "Assembly 3rd Reading AB673 John A. Pérez By Kehoe",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB673-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 529",
+   "title": "Vehicles: speed limits: downward speed zoning.",
+   "role": null,
+   "date": "2011-08-30",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_529&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-08-30",
+     "motion": "Assembly 3rd Reading AB529 Gatto By Lowenthal",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB529-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 656",
+   "title": "Committees and commissions: repeal.",
+   "role": null,
+   "date": "2011-08-30",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_656&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-08-30",
+     "motion": "Assembly 3rd Reading AB656 Huber By Negrete McLeod",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB656-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 697",
+   "title": "Veteran: acquisition of home: interest of record.",
+   "role": null,
+   "date": "2011-08-30",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_697&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-08-30",
+     "motion": "Assembly 3rd Reading AB697 V. Manuel Pérez By Correa",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB697-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 710",
+   "title": "Local planning: infill and transit-oriented development.",
+   "role": null,
+   "date": "2011-08-30",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_710&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-08-30",
+     "motion": "Assembly 3rd Reading AB710 Skinner By Wolk",
+     "option": "yes",
+     "result": "fail"
+    }
+   ],
+   "key": "CA-AB710-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 716",
+   "title": "Transit districts: prohibition orders: Sacramento",
+   "role": null,
+   "date": "2011-08-30",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_716&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-08-30",
+     "motion": "Assembly 3rd Reading AB716 Dickinson By Rubio",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB716-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB 199",
+   "title": "Elections: vote by mail ballots.",
+   "role": null,
+   "date": "2011-08-30",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_199&sess=1112&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-05-09",
+     "motion": "Senate 3rd Reading SB199 Correa",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-08-30",
+     "motion": "Unfinished Business SB199 Correa Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB199-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB 3",
+   "title": "Telecommunications: universal service.",
+   "role": null,
+   "date": "2011-08-30",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_3&sess=1112&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-06-02",
+     "motion": "Senate 3rd Reading SB3 Padilla Urgency Clause",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-08-30",
+     "motion": "Unfinished Business SB3 Padilla Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB3-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB 328",
+   "title": "Eminent Domain Law: conservation easement.",
+   "role": null,
+   "date": "2011-08-30",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_328&sess=1112&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-05-27",
+     "motion": "Senate 3rd Reading SB328 Kehoe",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-08-30",
+     "motion": "Unfinished Business SB328 Kehoe Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB328-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB 578",
+   "title": "Schools: pupils in foster care: course credit.",
+   "role": null,
+   "date": "2011-08-30",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_578&sess=1112&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-04-25",
+     "motion": "Senate 3rd Reading SB578 Negrete McLeod",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-08-30",
+     "motion": "Unfinished Business SB578 Negrete McLeod Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB578-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB 813",
+   "title": "Public postsecondary education: veterans' enrollment.",
+   "role": null,
+   "date": "2011-08-30",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_813&sess=1112&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-08-30",
+     "motion": "Unfinished Business SB813 Committee on V.A. (Correa) Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB813-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB 847",
+   "title": "Medical Marijuana Program: zoning restrictions:",
+   "role": null,
+   "date": "2011-08-30",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_847&sess=1112&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-06-01",
+     "motion": "Senate 3rd Reading SB847 Correa",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-08-30",
+     "motion": "Unfinished Business SB847 Correa Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB847-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 1010",
+   "title": "Law enforcement: communications.",
+   "role": null,
+   "date": "2011-08-29",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_1010&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-08-29",
+     "motion": "Assembly 3rd Reading AB1010 Furutani By Lieu",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1010-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 1027",
+   "title": "Local publicly owned electric utilities: utility poles",
+   "role": null,
+   "date": "2011-08-29",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_1027&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-08-29",
+     "motion": "Assembly 3rd Reading AB1027 Buchanan By DeSaulnier",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1027-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 1111",
+   "title": "Debt collection: homeless youth.",
+   "role": null,
+   "date": "2011-08-29",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_1111&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-08-29",
+     "motion": "Assembly 3rd Reading AB1111 Fletcher By Cannella",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1111-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 427",
+   "title": "Transportation bond funds: transit system safety.",
+   "role": null,
+   "date": "2011-08-29",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_427&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-08-29",
+     "motion": "Assembly 3rd Reading AB427 John A. Pérez By Emmerson",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB427-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 564",
+   "title": "Income taxes: voluntary contributions: Municipal Shelter",
+   "role": null,
+   "date": "2011-08-29",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_564&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-08-29",
+     "motion": "Assembly 3rd Reading AB564 Smyth By Hancock",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB564-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 841",
+   "title": "Telecommunications: universal service: Voice over",
+   "role": null,
+   "date": "2011-08-29",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_841&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-08-29",
+     "motion": "Assembly 3rd Reading AB841 Buchanan Urgency Clause",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB841-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 207",
+   "title": "School attendance: residency requirements.",
+   "role": null,
+   "date": "2011-08-22",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_207&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-08-22",
+     "motion": "Assembly 3rd Reading AB207 Ammiano By Lowenthal",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB207-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 446",
+   "title": "Juveniles: restorative justice program.",
+   "role": null,
+   "date": "2011-08-22",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_446&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-08-22",
+     "motion": "Assembly 3rd Reading AB446 Carter By Negrete McLeod",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB446-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 971",
+   "title": "Personal income tax: voluntary contributions: California",
+   "role": null,
+   "date": "2011-08-22",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_971&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-08-22",
+     "motion": "Assembly 3rd Reading AB971 Monning By Simitian",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB971-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SBX13",
+   "title": "Personal and corporation taxes: voluntary contribution:",
+   "role": "sponsor",
+   "date": "2011-08-22",
+   "url": "https://legiscan.com/CA/bill/SBX13/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-08-22",
+     "motion": "Senate 3rd Reading SB3 La Malfa",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SBX13-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SCR57",
+   "title": "Building standards.",
+   "role": "sponsor",
+   "date": "2011-08-22",
+   "url": "https://legiscan.com/CA/bill/SCR57/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "CA-SCR57-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 1036",
+   "title": "Parks: regional park, park and open-space, and",
+   "role": null,
+   "date": "2011-08-18",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_1036&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-08-18",
+     "motion": "Assembly 3rd Reading AB1036 Allen By Evans",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1036-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 1143",
+   "title": "Sacramento Regional Transit District: bonds.",
+   "role": null,
+   "date": "2011-08-18",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_1143&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-08-18",
+     "motion": "Assembly 3rd Reading AB1143 Dickinson By Gaines",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1143-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 1216",
+   "title": "Land use: notice of proposed change: assisted housing",
+   "role": null,
+   "date": "2011-08-18",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_1216&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-08-18",
+     "motion": "Assembly 3rd Reading AB1216 Fuentes By DeSaulnier",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1216-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 293",
+   "title": "Vote by mail ballots.",
+   "role": null,
+   "date": "2011-08-18",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_293&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-08-18",
+     "motion": "Assembly 3rd Reading AB293 Hill By Lieu",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB293-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 475",
+   "title": "Vehicles: offstreet parking: electric vehicles.",
+   "role": null,
+   "date": "2011-08-18",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_475&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-08-18",
+     "motion": "Assembly 3rd Reading AB475 Butler By Lowenthal",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB475-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SCR 21",
+   "title": "Martinez Police Sergeant Paul Starzyk Memorial",
+   "role": null,
+   "date": "2011-08-15",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=scr_21&sess=1112&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-08-15",
+     "motion": "Unfinished Business SCR21 DeSaulnier Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SCR21-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB503",
+   "title": "Processing write-in votes.",
+   "role": "sponsor",
+   "date": "2011-08-08",
+   "url": "https://legiscan.com/CA/bill/AB503/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-07-14",
+     "motion": "Assembly 3rd Reading AB503 Block By Vargas",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB503-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB458",
+   "title": "Mortgages: deficiency judgments.",
+   "role": "sponsor",
+   "date": "2011-07-15",
+   "url": "https://legiscan.com/CA/bill/SB458/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-05-23",
+     "motion": "Special Consent #3 SB458 Corbett",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB458-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 130",
+   "title": "Student financial aid: eligibility: California Dream Act",
+   "role": null,
+   "date": "2011-07-14",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_130&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-07-14",
+     "motion": "Assembly 3rd Reading AB130 Cedillo By Calderon",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB130-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 1343",
+   "title": "Vote by mail: procedures: permanent vote by mail voters:",
+   "role": null,
+   "date": "2011-07-14",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_1343&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-07-14",
+     "motion": "Assembly 3rd Reading AB1343 Fong By De León",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1343-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 312",
+   "title": "Civil rights: homeless persons.",
+   "role": null,
+   "date": "2011-07-14",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_312&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-07-14",
+     "motion": "Assembly 3rd Reading AB312 Bonnie Lowenthal By Evans",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB312-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 360",
+   "title": "Charter schools.",
+   "role": null,
+   "date": "2011-07-14",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_360&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-07-14",
+     "motion": "Assembly 3rd Reading AB360 Brownley By Simitian",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB360-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 459",
+   "title": "Electoral college: interstate compact.",
+   "role": null,
+   "date": "2011-07-14",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_459&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-07-14",
+     "motion": "Assembly 3rd Reading AB459 Hill By DeSaulnier",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB459-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 607",
+   "title": "Vehicles: public transit buses: illuminated signs.",
+   "role": null,
+   "date": "2011-07-14",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_607&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-07-14",
+     "motion": "Assembly 3rd Reading AB607 Brownley By DeSaulnier",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB607-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "ACR 34",
+   "title": "Ethnic studies programs.",
+   "role": null,
+   "date": "2011-07-14",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=acr_34&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-07-14",
+     "motion": "Assembly 3rd Reading ACR34 Lara By Lieu",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-ACR34-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB 614",
+   "title": "Childhood immunization.",
+   "role": null,
+   "date": "2011-07-14",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_614&sess=1112&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-07-14",
+     "motion": "Unfinished Supp 1 SB614 Kehoe Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB614-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 61",
+   "title": "Neighborhood electric vehicles.",
+   "role": null,
+   "date": "2011-07-11",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_61&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-07-11",
+     "motion": "Assembly 3rd Reading AB61 Jeffries By Emmerson",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB61-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB291",
+   "title": "Bail.",
+   "role": "sponsor",
+   "date": "2011-07-08",
+   "url": "https://legiscan.com/CA/bill/SB291/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-05-05",
+     "motion": "Senate 3rd Reading SB291 Vargas",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB291-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB 209",
+   "title": "Common interest developments: electric vehicle charging",
+   "role": null,
+   "date": "2011-07-07",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_209&sess=1112&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-04-25",
+     "motion": "Senate 3rd Reading SB209 Corbett",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-07-07",
+     "motion": "Unfinished Business SB209 Corbett Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB209-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SCR39",
+   "title": "Scleroderma Awareness Month.",
+   "role": "sponsor",
+   "date": "2011-07-07",
+   "url": "https://legiscan.com/CA/bill/SCR39/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-05-27",
+     "motion": "W/O REF. TO FILE SCR39 Runner",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SCR39-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SJR6",
+   "title": "Survivors of torture.",
+   "role": "sponsor",
+   "date": "2011-07-07",
+   "url": "https://legiscan.com/CA/bill/SJR6/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-05-09",
+     "motion": "Senate 3rd Reading SJR6 Kehoe",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-07-05",
+     "motion": "Unfinished Business SJR6 Kehoe",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SJR6-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 208",
+   "title": "Land use: subdivision maps: expiration dates.",
+   "role": null,
+   "date": "2011-07-01",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_208&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-07-01",
+     "motion": "Assembly 3rd Reading AB208 Fuentes Urgency Clause",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB208-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB637",
+   "title": "County employees' retirement: board of investment:",
+   "role": "sponsor",
+   "date": "2011-07-01",
+   "url": "https://legiscan.com/CA/bill/SB637/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-04-11",
+     "motion": "Do pass and be placed on the Consent Calendar",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-04-25",
+     "motion": "Consent Calendar 2nd SB637 Committee on P.E. & R. (Negrete M",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB637-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SJR 7",
+   "title": "Large Capacity Ammunition Feeding Device Act.",
+   "role": null,
+   "date": "2011-06-27",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sjr_7&sess=1112&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-06-27",
+     "motion": "Senate 3rd Reading SJR7 Padilla",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SJR7-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 1085",
+   "title": "School attendance: interdistrict attendance.",
+   "role": null,
+   "date": "2011-06-23",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_1085&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-06-23",
+     "motion": "Assembly 3rd Reading AB1085 Davis By Price",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1085-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SCR42",
+   "title": "California Prayer Breakfast.",
+   "role": "sponsor",
+   "date": "2011-06-06",
+   "url": "https://legiscan.com/CA/bill/SCR42/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-05-12",
+     "motion": "Senate 3rd Reading SCR42 Huff",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-06-01",
+     "motion": "Unfinished Business SCR42 Huff",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SCR42-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB 490",
+   "title": "Death penalty.",
+   "role": null,
+   "date": "2011-06-02",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_490&sess=1112&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-06-02",
+     "motion": "Senate 3rd Reading SB490 Hancock",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB490-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB 535",
+   "title": "California Global Warming Solutions Act of 2006:",
+   "role": null,
+   "date": "2011-06-02",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_535&sess=1112&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-06-02",
+     "motion": "Senate 3rd Reading SB535 De León",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB535-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB 119",
+   "title": "Emergency youth shelter facilities.",
+   "role": null,
+   "date": "2011-06-01",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_119&sess=1112&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-06-01",
+     "motion": "Senate 3rd Reading SB119 Lowenthal",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB119-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB252",
+   "title": "Collective bargaining: state employees.",
+   "role": "sponsor",
+   "date": "2011-06-01",
+   "url": "https://legiscan.com/CA/bill/SB252/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-06-01",
+     "motion": "Senate 3rd Reading SB252 Vargas",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB252-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB 517",
+   "title": "High-Speed Rail Authority.",
+   "role": null,
+   "date": "2011-06-01",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_517&sess=1112&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-06-01",
+     "motion": "Senate 3rd Reading SB517 Lowenthal",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB517-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB 60",
+   "title": "Mental health: state hospitals.",
+   "role": null,
+   "date": "2011-06-01",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_60&sess=1112&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-06-01",
+     "motion": "Senate 3rd Reading SB60 Evans",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB60-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB 641",
+   "title": "Voter registration.",
+   "role": null,
+   "date": "2011-06-01",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_641&sess=1112&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-06-01",
+     "motion": "Senate 3rd Reading SB641 Calderon",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB641-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB 645",
+   "title": "Charter schools: charter renewal.",
+   "role": null,
+   "date": "2011-06-01",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_645&sess=1112&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-06-01",
+     "motion": "Senate 3rd Reading SB645 Simitian",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB645-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB 745",
+   "title": "Pupils: school attendance: school districts of choice.",
+   "role": null,
+   "date": "2011-06-01",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_745&sess=1112&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-06-01",
+     "motion": "Senate 3rd Reading SB745 Hernandez",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB745-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB 760",
+   "title": "Sexually violent predators: evaluations.",
+   "role": null,
+   "date": "2011-06-01",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_760&sess=1112&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-06-01",
+     "motion": "Senate 3rd Reading SB760 Alquist",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB760-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB350",
+   "title": "Displaced Janitor Opportunity Act.",
+   "role": "sponsor",
+   "date": "2011-05-31",
+   "url": "https://legiscan.com/CA/bill/AB350/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-09-08",
+     "motion": "Assembly 3rd Reading AB350 Solorio Reconsider",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-09-08",
+     "motion": "Assembly 3rd Reading AB350 Solorio By Padilla",
+     "option": "yes",
+     "result": "fail"
+    },
+    {
+     "date": "2011-09-10",
+     "motion": "Assembly 3rd Reading AB350 Solorio By Padilla",
+     "option": "yes",
+     "result": "fail"
+    }
+   ],
+   "key": "CA-AB350-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB 162",
+   "title": "Economic development: federally recognized Indian tribes.",
+   "role": null,
+   "date": "2011-05-31",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_162&sess=1112&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-05-31",
+     "motion": "Senate 3rd Reading SB162 Anderson",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB162-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB 903",
+   "title": "Public retirement systems: investments: Iran.",
+   "role": null,
+   "date": "2011-05-31",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_903&sess=1112&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-05-31",
+     "motion": "Senate 3rd Reading SB903 Anderson",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB903-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SCR 37",
+   "title": "Border Patrol Agent Robert Rosas Memorial Highway.",
+   "role": null,
+   "date": "2011-05-31",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=scr_37&sess=1112&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-05-31",
+     "motion": "Senate 3rd Reading SCR37 Anderson",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SCR37-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB 333",
+   "title": "Vehicles: speed limits.",
+   "role": null,
+   "date": "2011-05-27",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_333&sess=1112&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-05-27",
+     "motion": "Senate 3rd Reading SB333 La Malfa",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB333-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SCR29",
+   "title": "California Autism Awareness Month.",
+   "role": "sponsor",
+   "date": "2011-05-24",
+   "url": "https://legiscan.com/CA/bill/SCR29/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-04-14",
+     "motion": "Senate 3rd Reading SCR29 Pavley",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-05-23",
+     "motion": "Special Consent #3 SCR29 Pavley",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SCR29-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB314",
+   "title": "Property taxation: welfare exemption: leased property:",
+   "role": "sponsor",
+   "date": "2011-05-23",
+   "url": "https://legiscan.com/CA/bill/SB314/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-05-23",
+     "motion": "Special Consent #3 SB314 Vargas",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB314-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SCR32",
+   "title": "Senior Volunteer Month.",
+   "role": "sponsor",
+   "date": "2011-05-23",
+   "url": "https://legiscan.com/CA/bill/SCR32/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-04-28",
+     "motion": "W/O REF. TO FILE SCR32 Correa",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SCR32-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SJR5",
+   "title": "Cooking With Kids Day.",
+   "role": "sponsor",
+   "date": "2011-05-23",
+   "url": "https://legiscan.com/CA/bill/SJR5/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-04-25",
+     "motion": "W/O REF. TO FILE SJR5 Cannella",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SJR5-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB402",
+   "title": "Outdoor advertising: exemptions.",
+   "role": "sponsor",
+   "date": "2011-05-19",
+   "url": "https://legiscan.com/CA/bill/SB402/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-04-27",
+     "motion": "Do pass, but re-refer to the Committee on Appropriations",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-05-19",
+     "motion": "Senate 3rd Reading SB402 Correa",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB402-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB742",
+   "title": "Surface mining: Indian reservations and Native American",
+   "role": "sponsor",
+   "date": "2011-05-12",
+   "url": "https://legiscan.com/CA/bill/AB742/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "CA-AB742-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SCR 44",
+   "title": "Foster Care Month 2011.",
+   "role": null,
+   "date": "2011-05-12",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=scr_44&sess=1112&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-05-12",
+     "motion": "Senate 3rd Reading SCR44 Liu",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SCR44-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB66",
+   "title": "Imperial County: registrar of voters.",
+   "role": "sponsor",
+   "date": "2011-05-10",
+   "url": "https://legiscan.com/CA/bill/SB66/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-02-22",
+     "motion": "",
+     "option": "yes",
+     "result": "fail"
+    }
+   ],
+   "key": "CA-SB66-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SCR 6",
+   "title": "Affordable housing: in-home Internet service",
+   "role": null,
+   "date": "2011-05-09",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=scr_6&sess=1112&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-05-09",
+     "motion": "Senate 3rd Reading SCR6 Lowenthal",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SCR6-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB 249",
+   "title": "Assault weapons.",
+   "role": null,
+   "date": "2011-05-05",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_249&sess=1112&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-05-05",
+     "motion": "Senate 3rd Reading SB249 Yee",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB249-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB46",
+   "title": "Local government: cities.",
+   "role": "sponsor",
+   "date": "2011-04-28",
+   "url": "https://legiscan.com/CA/bill/AB46/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-08-29",
+     "motion": "Assembly 3rd Reading AB46 John A. Pérez By Wolk",
+     "option": "yes",
+     "result": "fail"
+    }
+   ],
+   "key": "CA-AB46-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SCR22",
+   "title": "California Peace Officers' Memorial Day.",
+   "role": "sponsor",
+   "date": "2011-04-28",
+   "url": "https://legiscan.com/CA/bill/SCR22/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-04-28",
+     "motion": "W/O REF. TO FILE SCR22 Correa",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SCR22-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB 205",
+   "title": "Voter registration: paid registration activities.",
+   "role": null,
+   "date": "2011-04-25",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_205&sess=1112&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-04-25",
+     "motion": "Senate 3rd Reading SB205 Correa",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB205-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SCR 38",
+   "title": "Courts: 50th anniversary of service by African American",
+   "role": null,
+   "date": "2011-04-25",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=scr_38&sess=1112&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-04-25",
+     "motion": "Senate 3rd Reading SCR38 Price",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SCR38-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SBX11",
+   "title": "Partnership academies: Clean Technology and Renewable",
+   "role": "sponsor",
+   "date": "2011-04-18",
+   "url": "https://legiscan.com/CA/bill/SBX11/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-02-16",
+     "motion": "Do pass as amended, and re-refer to the Committee on Appropriations",
+     "option": "yes",
+     "result": "fail"
+    },
+    {
+     "date": "2011-02-24",
+     "motion": "Senate 3rd Reading SB1 Steinberg",
+     "option": "yes",
+     "result": "fail"
+    },
+    {
+     "date": "2011-04-04",
+     "motion": "Unfinished Business SB1 Steinberg",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SBX11-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB719",
+   "title": "Vehicles: motor carrier of property: insurance.",
+   "role": "sponsor",
+   "date": "2011-02-18",
+   "url": "https://legiscan.com/CA/bill/SB719/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "CA-SB719-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB842",
+   "title": "California residency.",
+   "role": "sponsor",
+   "date": "2011-02-18",
+   "url": "https://legiscan.com/CA/bill/SB842/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-05-04",
+     "motion": "Do pass as amended, and re-refer to the Committee on Appropriations",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB842-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB719",
+   "title": "Special education: funding.",
+   "role": "sponsor",
+   "date": "2011-02-17",
+   "url": "https://legiscan.com/CA/bill/AB719/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "CA-AB719-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB480",
+   "title": "Public social services: domestic violence.",
+   "role": "sponsor",
+   "date": "2011-02-17",
+   "url": "https://legiscan.com/CA/bill/SB480/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "CA-SB480-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB574",
+   "title": "Pupils: transportation.",
+   "role": "sponsor",
+   "date": "2011-02-17",
+   "url": "https://legiscan.com/CA/bill/SB574/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "CA-SB574-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB606",
+   "title": "Public employees' retirement: benefits.",
+   "role": "sponsor",
+   "date": "2011-02-17",
+   "url": "https://legiscan.com/CA/bill/SB606/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "CA-SB606-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB412",
+   "title": "Mortgages: deficiency judgments.",
+   "role": "sponsor",
+   "date": "2011-02-16",
+   "url": "https://legiscan.com/CA/bill/SB412/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-04-06",
+     "motion": "Do pass as amended, and re-refer to the Committee on Judiciary",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB412-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB440",
+   "title": "Public resources: power facility and site certification:",
+   "role": "sponsor",
+   "date": "2011-02-16",
+   "url": "https://legiscan.com/CA/bill/SB440/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "CA-SB440-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB277",
+   "title": "Insurance: regulation of insurers.",
+   "role": "sponsor",
+   "date": "2011-02-14",
+   "url": "https://legiscan.com/CA/bill/SB277/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "CA-SB277-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB218",
+   "title": "Commissioner of Financial Institutions.",
+   "role": "sponsor",
+   "date": "2011-02-09",
+   "url": "https://legiscan.com/CA/bill/SB218/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "CA-SB218-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB219",
+   "title": "Commissioner of Financial Institutions.",
+   "role": "sponsor",
+   "date": "2011-02-09",
+   "url": "https://legiscan.com/CA/bill/SB219/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "CA-SB219-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB181",
+   "title": "Foster youth: mental health bill of rights.",
+   "role": "sponsor",
+   "date": "2011-01-24",
+   "url": "https://legiscan.com/CA/bill/AB181/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "CA-AB181-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SCA5",
+   "title": "Taxation: educational entities: parcel tax.",
+   "role": "sponsor",
+   "date": "2010-12-06",
+   "url": "https://legiscan.com/CA/bill/SCA5/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "CA-SCA5-2011"
+  }
+ ]
+}

@@ -2,10 +2,10 @@
  "about": "The state legislature bills this person sponsored or cosponsored, with their votes on them, from Open States and LegiScan as the local refresh collected them, and (with --legiscan, since Dec. 2, 2026) the other bills on the issue questions they voted on (role null), with the votes that decided them. Written by npm run state:export (scripts/export-state-records.mjs); matched to the alignment questions with npm run state:acts.",
  "person": "stratton",
  "name": "Juliana Stratton",
- "built": "2026-12-03",
+ "built": "2026-12-11",
  "counts": {
-  "bills": 433,
-  "votes": 308
+  "bills": 639,
+  "votes": 532
  },
  "bills": [
   {
@@ -2485,6 +2485,26 @@
    "state": "IL",
    "session": "100th General Assembly",
    "year": "2017",
+   "identifier": "HB 1594",
+   "title": "EMPLOYMENT-TECH",
+   "role": null,
+   "date": "2018-11-15",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=1594&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-11-15",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB1594-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
    "identifier": "HR1017",
    "title": "COLLEGE COMPLETION RATES",
    "role": "cosponsor",
@@ -2513,6 +2533,26 @@
     }
    ],
    "key": "IL-HB5698-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 5769",
+   "title": "DRUGS-PRIOR AUTHORIZATION FORM",
+   "role": null,
+   "date": "2018-11-14",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=5769&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-11-14",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB5769-2017"
   },
   {
    "state": "IL",
@@ -3526,6 +3566,46 @@
   },
   {
    "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 2589",
+   "title": "REGIONAL DEVELOPMENT AUTHORITY",
+   "role": null,
+   "date": "2018-05-31",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=2589&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-31",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB2589-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 452",
+   "title": "TRUSTEES OF SCHOOLS-LYONS TWP",
+   "role": null,
+   "date": "2018-05-31",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=452&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-31",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB452-2017"
+  },
+  {
+   "state": "IL",
    "session": "100th",
    "year": "2018",
    "identifier": "SJR CA4",
@@ -3588,6 +3668,126 @@
    "state": "IL",
    "session": "100th General Assembly",
    "year": "2017",
+   "identifier": "SB 2447",
+   "title": "HFS-REPORT FROM MCO-ELECTRONIC",
+   "role": null,
+   "date": "2018-05-30",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=2447&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-30",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB2447-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 2481",
+   "title": "COURT OF CLAIMS AWARD LIMITS",
+   "role": null,
+   "date": "2018-05-30",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=2481&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-30",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB2481-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 2522",
+   "title": "TOLL TRANSPONDER-RENTAL CARS",
+   "role": null,
+   "date": "2018-05-30",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=2522&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-30",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB2522-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 2540",
+   "title": "GOVT ETHICS-STOP PAYMENT ORDER",
+   "role": null,
+   "date": "2018-05-30",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=2540&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-30",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB2540-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 2617",
+   "title": "APPRAISAL MANAGEMENT-FED REG",
+   "role": null,
+   "date": "2018-05-30",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=2617&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-30",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB2617-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 2641",
+   "title": "RENTAL CAR-DAMAGE WAIVER-VOID",
+   "role": null,
+   "date": "2018-05-30",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=2641&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-30",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB2641-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
    "identifier": "SB 2773",
    "title": "PROPERTY ASSESSED CLEAN ENERGY",
    "role": null,
@@ -3608,6 +3808,46 @@
    "state": "IL",
    "session": "100th General Assembly",
    "year": "2017",
+   "identifier": "SB 2838",
+   "title": "SCH CD-THIRD PARTY SUB TEACHER",
+   "role": null,
+   "date": "2018-05-30",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=2838&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-30",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB2838-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 2913",
+   "title": "DHFS-EXPEDITED LONG-TERM CARE",
+   "role": null,
+   "date": "2018-05-30",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=2913&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-30",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB2913-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
    "identifier": "SB 3062",
    "title": "IDPH-BONE MARROW REGISTRY",
    "role": null,
@@ -3623,6 +3863,46 @@
     }
    ],
    "key": "IL-SB3062-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 3179",
+   "title": "DHS&CILA-SERVICES-DEV DISABLED",
+   "role": null,
+   "date": "2018-05-30",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=3179&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-30",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB3179-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 3304",
+   "title": "LOCAL GVT-FIRE PROTECTION",
+   "role": null,
+   "date": "2018-05-30",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=3304&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-30",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB3304-2017"
   },
   {
    "state": "IL",
@@ -3668,6 +3948,26 @@
    "state": "IL",
    "session": "100th General Assembly",
    "year": "2017",
+   "identifier": "SB 904",
+   "title": "INS CD-CONT ED ADVISRY COUNCIL",
+   "role": null,
+   "date": "2018-05-30",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=904&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-30",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB904-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
    "identifier": "HR1025",
    "title": "PROGRESSIVE INCOME TAX-SUPPORT",
    "role": "cosponsor",
@@ -3688,6 +3988,66 @@
    "state": "IL",
    "session": "100th General Assembly",
    "year": "2017",
+   "identifier": "SB 2344",
+   "title": "SPECIAL EDUCATIONAL FACILITIES",
+   "role": null,
+   "date": "2018-05-29",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=2344&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-29",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB2344-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 2858",
+   "title": "TREASURER-PERMITTED INVESTMENT",
+   "role": null,
+   "date": "2018-05-29",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=2858&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-29",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB2858-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 3443",
+   "title": "NOTARY-SUSPENSION & REVOCATION",
+   "role": null,
+   "date": "2018-05-29",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=3443&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-29",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB3443-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
    "identifier": "SB 3466",
    "title": "SCH CD-TRUANT",
    "role": null,
@@ -3703,6 +4063,26 @@
     }
    ],
    "key": "IL-SB3466-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 3503",
+   "title": "COUNTIES CD-LACTATION ROOMS",
+   "role": null,
+   "date": "2018-05-29",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=3503&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-29",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB3503-2017"
   },
   {
    "state": "IL",
@@ -3743,6 +4123,66 @@
     }
    ],
    "key": "IL-SB2482-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 2514",
+   "title": "SMOKE FREE IL-CIVIL PENALTIES",
+   "role": null,
+   "date": "2018-05-28",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=2514&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-28",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB2514-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 2591",
+   "title": "AGR-RENEWABLE ENERGY FACILITY",
+   "role": null,
+   "date": "2018-05-28",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=2591&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-28",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB2591-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 2661",
+   "title": "TREASURER-DEPOSIT STATE MONEY",
+   "role": null,
+   "date": "2018-05-28",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=2661&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-28",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB2661-2017"
   },
   {
    "state": "IL",
@@ -3848,6 +4288,26 @@
    "state": "IL",
    "session": "100th General Assembly",
    "year": "2017",
+   "identifier": "SB 2541",
+   "title": "SCH CD-DEPT PUBLIC HEALTH-RULE",
+   "role": null,
+   "date": "2018-05-25",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=2541&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-25",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB2541-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
    "identifier": "SB 2907",
    "title": "STATE POLICE-RAP BACK SERVICE",
    "role": null,
@@ -3863,6 +4323,86 @@
     }
    ],
    "key": "IL-SB2907-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 2915",
+   "title": "JUV CT-EXPUNGE-CONFIDENTIAL",
+   "role": null,
+   "date": "2018-05-25",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=2915&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-25",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB2915-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 2958",
+   "title": "TAX LIEN-REAL PROPERTY",
+   "role": null,
+   "date": "2018-05-25",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=2958&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-25",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB2958-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 3015",
+   "title": "SCH CD-ASTHMA MEDICATION",
+   "role": null,
+   "date": "2018-05-25",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=3015&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-25",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB3015-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 3031",
+   "title": "GREEN BUILDINGS-REQUIREMENTS",
+   "role": null,
+   "date": "2018-05-25",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=3031&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-25",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB3031-2017"
   },
   {
    "state": "IL",
@@ -3908,6 +4448,46 @@
    "state": "IL",
    "session": "100th General Assembly",
    "year": "2017",
+   "identifier": "SB 3075",
+   "title": "MHDDAA-REPORTS-STATE-MENT&DEV",
+   "role": null,
+   "date": "2018-05-25",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=3075&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-25",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB3075-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 3394",
+   "title": "PROF LICENSING-VARIOUS-MIN AGE",
+   "role": null,
+   "date": "2018-05-25",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=3394&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-25",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB3394-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
    "identifier": "HR1071",
    "title": "RECOGNIZE-MEGAN BUGG",
    "role": "cosponsor",
@@ -3916,6 +4496,26 @@
    "source": "LegiScan",
    "votes": [],
    "key": "IL-HR1071-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 2578",
+   "title": "PEN CD-COOK-PAYEE",
+   "role": null,
+   "date": "2018-05-24",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=2578&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-24",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB2578-2017"
   },
   {
    "state": "IL",
@@ -3961,6 +4561,106 @@
    "state": "IL",
    "session": "100th General Assembly",
    "year": "2017",
+   "identifier": "SB 2642",
+   "title": "FIREARM CONTROL CARD-OFFICER",
+   "role": null,
+   "date": "2018-05-24",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=2642&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-24",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB2642-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 2675",
+   "title": "PROCUREMENT-HUBZONE CONTRACTS",
+   "role": null,
+   "date": "2018-05-24",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=2675&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-24",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB2675-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 4100",
+   "title": "NURSES-VIOLENCE PREVENTION",
+   "role": null,
+   "date": "2018-05-23",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=4100&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-23",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB4100-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 2298",
+   "title": "INDUSTRIAL HEMP ACT",
+   "role": null,
+   "date": "2018-05-23",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=2298&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-23",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB2298-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 2376",
+   "title": "COOK WATER INFRASTRUCTURE FUND",
+   "role": null,
+   "date": "2018-05-23",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=2376&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-23",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB2376-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
    "identifier": "SB 2491",
    "title": "MEDICAID-DENTAL HYGIENIST",
    "role": null,
@@ -3996,6 +4696,46 @@
     }
    ],
    "key": "IL-SB2226-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 2274",
+   "title": "PROP TX-WOODS-SPOUSAL TRANSFER",
+   "role": null,
+   "date": "2018-05-22",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=2274&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-22",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB2274-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 2424",
+   "title": "DIVERSION-FACILITY-BASED CARE",
+   "role": null,
+   "date": "2018-05-21",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=2424&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-21",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB2424-2017"
   },
   {
    "state": "IL",
@@ -4041,6 +4781,166 @@
    "state": "IL",
    "session": "100th General Assembly",
    "year": "2017",
+   "identifier": "SB 2609",
+   "title": "PSYCHOTROPIC-ELECTROCONVULSIVE",
+   "role": null,
+   "date": "2018-05-21",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=2609&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-21",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB2609-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 2615",
+   "title": "MORTGAGE LOAN ADVERTISEMENTS",
+   "role": null,
+   "date": "2018-05-21",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=2615&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-21",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB2615-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 2637",
+   "title": "FINANCE-BUILDING TRADE DATA",
+   "role": null,
+   "date": "2018-05-21",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=2637&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-21",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB2637-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 2877",
+   "title": "BARBER/COSMETOLOGY-EXAMINATION",
+   "role": null,
+   "date": "2018-05-21",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=2877&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-21",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB2877-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 3217",
+   "title": "FOIA-DHS EXEMPTION",
+   "role": null,
+   "date": "2018-05-21",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=3217&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-21",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB3217-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 3223",
+   "title": "DCFS-CHILD DEATH INVESTIGATION",
+   "role": null,
+   "date": "2018-05-21",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=3223&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-21",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB3223-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 2265",
+   "title": "MISSING PERSON WITH DISABILITY",
+   "role": null,
+   "date": "2018-05-18",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=2265&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-18",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB2265-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 2278",
+   "title": "MISSING PERSONS-VETERANS",
+   "role": null,
+   "date": "2018-05-18",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=2278&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-18",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB2278-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
    "identifier": "SB 2433",
    "title": "CURRENCY EXCHANGE - CHECKS",
    "role": null,
@@ -4076,6 +4976,26 @@
     }
    ],
    "key": "IL-SB2446-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 2513",
+   "title": "INS CD-CONT ED ADVISRY COUNCIL",
+   "role": null,
+   "date": "2018-05-18",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=2513&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-18",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB2513-2017"
   },
   {
    "state": "IL",
@@ -4148,6 +5068,26 @@
     }
    ],
    "key": "IL-SB1008-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 331",
+   "title": "REGULATION-TECH",
+   "role": null,
+   "date": "2018-05-17",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=331&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-17",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB331-2017"
   },
   {
    "state": "IL",
@@ -4258,6 +5198,106 @@
    "state": "IL",
    "session": "100th General Assembly",
    "year": "2017",
+   "identifier": "HB 1595",
+   "title": "EMPLOYMENT-TECH",
+   "role": null,
+   "date": "2018-04-27",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=1595&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-27",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB1595-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 4416",
+   "title": "TRANS NET PROVIDER-DRIVER APP",
+   "role": null,
+   "date": "2018-04-27",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=4416&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-27",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB4416-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 4424",
+   "title": "SOS-ID CARDS AND FEES",
+   "role": null,
+   "date": "2018-04-27",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=4424&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-27",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB4424-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 4607",
+   "title": "CRIM CD-CHILD-ANOTHER STATE",
+   "role": null,
+   "date": "2018-04-27",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=4607&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-27",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB4607-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 4650",
+   "title": "CONTROL SUB-PRESCRIP MONITOR",
+   "role": null,
+   "date": "2018-04-27",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=4650&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-27",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB4650-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
    "identifier": "HB 4658",
    "title": "SCH CD-MENTAL HEALTH AWARENESS",
    "role": null,
@@ -4273,6 +5313,126 @@
     }
    ],
    "key": "IL-HB4658-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 4659",
+   "title": "PEN CD-CHI POL-ANNUAL INCREASE",
+   "role": null,
+   "date": "2018-04-27",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=4659&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-27",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB4659-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 4736",
+   "title": "MEDICAL FRAGILE TECH DEPENDENT",
+   "role": null,
+   "date": "2018-04-27",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=4736&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-27",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB4736-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 4795",
+   "title": "SUBSTANCE USE DISORDER ACT",
+   "role": null,
+   "date": "2018-04-27",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=4795&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-27",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB4795-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 4883",
+   "title": "BARBER/COSMETOLOGY-EXAMINATION",
+   "role": null,
+   "date": "2018-04-27",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=4883&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-27",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB4883-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 5047",
+   "title": "PROBATE ACT TRANSFER CAREGIVER",
+   "role": null,
+   "date": "2018-04-27",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=5047&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-27",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB5047-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 5111",
+   "title": "BEHAVIORAL HLTH WORKFORCE",
+   "role": null,
+   "date": "2018-04-27",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=5111&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-27",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB5111-2017"
   },
   {
    "state": "IL",
@@ -4338,6 +5498,46 @@
    "state": "IL",
    "session": "100th General Assembly",
    "year": "2017",
+   "identifier": "HB 5463",
+   "title": "MHDDAA-HEALTH RISK SCREENING",
+   "role": null,
+   "date": "2018-04-27",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=5463&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-27",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB5463-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 5551",
+   "title": "COMMUNITY-INTEGRATED LIVING",
+   "role": null,
+   "date": "2018-04-27",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=5551&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-27",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB5551-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
    "identifier": "HB 5572",
    "title": "SCHOOL DISTRICT DEBT CONTROL",
    "role": null,
@@ -4353,6 +5553,26 @@
     }
    ],
    "key": "IL-HB5572-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 5588",
+   "title": "SCH CD-EVERY STUDENT SUCCEEDS",
+   "role": null,
+   "date": "2018-04-27",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=5588&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-27",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB5588-2017"
   },
   {
    "state": "IL",
@@ -4398,6 +5618,66 @@
    "state": "IL",
    "session": "100th General Assembly",
    "year": "2017",
+   "identifier": "HB 4191",
+   "title": "IMMUNITY-DOG & CAT-LOCKED CAR",
+   "role": null,
+   "date": "2018-04-26",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=4191&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-26",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB4191-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 4701",
+   "title": "PENCD-IMRF-DNST POL-START DATE",
+   "role": null,
+   "date": "2018-04-26",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=4701&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-26",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB4701-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 4742",
+   "title": "SCH CD-THIRD PARTY SUB TEACHER",
+   "role": null,
+   "date": "2018-04-26",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=4742&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-26",
+     "motion": "Third Reading in House",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB4742-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
    "identifier": "HB 4771",
    "title": "MEDICAID-LONG-TERM CARE-DOCS",
    "role": null,
@@ -4413,6 +5693,146 @@
     }
    ],
    "key": "IL-HB4771-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 4836",
+   "title": "MHDDSA-ONE'S OWN HOME-DEFINED",
+   "role": null,
+   "date": "2018-04-26",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=4836&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-26",
+     "motion": "Third Reading in House",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB4836-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 4887",
+   "title": "DCFS-YOUTH-NECESSARY DOCUMENTS",
+   "role": null,
+   "date": "2018-04-26",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=4887&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-26",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB4887-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 4949",
+   "title": "CONSUMER FRAUD-MENTAL HLTH ADS",
+   "role": null,
+   "date": "2018-04-26",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=4949&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-26",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB4949-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 5000",
+   "title": "DHS-INVESTIGATIVE REPORTS",
+   "role": null,
+   "date": "2018-04-26",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=5000&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-26",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB5000-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 5177",
+   "title": "PEN CD-CHI POL-SERVICE CREDIT",
+   "role": null,
+   "date": "2018-04-26",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=5177&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-26",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB5177-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 5303",
+   "title": "SHERIFF'S MERIT BD-DISCIPLINE",
+   "role": null,
+   "date": "2018-04-26",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=5303&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-26",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB5303-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 5558",
+   "title": "MHDD CD-GUARD&ADV COMM-CONTACT",
+   "role": null,
+   "date": "2018-04-26",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=5558&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-26",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB5558-2017"
   },
   {
    "state": "IL",
@@ -4478,6 +5898,26 @@
    "state": "IL",
    "session": "100th General Assembly",
    "year": "2017",
+   "identifier": "HB 4689",
+   "title": "FINANCE-ST AGENCY GRANT MAKING",
+   "role": null,
+   "date": "2018-04-25",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=4689&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-25",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB4689-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
    "identifier": "HB 5054",
    "title": "VEH CD-TOLL HGHWY-SPEED LIMITS",
    "role": null,
@@ -4538,6 +5978,26 @@
    "state": "IL",
    "session": "100th General Assembly",
    "year": "2017",
+   "identifier": "HB 4858",
+   "title": "INDUSTRY DEVELOPMNT ASSISTANCE",
+   "role": null,
+   "date": "2018-04-24",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=4858&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-24",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB4858-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
    "identifier": "HB 5141",
    "title": "CURRENCY EXCHANGE-PROPERTY",
    "role": null,
@@ -4578,6 +6038,86 @@
    "state": "IL",
    "session": "100th General Assembly",
    "year": "2017",
+   "identifier": "HB 5195",
+   "title": "SCH CD-TRANSPORTATION-HAZARD",
+   "role": null,
+   "date": "2018-04-24",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=5195&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-24",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB5195-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 5595",
+   "title": "FINANCE-BUILDING TRADE DATA",
+   "role": null,
+   "date": "2018-04-24",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=5595&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-24",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB5595-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 1830",
+   "title": "CRIM PRO-INFORMANT TESTIMONY",
+   "role": null,
+   "date": "2018-04-24",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=1830&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-24",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB1830-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 4665",
+   "title": "DIRECT SUPPORT PROFESSIONAL",
+   "role": null,
+   "date": "2018-04-23",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=4665&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-23",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB4665-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
    "identifier": "HB 5042",
    "title": "VEH CD-COURT ORDER RESCISSION",
    "role": null,
@@ -4593,6 +6133,146 @@
     }
    ],
    "key": "IL-HB5042-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 5251",
+   "title": "INS CD-LIFE HEALTH GUARANTY",
+   "role": null,
+   "date": "2018-04-23",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=5251&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-23",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB5251-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 5497",
+   "title": "CREDIT UNION-AUDIT/EMAIL",
+   "role": null,
+   "date": "2018-04-23",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=5497&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-23",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB5497-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 4661",
+   "title": "PEN CD-TRUSTEE ETHICS TRAINING",
+   "role": null,
+   "date": "2018-04-20",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=4661&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-20",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB4661-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 4936",
+   "title": "MHDDAA-DHS-MENTAL HLTH PROFESS",
+   "role": null,
+   "date": "2018-04-20",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=4936&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-20",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB4936-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 5109",
+   "title": "COMMUNITY BEHAV HEALTH CARE",
+   "role": null,
+   "date": "2018-04-20",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=5109&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-20",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB5109-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 5267",
+   "title": "VICTIMS COMPENSATION-RECORDS",
+   "role": null,
+   "date": "2018-04-20",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=5267&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-20",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB5267-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 5477",
+   "title": "ANIMAL SHELTER-TRANSFER REPORT",
+   "role": null,
+   "date": "2018-04-20",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=5477&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-20",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB5477-2017"
   },
   {
    "state": "IL",
@@ -4638,6 +6318,86 @@
    "state": "IL",
    "session": "100th General Assembly",
    "year": "2017",
+   "identifier": "HB 4508",
+   "title": "UTILITY-WATER & SEWER VALUE",
+   "role": null,
+   "date": "2018-04-19",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=4508&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-19",
+     "motion": "Third Reading in House",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB4508-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 5019",
+   "title": "COMPTROLLER-DEDUCT & VET PREF",
+   "role": null,
+   "date": "2018-04-19",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=5019&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-19",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB5019-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 5121",
+   "title": "COMPTROLLER-PAYROLL CERTIFY",
+   "role": null,
+   "date": "2018-04-19",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=5121&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-19",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB5121-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 5247",
+   "title": "SCH CD-REG APPRENTICE PROGRAM",
+   "role": null,
+   "date": "2018-04-19",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=5247&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-19",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB5247-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
    "identifier": "HB 5490",
    "title": "PENCD-DNST POL-CHIEF OF POLICE",
    "role": null,
@@ -4678,6 +6438,26 @@
    "state": "IL",
    "session": "100th General Assembly",
    "year": "2017",
+   "identifier": "SB 2273",
+   "title": "ELECTION CD-ELECTRONIC REGISTR",
+   "role": null,
+   "date": "2018-04-19",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=2273&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-19",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB2273-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
    "identifier": "HB 4397",
    "title": "STUDENT LOAN SERVICER-DEBT",
    "role": null,
@@ -4698,6 +6478,46 @@
    "state": "IL",
    "session": "100th General Assembly",
    "year": "2017",
+   "identifier": "HB 5206",
+   "title": "IDOT-INTERCITY RAIL SERVICES",
+   "role": null,
+   "date": "2018-04-13",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=5206&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-13",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB5206-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 5056",
+   "title": "VEH CD-VARIOUS",
+   "role": null,
+   "date": "2018-04-12",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=5056&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-12",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB5056-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
    "identifier": "HB 5057",
    "title": "STATE POLICE-TRUCK INSPECTION",
    "role": null,
@@ -4713,6 +6533,46 @@
     }
    ],
    "key": "IL-HB5057-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 4476",
+   "title": "VEH CD-NONRESIDENT-CITATIONS",
+   "role": null,
+   "date": "2018-04-11",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=4476&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-11",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB4476-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 4783",
+   "title": "WILDLIFE-YOUTH HUNT & TRAP",
+   "role": null,
+   "date": "2018-04-11",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=4783&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-04-11",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB4783-2017"
   },
   {
    "state": "IL",
@@ -4817,6 +6677,26 @@
    "state": "IL",
    "session": "100th General Assembly",
    "year": "2017",
+   "identifier": "HB 3920",
+   "title": "VEH CD-UNPAID CIVIL PENALTY",
+   "role": null,
+   "date": "2018-03-08",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=3920&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-03-08",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB3920-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
    "identifier": "HR0809",
    "title": "FENTANYL EXPOSURE",
    "role": "cosponsor",
@@ -4825,6 +6705,46 @@
    "source": "LegiScan",
    "votes": [],
    "key": "IL-HR0809-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 4212",
+   "title": "MISSING PERSONS-VETERANS",
+   "role": null,
+   "date": "2018-03-07",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=4212&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-03-07",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB4212-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 4383",
+   "title": "MCO-DISENROLLMENT REQUIREMENTS",
+   "role": null,
+   "date": "2018-03-07",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=4383&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-03-07",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB4383-2017"
   },
   {
    "state": "IL",
@@ -4845,6 +6765,26 @@
     }
    ],
    "key": "IL-HB4743-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 193",
+   "title": "ATTY GEN-WORKER PROTECT UNIT",
+   "role": null,
+   "date": "2018-02-28",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=193&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-02-28",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB193-2017"
   },
   {
    "state": "IL",
@@ -5082,6 +7022,26 @@
   },
   {
    "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 521",
+   "title": "GO BOND AUTHORIZATION",
+   "role": null,
+   "date": "2017-11-08",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=521&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-11-08",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB521-2017"
+  },
+  {
+   "state": "IL",
    "session": "100th",
    "year": "2017",
    "identifier": "SB 81",
@@ -5288,6 +7248,46 @@
    "state": "IL",
    "session": "100th General Assembly",
    "year": "2017",
+   "identifier": "HB 4117",
+   "title": "TRIGGER MOD; PRE PACK EXPLOSIV",
+   "role": null,
+   "date": "2017-10-26",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=4117&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-10-26",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "fail"
+    }
+   ],
+   "key": "IL-HB4117-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 1322",
+   "title": "SMHRF-PROVISIONAL LICENSES",
+   "role": null,
+   "date": "2017-10-25",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=1322&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-10-25",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB1322-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
    "identifier": "HB0040",
    "title": "ABORTION-VARIOUS",
    "role": "cosponsor",
@@ -5465,6 +7465,38 @@
     }
    ],
    "key": "IL-SB1933-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 1947",
+   "title": "SCH CD-CHRONIC ABSENT PUPILS",
+   "role": null,
+   "date": "2017-08-28",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=1947&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-08-16",
+     "motion": "Third Reading in House",
+     "option": "no",
+     "result": "fail"
+    },
+    {
+     "date": "2017-08-28",
+     "motion": "Third Reading in House",
+     "option": "no",
+     "result": "fail"
+    },
+    {
+     "date": "2017-08-28",
+     "motion": "Third Reading in House",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB1947-2017"
   },
   {
    "state": "IL",
@@ -6508,6 +8540,38 @@
    "state": "IL",
    "session": "100th General Assembly",
    "year": "2017",
+   "identifier": "HB 2537",
+   "title": "CHANGE OF NAME; DISSOLUTION",
+   "role": null,
+   "date": "2017-06-30",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=2537&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-15",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-06-30",
+     "motion": "Concurrence in House",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-06-30",
+     "motion": "Concurrence in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB2537-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
    "identifier": "SB1519",
    "title": "DJJ-PERSONNEL-QUALIFICATIONS",
    "role": "cosponsor",
@@ -6523,6 +8587,50 @@
     }
    ],
    "key": "IL-SB1519-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 2953",
+   "title": "RTA ACT-BIDDING THRESHOLD",
+   "role": null,
+   "date": "2017-06-29",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=2953&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-28",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-06-26",
+     "motion": "Concurrence in House",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-06-26",
+     "motion": "Concurrence in House",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-06-29",
+     "motion": "Concurrence in House",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-06-29",
+     "motion": "Concurrence in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB2953-2017"
   },
   {
    "state": "IL",
@@ -6563,6 +8671,78 @@
     }
    ],
    "key": "IL-SB1905-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 2185",
+   "title": "DHS-CONOR'S LAW",
+   "role": null,
+   "date": "2017-06-29",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=2185&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-06-29",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB2185-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 3745",
+   "title": "SCH CD-COMMUNITY PROGRAMS",
+   "role": null,
+   "date": "2017-06-28",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=3745&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-24",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-06-28",
+     "motion": "Concurrence in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB3745-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 760",
+   "title": "SCH CD-EAST PRAIRIE BONDING",
+   "role": null,
+   "date": "2017-06-28",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=760&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-05",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-06-28",
+     "motion": "Concurrence in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB760-2017"
   },
   {
    "state": "IL",
@@ -6679,6 +8859,32 @@
    "state": "IL",
    "session": "100th General Assembly",
    "year": "2017",
+   "identifier": "HB 3005",
+   "title": "DEPOSIT STATE MONEY-INVESTMENT",
+   "role": null,
+   "date": "2017-06-25",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=3005&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-05",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-06-25",
+     "motion": "Concurrence in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB3005-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
    "identifier": "HB 3060",
    "title": "BIRTH RECORDS-HOMELESS PERSONS",
    "role": null,
@@ -6700,6 +8906,162 @@
     }
    ],
    "key": "IL-HB3060-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 3488",
+   "title": "DISPOSITION OF REMAINS",
+   "role": null,
+   "date": "2017-06-25",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=3488&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-28",
+     "motion": "Third Reading in House",
+     "option": "no",
+     "result": "pass"
+    },
+    {
+     "date": "2017-06-25",
+     "motion": "Concurrence in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB3488-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 3741",
+   "title": "BEDBUG INSPECTION ACT",
+   "role": null,
+   "date": "2017-06-25",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=3741&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-25",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-06-25",
+     "motion": "Concurrence in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB3741-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 2641",
+   "title": "DISABILITIES TASK FORCE",
+   "role": null,
+   "date": "2017-06-24",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=2641&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-05",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-06-24",
+     "motion": "Concurrence in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB2641-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 2647",
+   "title": "VETERANS' SUICIDE TASK FORCE",
+   "role": null,
+   "date": "2017-06-24",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=2647&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-05",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-06-24",
+     "motion": "Concurrence in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB2647-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 370",
+   "title": "SCH CD-CHILD ABUSE HOTLINE",
+   "role": null,
+   "date": "2017-06-24",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=370&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-05",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-06-24",
+     "motion": "Concurrence in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB370-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 791",
+   "title": "VEH CD-ORDINANCE-AUTONOMOS VEH",
+   "role": null,
+   "date": "2017-06-24",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=791&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-07",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-06-24",
+     "motion": "Concurrence in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB791-2017"
   },
   {
    "state": "IL",
@@ -6744,6 +9106,32 @@
    "state": "IL",
    "session": "100th General Assembly",
    "year": "2017",
+   "identifier": "HB 305",
+   "title": "MUNI-PD COLLEGE REQUIREMENTS",
+   "role": null,
+   "date": "2017-06-23",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=305&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-02-22",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-06-23",
+     "motion": "Concurrence in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB305-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
    "identifier": "HR0234",
    "title": "ENVIRONMENTAL JUSTICE AGENDA",
    "role": "cosponsor",
@@ -6752,6 +9140,86 @@
    "source": "LegiScan",
    "votes": [],
    "key": "IL-HR0234-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 1353",
+   "title": "DHFS-PERSONAL NEEDS ALLOWANCE",
+   "role": null,
+   "date": "2017-05-31",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=1353&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-05-31",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB1353-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 1518",
+   "title": "QUICK-TAKE:KANE;MCHENRY COUNTY",
+   "role": null,
+   "date": "2017-05-31",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=1518&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-05-31",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB1518-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 1748",
+   "title": "COMMUNITY-INTEGRATED LIVING",
+   "role": null,
+   "date": "2017-05-31",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=1748&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-05-31",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB1748-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 1843",
+   "title": "PETITION-SPECIAL PROSECUTOR",
+   "role": null,
+   "date": "2017-05-31",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=1843&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-05-31",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB1843-2017"
   },
   {
    "state": "IL",
@@ -6777,6 +9245,46 @@
    "state": "IL",
    "session": "100th General Assembly",
    "year": "2017",
+   "identifier": "SB 1276",
+   "title": "CRIM PRO&CORR-UNFIT DEFENDANT",
+   "role": null,
+   "date": "2017-05-30",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=1276&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-05-30",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB1276-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 1319",
+   "title": "ADLT GUARDIANS-VIDEO HEARINGS",
+   "role": null,
+   "date": "2017-05-30",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=1319&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-05-30",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB1319-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
    "identifier": "SB 1400",
    "title": "HEALTH CARE WORKER REGISTRY",
    "role": null,
@@ -6792,6 +9300,46 @@
     }
    ],
    "key": "IL-SB1400-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 1429",
+   "title": "VEH CD-REMOTE STARTER",
+   "role": null,
+   "date": "2017-05-30",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=1429&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-05-30",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB1429-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 1439",
+   "title": "MISSING CHILD RPT-HOTLINE INFO",
+   "role": null,
+   "date": "2017-05-30",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=1439&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-05-30",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB1439-2017"
   },
   {
    "state": "IL",
@@ -6817,6 +9365,46 @@
    "state": "IL",
    "session": "100th General Assembly",
    "year": "2017",
+   "identifier": "SB 1720",
+   "title": "ANTI-WAGE THEFT-STATE CONTRACT",
+   "role": null,
+   "date": "2017-05-30",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=1720&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-05-30",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB1720-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 1795",
+   "title": "PROP TX-BLIGHT REDUCTION",
+   "role": null,
+   "date": "2017-05-30",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=1795&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-05-30",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB1795-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
    "identifier": "SB 1884",
    "title": "RESEARCH DOGS & CATS ADOPTION",
    "role": null,
@@ -6832,6 +9420,106 @@
     }
    ],
    "key": "IL-SB1884-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 2046",
+   "title": "INC TX-THRIVING YOUTH",
+   "role": null,
+   "date": "2017-05-30",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=2046&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-05-30",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB2046-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 318",
+   "title": "REGULATION-TECH",
+   "role": null,
+   "date": "2017-05-30",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=318&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-05-30",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB318-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 641",
+   "title": "ANIMAL CONTROL-FERAL CATS",
+   "role": null,
+   "date": "2017-05-30",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=641&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-05-30",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB641-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 647",
+   "title": "ABANDONED RESIDENTIAL PROPERTY",
+   "role": null,
+   "date": "2017-05-30",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=647&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-05-30",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB647-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 885",
+   "title": "INSTALLMENT SALES CONTRACTS",
+   "role": null,
+   "date": "2017-05-30",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=885&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-05-30",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB885-2017"
   },
   {
    "state": "IL",
@@ -6857,6 +9545,86 @@
    "state": "IL",
    "session": "100th General Assembly",
    "year": "2017",
+   "identifier": "SB 1446",
+   "title": "DEPOSIT STATE MONEY-INVESTMENT",
+   "role": null,
+   "date": "2017-05-29",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=1446&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-05-29",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB1446-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 910",
+   "title": "CNTY BOARD APPORTIONMENT PLAN",
+   "role": null,
+   "date": "2017-05-29",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=910&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-05-29",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB910-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 1223",
+   "title": "ACCELERATED PLACEMENT ACT",
+   "role": null,
+   "date": "2017-05-28",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=1223&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-05-28",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB1223-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 822",
+   "title": "VEH CD-MISCELLANEOUS",
+   "role": null,
+   "date": "2017-05-28",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=822&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-05-28",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB822-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
    "identifier": "SB 567",
    "title": "EMINENT DOMAIN-MACON/DECATUR",
    "role": null,
@@ -6877,6 +9645,66 @@
    "state": "IL",
    "session": "100th General Assembly",
    "year": "2017",
+   "identifier": "SB 626",
+   "title": "NURSING HOME-STAFFING-NURSES",
+   "role": null,
+   "date": "2017-05-26",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=626&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-05-26",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB626-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 67",
+   "title": "COLLABORATIVE PROCESS ACT",
+   "role": null,
+   "date": "2017-05-26",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=67&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-05-26",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB67-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 789",
+   "title": "HGHWY CD-MOTOR FUEL TAX",
+   "role": null,
+   "date": "2017-05-26",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=789&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-05-26",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB789-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
    "identifier": "HR0274",
    "title": "MEALS ON WHEELS - NO CUTS",
    "role": "cosponsor",
@@ -6885,6 +9713,26 @@
    "source": "LegiScan",
    "votes": [],
    "key": "IL-HR0274-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 1544",
+   "title": "DHFS-LONG TERM CARE CLAIMS",
+   "role": null,
+   "date": "2017-05-24",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=1544&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-05-24",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB1544-2017"
   },
   {
    "state": "IL",
@@ -6905,6 +9753,86 @@
     }
    ],
    "key": "IL-SB2028-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 69",
+   "title": "FAMILY LAW-CHILD SUPPORT",
+   "role": null,
+   "date": "2017-05-24",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=69&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-05-24",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB69-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 764",
+   "title": "SCH CD-CHILD ABUSE HOTLINE",
+   "role": null,
+   "date": "2017-05-24",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=764&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-05-24",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB764-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 931",
+   "title": "JUV CT-SHELTER PLACEMENTS",
+   "role": null,
+   "date": "2017-05-22",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=931&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-05-22",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB931-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 1647",
+   "title": "JUDICIAL PRIVACY-RETIRED JUDGE",
+   "role": null,
+   "date": "2017-05-19",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=1647&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-05-19",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB1647-2017"
   },
   {
    "state": "IL",
@@ -7041,6 +9969,26 @@
    "state": "IL",
    "session": "100th General Assembly",
    "year": "2017",
+   "identifier": "HB 2465",
+   "title": "SPECIALIZED MH REHAB-LICENSES",
+   "role": null,
+   "date": "2017-04-28",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=2465&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-28",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB2465-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
    "identifier": "HB 2545",
    "title": "SCH CD-SUICIDE PREVENTION",
    "role": null,
@@ -7121,6 +10069,46 @@
    "state": "IL",
    "session": "100th General Assembly",
    "year": "2017",
+   "identifier": "HB 2907",
+   "title": "DHFS-TELEMEDICINE-REQUIRMNTS",
+   "role": null,
+   "date": "2017-04-28",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=2907&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-28",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB2907-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 3223",
+   "title": "INS CD-MULTIPLE SCLEROSIS",
+   "role": null,
+   "date": "2017-04-28",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=3223&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-28",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB3223-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
    "identifier": "HB 3369",
    "title": "SCH CD-HIGH-SKILLED MANUFACTUR",
    "role": null,
@@ -7136,6 +10124,166 @@
     }
    ],
    "key": "IL-HB3369-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 3419",
+   "title": "EXPATRIATE CORP/FOREIGN HAVEN",
+   "role": null,
+   "date": "2017-04-28",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=3419&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-28",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB3419-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 3464",
+   "title": "PRIVATE SECURITY CONTRACTORS",
+   "role": null,
+   "date": "2017-04-28",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=3464&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-28",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB3464-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 3528",
+   "title": "REAL ESTATE LICENSE-CONT ED",
+   "role": null,
+   "date": "2017-04-28",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=3528&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-28",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB3528-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 3897",
+   "title": "TRAMPOLINE SAFETY ACT",
+   "role": null,
+   "date": "2017-04-28",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=3897&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-28",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB3897-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 649",
+   "title": "CRIM PRO-DHS PLACEMENT-DEFNDT",
+   "role": null,
+   "date": "2017-04-28",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=649&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-28",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB649-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 1914",
+   "title": "LOCAL GOVERNMENT-TECH",
+   "role": null,
+   "date": "2017-04-27",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=1914&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-27",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB1914-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 2453",
+   "title": "DOWNSTATE PUB TRANS FUNDS",
+   "role": null,
+   "date": "2017-04-27",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=2453&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-27",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB2453-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 2577",
+   "title": "REGULATION-TECH",
+   "role": null,
+   "date": "2017-04-27",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=2577&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-27",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB2577-2017"
   },
   {
    "state": "IL",
@@ -7161,6 +10309,26 @@
    "state": "IL",
    "session": "100th General Assembly",
    "year": "2017",
+   "identifier": "HB 2987",
+   "title": "PERSONNEL-INTERNSHIPS",
+   "role": null,
+   "date": "2017-04-27",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=2987&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-27",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB2987-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
    "identifier": "HB 3095",
    "title": "STATE POLICE-EDUCATION REQUIRE",
    "role": null,
@@ -7181,6 +10349,26 @@
    "state": "IL",
    "session": "100th General Assembly",
    "year": "2017",
+   "identifier": "HB 3293",
+   "title": "VEH CD-SCHOOLBUS-IDENTIFCATION",
+   "role": null,
+   "date": "2017-04-27",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=3293&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-27",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB3293-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
    "identifier": "HB 3407",
    "title": "FINANCE ACT-BONDS AND DEBT",
    "role": null,
@@ -7196,6 +10384,26 @@
     }
    ],
    "key": "IL-HB3407-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 3785",
+   "title": "PRIVATE EMPLOYMENT AGENCY",
+   "role": null,
+   "date": "2017-04-27",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=3785&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-27",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB3785-2017"
   },
   {
    "state": "IL",
@@ -7241,6 +10449,26 @@
    "state": "IL",
    "session": "100th General Assembly",
    "year": "2017",
+   "identifier": "HB 737",
+   "title": "CILA-REVOKED LICENSE-AGENCIES",
+   "role": null,
+   "date": "2017-04-27",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=737&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-27",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB737-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
    "identifier": "HR0346",
    "title": "RECOGNIZE - RON ORENT",
    "role": "cosponsor",
@@ -7249,6 +10477,46 @@
    "source": "LegiScan",
    "votes": [],
    "key": "IL-HR0346-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "SB 14",
+   "title": "PEN CD-CHI MUNI & LABOR",
+   "role": null,
+   "date": "2017-04-27",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=14&GAID=14&DocTypeID=SB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-27",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-SB14-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 3806",
+   "title": "DUI SERVICE PROVIDER-COMMITTEE",
+   "role": null,
+   "date": "2017-04-26",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=3806&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-26",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB3806-2017"
   },
   {
    "state": "IL",
@@ -7305,6 +10573,146 @@
   },
   {
    "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 2610",
+   "title": "VEH CD-INS-ELECTRONIC VERIFY",
+   "role": null,
+   "date": "2017-04-24",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=2610&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-24",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB2610-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 2723",
+   "title": "CIV PRO-NAME CHANGE; FELONS",
+   "role": null,
+   "date": "2017-04-24",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=2723&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-24",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB2723-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 2800",
+   "title": "PERINATAL HIV PREVENTION",
+   "role": null,
+   "date": "2017-04-24",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=2800&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-24",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB2800-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 2801",
+   "title": "MOTOR FUEL-MEASUREMENTS",
+   "role": null,
+   "date": "2017-04-24",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=2801&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-24",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB2801-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 742",
+   "title": "CILA-REVOKED LICENSE-DHS OIG",
+   "role": null,
+   "date": "2017-04-24",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=742&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-24",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB742-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 772",
+   "title": "ELECTRONIC RECYCLE-ACCREDIT",
+   "role": null,
+   "date": "2017-04-24",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=772&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-24",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB772-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 821",
+   "title": "REVENUE-ELECTRONIC FILING",
+   "role": null,
+   "date": "2017-04-24",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=821&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-24",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB821-2017"
+  },
+  {
+   "state": "IL",
    "session": "100th",
    "year": "2017",
    "identifier": "HR 294",
@@ -7315,6 +10723,26 @@
    "source": "Open States",
    "votes": [],
    "key": "IL-HR294-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 2383",
+   "title": "MHDDAA-STAFF ADM MEDS",
+   "role": null,
+   "date": "2017-04-05",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=2383&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-05",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB2383-2017"
   },
   {
    "state": "IL",
@@ -7335,6 +10763,26 @@
     }
    ],
    "key": "IL-HB2426-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 244",
+   "title": "PENALTIES-SCHOOL DEFINITION",
+   "role": null,
+   "date": "2017-04-05",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=244&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-05",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "fail"
+    }
+   ],
+   "key": "IL-HB244-2017"
   },
   {
    "state": "IL",
@@ -7400,6 +10848,106 @@
    "state": "IL",
    "session": "100th General Assembly",
    "year": "2017",
+   "identifier": "HB 3074",
+   "title": "FORFEITURE-OWNER STATEMENT",
+   "role": null,
+   "date": "2017-04-05",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=3074&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-05",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB3074-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 3322",
+   "title": "LAND SURVEYOR-SURVEYOR INTERN",
+   "role": null,
+   "date": "2017-04-05",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=3322&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-05",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB3322-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 3684",
+   "title": "FOOD SERVICE SANITATION CERT",
+   "role": null,
+   "date": "2017-04-05",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=3684&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-05",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB3684-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 3703",
+   "title": "IOWA MH-INVOLUNTARY ADMISSION",
+   "role": null,
+   "date": "2017-04-05",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=3703&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-05",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB3703-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 3718",
+   "title": "CRIM PRO-PROTECTIVE ORDERS",
+   "role": null,
+   "date": "2017-04-05",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=3718&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-05",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB3718-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
    "identifier": "HB 3907",
    "title": "SCH-LAW ENFORCEMENT DRILLS",
    "role": null,
@@ -7415,6 +10963,46 @@
     }
    ],
    "key": "IL-HB3907-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 706",
+   "title": "PHARMA DISPOSAL-DOCTORS-NURSES",
+   "role": null,
+   "date": "2017-04-05",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=706&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-05",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB706-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 3172",
+   "title": "VEH CD-VEH SAFETY TEST",
+   "role": null,
+   "date": "2017-04-04",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=3172&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-04",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB3172-2017"
   },
   {
    "state": "IL",
@@ -7440,6 +11028,106 @@
    "state": "IL",
    "session": "100th General Assembly",
    "year": "2017",
+   "identifier": "HB 2950",
+   "title": "SCH CD-ANTI-BULLY RESOURCES",
+   "role": null,
+   "date": "2017-03-30",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=2950&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-30",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB2950-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 3010",
+   "title": "NORTH SHORE WATER RECLAMATION",
+   "role": null,
+   "date": "2017-03-30",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=3010&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-30",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB3010-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 3040",
+   "title": "MILITARY AFFAIRS-STATE GUARD",
+   "role": null,
+   "date": "2017-03-30",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=3040&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-30",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB3040-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 3090",
+   "title": "BRAND ACT-ELECTRONIC FORMAT",
+   "role": null,
+   "date": "2017-03-30",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=3090&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-30",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB3090-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 3139",
+   "title": "SCH CD-CHRONIC ABSENT PUPILS",
+   "role": null,
+   "date": "2017-03-30",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=3139&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-30",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB3139-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
    "identifier": "HB 3212",
    "title": "HOMELESS MINOR-CONSENT;HOUSING",
    "role": null,
@@ -7460,6 +11148,26 @@
    "state": "IL",
    "session": "100th General Assembly",
    "year": "2017",
+   "identifier": "HB 3359",
+   "title": "FORCIBLE ENTRY ACTION-EVICTION",
+   "role": null,
+   "date": "2017-03-30",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=3359&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-30",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB3359-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
    "identifier": "HB 3469",
    "title": "VEH CD-POLICE&FIRE VEHS-SIREN",
    "role": null,
@@ -7475,6 +11183,26 @@
     }
    ],
    "key": "IL-HB3469-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 3507",
+   "title": "SCH CD-EXCUSED ABSENCE-MILITAR",
+   "role": null,
+   "date": "2017-03-30",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=3507&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-30",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB3507-2017"
   },
   {
    "state": "IL",
@@ -7533,6 +11261,66 @@
    "state": "IL",
    "session": "100th General Assembly",
    "year": "2017",
+   "identifier": "HB 2496",
+   "title": "PEN CD-SERS-DISABILITY",
+   "role": null,
+   "date": "2017-03-29",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=2496&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-29",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB2496-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 2595",
+   "title": "VEH CD-US COAST GUARD PLATES",
+   "role": null,
+   "date": "2017-03-29",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=2595&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-29",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB2595-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 2685",
+   "title": "WILDLIFE-TRAPPING-GREEN HIDES",
+   "role": null,
+   "date": "2017-03-29",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=2685&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-29",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB2685-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
    "identifier": "HB 481",
    "title": "NURSE AIDE REGISTRY-TRAINING",
    "role": null,
@@ -7573,6 +11361,26 @@
    "state": "IL",
    "session": "100th General Assembly",
    "year": "2017",
+   "identifier": "HB 618",
+   "title": "PEN CD-TRANSFER DNST POL-FIRE",
+   "role": null,
+   "date": "2017-03-29",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=618&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-29",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB618-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
    "identifier": "HB 3631",
    "title": "MINIMUM WAGE LAW BASEBALL",
    "role": null,
@@ -7591,6 +11399,26 @@
   },
   {
    "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 238",
+   "title": "LONG TERM CARE-ARBITRATION",
+   "role": null,
+   "date": "2017-03-21",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=238&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-21",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB238-2017"
+  },
+  {
+   "state": "IL",
    "session": "100th",
    "year": "2017",
    "identifier": "HR 113",
@@ -7601,6 +11429,86 @@
    "source": "Open States",
    "votes": [],
    "key": "IL-HR113-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 2407",
+   "title": "TWP SIZE-MUNI ANNEXATION",
+   "role": null,
+   "date": "2017-03-16",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=2407&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-16",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB2407-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 2408",
+   "title": "PROFESSION REGULATION-VARIOUS",
+   "role": null,
+   "date": "2017-03-16",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=2408&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-16",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB2408-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 2551",
+   "title": "STATE FIRE MARSHAL-GRANTS",
+   "role": null,
+   "date": "2017-03-16",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=2551&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-16",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB2551-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 2571",
+   "title": "FLAG DISPLAY-21 STAR US FLAG",
+   "role": null,
+   "date": "2017-03-16",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=2571&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-16",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB2571-2017"
   },
   {
    "state": "IL",
@@ -7626,6 +11534,46 @@
    "state": "IL",
    "session": "100th General Assembly",
    "year": "2017",
+   "identifier": "HB 2794",
+   "title": "VOCATIONAL ACADEMY-CHARTER SCH",
+   "role": null,
+   "date": "2017-03-16",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=2794&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-16",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB2794-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 3002",
+   "title": "INFECTIOUS DISEASE TESTING",
+   "role": null,
+   "date": "2017-03-16",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=3002&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-16",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB3002-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
    "identifier": "HB 3106",
    "title": "SUPREME COURT MARSHAL-POWERS",
    "role": null,
@@ -7646,6 +11594,86 @@
    "state": "IL",
    "session": "100th General Assembly",
    "year": "2017",
+   "identifier": "HB 3542",
+   "title": "FOSTER CHILDREN-RIGHTS",
+   "role": null,
+   "date": "2017-03-16",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=3542&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-16",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB3542-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 619",
+   "title": "FOIA-EXEMPTIONS",
+   "role": null,
+   "date": "2017-03-16",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=619&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-16",
+     "motion": "Third Reading in House",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB619-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 1772",
+   "title": "FINGERPRINT VENDOR EQUIP",
+   "role": null,
+   "date": "2017-03-15",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=1772&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-15",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB1772-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 2488",
+   "title": "SALE OF PLANT MATERIAL",
+   "role": null,
+   "date": "2017-03-15",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=2488&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-15",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB2488-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
    "identifier": "HB 2909",
    "title": "MEDICAID-EYEGLASSES-SURGERY",
    "role": null,
@@ -7661,6 +11689,146 @@
     }
    ],
    "key": "IL-HB2909-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 2957",
+   "title": "INS CD-SYNCHRONIZATION",
+   "role": null,
+   "date": "2017-03-15",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=2957&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-15",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB2957-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 3048",
+   "title": "RADIOACTIVE WASTE TASK GROUP",
+   "role": null,
+   "date": "2017-03-15",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=3048&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-15",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB3048-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 740",
+   "title": "CILA-EMERGENCY CONTACTS",
+   "role": null,
+   "date": "2017-03-15",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=740&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-15",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB740-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 769",
+   "title": "ILLINOIS STATE TROOPER DAY",
+   "role": null,
+   "date": "2017-03-15",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=769&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-15",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB769-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 528",
+   "title": "SEXUAL ASSAULT EVIDNC TRACKING",
+   "role": null,
+   "date": "2017-03-14",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=528&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-14",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB528-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 815",
+   "title": "PENCD-IMRF-FIREFIGHTER SLEP",
+   "role": null,
+   "date": "2017-03-09",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=815&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-09",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB815-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 300",
+   "title": "VEH CD-SOLICITATION ON ROADWAY",
+   "role": null,
+   "date": "2017-03-07",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=300&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-07",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB300-2017"
   },
   {
    "state": "IL",
@@ -7734,6 +11902,66 @@
     }
    ],
    "key": "IL-HB395-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 703",
+   "title": "INTERSTATE ADOPTIONS",
+   "role": null,
+   "date": "2017-02-23",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=703&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-02-23",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB703-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 741",
+   "title": "CILA-TEMPORARY PERMIT PERIOD",
+   "role": null,
+   "date": "2017-02-23",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=741&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-02-23",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB741-2017"
+  },
+  {
+   "state": "IL",
+   "session": "100th General Assembly",
+   "year": "2017",
+   "identifier": "HB 489",
+   "title": "ILLINOIS STATEHOOD DAY",
+   "role": null,
+   "date": "2017-02-16",
+   "url": "http://www.ilga.gov/legislation/BillStatus.asp?DocNum=489&GAID=14&DocTypeID=HB&SessionID=91&GA=100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-02-16",
+     "motion": "Third Reading in House",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "IL-HB489-2017"
   },
   {
    "state": "IL",

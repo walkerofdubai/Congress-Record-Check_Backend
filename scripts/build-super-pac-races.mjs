@@ -1,4 +1,5 @@
-// What each tracker's own super PACs (AIPAC's United Democracy Project; the crypto industry's Fairshake, Defend
+// What each tracker's own super PACs (the Pro-Israel Lobby's United Democracy Project, DMFI PAC, RJC Victory Fund, Elect
+// Chicago Women and Affordable Chicago Now; the crypto industry's Fairshake, Defend
 // American Jobs, Protect Progress and Fellowship PAC; the AI industry's Leading the Future network) spent in this
 // cycle's races, primaries and generals: for and against each candidate, with every other candidate in those races, so
 // each profile can show what a tracker's super PACs spent to help them win (for them, and against their opponents in

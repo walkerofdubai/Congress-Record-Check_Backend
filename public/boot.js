@@ -1,5 +1,8 @@
+import {setEmployerIndustries} from './employer-type.js';
 import {RecordLive} from './live.js';
 window.RecordLive=RecordLive;
+// A portrait that fails to load is removed so the initials show. (Done here, not in an onerror attribute, because the site's security headers block inline handlers.)
+document.addEventListener('error',e=>{const t=e.target;if(t&&t.tagName==='IMG'&&t.hasAttribute('data-drop-on-error'))t.remove();},true);
 try {
   const history=fetch('/funder-history.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
   const portraits=fetch('/portraits/index.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
@@ -13,7 +16,12 @@ try {
   const elect=fetch('/members-elect.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
   // Who won each House seat in 2026 (public/house-seats.json, npm run house:seats), for the home page's House from Jan. 3.
   const houseSeats=fetch('/house-seats.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
+  // A president's scored bills signed or vetoed, found each week (scripts/exec-actions.mjs, since Dec. 10, 2026).
+  const execActions=fetch('/exec-actions.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
   const execTrades=fetch('/exec-trades.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
+  const execGifts=fetch('/exec-gifts.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
+  const execHold=fetch('/exec-holdings.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
+  const execMoney=fetch('/president-money.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
   const voteParty=fetch('/vote-party.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
   const attendance=fetch('/attendance.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
   const getItDone=fetch('/get-it-done.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
@@ -32,6 +40,8 @@ try {
   // What members-elect and others did in a state legislature, tagged to the questions (scripts/state-acts.mjs).
   const questionState=fetch('/question-state.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
   const statePvp=fetch('/state-pvp.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
+  // Who served in a state legislature before Congress (scripts/state-service.mjs, since Dec. 6, 2026), for the profiles.
+  const stateService=fetch('/state-service.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
   // Each profile's promises to voters and whether they kept them (scripts/build-promises.mjs), for Trustworthy.
   const promises=fetch('/promises.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
   const corporatePacs=fetch('/corporate-pacs.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
@@ -45,9 +55,25 @@ try {
   const nonprofits=fetch('/nonprofits.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
   // Who lobbied on each scored Working Families First bill (scripts/build-lobbied-bills.mjs), for Lobbied Bills.
   const lobbied=fetch('/lobbied-bills.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
+  // The basic profiles' business donors (scripts/build-business-donors.mjs), for Corporation Compromised.
+  const businessDonors=fetch('/business-donors.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
+  // Who lobbied on each bill and how its sponsor was funded (scripts/bill-influence.mjs, since Dec. 6, 2026).
+  const billInfluence=fetch('/bill-influence.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
+  // Whose legal record was checked automatically with no case found (scripts/legal-check.mjs, since Dec. 3, 2026).
+  const topIssues=fetch('/top-issues.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
+  const groupLean=fetch('/group-lean.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
+  const pacLean=fetch('/pac-lean.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
+  const moneyPeriods=fetch('/money-periods.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
+  const donorPeriods=fetch('/donor-periods.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
+  const employerDonors=fetch('/employer-donors.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
+  const employerIndustries=fetch('/employer-industries.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
+  const legalChecks=fetch('/legal-checks.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
+  // How many documents in the Justice Department's Epstein files name each person (scripts/epstein-count.mjs, since Dec. 18, 2026).
+  const epstein=fetch('/epstein-mentions.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
   const response=await fetch('/research.json',{cache:'no-cache'});
   if(!response.ok)throw new Error('Research file unavailable');
   window.DATA=await response.json();
+  {const {expandPacNames}=await import('./pac-types.js');expandPacNames(window.DATA);}
   window.FUNDHIST=await history;
   window.PORTRAITS=(await portraits)?.people||{};
   window.COMMITTEES=(await committees)||{committees:{},people:{}};
@@ -56,6 +82,8 @@ try {
   window.INTEGRITYLOG=(await integrityLog)?.entries||[];
   window.SCOREMIGRATIONS=(await presentationLog)?.entries||[];
   window.EXEC_TRADES=await execTrades;
+  {const {attachPresidentFiles}=await import('./scoring.js');const mm=await execMoney,hh=await execHold,gg=await execGifts;attachPresidentFiles(DATA.featured,{trades:window.EXEC_TRADES,money:mm,holdings:hh,gifts:gg});}
+  {const ea=await execActions;window.EXEC_ACTIONS=ea;if(ea){const {attachExecActions}=await import('./scoring.js');attachExecActions(DATA.featured,ea);}}
   window.VOTE_PARTY=(await voteParty)?.votes||null;
   window.ATTENDANCE=await attendance;
   window.GET_IT_DONE=await getItDone;
@@ -68,12 +96,24 @@ try {
   window.SUPER_PAC_RACES=await superPacRaces;
   window.NEWS=await news;
   window.NONPROFITS=await nonprofits;
+  window.LEGAL_CHECKS=await legalChecks;
+  window.EPSTEIN=await epstein;
+  window.TOP_ISSUES=await topIssues;
+  window.EMPLOYER_DONORS=await employerDonors;
+  setEmployerIndustries(await employerIndustries);
+  window.DONOR_PERIODS=await donorPeriods;
+  window.MONEY_PERIODS=await moneyPeriods;
+  window.GROUP_LEAN=await groupLean;
+  window.PAC_LEAN=await pacLean;
   window.LOBBIED=await lobbied;
+  window.BUSINESS_DONORS=await businessDonors;
+  window.BILL_INFLUENCE=await billInfluence;
   window.QUESTIONS=(await questions)||{questions:[],categories:[]};
   window.QSTANCES=(await questionStances)||{people:{},coded:{}};
   window.QSTATEMENTS=(await questionStatements)||{people:{}};
   window.QSTATE=(await questionState)||{people:{}};
   window.STATE_PVP=(await statePvp)||{bills:{},people:{}};
+  window.STATE_SERVICE=(await stateService)||{people:{}};
   window.PROMISES=(await promises)||{people:{}};
   for(const p of [...(DATA.members||[]),...(DATA.cands||[]),...(DATA.featured||[])])p.promises=window.PROMISES.people?.[p.id]||[];
   const sen=await senate;window.SENATE=sen?.senators||[];for(const p of window.SENATE)p.promises||=window.PROMISES.people?.[p.id]||[];window.SENATE_INFO=sen?{checked:sen.checked,source:sen.source,congress:sen.congress,lost:sen.lostSeats||[]}:null;

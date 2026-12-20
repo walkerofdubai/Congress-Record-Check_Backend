@@ -84,7 +84,7 @@ function lookoutRow(items,fx,y0,fw){
  * trackers ([{key, name, card (a shorter label for the card, when the name is long), emoji (its icon, with the mark as a
  * small badge; without it, the mark alone), status: 'took'|'none'|'waiting', total, superPac: {for, against}|null}]), grades, reviewedAt. */
 export function renderScorecardSvg(model,portraitDataUrl=''){
-  const p=PALETTES[model.party]||PALETTES.I,portrait=cleanImage(portraitDataUrl),name=String(model.name||'Public Ledger profile');
+  const p=PALETTES[model.party]||PALETTES.I,portrait=cleanImage(portraitDataUrl),name=String(model.name||'CivicTrace profile');
   const raw=Array.isArray(model.grades)?model.grades:[];
   const grades=LABELS.map((label,i)=>({label,...(raw[i]||{}),value:finite(raw[i]?.value)?Math.max(0,Math.min(100,raw[i].value)):null}));
   const W=1000,L={x:28,w:372},R={x:416,w:556};
@@ -93,7 +93,7 @@ export function renderScorecardSvg(model,portraitDataUrl=''){
   // Top strip: the site's name.
   const top=`<rect x="0" y="0" width="${W}" height="56" fill="${PAPER}"/><path d="M0 56H${W}" stroke="${INK}" stroke-width="3"/>
     <path d="M28 16h22M30 21h18M32 25v13M39 25v13M46 25v13M28 40h22" fill="none" stroke="${INK}" stroke-width="3"/>
-    ${text('PUBLIC LEDGER',62,37,{size:20,color:INK,weight:700,width:30,family:MONO})}
+    ${text('CIVICTRACE',62,37,{size:20,color:INK,weight:700,width:30,family:MONO})}
     ${text('FOLLOW THE MONEY. CHECK THE RECORD.',972,36,{size:13,color:SUB,width:60,family:MONO,anchor:'end'})}`;
   // Row 1: the photo; their name; the five grades.
   const photo=`${box(L.x,76,L.w,476,INK)}
@@ -181,13 +181,13 @@ export function renderScorecardSvg(model,portraitDataUrl=''){
     ${text('SEE THE EVIDENCE, NOT JUST THE LETTER.',L.x+24,nt,{size:24,color:INK,weight:700,width:60,family:SANS})}
     ${text(`${!model.reviewedAt?'':/not reviewed/i.test(model.reviewedAt)?'Research not reviewed yet. ':'Research reviewed: '+model.reviewedAt+'. '}Based on reviewed records; coverage varies. A grade is not a clearance. Missing data is not zero.`,L.x+24,nt+40,{size:15,color:SUB,width:94,max:2,lineHeight:20,family:MONO})}`;
   const bottom=`<rect x="0" y="${by}" width="${W}" height="54" fill="${PAPER}"/><path d="M0 ${by}H${W}" stroke="${INK}" stroke-width="3"/>
-    ${F?`${text(`PUBLIC LEDGER · ${!model.reviewedAt?'':/not reviewed/i.test(model.reviewedAt)?'RESEARCH NOT REVIEWED YET':'RESEARCH REVIEWED: '+String(model.reviewedAt).toUpperCase()}`,28,by+32,{size:12,color:INK,weight:700,width:70,family:MONO})}${text('A GRADE IS NOT A CLEARANCE. MISSING DATA IS NOT ZERO.',972,by+32,{size:12,color:SUB,width:70,family:MONO,anchor:'end'})}`
-      :`${text('PUBLIC LEDGER',28,by+32,{size:13,color:INK,weight:700,width:30,family:MONO})}${text('FOLLOW THE EVIDENCE',972,by+32,{size:13,color:SUB,width:30,family:MONO,anchor:'end'})}`}`;
+    ${F?`${text(`CIVICTRACE · ${!model.reviewedAt?'':/not reviewed/i.test(model.reviewedAt)?'RESEARCH NOT REVIEWED YET':'RESEARCH REVIEWED: '+String(model.reviewedAt).toUpperCase()}`,28,by+32,{size:12,color:INK,weight:700,width:70,family:MONO})}${text('A GRADE IS NOT A CLEARANCE. MISSING DATA IS NOT ZERO.',972,by+32,{size:12,color:SUB,width:70,family:MONO,anchor:'end'})}`
+      :`${text('CIVICTRACE',28,by+32,{size:13,color:INK,weight:700,width:30,family:MONO})}${text('FOLLOW THE EVIDENCE',972,by+32,{size:13,color:SUB,width:30,family:MONO,anchor:'end'})}`}`;
   const desc=[`Raised ${amount(model.raised)}, cash on hand ${amount(model.cash)}, spent ${amount(model.spent)}`,...(wealth.length?[wealth.map(x=>`${x.label} ${x.value||'Not read yet'}`).join(', ')]:[]),
     ...lists.map(x=>`${x.title}: ${(x.items||[]).map(it=>`${it.label} (${it.status==='yes'?'yes':it.status==='partly'?`${it.parts.filter(p=>p.status==='yes').length} of ${it.parts.length}: ${it.why}`:it.status==='waiting'?'not read yet':'no'})`).join(', ')||x.empty||'none on file'}`),
     ...grades.map(g=>`${g.label}: ${g.value===null?'Not graded yet':gradeMark(g.value)+' '+pct1(g.value)}`)].join('. ');
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-labelledby="title desc">
-    <title id="title">${xml(name)} — Public Ledger report card</title>
+    <title id="title">${xml(name)} — CivicTrace report card</title>
     <desc id="desc">${xml(desc)}. Reporting periods and evidence coverage are shown on the card.</desc>
     <defs><clipPath id="photo"><rect x="${L.x}" y="76" width="${L.w}" height="476" rx="12"/></clipPath></defs>
     <rect width="${W}" height="${H}" fill="${p.accent}"/>${top}${photo}${who}${gradesBox}${listBox}${stats}${fund}${note}${bottom}
@@ -241,11 +241,11 @@ export function openScorecard(model){
   download.addEventListener('click',()=>{
     if(!downloadReady)return;
     const url=URL.createObjectURL(new Blob([svg],{type:'image/svg+xml;charset=utf-8'})),link=document.createElement('a');
-    link.href=url;link.download=`public-ledger-${String(model.id||'profile').replace(/[^a-z0-9_-]/gi,'')||'profile'}-scorecard.svg`;document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);status.textContent='Scorecard downloaded as SVG. It includes the reporting period and coverage notes.';
+    link.href=url;link.download=`civictrace-${String(model.id||'profile').replace(/[^a-z0-9_-]/gi,'')||'profile'}-scorecard.svg`;document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);status.textContent='Scorecard downloaded as SVG. It includes the reporting period and coverage notes.';
   });
   dialog.querySelector('[data-action="share"]').addEventListener('click',async()=>{
     const url=new URL(location.href);url.hash=encodeURIComponent(String(model.id||''));
-    const info={title:`${model.name||'Profile'} — Public Ledger`,text:'Follow the evidence behind the report card.',url:url.href};
+    const info={title:`${model.name||'Profile'} — CivicTrace`,text:'Follow the evidence behind the report card.',url:url.href};
     try{if(navigator.share){await navigator.share(info);status.textContent='Profile shared.';return;}}
     catch(error){if(error.name==='AbortError'){status.textContent='Sharing cancelled.';return;}}
     try{await navigator.clipboard.writeText(url.href);status.textContent='Profile link copied. Personalized match scores depend on each visitor’s priorities.';}

@@ -20,7 +20,8 @@ test('stocks owned: individual stocks only, at the middle of each range; a blind
   const bt=cardWealth({'net-worth-senate':annual({assets:[{name:'Qualified Blind Trust',type:'Trust',value:'$1,000,001 - $5,000,000'}]})},{cycle:2026});
   assert.equal(bt.stocks.blindTrust,true);
   const open=cardWealth({'net-worth-senate':annual({assets:[{name:'Apple Inc.',type:'Stock',value:'Over $50,000,000'}]})},{cycle:2026});
-  assert.equal(open.stocks.value,null);assert.match(open.stocks.why,/open-ended/);
+  // an open-ended value counts at its floor and the total is a minimum (Rule 1, Dec. 9, 2026)
+  assert.deepEqual([open.stocks.value,open.stocks.atLeast,open.stocks.why],[50_000_001,true,null]);
 });
 test('stock trades: this cycle\'s, with those reported more than 45 days after the trade',()=>{
   const rows=[trade('a','2025-03-01','2025-03-20'),trade('b','2025-06-01','2025-09-01'),trade('c','2024-11-01','2024-11-10')];
@@ -57,4 +58,13 @@ test('a report that couldn\'t be read is never a $0 net worth, on the card or as
   assert.deepEqual(w.netWorth.was,{year:2023,low:800000,high:2000000},'an unreadable year is skipped');
   const app=(await import('node:fs')).readFileSync(new URL('../public/app.js',import.meta.url),'utf8');
   assert.match(app,/:nw\?\.unreadable\?na\('Can\\'t read','Net worth'/);
+});
+
+test('the Rankings page grades Big Money Independence from the same campaign totals the home cards use',async()=>{
+  const app=(await import('node:fs')).readFileSync(new URL('../public/app.js',import.meta.url),'utf8');
+  const rank=app.slice(app.indexOf('function rankRows('),app.indexOf('function profileLocation('));
+  assert.match(rank,/refreshedCamp\(s,cards\?\.\[s\.id\]\?\.campaign\)/,'a basic profile takes its campaign totals from the refresh');
+  assert.match(rank,/unbought\(p,\{\.\.\.unboughtInputs\(p\)/);
+  assert.match(rank,/loadCards\(\)/,'the page loads the refresh\'s records');
+  assert.match(rank,/rows=rankRows\(fin,cards\)/);
 });

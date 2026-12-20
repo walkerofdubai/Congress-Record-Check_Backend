@@ -203,15 +203,18 @@ export function insiderTrading(rows,{covered=true,inDonors=0,why='No trading dat
 
 // Stock Disclosure Dodger Index: late or missing trade reports (required), and annual financial disclosures filed after
 // their due date. annual: [{year, due, filed}] from the reviewed research; when there are none the trade part counts alone.
-export function disclosureDodger(rows,annual=[],{covered=true,why='No trading data'}={}){
+// counts (a president, since Dec. 15, 2026): {n, late}, the trades dated and their late ones, from the OGE reports' summary
+// (public/exec-trades.json) when the trades themselves aren't listed one by one.
+export function disclosureDodger(rows,annual=[],{covered=true,why='No trading data',counts=null}={}){
   rows=rows||[];annual=annual||[];
   if(!covered)return {index:null,why,n:0,parts:null};
   const lateAnnual=annual.filter(a=>!a.filed||(a.due&&a.filed>a.due)).length;
-  const parts={trades:rows.length?pct(rows.filter(r=>r.late).length,rows.length):null,annual:annual.length?pct(lateAnnual,annual.length):null};
+  const nTrades=counts?counts.n:rows.length,nLate=counts?counts.late:rows.filter(r=>r.late).length;
+  const parts={trades:nTrades?pct(nLate,nTrades):null,annual:annual.length?pct(lateAnnual,annual.length):null};
   if(parts.trades==null)return {index:null,why:'No trades',n:annual.length,parts};
-  if(rows.length+annual.length<DODGER.minFilings)return {index:null,why:'Not enough data',n:rows.length+annual.length,parts};
+  if(nTrades+annual.length<DODGER.minFilings)return {index:null,why:'Not enough data',n:nTrades+annual.length,parts};
   const W=DODGER.weights,use=Object.keys(W).filter(k=>parts[k]!=null),w=use.reduce((t,k)=>t+W[k],0);
-  return {index:round1(use.reduce((t,k)=>t+W[k]*parts[k],0)/w),why:null,n:rows.length+annual.length,late:rows.filter(r=>r.late).length,lateAnnual,parts};
+  return {index:round1(use.reduce((t,k)=>t+W[k]*parts[k],0)/w),why:null,n:nTrades+annual.length,late:nLate,lateAnnual,parts};
 }
 
 // Blind trusts and divestment (step 8), from the reviewed research: holdings {status, since, src, note}.

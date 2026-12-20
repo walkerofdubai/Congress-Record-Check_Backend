@@ -63,8 +63,11 @@ export function addWaiting(research,decisions){
   return n;
 }
 // The verdict taken with no one reviewing: the draft, for a sure item only (null leaves it in the queue, not counted).
+// Rule 1 (since Dec. 16, 2026, the owner's call): a floor remark made the day of the vote or the day before is shown as said
+// in debate and not scored, so it takes the draft for any verdict but a "broken" or "changed" one, which a person sees first.
 export function autoVerdict(item){
   const v=item?.draft?.assessment;
+  if(item?.debate&&['consistent','partial','pending','unclear'].includes(v))return v;
   return item?.confidence==='high'&&!item.debate&&['consistent','partial','contradiction','changed'].includes(v)?v:null;
 }
 export function card(item,i,n){

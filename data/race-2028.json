@@ -1,0 +1,357 @@
+{
+ "note": "The 2028 presidential race page (#race-2028). Filed comes from the FEC by itself (npm run race:2028, Rule 1). Considering and Media speculated are listed here by hand, each with a dated source: Considering needs the person's own words that they are weighing a run, or an exploratory committee (Rule 2). Media speculated needs a news outlet naming them (Rule 3), never their own words. Someone who says they won't run goes in 'off'. Starting list: Wikipedia's 2028 Democratic, Republican and third-party primary pages, read Dec. 9, 2026. Rules: docs/RACE_2028.md.",
+ "checked": "2026-12-10",
+ "considering": [
+  {
+   "party": "D",
+   "name": "Mark Kelly",
+   "id": "kelly",
+   "role": "U.S. Senator, Arizona",
+   "quote": "I am thinking about it, I'm considering it.",
+   "date": "2026-10-28",
+   "source": "Deseret News",
+   "url": "https://www.deseret.com/politics/2026/10/28/mark-kelly-make-decision-on-presidential-run/"
+  },
+  {
+   "party": "D",
+   "name": "Elissa Slotkin",
+   "id": "slotkin",
+   "role": "U.S. Senator, Michigan",
+   "quote": "I'm looking at it seriously, but I haven't made any decisions.",
+   "date": "2026-11",
+   "source": "Michigan Public",
+   "url": "https://www.michiganpublic.org/politics-government/2026-11-17/slotkin-seriously-considering-presidential-bid-says-decision-could-come-soon"
+  },
+  {
+   "party": "D",
+   "name": "Ro Khanna",
+   "id": "khanna",
+   "role": "U.S. Representative, California",
+   "quote": "Of course there is!",
+   "context": "asked on Meet the Press if there's a lane for him",
+   "date": "2026-11-29",
+   "source": "International Business Times",
+   "url": "https://www.ibtimes.com/ro-khanna-2028-presidential-bid-3810282"
+  },
+  {
+   "party": "D",
+   "name": "Gavin Newsom",
+   "role": "Governor of California",
+   "quote": "He's coming after me because I'm considering running for president.",
+   "date": "2026-08",
+   "source": "Washington Post, via the Inquirer",
+   "url": "https://www.inquirer.com/politics/nation/democratic-presidential-contenders-2028-20260813.html"
+  },
+  {
+   "party": "D",
+   "name": "Pete Buttigieg",
+   "role": "Former U.S. Transportation Secretary",
+   "quote": "It's just something that you really sit with and take seriously.",
+   "date": "2026-08-03",
+   "source": "Newsweek",
+   "url": "https://newsweek.com/buttigieg-says-hes-leaning-toward-2028-heres-what-the-numbers-say-12279632"
+  },
+  {
+   "party": "D",
+   "name": "Ruben Gallego",
+   "id": "gallego",
+   "role": "U.S. Senator, Arizona",
+   "quote": "We're thinking about it, right?",
+   "date": "2026-07-24",
+   "source": "KTAR News",
+   "url": "https://ktar.com/arizona-politics-news/ruben-gallego-presidential-potential/5891969/"
+  },
+  {
+   "party": "D",
+   "name": "Don Lemon",
+   "role": "Political commentator",
+   "quote": "I actually think I would be a really good president.",
+   "context": "will decide \"closer to 2027 or 2028\"",
+   "date": "2026-07",
+   "source": "Fox News",
+   "url": "https://foxnews.com/media/don-lemon-reveals-totally-serious-considering-presidential-run"
+  },
+  {
+   "party": "D",
+   "name": "Rahm Emanuel",
+   "role": "Former U.S. Ambassador to Japan",
+   "quote": "If I was thinking of doing it, which I am, I'm not announcing it here.",
+   "date": "2026-05-29",
+   "source": "NHPR / WBUR",
+   "url": "https://www.nhpr.org/politics/2026-05-30/rahm-emanuel-mulling-2028-run-for-president"
+  },
+  {
+   "party": "D",
+   "name": "Kamala Harris",
+   "role": "Former Vice President",
+   "quote": "I may or I may not. I have not decided.",
+   "date": "2025-10-17",
+   "source": "AP, via OPB",
+   "url": "https://www.opb.org/article/2025/10/25/kamala-harris-leaves-door-open-president"
+  },
+  {
+   "party": "D",
+   "name": "Andy Beshear",
+   "role": "Governor of Kentucky",
+   "quote": "I'm going to think about whether I'm that candidate or whether someone else is.",
+   "date": "2025-07-06",
+   "source": "CNN, via Fox News",
+   "url": "https://www.foxnews.com/media/gov-beshear-weighing-2028-democratic-bid-presidency"
+  },
+  {
+   "party": "R",
+   "name": "JD Vance",
+   "role": "Vice President",
+   "quote": "I'll be all in on whatever that decision is.",
+   "context": "will decide \"sometime next year\"",
+   "date": "2026-11",
+   "source": "Fox News interview, via BBC",
+   "url": "https://www.bnewso.com/2026/11/vance-says-he-will-decide-sometime-next.html"
+  },
+  {
+   "party": "R",
+   "name": "Ted Cruz",
+   "id": "cruz",
+   "role": "U.S. Senator, Texas",
+   "quote": "It's no secret that I want to be president.",
+   "context": "asked if he'll run: \"Time will tell\"",
+   "date": "2026-08-26",
+   "source": "Texas Tribune",
+   "url": "https://www.texastribune.org/2026/08/26/ted-cruz-greg-abbott-president-texas-dan-patrick-podcast/"
+  },
+  {
+   "party": "R",
+   "name": "Josh Hawley",
+   "id": "hawley",
+   "role": "U.S. Senator, Missouri",
+   "quote": "I'm just trying to think through what my part is.",
+   "date": "2026-12-02",
+   "source": "KSHB",
+   "url": "https://www.kshb.com/news/local-news/missouri/kansas-city/sen-josh-hawley-says-hes-considering-a-2028-presidential-run-after-midterm-results"
+  },
+  {
+   "party": "R",
+   "name": "Don Bacon",
+   "id": "bacon",
+   "role": "U.S. Representative, Nebraska",
+   "quote": "I haven't committed to it.",
+   "context": "his wife will have a say",
+   "date": "2026-11-19",
+   "source": "WOWT",
+   "url": "https://www.wowt.com/2026/11/19/nebraska-rep-don-bacon-weighing-presidential-run-plans-take-message-iowa-new-hampshire/"
+  },
+  {
+   "party": "R",
+   "name": "Rand Paul",
+   "id": "paul",
+   "role": "U.S. Senator, Kentucky",
+   "quote": "The Republican primary electorate's probably more with me than with the rest of them.",
+   "date": "2026-09",
+   "source": "AP",
+   "url": "https://adn.com/nation-world/2026/09/22/republicans-start-making-moves-to-challenge-jd-vance-for-2028-nomination"
+  },
+  {
+   "party": "R",
+   "name": "John Kennedy",
+   "id": "kennedy",
+   "role": "U.S. Senator, Louisiana",
+   "quote": "If a bunch of goobers run for president, then I reserve the right to run.",
+   "date": "2026-09",
+   "source": "AP",
+   "url": "https://adn.com/nation-world/2026/09/22/republicans-start-making-moves-to-challenge-jd-vance-for-2028-nomination"
+  },
+  {
+   "party": "R",
+   "name": "Chris Christie",
+   "role": "Former Governor of New Jersey",
+   "quote": "If I decide to run, this will be a place where I will spend a lot of time.",
+   "date": "2026-09-22",
+   "source": "KPAX (Scripps)",
+   "url": "https://www.kpax.com/politics/former-new-jersey-gov-christie-says-hes-considering-another-run-for-president"
+  },
+  {
+   "party": "R",
+   "name": "Gregory Bovino",
+   "role": "Former Border Patrol commander-at-large",
+   "exploratory": true,
+   "date": "2026-06-08",
+   "source": "NewsNation",
+   "url": "https://www.newsnationnow.com/politics/bovino-exploring-white-house/"
+  },
+  {
+   "party": "O",
+   "name": "Jo Jorgensen",
+   "role": "Libertarian · 2020 nominee",
+   "exploratory": true,
+   "fec": "P00013524",
+   "date": "2026-05-28",
+   "source": "Ballot Access News",
+   "url": "https://ballot-access.org/2026/05/28/jo-jorgensen-will-form-an-exploratory-committee-to-ponder-2028-presidential-run/"
+  }
+ ],
+ "media": [
+  {
+   "party": "D",
+   "name": "Josh Shapiro",
+   "role": "Governor of Pennsylvania",
+   "date": "2026-09",
+   "source": "AP",
+   "url": "https://www.adn.com/nation-world/2026/09/23/democrats-are-already-making-moves-to-run-for-president-heres-whos-doing-what/"
+  },
+  {
+   "party": "D",
+   "name": "Wes Moore",
+   "role": "Governor of Maryland",
+   "date": "2026-09",
+   "source": "AP",
+   "url": "https://www.adn.com/nation-world/2026/09/23/democrats-are-already-making-moves-to-run-for-president-heres-whos-doing-what/"
+  },
+  {
+   "party": "D",
+   "name": "JB Pritzker",
+   "role": "Governor of Illinois",
+   "date": "2026-09",
+   "source": "AP",
+   "url": "https://www.adn.com/nation-world/2026/09/23/democrats-are-already-making-moves-to-run-for-president-heres-whos-doing-what/"
+  },
+  {
+   "party": "D",
+   "name": "Cory Booker",
+   "id": "booker",
+   "role": "U.S. Senator, New Jersey",
+   "date": "2026-09",
+   "source": "AP",
+   "url": "https://www.adn.com/nation-world/2026/09/23/democrats-are-already-making-moves-to-run-for-president-heres-whos-doing-what/"
+  },
+  {
+   "party": "D",
+   "name": "Raphael Warnock",
+   "id": "warnock",
+   "role": "U.S. Senator, Georgia",
+   "date": "2026-09",
+   "source": "AP",
+   "url": "https://www.adn.com/nation-world/2026/09/23/democrats-are-already-making-moves-to-run-for-president-heres-whos-doing-what/"
+  },
+  {
+   "party": "D",
+   "name": "Jamie Raskin",
+   "id": "raskin",
+   "role": "U.S. Representative, Maryland",
+   "date": "2026-11-22",
+   "source": "Political.org",
+   "url": "https://political.org/2026/11/22/raskin-says-he-would-run-for-president-in-2028-if-my-party-wanted-me-to/"
+  },
+  {
+   "party": "D",
+   "name": "Shawn Fain",
+   "role": "President, United Auto Workers",
+   "date": "2026-08-13",
+   "source": "Washington Post, via the Inquirer",
+   "url": "https://www.inquirer.com/politics/nation/democratic-presidential-contenders-2028-20260813.html"
+  },
+  {
+   "party": "R",
+   "name": "Ron DeSantis",
+   "role": "Governor of Florida",
+   "date": "2026-11-06",
+   "source": "AP",
+   "url": "https://www.adn.com/nation-world/2026/11/06/florida-gov-ron-desantis-is-planning-another-white-house-run/",
+   "why": "people briefed on his plans"
+  },
+  {
+   "party": "R",
+   "name": "Mike Pence",
+   "role": "Former Vice President",
+   "date": "2026-11-13",
+   "source": "Fox News, via Political Wire",
+   "url": "https://politicalwire.com/2026/11/13/mike-pence-open-to-2028-presidential-bid/",
+   "why": "\"isn't ruling out\" a run"
+  },
+  {
+   "party": "R",
+   "name": "Sarah Huckabee Sanders",
+   "role": "Governor of Arkansas",
+   "date": "2026-11-16",
+   "source": "Reuters",
+   "url": "https://www.cp24.com/news/world/2026/11/16/here-are-the-republicans-emerging-as-potential-2028-contenders/"
+  },
+  {
+   "party": "R",
+   "name": "Glenn Youngkin",
+   "role": "Former Governor of Virginia",
+   "date": "2026-11-16",
+   "source": "Reuters",
+   "url": "https://www.cp24.com/news/world/2026/11/16/here-are-the-republicans-emerging-as-potential-2028-contenders/"
+  },
+  {
+   "party": "R",
+   "name": "Marco Rubio",
+   "role": "U.S. Secretary of State",
+   "date": "2026-12-09",
+   "source": "Sinclair (ABC 33/40)",
+   "url": "https://abc3340.com/news/nation-world/marco-rubio-to-potentially-run-for-president-in-2028-jd-vance-secretary-of-state-2028-gop-new-york-rrt"
+  }
+ ],
+ "checking": {
+  "considering": {
+   "D": [
+    "Mitch Landrieu",
+    "Nina Turner"
+   ],
+   "R": [],
+   "O": [
+    "Bill Hammons (Unity Party, exploratory)",
+    "Soulja Boy"
+   ]
+  },
+  "media": {
+   "D": [
+    "David Beasley",
+    "Brad Carson",
+    "Sara Nelson"
+   ],
+   "R": [
+    "Tom Cotton",
+    "Brian Kemp",
+    "John McEntee",
+    "Stephen Miller"
+   ],
+   "O": []
+  }
+ },
+ "notMet": [
+  {
+   "party": "O",
+   "name": "Andrew Yang",
+   "said": "We'll have to see what 2028 holds.",
+   "why": "doesn't say he's weighing a run"
+  }
+ ],
+ "off": [
+  {
+   "party": "R",
+   "name": "Rick Scott",
+   "said": "not running for president",
+   "date": "2026-09",
+   "source": "AP",
+   "url": "https://adn.com/nation-world/2026/09/22/republicans-start-making-moves-to-challenge-jd-vance-for-2028-nomination"
+  },
+  {
+   "party": "D",
+   "name": "Alexandria Ocasio-Cortez",
+   "said": "announced a 2028 run for the U.S. Senate",
+   "date": "2026-12-08",
+   "source": "France 24",
+   "url": "https://www.france24.com/en/americas/20261208-us-congresswoman-ocasio-cortez-announces-2028-campaign-for-senate-passing-on-a-presidential-run"
+  }
+ ],
+ "filedRoles": {
+  "P80009384": "Television writer, California · announced May 26, 2026",
+  "P80008345": "Ran for U.S. Senate in New York in 2024",
+  "P80010549": "Former NBA player · announced Aug. 12, 2026",
+  "P80009285": "Filed as a Republican"
+ },
+ "filedNames": {
+  "P80009384": "Dan Greaney"
+ }
+}

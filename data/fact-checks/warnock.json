@@ -2,7 +2,7 @@
  "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
  "person": "warnock",
  "name": "Raphael G. Warnock",
- "built": "2026-12-02",
+ "built": "2026-12-20",
  "claims": [
   {
    "claim": "Herschel Walker “wants a nationwide ban on abortion” and said no exceptions “not even for rape or incest or life of the mother.”",
@@ -51,6 +51,14 @@
    "publisher": "FactCheck.org",
    "rating": "False",
    "url": "https://www.factcheck.org/2020/12/warnocks-false-ad-on-taxes/"
+  },
+  {
+   "claim": "Sen. Kelly Loeffler “immediately” began “dumping stocks” after a January Senate briefing about the coronavirus.",
+   "claimant": "Raphael Warnock",
+   "date": "2020-11-19",
+   "publisher": "FactCheck.org",
+   "rating": "Disputed",
+   "url": "https://www.factcheck.org/2020/11/loeffler-warnock-runoff-starts-with-attack-ads/"
   },
   {
    "claim": "Says Kelly Loeffler is \"for getting rid of health care in the middle of a pandemic.\"",

@@ -2,15 +2,25 @@
  "about": "What this person said that the local refresh collected (floor speeches in their own words, press releases, Bluesky and Threads posts), keeping only the sentences that name an alignment question's search phrases, for tagging to the questions (data/question-statements.json). From scripts/export-statements.mjs.",
  "person": "gonzalez",
  "name": "Vicente Gonzalez",
- "built": "2026-12-01",
+ "built": "2026-12-20",
  "since": 2016,
  "counts": {
-  "floor": 22,
+  "floor": 23,
   "press": 2,
   "bluesky": 0,
   "threads": 0
  },
  "statements": [
+  {
+   "date": "2026-12-02",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: Advocating for Small Business Act",
+   "url": "https://www.govinfo.gov/app/details/CREC-2026-12-02/CREC-2026-12-02-pt1-PgH6503",
+   "sentences": [
+    "For too long, the system has prioritized the needs of large firms and multinational corporations over the economic aspirations of working families who are eager to contribute and participate in business in their communities.",
+    "In south Texas, I hear from small businesses all the time that are struggling with the reckless policies of this administration, including labor shortages and higher operational costs due to the recent tariffs."
+   ]
+  },
   {
    "date": "2026-04-06",
    "source": "floor",

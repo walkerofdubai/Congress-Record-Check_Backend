@@ -111,8 +111,10 @@ test('the four issues added Nov. 14, 2026 count through the bills marked for the
   assert.deepEqual(['civlib','policing','socsec'].map(id=>[...new Set(D.billIndex.filter(b=>b.issue===id).map(b=>b.side))].sort()),[['A','B'],['A','B'],['A','B']]);
   const ev=new Map([...issueEvidence(D)].map(([p,l])=>[p,l]));
   const of=(p,issue)=>(ev.get(p)||[]).filter(x=>x.issue===issue).map(x=>x.entry.side);
-  assert.ok(of('collins','civlib').includes('B'),'Collins cosponsored the flag-burning amendment');
+  // Susan Collins was the example until Dec. 10, 2026, when the weekly cosponsor run dropped her: she no longer has a page
+  // (Maine is on senate.json's lostSeats). Julia Letlow cosponsored the House version, H.J.Res. 101.
+  assert.ok(of('letlow','civlib').includes('B'),'Letlow cosponsored the flag-burning amendment');
   assert.ok(of('booker','policing').includes('A'),'Booker sponsors the Justice in Policing Act');
-  const placed=positionByCategory(D.issues,{civlib:(ev.get('collins')||[]).filter(x=>x.issue==='civlib').map(x=>x.entry)}).find(c=>c.label==='Civil liberties');
+  const placed=positionByCategory(D.issues,{civlib:(ev.get('letlow')||[]).filter(x=>x.issue==='civlib').map(x=>x.entry)}).find(c=>c.label==='Civil liberties');
   assert.equal(placed.status,'placed');assert.ok(placed.lean<0,'conservative');
 });

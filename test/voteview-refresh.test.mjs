@@ -83,3 +83,16 @@ test('other Senate.gov errors are not sent to Voteview',async()=>{
   assert.equal(job.status,'error');assert.match(job.error,/HTTP 503/);assert.ok(!seen.some(u=>/voteview/.test(u)));
   d.close();
 });
+
+test('a Voteview file download waits longer than 20 seconds and tries again after a timeout or a 5xx, but not after a 403',async()=>{
+  const {downloadFile}=await import('../src/voteview.mjs');
+  const url='https://voteview.com/static/data/out/votes/H119_votes.csv',waits=[];
+  const mk=steps=>{let i=0;const seen=[];return {seen,env:{fetch:async(u,o)=>{seen.push(o.signal);const s=steps[i++];if(s==='timeout')throw Object.assign(new Error('The operation was aborted due to timeout'),{name:'TimeoutError'});return new Response(s.body??'',{status:s.status??200});}}};};
+  const a=mk(['timeout',{status:503},{body:'a,b\n1,2\n'}]);
+  assert.equal(await downloadFile(url,a.env,{sleep:async ms=>waits.push(ms)}),'a,b\n1,2\n');
+  assert.equal(a.seen.length,3);assert.deepEqual(waits,[5000,15000]);
+  const b=mk([{status:403},{body:'x'}]);
+  await assert.rejects(downloadFile(url,b.env,{sleep:async()=>{}}),/403/);assert.equal(b.seen.length,1);
+  const c=mk(['timeout','timeout','timeout','timeout','timeout']);
+  await assert.rejects(downloadFile(url,c.env,{sleep:async()=>{}}),/timeout/);assert.equal(c.seen.length,4);
+});

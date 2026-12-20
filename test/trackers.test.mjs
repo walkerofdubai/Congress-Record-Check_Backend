@@ -167,13 +167,14 @@ test('where they show: the lookouts beside the score, the tracker tabs, the Trac
   assert.match(app,/<h3>Tracking Lobby Money<\/h3>/);
   assert.ok(!/Summary of Major Lookouts<\/h3>/.test(app),'the old name is gone from the page');
   assert.match(app,/data-tracker-open="\$\{x\.key\}">\$\{esc\(x\.name\)\}/,'each row named for its tracker, under the two column heads');
-  assert.match(app,/const sideFor=d=>s\.office\?'':bundledBox\(s,mm\);/,'"Bundled through groups" beside the score');
+  assert.match(app,/const sideFor=d=>s\.office\?'':bundledBox\(s,mm\);/,'"Bundled through groups" beside the score (Top 3 donors moved to the Overview\'s Summary)');
   assert.ok(app.includes("under:s.office?'':unboughtTrendHTML(s,live,trend,period)+lobbyFor(d)"),'Tracking Lobby Money in the main column, under the score over time');
   assert.match(app,/else if\(m\[1\]==='trackers'\)\{(?:if\(m\[2\]==='about'\)renderTrackerAbout\(\);else )?renderTrackers\(/);
   assert.match(app,/<th class="r">PAC checks<\/th><th class="r">Gifts routed<\/th>/,'every tracker has the Gifts routed column');
   assert.match(app,/'<span class="muted small">Not updated yet<\/span>'/,'blank, saying so, where routed gifts aren\'t read yet');
   assert.doesNotMatch(app,/function industryCard\(/,'the old crypto and AI card is replaced by the Crypto and Tech + AI trackers');
-  assert.match(html,/<a href="#trackers" data-route="trackers">Trackers<\/a>/);
+  // (in the Explore menu until Dec. 3, 2026; now a view of the Super PACs page)
+  assert.match(html,/<a href="#trackers-about" data-route="trackers">Trackers<\/a>/);assert.ok(app.includes("trackerViews('trackers')"));
   for(const c of ['.lk-list','.lk-took','.lk-none','.lk-waiting','.tr-tabs','.tr-panel','.tr-page-tabs'])assert.ok(css.includes(c),c);
   // AIPAC's routed gifts stay in "Bundled through groups" too.
   const s=research.members.find(p=>p.id==='lawler');
@@ -207,4 +208,12 @@ test('the super PAC line (AIPAC, Big Tech + AI and Crypto): their own super PACs
   const app=read('../public/app.js'),css=read('../public/remake.css');
   assert.match(app,/const h=helpOf\(s,t\),o=inp\.superPac\?\.\[x\.key\]/,'the second column: the race file, else the line read for the profile');
   assert.ok(css.includes('.lk-sp'));
+});
+
+test('the Pro-Israel Lobby\'s super PACs (approved Dec. 3, 2026): UDP, DMFI PAC, the RJC Victory Fund, and the two UDP funded',()=>{
+  const t=TRACKER.aipac;
+  for(const [id,name] of [['C00799031',"UNITED DEMOCRACY PROJECT ('UDP')"],['C00710848','DMFI PAC'],['C00528554','RJC Victory Fund'],['C00936724','ELECT CHICAGO WOMEN AKA ECW'],['C00935049','AFFORDABLE CHICAGO NOW! (ACN)']])
+    assert.ok(isOwnSuperPac(t,{id,name}),name);
+  // not J Street's, and not those whose money doesn't trace to a pro-Israel group
+  for(const [id,name] of [['C00815753','J Street Action Fund'],['C00935809','CHICAGO PROGRESSIVE PARTNERSHIP'],['C00963736','OUR HERITAGE MATTERS']])assert.ok(!isOwnSuperPac(t,{id,name}),name);
 });

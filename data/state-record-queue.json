@@ -1,0 +1,66 @@
+{
+ "about": "Everyone scripts/openstates-records.mjs would not pick silently: no Open States match, several, or one whose bills fall outside the years served. Nothing is written for them (they show \"Waiting\"). Set \"openstates\" (the ocd-person ID) on the person in data/config.json to settle one; its entry is then removed here.",
+ "updated": "2026-12-20",
+ "people": {
+  "fulcher": {
+   "name": "Russ Fulcher",
+   "state": "ID",
+   "years": [
+    2005,
+    2014
+   ],
+   "at": "2026-12-20",
+   "reason": "No Open States person with their name was found in the state, so nothing is written; set \"openstates\" in data/config.json if they are there under another name",
+   "candidates": [],
+   "sponsorsWithThatLastName": []
+  },
+  "griffith": {
+   "name": "H. Morgan Griffith",
+   "state": "VA",
+   "years": [
+    1994,
+    2010
+   ],
+   "at": "2026-12-20",
+   "reason": "No Open States person with their name was found in the state, so nothing is written; set \"openstates\" in data/config.json if they are there under another name",
+   "candidates": [],
+   "sponsorsWithThatLastName": []
+  },
+  "burchett": {
+   "name": "Tim Burchett",
+   "state": "TN",
+   "years": [
+    1995,
+    2010
+   ],
+   "at": "2026-12-20",
+   "reason": "No Open States person with their name was found in the state, so nothing is written; set \"openstates\" in data/config.json if they are there under another name",
+   "candidates": [],
+   "sponsorsWithThatLastName": []
+  },
+  "steube": {
+   "name": "W. Gregory Steube",
+   "state": "FL",
+   "years": [
+    2010,
+    2018
+   ],
+   "at": "2026-12-20",
+   "reason": "No Open States person with their name was found in the state, so nothing is written; set \"openstates\" in data/config.json if they are there under another name",
+   "candidates": [],
+   "sponsorsWithThatLastName": []
+  },
+  "raskin": {
+   "name": "Jamie Raskin",
+   "state": "MD",
+   "years": [
+    2007,
+    2016
+   ],
+   "at": "2026-12-20",
+   "reason": "No Open States person with their name was found in the state, so nothing is written; set \"openstates\" in data/config.json if they are there under another name",
+   "candidates": [],
+   "sponsorsWithThatLastName": []
+  }
+ }
+}

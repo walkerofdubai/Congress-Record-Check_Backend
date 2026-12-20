@@ -113,3 +113,11 @@ test('the tab: every bill it follows has an issue, the filter lists them with co
 test('public/bill-questions.js is up to date with the coding (npm run bills:issues)',()=>{
   assert.equal(fsIssues.readFileSync(new URL('../public/bill-questions.js',import.meta.url),'utf8'),billQuestionsNow());
 });
+
+test('a bill\'s other names find it: BAAJA, and the official title of the bill whose text it replaced',()=>{
+  const data=JSON.parse(fsIssues.readFileSync(new URL('../public/research.json',import.meta.url),'utf8'));
+  const bills=legislationModel(data,{scored:[],billQuestions:BILL_QUESTIONS,...QX});
+  for(const q of ['BAAJA','affordability and jobs','survivor justice','H.R. 2347'])
+    assert.deepEqual(filterBills(bills,{q}).map(b=>b.id),['119-hr-2347'],q);
+  assert.deepEqual(filterBills([{title:'X',aka:['Nickname Act'],num:'H.R. 1',sides:{for:[],against:[]},st:{key:'law'}}],{q:'nickname'}).length,1);
+});

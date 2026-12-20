@@ -149,7 +149,9 @@ export const PROMISE_TOPIC={'affordable-care-act':'Affordable Care Act','pre-exi
   'end-dei-hiring':'DEI hiring','local-police-ice':'local police and ICE','deport-serious-crime':'deportation','crypto-regulation':'crypto regulation',
   'military-vs-cartels':'cartels'};
 export const promiseTopic=id=>PROMISE_TOPIC[id]||String(id||'').replace(/-/g,' ');
-const spName=n=>/^UNITED DEMOCRACY PROJECT/i.test(n||'')?'United Democracy Project':titleCase(n);
+// Super PACs the FEC files under initials or a tag, by the names people know them by.
+const SP_SHORT=[[/^UNITED DEMOCRACY PROJECT/i,'United Democracy Project'],[/^ELECT CHICAGO WOMEN/i,'Elect Chicago Women'],[/^AFFORDABLE CHICAGO NOW/i,'Affordable Chicago Now'],[/^RJC VICTORY FUND/i,'RJC Victory Fund'],[/^DMFI PAC\b/i,'DMFI PAC']];
+const spName=n=>SP_SHORT.find(([r])=>r.test(n||''))?.[1]||titleCase(n);
 // A PAC's name, short: the name in its parentheses when that's a PAC's ("GE Aerospace PAC"), else without the filler.
 export const pacShort=n=>{const m=/\(([^)]*\bpac\b[^)]*)\)/i.exec(n||'');if(m)return titleCase(m[1]);
   return titleCase(String(n||'').replace(/\([^)]*\)/g,'')).replace(/^The /,'').replace(/Political Action Committee/i,'PAC').replace(/\b(Company|Employees?|LLC|Inc|Corporation)\b\.?/g,'').replace(/\s+/g,' ').trim();};
@@ -190,13 +192,13 @@ export function newsItems(news,{now=Date.now(),people,days=TICKER.pageDays}={}){
       const key=x.tracker==='pharma'&&isTrackerPac(TRACKER.insurers,{cid:x.cmte,name:x.pac})?'insurers':x.tracker;
       const T=TRACKER[key],list=peopleList(x.ids||[],people);if(!T||!list.n)continue;
       out.push({key:x.key,kind:'lobby',tag:'Lobby money',date:x.date,at,order:2,href:list.n===1?`#${x.ids.find(id=>nameOf(id,people))}-unbought`:`#trackers-${key}`,
-        l:{pac:pacShort(x.pac),amount:x.amount,ids:(x.ids||[]).filter(id=>nameOf(id,people)),tracker:T.name},
+        l:{pac:pacShort(x.pac),amount:x.amount,ids:(x.ids||[]).filter(id=>nameOf(id,people)),tracker:T.name,total:x.total??null,was:x.was??null},
         parts:[`${T.name} ${T.emoji} · ${titleCase(x.pac)} gave ${dollars(x.amount)}${list.n>1?' each':''} to `,...list.parts]});
     }else if(x.kind==='superpac'){
       const T=TRACKER[x.tracker];if(!T)continue;
       const p=byFec(people,x.cand),who=p?nameOf(p.id,people):{name:titleCase(String(x.name||'').split(',')[0]),party:x.party||null};
       out.push({key:x.key,kind:'superpac',tag:'Super PAC',date:x.date,at,order:2,href:p?`#${p.id}-unbought`:'#superpacs',id:p?.id||null,
-        s:{spender:spName(x.spender),so:x.so,amount:x.amount,seat:seatLabel(x.seat),who,tracker:T.name},
+        s:{spender:spName(x.spender),so:x.so,amount:x.amount,seat:seatLabel(x.seat),who,tracker:T.name,total:x.total??null,was:x.was??null},
         parts:[`${T.name} ${T.emoji} · ${spName(x.spender)} spent ${dollars(x.amount)} ${x.so==='O'?'against':'for'} `,who,`${seatLabel(x.seat)?`, ${seatLabel(x.seat)}`:''}`]});
     }
   }
@@ -304,20 +306,33 @@ function personHTML(id,people,portraits){
   const p=people?.get?.(id)||{},file=portraits?.[id]?.file,name=p.name||id;
   return `<div class="upd-p">${file?`<img src="/${esc(file)}" alt="" width="36" height="42" loading="lazy" decoding="async">`:`<span class="upd-ini upd-${sideOf(p)}" aria-hidden="true">${esc(initials(name))}</span>`}<div><div class="upd-nm">${esc(name)}</div><div class="upd-sub">${esc([p.party,p.state,chamberOf(p)].filter(Boolean).join(' · '))}</div></div></div>`;
 }
+// The arrow beside a card's number (since Dec. 3, 2026, approved from the mockup): up or down from the last result, the
+// change under it. good: which way is better for the person ('up' for a grade or a Conflicts of Interest score), or
+// null for money, shown in the neutral color (more money isn't better or worse in itself).
+export function trendHTML(from,to,{unit='pts',good='up',fmt=v=>String(Math.round(Math.abs(v)*10)/10)}={}){
+  if(!Number.isFinite(from)||!Number.isFinite(to))return '';
+  if(from===to)return '<span class="upd-trend same" title="No change" aria-label="No change">＝</span>';
+  const up=to>from,tone=!good?'money':up===(good==='up')?'good':'bad',d=fmt(to-from);
+  return `<span class="upd-trend ${tone}" role="img" aria-label="${up?'Up':'Down'}${unit?'':' to'} ${d}${unit?` ${unit}`:''}"><span aria-hidden="true">${up?'▲':'▼'}</span><small aria-hidden="true">${unit?`${up?'+':'−'}${d} ${unit}`:d}</small></span>`;
+}
+// A money card's running total (total, was: through the item's day and before it, scripts/build-news.mjs): the arrow
+// beside the amount with the new total under it, or New for the first money; and the line under the amount.
+export const totalArrow=(total,was)=>!Number.isFinite(total)?'':Number.isFinite(was)&&was>0?trendHTML(was,total,{unit:'',good:null,fmt:()=>`${money(total)} total`}):'<span class="upd-new">New</span>';
+export const totalLine=(total,was,what)=>!Number.isFinite(total)?'':`<div class="upd-tot">${Number.isFinite(was)&&was>0?`${esc(what[0].toUpperCase()+what.slice(1))}: ${esc(money(total))}, ${total>=was?'up':'down'} from ${esc(money(was))}`:`The first ${esc(what)}`}</div>`;
 const VERDICT_CHIP={kept:['Kept','good'],partly:['Partly kept','warn'],broken:['Broken','crit'],alleged:['Allegedly broken','crit']};
 const CARD={
   race:x=>{const r=x.race;return `<div class="upd-t">${esc(r.label)}</div>${r.rows.length?r.rows.map(w=>`<div class="upd-rr"><span>${esc(w.name)} <span class="tk-${sideOf(w)}">${esc(w.party||'')}</span></span><b>${w.pct.toFixed(1)}%</b></div><div class="upd-bar upd-${sideOf(w)}" style="width:${Math.max(2,Math.min(100,w.pct))}%"></div>`).join(''):`<div>${x.parts.map(part).join('')}</div>`}<div class="upd-src">${esc(r.src)}</div>`;},
-  grade:(x,people,portraits)=>{const g=x.g;return `${personHTML(x.id,people,portraits)}<div>${esc(g.score)}</div><div class="upd-big">${g.to==null?'<span class="upd-lbl">No longer graded</span>':`${g.from!=null&&g.fromLetter?`<b class="gr-${markKey(g.fromLetter)}">${esc(g.fromLetter)}</b> <span class="upd-arrow">→</span> `:'<span class="upd-lbl">Newly graded </span>'}<b class="gr-${markKey(g.toLetter)}">${esc(g.toLetter)}</b> <small>${g.to}%</small>`}</div><div class="upd-src">${esc(g.why)}</div>`;},
+  grade:(x,people,portraits)=>{const g=x.g;return `${personHTML(x.id,people,portraits)}<div>${esc(g.score)}</div><div class="upd-big">${g.to==null?'<span class="upd-lbl">No longer graded</span>':`${g.from!=null&&g.fromLetter?`<span class="upd-was gr-${markKey(g.fromLetter)}">${esc(g.fromLetter)}</span> <span class="upd-arrow">→</span> `:'<span class="upd-lbl">Newly graded </span>'}<b class="gr-${markKey(g.toLetter)}">${esc(g.toLetter)}</b> <small>${g.to}%</small>${g.from!=null?trendHTML(g.from,g.to):''}`}</div><div class="upd-src">${esc(g.why)}</div>`;},
   promise:(x,people,portraits)=>{const [label,tone]=VERDICT_CHIP[x.p.verdict]||[x.p.verdict,'neutral'];return `${personHTML(x.id,people,portraits)}<div><span class="upd-chip upd-${tone}">${esc(label)}</span></div><div class="upd-clamp">${esc(x.p.what)}</div>`;},
-  conflict:(x,people,portraits)=>{const c=x.c;return `${personHTML(x.id,people,portraits)}<div>Conflicts of Interest</div><div class="upd-big">${c.from==null?'<span class="upd-lbl">Newly scored </span>':`${c.from} <span class="upd-arrow">→</span> `}${c.to} <small>of 100</small></div><div class="upd-src upd-clamp">${esc(c.why)}</div>`;},
-  site:x=>`<div class="upd-t">${esc(x.parts[0])}</div><div class="upd-src">Public Ledger</div>`,
+  conflict:(x,people,portraits)=>{const c=x.c;return `${personHTML(x.id,people,portraits)}<div>Conflicts of Interest</div><div class="upd-big">${c.from==null?'<span class="upd-lbl">Newly scored </span>':`<span class="upd-was">${c.from}</span> <span class="upd-arrow">→</span> `}${c.to} <small>of 100</small>${c.from!=null?trendHTML(c.from,c.to):''}</div><div class="upd-src upd-clamp">${esc(c.why)}</div>`;},
+  site:x=>`<div class="upd-t">${esc(x.parts[0])}</div><div class="upd-src">CivicTrace</div>`,
   legal:(x,people,portraits)=>`${personHTML(x.id,people,portraits)}<div><span class="upd-chip upd-${x.e.points?'serious':'neutral'}">${esc(x.e.status)} · ${x.e.points} pt${x.e.points===1?'':'s'}</span></div><div class="upd-clamp upd-small">${esc(x.e.title)}</div>`,
-  lobby:(x,people)=>{const l=x.l,more=l.ids.length-1,p=people?.get?.(l.ids[0]);return `<div class="upd-t">${esc(l.pac)}</div><div>→ <b>${esc(p?.name||'')}</b>${where(l.ids[0],people)?` <span class="tk-${sideOf(p)}">(${esc(where(l.ids[0],people))})</span>`:''}${more?` and ${more} more`:''}</div><div class="upd-big">${esc(money(l.amount))}${more?' <small>each</small>':''}</div><div class="upd-src">${esc(l.tracker)} tracker · FEC</div>`;},
-  superpac:(x,people)=>{const s=x.s,p=x.id&&people?.get?.(x.id);return `<div class="upd-t">${esc(s.spender)}</div><div><span class="${s.so==='O'?'upd-against':'upd-for'}">${s.so==='O'?'against':'for'}</span> <b>${esc(p?.name||s.who?.name||'')}</b> <span class="tk-${sideOf(p||s.who)}">(${esc((p||s.who)?.party||'')})</span></div><div class="upd-big">${esc(money(s.amount))}</div><div class="upd-src">${esc([s.seat,`${s.tracker} tracker`].filter(Boolean).join(' · '))} · FEC 24/48-hour report</div>`;},
+  lobby:(x,people)=>{const l=x.l,more=l.ids.length-1,p=people?.get?.(l.ids[0]);return `<div class="upd-t">${esc(l.pac)}</div><div>→ <b>${esc(p?.name||'')}</b>${where(l.ids[0],people)?` <span class="tk-${sideOf(p)}">(${esc(where(l.ids[0],people))})</span>`:''}${more?` and ${more} more`:''}</div><div class="upd-big">${esc(money(l.amount))}${more?' <small>each</small>':totalArrow(l.total,l.was)}</div>${more?'':totalLine(l.total,l.was,`from ${l.tracker} this cycle`)}<div class="upd-src">${esc(l.tracker)} tracker · FEC</div>`;},
+  superpac:(x,people)=>{const s=x.s,p=x.id&&people?.get?.(x.id);return `<div class="upd-t">${esc(s.spender)}</div><div><span class="${s.so==='O'?'upd-against':'upd-for'}">${s.so==='O'?'against':'for'}</span> <b>${esc(p?.name||s.who?.name||'')}</b> <span class="tk-${sideOf(p||s.who)}">(${esc((p||s.who)?.party||'')})</span></div><div class="upd-big">${esc(money(s.amount))}${totalArrow(s.total,s.was)}</div>${totalLine(s.total,s.was,`${s.so==='O'?'against':'for'} them this cycle`)}<div class="upd-src">${esc([s.seat,`${s.tracker} tracker`].filter(Boolean).join(' · '))} · FEC 24/48-hour report</div>`;},
   fec:(x,people,portraits)=>`${personHTML(x.id,people,portraits)}<div class="upd-rr"><span>Raised this cycle</span><b>${esc(money(x.f.receipts))}</b></div>${x.f.cash!=null?`<div class="upd-rr"><span>Cash on hand</span><b>${esc(money(x.f.cash))}</b></div>`:''}<div class="upd-src">Most raised of ${x.f.n} campaign report${x.f.n===1?'':'s'} through ${esc(shortDate(x.date))}</div>`,
   filing:(x,people,portraits)=>{const w=x.w;if(!w.worth)return `${personHTML(x.id,people,portraits)}<div>${x.parts.slice(1).map(part).join('')}</div>`;
     const mid=r=>(r[0]+r[1])/2,dir=w.was?(mid(w.worth)>mid(w.was)?'up':mid(w.worth)<mid(w.was)?'down':'same'):null;
-    return `${personHTML(x.id,people,portraits)}<div>${w.year?`${esc(w.year)} annual report`:'Annual report'}</div><div class="upd-big upd-range">${esc(range(w.worth))}</div><div class="upd-src">${w.was?`${dir==='up'?'Up from':dir==='down'?'Down from':'Same as'} ${esc(range(w.was))}${w.wasYear?` in ${esc(w.wasYear)}`:''}`:'Net worth range as reported'}</div>`;},
+    return `${personHTML(x.id,people,portraits)}<div>${w.year?`${esc(w.year)} annual report`:'Annual report'}</div><div class="upd-big upd-range">${esc(range(w.worth))}${w.was&&dir!=='same'?`<span class="upd-trend money" role="img" aria-label="${dir==='up'?'Up':'Down'} from the year before"><span aria-hidden="true">${dir==='up'?'▲':'▼'}</span></span>`:''}</div><div class="upd-src">${w.was?`${dir==='up'?'Up from':dir==='down'?'Down from':'Same as'} ${esc(range(w.was))}${w.wasYear?` in ${esc(w.wasYear)}`:''}`:'Net worth range as reported'}</div>`;},
 };
 const cardKind=x=>x.kind==='call'||x.kind==='warn'?'race':x.kind;
 export function cardHTML(x,{people,portraits}={}){

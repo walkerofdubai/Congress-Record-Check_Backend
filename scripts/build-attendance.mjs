@@ -46,9 +46,12 @@ export function tally({rollcalls,members,votes},chamber,ids,from,out={days:{S:{}
   return out;
 }
 // The people tracked: everyone on the site with a Bioguide ID (sitting members, and members running for another office).
-export function trackedIds(config,research){
+// former: data/former-members.json's {site id: Bioguide ID}, for candidates and members-elect who served in Congress
+// before (their profile has no Bioguide ID of its own, so their old roll calls would otherwise go unread).
+export function trackedIds(config,research,former={}){
   const ids=new Map();
   for(const p of [...(config.people||[]),...(research.members||[]),...(research.cands||[])])if(p.bioguide&&p.id&&!ids.has(p.bioguide))ids.set(p.bioguide,p.id);
+  for(const [id,b] of Object.entries(former||{}))if(id!=='about'&&b&&!ids.has(b))ids.set(b,id);
   return ids;
 }
 // Keys in order, so the file changes only when the record does.
@@ -58,7 +61,7 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
   const read=async f=>JSON.parse(await fs.readFile(new URL(f,root),'utf8'));
   const config=await read('data/config.json'),research=await read('public/research.json');
   const year=config.year||new Date().getFullYear(),from=fromYear(process.argv),congresses=congressesBetween(from,year);
-  const ids=trackedIds(config,research),out={days:{S:{},H:{}},people:{}},problems=[];
+  const former=await read('data/former-members.json').catch(()=>({})),ids=trackedIds(config,research,former.people||{}),out={days:{S:{},H:{}},people:{}},problems=[];
   console.log(`Reading Voteview's roll calls for Congresses ${congresses.join(', ')} (${from}–${year}), both chambers, for ${ids.size} people…`);
   for(const congress of congresses)for(const chamber of ['S','H']){
     try{const files=await voteviewFiles(congress,{},chamber);tally(files,chamber,ids,from,out);console.log(`  ${chamber}${congress}: ${files.rollcalls.length} roll calls`);}

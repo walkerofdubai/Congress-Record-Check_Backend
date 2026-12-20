@@ -162,11 +162,10 @@ test('once the new House is read, a member-elect\'s entry becomes their basic pr
 
 test('the page: a basic profile shows the service and the State legislative record; a sitting legislator is labeled so',async()=>{
   const app=await fs.readFile(new URL('../public/app.js',import.meta.url),'utf8');
-  assert.match(app,/function stateServiceBlock\(s\)/);
-  assert.match(app,/<div id="rec-state">\$\{stateRecordBlock\(s\)\|\|stateServiceBlock\(s\)\}<\/div>/,'in the record on the Ideology tab');
-  assert.match(app,/hasStateRecord\(s\)\?\['crs','official-acts','committees','votes'\]:\['crs','official-acts','stateBills','committees','votes'\]\);/,'which reads the state record live, unless the saved copy shows it (Dec. 2, 2026)');
-  assert.match(app,/if\(!s\.elect\|\|!\(s\.stateLeg\|\|\[\]\)\.length\)return '';/,'members-elect only: the full profiles have their reviewed state record');
-  assert.match(app,/\(s\.stateLegYears\|\|\[\]\)\[1\]<2010\?`Open States and LegiScan cover state legislatures from about 2010/,'a career before then says so');
+  // Since Dec. 6, 2026 one section holds the service and the bills (the "Before Congress" record, test/state-service.test.mjs).
+  assert.ok(app.includes("${hasStateRecord(s)?'<section class=\"recsec state\" id=\"state-bills\">"),'in the record on the Ideology tab');
+  assert.match(app,/hasStateRecord\(s\)\?\['crs','official-acts','committees','votes'\]:\['crs','official-acts','stateBills','committees','votes'\]\);/,'which reads the state record live, unless the section shows it (Dec. 2, 2026)');
+  assert.ok(app.includes('const wn=waitingNote(name,stateYears(s),{read:!!rec});'),'a career the records don\'t reach says so');
   const live=await fs.readFile(new URL('../public/live.js',import.meta.url),'utf8');
   assert.match(live,/e\?\.status===404\?'<div class="live-empty">The refresh doesn\\'t read official records for this profile yet/,'a member-elect the refresh doesn\'t read yet');
   assert.match(app,/\(s\.stateLeg\|\|\[\]\)\.some\(e=>\/present\/i\.test\(e\)\)\?'State legislator':'Former state legislator'/);

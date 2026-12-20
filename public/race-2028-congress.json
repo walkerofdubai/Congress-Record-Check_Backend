@@ -1,0 +1,77 @@
+{
+ "checked": "2026-12-10",
+ "about": "Hand-checked additions to the 2028 Congressional races map (#race-2028-congress). Who holds each seat otherwise comes from public/senate.json (class 3 senators, up in 2028) and public/house-seats.json (who won each House seat on Nov. 3, 2026). senate: Senate seats filled in a 2026 special election, which replace what senate.json lists. seats: announcements, each with a dated source: kind is challenger (announced a run for the seat), running (the seat holder says they'll run again) or retiring (the seat holder says they won't); district is the House district number (0 for at-large) or null for the Senate. Rules: docs/RACE_2028.md.",
+ "senate": {
+  "FL": {
+   "name": "Ashley Moody",
+   "party": "R",
+   "id": "moody",
+   "since": "2025",
+   "note": "Won the Nov. 3, 2026 special election for the rest of the term",
+   "source": "Ballotpedia, Nov. 5, 2026",
+   "url": "https://news.ballotpedia.org/2026/11/05/incumbent-ashley-b-moody-r-defeated-angie-nixon-d-and-neil-gillespie-no-party-affiliation-in-the-special-election-for-u-s-senate-in-florida/"
+  },
+  "OH": {
+   "name": "Sherrod Brown",
+   "party": "D",
+   "since": "2026",
+   "note": "Won the Nov. 3, 2026 special election over Jon Husted, for the rest of the term",
+   "source": "Ballotpedia, Nov. 8, 2026",
+   "url": "https://news.ballotpedia.org/2026/11/08/sherrod-brown-d-defeated-incumbent-jon-husted-r-bill-redpath-l-and-gregory-levy-i-in-the-special-election-for-u-s-senate-in-ohio/"
+  }
+ },
+ "seats": [
+  {
+   "chamber": "senate",
+   "state": "NY",
+   "district": null,
+   "kind": "challenger",
+   "name": "Alexandria Ocasio-Cortez",
+   "id": "ocasiocortez",
+   "party": "D",
+   "quote": null,
+   "date": "2026-12-08",
+   "source": "France 24",
+   "url": "https://www.france24.com/en/americas/20261208-us-congresswoman-ocasio-cortez-announces-2028-campaign-for-senate-passing-on-a-presidential-run"
+  },
+  {
+   "chamber": "senate",
+   "state": "NY",
+   "district": null,
+   "kind": "retiring",
+   "name": "Charles E. Schumer",
+   "id": "schumer",
+   "party": "D",
+   "quote": null,
+   "date": "2026-12-06",
+   "source": "NPR, via OPB",
+   "url": "https://www.opb.org/article/2026/12/06/democratic-leader-chuck-schumer-to-retire-at-the-end-of-2028/"
+  },
+  {
+   "chamber": "senate",
+   "state": "NY",
+   "district": null,
+   "kind": "retiring",
+   "name": "Chuck Schumer",
+   "id": "schumer",
+   "party": "D",
+   "quote": "I will not be running for reelection in 2028.",
+   "date": "2026-12-06",
+   "source": "CBS News",
+   "url": "https://www.cbsnews.com/news/chuck-schumer-retiring-2028-senate-democrats/"
+  },
+  {
+   "chamber": "senate",
+   "state": "PA",
+   "district": null,
+   "kind": "challenger",
+   "name": "Ahmed Moor",
+   "id": null,
+   "party": "D",
+   "quote": null,
+   "date": "2026-12-08",
+   "source": "WESA",
+   "url": "https://wesanews.org/politics-government/2026-12-08/philadelphia-progressive-ready-to-challenge-for-pa-senate-seat-with-or-without-fetterman"
+  }
+ ]
+}

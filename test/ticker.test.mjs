@@ -169,7 +169,7 @@ test('the cards: races still counting first, then newest first as on the page, a
   const portraits={booker:{file:'portraits/booker.webp'}};
   const html=k=>cardHTML(all.find(x=>x.kind===k),{people,portraits});
   assert.match(html('warn'),/Race · still counting · Nov \d+.*Alaska Senate.*%<\/b>/s);
-  assert.match(html('grade'),/<b class="gr-D">D<\/b> <span class="upd-arrow">→<\/span> <b class="gr-B">B<\/b> <small>85%<\/small>/);
+  assert.match(html('grade'),/<span class="upd-was gr-D">D<\/span> <span class="upd-arrow">→<\/span> <b class="gr-B">B<\/b> <small>85%<\/small>/,'the grade before, not bold; the new one bold');
   assert.match(html('promise'),/<img src="\/portraits\/booker.webp".*Partly kept.*Drug decriminalization promise \(Apr 2021\)/s);
   assert.match(html('superpac'),/United Democracy Project.*upd-against">against<\/span> <b>Abdul El-Sayed<\/b>.*\$73.8K|United Democracy Project.*against.*\$74K/s);
   assert.match(html('lobby'),/Boeing PAC.*Paul Tonko.*and 1 more.*\$1K <small>each<\/small>.*Big Defense tracker/s);
@@ -283,4 +283,22 @@ test('Conflicts of Interest scores and README site updates from news.json become
   const s=items.find(x=>x.kind==='site');assert.equal(s.at,null,'a site update goes by its own date');
   assert.match(cardHTML(s,{people}),/Site update · Nov 19.*Alaska is called/s);
   assert.ok(cardItems(items).some(x=>x.kind==='site')&&cardItems(items).some(x=>x.kind==='conflict'));
+});
+
+test('the Latest updates cards\' arrows: up or down from the last result, green or red by what\'s better, neutral for money',async()=>{
+  const {trendHTML,totalArrow,totalLine}=await import('../public/ticker.js');
+  assert.match(trendHTML(0,9.8),/class="upd-trend good".*▲.*\+9\.8 pts/s);assert.match(trendHTML(20,8.9),/class="upd-trend bad".*▼.*−11\.1 pts/s);
+  assert.match(trendHTML(5,5),/upd-trend same/);assert.equal(trendHTML(null,5),'');
+  assert.match(totalArrow(374318,321319),/class="upd-trend money" role="img" aria-label="Up to \$374K total".*▲.*\$374K total/s);
+  assert.equal(totalArrow(1000,0),'<span class="upd-new">New</span>');assert.equal(totalArrow(null,null),'');
+  assert.match(totalLine(374318,321319,'for them this cycle'),/For them this cycle: \$374K, up from \$321K/);
+  assert.match(totalLine(1000,0,'from Big Oil this cycle'),/The first from Big Oil this cycle/);
+  const now=Date.parse('2026-11-25T18:00:00Z'),seen='2026-11-25T12:00:00Z',ppl=new Map([['barr',{id:'barr',name:'Andy Barr',party:'R',state:'KY'}],['self',{id:'self',name:'Keith Self',party:'R',state:'TX',chamber:'H',district:3}]]);
+  const items=newsItems({items:[{key:'grade:barr:peoplefirst:0>9.8',kind:'grade',id:'barr',grade:'peoplefirst',from:0,to:9.8,fromLetter:'F',toLetter:'F',why:'8 more scored actions',date:'2026-11-25',seen},
+    {key:'lobby:C1:2026-10-07:1500',kind:'lobby',tracker:'oil',trackers:['oil'],pac:'CHEVRON PAC',cmte:'C1',amount:1500,date:'2026-10-07',ids:['self'],total:5500,was:4000,seen},
+    {key:'sp:C2:H1:S:2026-11-13',kind:'superpac',tracker:'tech',spender:'THINK BIG',cmte:'C2',cand:'H1',name:'HORSFORD, STEVEN',party:'D',seat:'H-NV-04',so:'S',amount:52998.88,date:'2026-11-13',total:374318,was:321319,seen}]},{now,people:ppl});
+  const card=k=>cardHTML(items.find(x=>x.kind===k),{people:ppl});
+  assert.match(card('grade'),/<small>9\.8%<\/small><span class="upd-trend good"/);
+  assert.match(card('lobby'),/\$2K<span class="upd-trend money".*From Big Oil this cycle: \$6K, up from \$4K/s);
+  assert.match(card('superpac'),/\$53K<span class="upd-trend money".*For them this cycle: \$374K, up from \$321K/s);
 });

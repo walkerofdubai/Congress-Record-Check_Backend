@@ -1,11 +1,12 @@
 import {drawDelay,categoryBars,hoverTips,legend} from './charts.js';
 import {LATE_DAYS} from './grades.js';
-import {makeOrgs,EMPLOYER_ABOUT} from './orgs.js';
+import {makeOrgs,employerAbout} from './orgs.js';
 import {sizeParts,sizeShare} from './donor-sizes.js';
 import {rangeText} from './net-worth.js';
 import {holdingsLead,officialDisclosureCoverage} from './holdings.js';
 import {tradeCoverage} from './six-scores.js';
 import {npOf,npLine,npDetails,npChip} from './nonprofits.js';
+import {KEY_RECORD,RECORD_STATES,RECORD_CHECKED} from './key-record.js';
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const cash=n=>n==null?'Not reported':new Intl.NumberFormat('en-US',{style:'currency',currency:'USD',maximumFractionDigits:0}).format(n);
 const date=v=>v?new Date(/^\d{4}-\d{2}-\d{2}$/.test(v)?v+'T12:00:00Z':v).toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'}):'Not yet checked';
@@ -27,7 +28,9 @@ const KEYS=[['FEC_API_KEY','https://api.open.fec.gov/developers/','Campaign tota
   ['REGULATIONS_API_KEY','https://open.gsa.gov/api/regulationsgov/','Comments on federal rules (the Congress.gov key also works)'],
   ['SAM_API_KEY','https://open.gsa.gov/api/entity-api','Companies\' federal IDs, for federal contracts'],
   ['SEC_USER_AGENT','https://www.sec.gov/search-filings/edgar-application-programming-interfaces','Your name and email, which SEC EDGAR asks for (not a key)'],
-  ['THREADS_ACCESS_TOKEN','https://developers.facebook.com/docs/threads/keyword-search','Threads posts that mention an issue (free; needs Meta\'s approval, and the token lasts 60 days)']];
+  ['THREADS_ACCESS_TOKEN','https://developers.facebook.com/docs/threads/keyword-search','Threads posts that mention an issue (free; needs Meta\'s approval, and the token lasts 60 days)'],
+  ['PULSE_KEY','https://americaspoliticalpulse.com/api','Members\' press releases and newsletters for the Top 3 issues (free account; read by npm run pulse:congress)'],
+  ['ANTHROPIC_API_KEY','https://console.anthropic.com/','The promise finder reads new statements by itself every week (optional: without it, a Claude session reads them)']];
 // The websites the refresh reads directly (pages, files and feeds posted for people, not an API), in the order Website
 // updates lists them. match picks out each one's jobs.
 const SITES=[
@@ -73,8 +76,13 @@ export function netWorthYears(x){
 const profileCache=new Map();
 function profileData(id){const c=profileCache.get(id);if(c&&Date.now()-c.t<15000)return c.p;const p=get('/api/profile?id='+encodeURIComponent(id)).catch(e=>{profileCache.delete(id);throw e;});profileCache.set(id,{t:Date.now(),p});return p;}
 async function get(url){const r=await fetch(url,{cache:'no-store'});if(!r.ok)throw Object.assign(new Error('Saved records are temporarily unavailable.'),{status:r.status});return r.json();}
+// One key's track record: a dot, its label, what was found and the sources. A key with no record reads "Not checked yet".
+const keyRecord=k=>{const r=KEY_RECORD[k];if(!r)return '<div class="kr-rec"><i class="kr-dot gray" aria-hidden="true"></i><div><b>Not checked yet</b></div></div>';const st=RECORD_STATES[r.state];
+  return `<div class="kr-rec"><i class="kr-dot ${st.dot}" aria-hidden="true"></i><div><b>${esc(st.label)}</b><span class="live-meta">${esc(r.found)}${r.sources.length?' '+r.sources.map(([l,u])=>link(u,l+' ↗')).join(' · '):''}</span></div></div>`;};
 const setup=s=>{const have=KEYS.filter(([k])=>s.keys[k]).length,needed=KEYS.filter(([k,,what])=>!s.keys[k]&&!/optional/i.test(what)).length;return `<details class="live-card live-setup" ${needed?'open':''}><summary>Connect official data sources (${have} of ${KEYS.length} keys set)</summary>${pts([['No key needed','The Federal Register, Bluesky, the Wayback Machine, GDELT, DOJ releases, FARA, USAspending and ProPublica. The websites on <a href="#websites">Website updates</a> need no key either.'],['More Bluesky accounts','Run <code>npm run social:bluesky</code> to find and confirm them.'],['Free keys','Each key below unlocks only its own sources. Every key that is set is used at the same time.']])}
-  <div class="tablewrap"><table><thead><tr><th>Key in <code>.dev.vars</code></th><th>Unlocks</th><th>Set</th></tr></thead><tbody>${KEYS.map(([k,u,what])=>`<tr><td><code>${esc(k)}</code><div class="live-meta">${link(u,'Get it')}</div></td><td>${esc(what)}</td><td>${s.keys[k]?'<span class="live-state ready">Set</span>':/optional/i.test(what)?'<span class="live-state">Optional</span>':'<span class="live-state blocked">Not set</span>'}</td></tr>`).join('')}</tbody></table></div>
+  <p class="live-footnote">Each key is a private password, even when it's free. <b>Public</b> means a government agency runs the source; <b>Private</b> means a company, nonprofit or university lab does. The track record says whether the provider has faced criticism, with a source for each item. It doesn't say the data is wrong, and court rulings are kept apart from accusations. Checked ${esc(RECORD_CHECKED)}.</p>
+  <div class="kr-legend">${Object.values(RECORD_STATES).map(x=>`<span><i class="kr-dot ${x.dot}" aria-hidden="true"></i>${esc(x.label)}</span>`).join('')}</div>
+  ${[['public','Public: run by a government agency','The data is what filers and agencies report. The agency doesn\'t confirm that every filing is true.'],['private','Private: run by a company, nonprofit or university lab','Their data comes with each provider\'s terms of use.']].map(([g,head,sub])=>{const rows=KEYS.filter(([k])=>(KEY_RECORD[k]?.group||'private')===g);return `<div class="kr-group"><h4>${head} (${rows.length})</h4><p>${sub}</p><div class="tablewrap"><table class="kr-table"><thead><tr><th>Key in <code>.dev.vars</code></th><th>Unlocks</th><th>Track record</th><th>Set</th></tr></thead><tbody>${rows.map(([k,u,what])=>`<tr><td><code>${esc(k).replace(/_/g,'_<wbr>')}</code><div class="live-meta">${esc(KEY_RECORD[k]?.who||'')}</div><div class="live-meta">${link(u,'Get it')}</div></td><td>${esc(what)}</td><td>${keyRecord(k)}</td><td>${s.keys[k]?'<span class="live-state ready">Set</span>':/optional/i.test(what)?'<span class="live-state">Optional</span>':'<span class="live-state blocked">Not set</span>'}</td></tr>`).join('')}</tbody></table></div></div>`;}).join('')}
   <ol><li>Copy <code>.dev.vars.example</code> to <code>.dev.vars</code> in the project folder and enter each key after its name.</li><li>Restart the local server. Queued sources start updating on their own.</li></ol>${pts([['Keys','Stay on the backend and are never saved in links.'],['Scheduled checks','Need this local server running. Deploying to Cloudflare runs them unattended.']])}</details>`;};
 function jobsFor(s,id){return s.jobs.filter(j=>j.subject===id);}
 function freshness(s,id,kind,checkedAt){const j=s.jobs.find(j=>j.subject===id&&j.kind===kind);return `<div class="live-meta">${j?badge(j):''} Last successful check: ${time(checkedAt)}${j?.error?` · ${esc(j.error)}`:''}</div>`;}
@@ -92,7 +100,7 @@ function transactions(section,kind){
 // An organization's name with its one-line description on hover (public/orgs.js). Refreshed FEC names are matched to the
 // reviewed research where they can be; otherwise a general description of what the committee is.
 let orgs;
-const orgAbout=(name,kind)=>(orgs||=window.DATA?makeOrgs(window.DATA):null)?.about(name,kind)||null;
+const orgAbout=(name,kind)=>(window.ORGS||(orgs||=window.DATA?makeOrgs(window.DATA):null))?.about(name,kind)||null;
 const LIVE_ABOUT={pac:'Political action committee that gave to the campaign. Its FEC page lists who sponsors it.',outside:'Outside group that reported spending on this race to the FEC. It may not coordinate with the campaign.'};
 // The groups behind electioneering ads or communication costs, largest first. sides: show for and against.
 const spendTable=(x,sides)=>x?.count?`<p class="live-meta"><b>${cash(x.total)}</b> in ${x.count} item${x.count===1?'':'s'} from ${x.groups.length} group${x.groups.length===1?'':'s'}${sides?` · ${cash(x.for)} for them, ${cash(x.against)} against`:''}</p>
@@ -164,8 +172,8 @@ const SECTIONS={
   courts:{title:'Court records (leads)',body:x=>yearly(x.rows,r=>li(r.url,r.title,`${esc(r.kind)} · ${esc(r.court||'')}${r.docket?' · '+esc(r.docket):''} · ${date(r.date)}`),'No court records found.')},
   'fec-legal':{title:'FEC enforcement records (leads)',body:x=>yearly(x.rows,r=>li(r.url,r.title,`${esc(r.kind)}${r.opened?' · opened '+date(r.opened):''}${r.closed?' · closed '+date(r.closed):''}`),'No enforcement records found.')},
   doj:{title:'DOJ press releases (leads)',body:x=>yearly(x.rows,r=>li(r.url,r.title,date(r.date)),'No press releases name them.')},
-  donors:{title:'Top donor organizations (by employer)',body:x=>`<p class="live-footnote">Itemized gifts from individuals, grouped by the donor's employer. Donors' names are never shown.${x.notOrgs?` Retired, self-employed and similar entries are left out.`:''}</p>${x.orgs.length?`<div class="tablewrap"><table><thead><tr><th>Organization</th><th>Total</th><th>Contributions</th></tr></thead><tbody>${x.orgs.slice(0,20).map(o=>`<tr><td>${org(o.employer,EMPLOYER_ABOUT)}</td><td>${cash(o.total)}</td><td>${o.count}</td></tr>`).join('')}</tbody></table></div>`:'<div class="live-empty">No employer totals returned.</div>'}
-    ${Object.keys(x.cycles||{}).length?`<details><summary>Earlier election cycles, back to 2016</summary><div class="tablewrap"><table><thead><tr><th>Cycle</th><th>Top organizations (employees' itemized gifts)</th></tr></thead><tbody>${Object.entries(x.cycles).sort((a,b)=>b[0]-a[0]).map(([c,l])=>`<tr><td>${esc(c)}</td><td>${l.length?l.slice(0,5).map(o=>`${org(o.employer,EMPLOYER_ABOUT)} ${cash(o.total)}`).join(' · '):'None itemized'}</td></tr>`).join('')}</tbody></table></div></details>`:''}`},
+  donors:{title:'Top donor organizations (by employer)',body:x=>`<p class="live-footnote">Itemized gifts from individuals, grouped by the donor's employer. Donors' names are never shown.${x.notOrgs?` Retired, self-employed and similar entries are left out.`:''}</p>${x.orgs.length?`<div class="tablewrap"><table><thead><tr><th>Organization</th><th>Total</th><th>Contributions</th></tr></thead><tbody>${x.orgs.slice(0,20).map(o=>`<tr><td>${org(o.employer,employerAbout(o.employer))}</td><td>${cash(o.total)}</td><td>${o.count}</td></tr>`).join('')}</tbody></table></div>`:'<div class="live-empty">No employer totals returned.</div>'}
+    ${Object.keys(x.cycles||{}).length?`<details><summary>Earlier election cycles, back to 2016</summary><div class="tablewrap"><table><thead><tr><th>Cycle</th><th>Top organizations (employees' itemized gifts)</th></tr></thead><tbody>${Object.entries(x.cycles).sort((a,b)=>b[0]-a[0]).map(([c,l])=>`<tr><td>${esc(c)}</td><td>${l.length?l.slice(0,5).map(o=>`${org(o.employer,employerAbout(o.employer))} ${cash(o.total)}`).join(' · '):'None itemized'}</td></tr>`).join('')}</tbody></table></div></details>`:''}`},
   'donor-sizes':{title:'Individual donors by gift size',body:x=>{const parts=sizeParts(x);
     return `${pts([['Source',`the FEC's totals by gift size for the campaign committee, ${esc(x.cycle-1)}–${esc(x.cycle)} cycle${x.start?`, ${date(x.start)} to ${date(x.end)}`:''}. ${link(x.source,'FEC page')}`],
       ['Gift size','each contribution counts by its own amount, not the donor\'s total for the cycle'],
@@ -196,7 +204,7 @@ const SECTIONS={
   donorOrgs:{title:'Top donor organizations across sources',merged:true,sources:[['donors','FEC donors'],['lobbying','LDA.gov'],['fara','FARA'],['regulations','Regulations.gov'],['sam','SAM.gov'],['contracts','USAspending']],
     body:(x,p,person)=>{const nc='<span class="muted">Not checked yet</span>',none='—',n=(v,one,many)=>`${v} ${v===1?one:many}`;
       return `<p class="live-footnote">The ${x.rows.length} organizations whose employees gave the most (itemized gifts grouped by employer; donors' names are never shown), with what each other source found for the same organization. <b>Context only:</b> not proof of influence.</p>
-      <div class="tablewrap"><table class="keep"><thead><tr><th>Organization</th><th class="r">Employees gave</th><th>Lobbying</th><th>Foreign agent</th><th>Rule comments</th><th>Federal contracts</th></tr></thead><tbody>${x.rows.map(r=>`<tr><td>${org(r.org,EMPLOYER_ABOUT)}</td><td class="r">${cash(r.given)}</td>
+      <div class="tablewrap"><table class="keep"><thead><tr><th>Organization</th><th class="r">Employees gave</th><th>Lobbying</th><th>Foreign agent</th><th>Rule comments</th><th>Federal contracts</th></tr></thead><tbody>${x.rows.map(r=>`<tr><td>${org(r.org,employerAbout(r.org))}</td><td class="r">${cash(r.given)}</td>
         <td>${!x.checked.lobbying?nc:r.lobbying.n?`${link(r.lobbying.url,n(r.lobbying.n,'filing','filings'))}${r.lobbying.amount?` · ${cash(r.lobbying.amount)}`:''}${r.lobbying.issues.length?`<div class="live-meta">${esc(r.lobbying.issues.join(', '))}</div>`:''}`:none}</td>
         <td>${!x.checked.fara?nc:r.fara.length?r.fara.map(f=>link(f.url,'Registration '+f.id)).join(', '):none}</td>
         <td>${!x.checked.regulations?nc:r.comments.n?`${link(r.comments.latest?.url,n(r.comments.n,'comment','comments'))}`:none}</td>
@@ -250,12 +258,12 @@ export const RecordLive={
   async disclosure(id,chamber){
     let p,st;try{[p,st]=await Promise.all([profileData(id),status()]);}catch{return null;}
     const kind=chamber==='S'?'trades-senate':'trades-house',sec=p?.sections?.[kind]||null,job=st?.jobs?.find(j=>j.subject===id&&j.kind===kind)||null;
-    const {why,asOf}=tradeCoverage(sec,job,(p?.merged?.tradesUnread||[]).length);
+    const {why,asOf,readable,readWhy,paperFiled}=tradeCoverage(sec,job,p?.merged?.tradesUnread||[]);
     const official=(p?.merged?.trades||[]).filter(t=>t.official);
     const part=k=>p?.sections?.[k]||null;
     return {netWorth:p?.sections?.['net-worth-house']||p?.sections?.['net-worth-senate']||null,sizes:p?.sections?.['donor-sizes']||null,
       money:{history:part('campaign-history'),pacs:part('pac-history'),efile:part('pac-efile'),states:part('donor-states'),jfc:part('joint-fundraising'),industry:part('industry-gifts')},
-      trades:{rows:official,covered:!why,why,asOf,checkedAt:sec?.checkedAt||null}};
+      trades:{rows:official,covered:!why,why,asOf,readable,readWhy,paperFiled,checkedAt:sec?.checkedAt||null}};
   },
   async netWorthStatus(id){const s=await status();return s.jobs.find(j=>j.subject===id&&/^net-worth-/.test(j.kind))||null;},
   async standalone(host,id){

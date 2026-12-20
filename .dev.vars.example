@@ -13,13 +13,17 @@ CONGRESS_API_KEY=
 # https://www.govinfo.gov/api-signup
 GOVINFO_API_KEY=
 
-# Open States: state legislators' bills, votes and sponsorships
+# Open States: state legislators' bills, votes and sponsorships. Also read by npm run state:openstates (the daily "Before Congress" job).
 # https://openstates.org/accounts/signup/
 OPENSTATES_API_KEY=
 
 # LegiScan: state bills, cross-checked against Open States
 # https://legiscan.com/legiscan
 LEGISCAN_API_KEY=
+
+# America's Political Pulse: members' press releases and newsletters for the Top 3 issues (free account). Read by npm run pulse:congress.
+# https://americaspoliticalpulse.com/api
+PULSE_KEY=
 
 # Optional. LDA.gov: lobbying filings (works without a key at a lower rate limit)
 # https://lda.gov/
@@ -59,6 +63,10 @@ REGULATIONS_API_KEY=
 # https://open.gsa.gov/api/entity-api
 SAM_API_KEY=
 
+# Optional, and not needed: the promise finder (npm run promises:ai) can call the Anthropic API itself every week. Without a key it only
+# counts unread statements and leaves a note in the morning report for Claude to read them in a session. Never commit a key.
+ANTHROPIC_API_KEY=
+
 # Optional: statement–action consistency classification via the OpenAI Responses API.
 # Create a project API key at https://platform.openai.com/api-keys and keep it server-side.
 # The non-secret, reviewed request configuration is data/consistency/openai-responses.json.
@@ -85,3 +93,6 @@ LOCAL_AUTORUN=true
 LOCAL_STEPS=40
 # Optional: change the local port.
 PORT=8787
+
+# Your email, sent to the SEC with each request (the SEC refuses requests that name no contact): used by npm run employers:industries
+SEC_CONTACT=

@@ -8,7 +8,7 @@
 - Annual financial disclosures: stock holdings and trades.
 - Pledges, and bills they've sponsored or cosponsored.
 
-**What the tab shows:** each part's points, a money map, and a timeline of net worth, stocks and trades.
+**What the tab shows:** each part's points, a money map, and a timeline of net worth, stocks and trades. Beside the score, under "Bundled through groups", is a **Top 3 donors** card (since Dec. 16, 2026; `public/top-donors.js`). It is shown only and is not part of the grade. A donor is one line with all its checks added up; a group that passes gifts on counts the gifts it collected plus its own PAC check. Many PACs tie at the legal limit ($5,000 per election), so a tie takes one place and the names are listed, never picked from. Left out: leadership PACs and politicians' committees, ActBlue and WinRed, joint fundraising committees and a candidate's own nominee fund. Under the PACs and groups it lists the top three employers of the people who gave (`public/employer-donors.json`, from the FEC's itemized gifts file by `npm run employers:build`, weekly in autopilot): the employer each person typed on a gift over $200, cleaned so the same company counts once, with retired, self-employed and blank answers set aside and never ranked. They are people who work there, not company money. A campaign not in the file says "not read yet"; one where under 70% of the FEC's itemized total was found says "partly read". **Industry Reliance** (points off when one employer's or industry's workers give a large share of the individual gifts) was tested on the Dec. 16, 2026 employer data and is not proposed: of 606 campaigns, the largest single employer supplies a median 3.9% of the gifts that name an employer, and for the 121 campaigns with $1M or more of such gifts never more than 10.2% (Kirkland & Ellis staff to Krishnamoorthi). Above 10% are mostly campaigns with one to four gifts, which is noise. Roughly half the itemized dollars name no employer. It would change almost no one's score, so it stays a shown-only card, not a part of the grade.
 
 **Each part in plain words** (shown on the tab when the part's name is hovered, or on a phone at the top of its row once it's opened; `UNBOUGHT_MEANING` in `public/six-scores.js`):
 
@@ -28,6 +28,7 @@
 - Ads that named them near an election (FEC electioneering communications).
 - What corporations and unions spent telling their members how to vote on them (FEC communication costs).
 - Lobbyists' political gifts that name them (LDA.gov LD-203), with lobbyists added up, never named.
+- On each bill's page (since Dec. 6, 2026): who lobbied on the bill (lda.gov filings, through Gov Relations) and how its sponsor was funded (FEC records, through Poliscope), side by side. It is association only, no formula uses it, and it fills in where `npm run lobbying:bills` is refused by lda.gov. `npm run bill-influence` checks what the plugin pulls.
 - The groups behind outside spending, with a nonprofit's own tax return (IRS Form 990) where it has one, since a nonprofit doesn't name its donors.
 
 **How it's calculated:**
@@ -51,6 +52,12 @@ Each part adds or takes off percentage points, so the score is a percentage to o
 
 **Needs:** this cycle's FEC report, PAC money sorted by type (the reviewed PAC lines must cover at least 80% of the cycle's PAC money, or the FEC's bulk files give the whole cycle's money by type, with a total within 80–120% of the campaign's; otherwise the PAC part waits, since Nov. 20, 2026, rather than spread a few reports' mix over the whole cycle), and their disclosure read: holdings and trades for a member of Congress, their candidate financial report for anyone else. A president isn't graded.
 
+**A stock valued "None" (since Dec. 9, 2026):** on a House annual report, a value of plain "None" means the stock was no longer held at the end of the year (it was sold or given away during the year and is listed for its income or sale), so it counts as $0 in Stocks Owned. Until then it was read as unreadable and held back 49 House members' grades (Nancy Pelosi's 2025 report, for example, lists PayPal with value None and a capital loss). A value of "Undetermined" or "Unascertainable" is still unknown and still holds the grade back.
+
+**Open-ended stock values, Rule 1 (since Dec. 9, 2026):** a form's top values have no ceiling: "Over $1,000,000" for a spouse's or child's asset (the Senate's "Over $1,000,000 and held independently by spouse or dependent child", the House's "Spouse/DC Over $1,000,000") and "Over $50,000,000". Such a stock counts at the bottom of its range ($1,000,001 or $50,000,001), so Stocks Owned shows "at least $X" and its penalty is a minimum. The grade is then a maximum. Its worst case takes the full 20-point Stocks Owned penalty. When both get the same letter, the grade stands and shows as "at most X%", with the worst case beside it. When they don't, it is provisional: the range is shown, with no letter and no ranking. Until then these grades waited; 7 people were held back. For example, John Hickenlooper's spouse's Chipotle stock is listed as "Over $1,000,000": his stocks come to at least $18.4M, and his grade is at most 49.3% (48.2% in the worst case), an F either way.
+
+**Reports filed on paper (since Dec. 3, 2026):** a scanned report the refresh can't read no longer holds the grade back. A stock trade report filed on paper this cycle is left out and noted under Stock Trading (one filed before the cycle began can't hold its trades, so it isn't mentioned). An annual report filed on paper leaves Stocks Owned out, noted, and the "Holds no individual stocks" bonus isn't given. Until then, a paper report held back 182 members' grades (trade reports) and 37 members' (annual reports), some on both. The Ethics Record's trade parts still wait for every report.
+
 **Shown at most 100%:** IntegrityIndex.us's final score has no upper cap, but a grade here is a percentage, so a House member with every bonus and pledge (up to 107 since the No lobby money bonus) shows 100%.
 
 ## THINGS STILL NOT ADDED, UPDATED, OR CALCULATED YET
@@ -69,6 +76,18 @@ Each part adds or takes off percentage points, so the score is a percentage to o
 - **PAC lines for 8 full profiles:** 25 full profiles have under 80% of their PAC money in the reports reviewed here. For 17 of them the bulk files' whole-cycle totals match their campaign and are used. For 8 they don't (Hamilton: $15,000 of $245,500 reviewed, $153,061 in the bulk files; Brown, Flanagan, Rutinel, Ricketts and Castor have too little there; Hern's and Letlow's also hold their House campaigns), so their PAC part waits until more reports are read. Since Nov. 24, 2026, `npm run pacs:lines` (`scripts/fill-pac-lines.mjs`, with the FEC key) reads every report in each one's money period from the FEC's processed PAC contributions (Schedule A, line 11C) and replaces the sample. A report the FEC hasn't processed yet (it takes a few weeks after filing) isn't itemized, and the tab names it: Hamilton's pre-general report ($50,500) keeps her at 79% for now, so run it again once the FEC has processed the October and December reports.
 - **The tab and the other places it shows can differ:**
   - The tab's own figure credits joint fundraising back to the people who gave, and fills in PAC lines from the refresh.
+  - The president's joint fundraisers are looked up by name, then by the committee ID on the transfer line when the name search finds nothing (Dec. 18, 2026; the 2024 "Trump 47 Committee JFC, Inc." lines, $7.95 million, share ID C00867937 with "Trump 47 Committee, Inc."). On the saved data it moves his Small-Donor Support from 10.3 to 10.3 and the grade stays 44.8%.
   - The profile's Overview, the home card, the rankings and the share card don't do this yet.
   - So for someone whose joint fundraising has been read, the numbers can differ.
-- **A president** isn't graded.
+- **A president** is graded on his 2016, 2020 and 2024 campaigns (approved Dec. 15 and 18, 2026): each is scored with the members' formula (Senate weights) and the parts are combined by money raised. Money passed on by joint fundraising committees is credited to the people behind it by each committee's own gift sizes. The campaign's own gift sizes are scaled to its individual total (the FEC's groups also count some joint-committee gifts). PAC checks the FEC totals but doesn't type count at the other rate. The grade waits until his OGE holdings are read, but the money parts show. A joint committee the FEC can't find by name is left out and listed.
+
+## A president (approved Dec. 15, 2026; not built yet)
+
+- Graded on his 2016, 2020 and 2024 campaigns with the Senate weights, combined by money raised. Stocks Owned and Stock Trading come from his OGE reports. Joint-fundraising transfers count by the donors behind them (FEC memo entries). Super PACs are shown, not counted.
+- Until the FEC gift-size and PAC-type figures for those campaigns are read, the score shows "Waiting".
+
+In the Top 3 donors card, hovering a donor's name shows a short description of the organization (hand-written for the most common donors, otherwise built from the PAC's type). Descriptions say what a group advocates and does, never how its members vote. Nothing here is used in the grade.
+
+- **Data job (Dec. 17):** `npm run president:money` saves his three campaigns' FEC totals, gift sizes, PAC lines and transfers in `data/president-money.json`. The scoring is built from that real output.
+
+- **Stocks and trades (Dec. 18):** his Stocks Owned counts the individual stocks on Part 6 of his OGE 278e (read from the scanned pages with OCR, at the low end of each value range, plus Trump Media at $50 million or more) and Stock Trading counts his 6491 trade reports; each takes off its full 20 points, once, not per campaign. Grade: 44.8% (F). Bonuses: no corporate PAC money is not earned (some PAC money is corporate); no lobby money waits.

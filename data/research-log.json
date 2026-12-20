@@ -1,0 +1,291 @@
+{
+ "about": "The research scan's log (scripts/research-scan.mjs, plugins/research-scan; since Dec. 6, 2026): news and records that bear on the six scores, one row per finding. A finding is a lead, never evidence: it changes no score, and only points at a record to check. status is new until a person marks it checked or dismissed in the review desk; a legal record (queued: legal) is decided in the legal review queue instead.",
+ "findings": [
+  {
+   "run": "2026-12-08-first",
+   "found": "2026-12-08",
+   "url": "https://texastribune.org/2026/12/04/texas-lance-gooden-house-ethics-probe-resolved",
+   "primary_url": "https://ethics.house.gov/wp-content/uploads/2026/12/Committee-Report-Rep.-Gooden-12.4.26.pdf",
+   "title": "Texas Rep. Lance Gooden's House Ethics probe is resolved",
+   "publisher": "The Texas Tribune",
+   "author": "Will Hammann",
+   "published": "2026-12-04",
+   "source_type": "news",
+   "access": "open",
+   "license": "all rights reserved",
+   "summary": "The House Ethics Committee closed its review of Rep. Lance Gooden's travel reimbursements and campaign disbursements, saying it found no substantial evidence of a violation. It also faulted the Office of Congressional Conduct's referral for flagging routine, approved expenses. The committee's report (dated Dec. 4, adopted Dec. 2) still asks him to consult House Administration about a flight credit and a possible duplicate reimbursement.",
+   "people": [
+    {
+     "id": "gooden",
+     "name": "Lance Gooden",
+     "as_written": "Rep. Lance Gooden (R-Texas)",
+     "state": "TX"
+    }
+   ],
+   "topics": [
+    "ethics"
+   ],
+   "scores": [
+    "ethics"
+   ],
+   "touches": [
+    {
+     "id": "gooden",
+     "score": "ethics",
+     "grade": "graded"
+    }
+   ],
+   "significance": "high",
+   "rationale": "His Ethics Record shows this case as open as of the committee's Nov. 9 statement, and he has an Ethics Record grade.",
+   "action": "Read the committee's report and decide his case (outcome, and whether the repayment question is part of it) in data/legal-reviews.json; it is queued in the legal review queue.",
+   "legal_source": "house-ethics",
+   "query": "House Ethics Committee investigation December 2026",
+   "status": "new",
+   "queued": "legal"
+  },
+  {
+   "run": "2026-12-08-first",
+   "found": "2026-12-08",
+   "url": "https://axios.com/2026/11/23/house-ethics-gomez-nehls-collins-misconduct-findings",
+   "primary_url": "https://ethics.house.gov/committee-reports/in-the-matter-of-allegations-relating-to-representative-troy-nehls",
+   "title": "House Ethics finds misconduct by three outgoing lawmakers",
+   "publisher": "Axios",
+   "published": "2026-11-23",
+   "source_type": "news",
+   "access": "open",
+   "license": "all rights reserved",
+   "summary": "The House Ethics Committee released reports on three members who are leaving. It found Rep. Troy Nehls improperly used a company he owns as a political committee, Rep. Mike Collins failed to oversee his office after taxpayer money went to a woman tied to his then-chief of staff, and Rep. Jimmy Gomez made unwanted advances toward a staffer; Gomez disputed the findings and resigned.",
+   "people": [
+    {
+     "id": "nehls",
+     "name": "Troy E. Nehls",
+     "as_written": "Rep. Troy Nehls (R-Texas)",
+     "state": "TX"
+    }
+   ],
+   "unmatched": [
+    "Jimmy Gomez (D-Calif.), resigned effective Dec. 1",
+    "Mike Collins (R-Ga.), lost the 2026 Georgia Senate race"
+   ],
+   "topics": [
+    "ethics"
+   ],
+   "scores": [
+    "ethics"
+   ],
+   "touches": [
+    {
+     "id": "nehls",
+     "score": "ethics",
+     "grade": "graded"
+    }
+   ],
+   "significance": "low",
+   "rationale": "Nehls's finding is already a case on his page; Gomez and Collins are no longer on the site.",
+   "action": "None for Nehls. Gomez and Collins have no profile to update.",
+   "legal_source": "house-ethics",
+   "query": "House Ethics Committee investigation December 2026",
+   "status": "new"
+  },
+  {
+   "run": "2026-12-11-daily",
+   "found": "2026-12-11",
+   "url": "https://spectrumlocalnews.com/us/snplus/politics/2026/12/10/house-vote-stock-trading-officials",
+   "primary_url": "https://clerk.house.gov/Votes/2026346",
+   "title": "House passes bill to curb stock trading by government officials",
+   "publisher": "Spectrum News (Associated Press)",
+   "author": "Associated Press",
+   "published": "2026-12-09",
+   "source_type": "news",
+   "access": "open",
+   "license": "all rights reserved",
+   "summary": "On Dec. 9 the House passed H.R. 11235, the Stop Insider Trading Act, 296-126 under suspension (roll call 346). It bars members of Congress, Supreme Court justices and the president and vice president from buying individual stocks and requires seven days' notice before a sale. Minutes earlier a broader ban, H.R. 11236 (roll call 345), got 242-177 and fell short of two-thirds; Rep. Anna Paulina Luna backed that broader bill. Senate action this Congress is uncertain.",
+   "people": [
+    {
+     "id": "luna",
+     "name": "Anna Paulina Luna",
+     "as_written": "Rep. Anna Paulina Luna (R-Fla.)",
+     "state": "FL"
+    }
+   ],
+   "unmatched": [
+    "Rep. Bryan Steil (R-Wis.)"
+   ],
+   "topics": [
+    "vote",
+    "promise"
+   ],
+   "scores": [
+    "trustworthy",
+    "effectiveness",
+    "ideology"
+   ],
+   "touches": [
+    {
+     "id": "luna",
+     "score": "trustworthy",
+     "grade": "not graded"
+    },
+    {
+     "id": "luna",
+     "score": "effectiveness",
+     "grade": "graded"
+    },
+    {
+     "id": "luna",
+     "score": "ideology",
+     "grade": "graded"
+    }
+   ],
+   "significance": "medium",
+   "rationale": "Two recorded votes on a congressional stock-trading ban, a common campaign pledge, which can decide tagged stock-trading promises the way open item 1 proposes.",
+   "action": "Pull roll calls 345 and 346 into the vote data and check members with a tagged stock-trading-ban promise against how they voted on both.",
+   "query": "congressional stock trading ban vote December 2026",
+   "status": "new"
+  },
+  {
+   "run": "2026-12-11-daily",
+   "found": "2026-12-11",
+   "url": "https://yahoo.com/news/politics/articles/boebert-cleared-house-panel-misconduct-203526910.html",
+   "title": "Boebert cleared by House panel of misconduct claims, report says",
+   "publisher": "Fort Collins Coloradoan (via Yahoo News)",
+   "author": "Nate Trela",
+   "published": "2026-12-10",
+   "source_type": "news",
+   "access": "open",
+   "license": "all rights reserved",
+   "summary": "The Coloradoan, citing documents first obtained by Fox News Digital, reports that the House Ethics Committee closed a sexual misconduct complaint against Rep. Lauren Boebert after a preliminary review. The complaint was filed Sept. 16 by a PAC. No committee statement or report was linked, and none appears on the committee's press release page.",
+   "people": [],
+   "unmatched": [
+    "Rep. Lauren Boebert (R-Colo.)"
+   ],
+   "topics": [
+    "ethics"
+   ],
+   "scores": [
+    "ethics"
+   ],
+   "touches": [],
+   "significance": "low",
+   "rationale": "She lost re-election and is not a tracked person on the site, and the closure is reported secondhand rather than in a public committee record.",
+   "action": "None unless she is added to the site; then look for the committee's own record of the closure.",
+   "query": "lawmaker ethics complaint filed this week",
+   "status": "new"
+  },
+  {
+   "run": "2026-12-11-daily",
+   "found": "2026-12-11",
+   "url": "https://rollcall.com/2026/12/10/shutdown-risk-ebbs-as-senate-turns-to-house-passed-funding-bill",
+   "title": "Shutdown risk ebbs as Senate turns to House-passed funding bill",
+   "publisher": "Roll Call",
+   "author": "Aris Folley and Jacob Fulton",
+   "published": "2026-12-10",
+   "source_type": "news",
+   "access": "open",
+   "license": "all rights reserved",
+   "summary": "The House passed a stopgap funding bill 344-74 that runs through March 19 and carries full-year Military Construction-VA and Legislative Branch spending. Senate Majority Leader John Thune filed cloture on it, setting up a vote as soon as Friday, Dec. 11.",
+   "people": [],
+   "topics": [
+    "vote"
+   ],
+   "scores": [
+    "effectiveness"
+   ],
+   "touches": [],
+   "significance": "low",
+   "rationale": "A major roll call that the normal vote import will pick up; nothing to check by hand.",
+   "action": "None; confirm the vote appears in the next roll-call import.",
+   "query": "House passes bill roll call December 10 2026",
+   "status": "new"
+  },
+  {
+   "run": "2026-12-17-daily",
+   "found": "2026-12-17",
+   "url": "https://cbsnews.com/news/house-ethics-committee-henry-cuellar-report",
+   "primary_url": "https://ethics.house.gov/wp-content/uploads/2026/12/Statement-of-Alleged-Violations-Rep.-Cuellar.pdf",
+   "title": "Ethics panel finds Rep. Henry Cuellar violated House rules for accepting $600,000 in impermissible gifts",
+   "publisher": "CBS News",
+   "published": "2026-12-16",
+   "source_type": "news",
+   "access": "open",
+   "license": "all rights reserved",
+   "summary": "A House Ethics investigative subcommittee says there is substantial reason to believe Rep. Henry Cuellar broke House rules by accepting impermissible gifts of more than $600,000 tied to foreign entities. It said it did not find substantial evidence of a bribery exchange. It recommends censure and a fine; the full committee would decide in the next Congress, and a censure needs a House vote.",
+   "people": [
+    {
+     "id": "cuellar",
+     "name": "Henry Cuellar",
+     "as_written": "Rep. Henry Cuellar",
+     "state": "TX"
+    }
+   ],
+   "topics": [
+    "ethics",
+    "legal"
+   ],
+   "scores": [
+    "ethics"
+   ],
+   "touches": [
+    {
+     "id": "cuellar",
+     "score": "ethics",
+     "grade": "graded"
+    }
+   ],
+   "significance": "high",
+   "rationale": "An official House Ethics subcommittee finding about a member whose Ethics Record is graded or provisional; it is a subcommittee finding with sanctions not yet decided.",
+   "action": "Read the committee's Statement of Alleged Violations (adopted Nov. 19, 2026) and decide it in the legal review queue; note it is an alleged-violations statement, not a final committee decision, and that the 2024 criminal indictment was dismissed after a pardon in Dec. 2025.",
+   "legal_source": "house-ethics",
+   "query": "congressman ethics investigation",
+   "status": "new",
+   "queued": "legal"
+  },
+  {
+   "run": "2026-12-19-daily",
+   "found": "2026-12-19",
+   "url": "https://pbs.org/newshour/politics/rep-andy-ogles-referred-for-possible-prosecution-by-house-ethics-panel",
+   "title": "Rep. Andy Ogles referred for possible prosecution by House ethics panel",
+   "publisher": "PBS NewsHour (AP)",
+   "published": "2026-12-17",
+   "source_type": "news",
+   "access": "open",
+   "license": "all rights reserved",
+   "summary": "The House Ethics Committee sent Rep. Andy Ogles of Tennessee to the Justice Department after saying its investigation found substantial evidence of possible federal crimes. Per the coverage, it says he overstated his 2022 campaign fundraising, including a reported $320,000 loan of which only $20,000 was put in, and steered donors to an unregistered committee. He invoked the Fifth Amendment and his office called the claims old.",
+   "people": [
+    {
+     "id": "ogles",
+     "name": "Andrew Ogles",
+     "as_written": "Rep. Andy Ogles",
+     "state": "TN"
+    }
+   ],
+   "topics": [
+    "ethics",
+    "fec",
+    "legal"
+   ],
+   "scores": [
+    "ethics",
+    "bmi"
+   ],
+   "touches": [
+    {
+     "id": "ogles",
+     "score": "ethics",
+     "grade": "not graded"
+    },
+    {
+     "id": "ogles",
+     "score": "bmi",
+     "grade": "not graded"
+    }
+   ],
+   "significance": "medium",
+   "rationale": "An official committee referral about a member with a tracked record on Ethics Record and Big Money Independence; it is a referral, not a charge or finding of guilt.",
+   "action": "Find the committee's report on ethics.house.gov and decide it in the legal review queue; check whether Ogles has an FEC case on the same facts. Primary record not yet located.",
+   "query": "House Ethics Committee statement December 2026",
+   "status": "new"
+  }
+ ],
+ "updated": "2026-12-19"
+}

@@ -2,10 +2,10 @@
  "about": "The state legislature bills this person sponsored or cosponsored, with their votes on them, from Open States and LegiScan as the local refresh collected them, and (with --legiscan, since Dec. 2, 2026) the other bills on the issue questions they voted on (role null), with the votes that decided them. Written by npm run state:export (scripts/export-state-records.mjs); matched to the alignment questions with npm run state:acts.",
  "person": "pan",
  "name": "Richard Pan",
- "built": "2026-12-03",
+ "built": "2026-12-16",
  "counts": {
-  "bills": 2563,
-  "votes": 3110
+  "bills": 2787,
+  "votes": 3412
  },
  "bills": [
   {
@@ -790,6 +790,26 @@
    "state": "CA",
    "session": "2021-2022 Session",
    "year": "2021",
+   "identifier": "AB 2798",
+   "title": "Freight: development projects.",
+   "role": null,
+   "date": "2022-08-31",
+   "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220AB2798",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2022-08-31",
+     "motion": "Assembly 3rd Reading AB2798 Fong By Gonzalez Urgency Clause",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB2798-2021"
+  },
+  {
+   "state": "CA",
+   "session": "2021-2022 Session",
+   "year": "2021",
    "identifier": "AB 738",
    "title": "Community mental health services: mental health boards.",
    "role": null,
@@ -961,6 +981,32 @@
     }
    ],
    "key": "CA-SB1223-2021"
+  },
+  {
+   "state": "CA",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "SB 1373",
+   "title": "Surplus land disposal.",
+   "role": null,
+   "date": "2022-08-31",
+   "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220SB1373",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2022-05-23",
+     "motion": "Senate 3rd Reading SB1373 Kamlager Urgency Clause",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2022-08-31",
+     "motion": "Unfinished Business SB1373 Kamlager et al. Urgency Clause Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB1373-2021"
   },
   {
    "state": "CA",
@@ -1360,6 +1406,26 @@
    "state": "CA",
    "session": "2021-2022 Session",
    "year": "2021",
+   "identifier": "AB 1743",
+   "title": "General plan: annual report.",
+   "role": null,
+   "date": "2022-08-30",
+   "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220AB1743",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2022-08-30",
+     "motion": "Assembly 3rd Reading AB1743 McKinnor By Bradford",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1743-2021"
+  },
+  {
+   "state": "CA",
+   "session": "2021-2022 Session",
+   "year": "2021",
    "identifier": "AB 2061",
    "title": "Transportation electrification: electric vehicle charging infrastructure.",
    "role": null,
@@ -1401,6 +1467,32 @@
     }
    ],
    "key": "CA-AB22-2021"
+  },
+  {
+   "state": "CA",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "AB 2201",
+   "title": "Groundwater sustainability agency: groundwater extraction permit: verification.",
+   "role": null,
+   "date": "2022-08-30",
+   "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220AB2201",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2022-08-29",
+     "motion": "Assembly 3rd Reading AB2201 Bennett et al. By Laird",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2022-08-30",
+     "motion": "Assembly 3rd Reading AB2201 Bennett et al. By Laird",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB2201-2021"
   },
   {
    "state": "CA",
@@ -1493,6 +1585,32 @@
     }
    ],
    "key": "CA-AB2598-2021"
+  },
+  {
+   "state": "CA",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "AB 2677",
+   "title": "Information Practices Act of 1977.",
+   "role": null,
+   "date": "2022-08-30",
+   "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220AB2677",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2022-08-29",
+     "motion": "Assembly 3rd Reading AB2677 Gabriel et al. By Hertzberg",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2022-08-30",
+     "motion": "Assembly 3rd Reading AB2677 Gabriel et al. By Hertzberg",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB2677-2021"
   },
   {
    "state": "CA",
@@ -1760,6 +1878,32 @@
    "state": "CA",
    "session": "2021-2022 Session",
    "year": "2021",
+   "identifier": "SB 1227",
+   "title": "Involuntary commitment: intensive treatment.",
+   "role": null,
+   "date": "2022-08-30",
+   "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220SB1227",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2022-05-25",
+     "motion": "Senate 3rd Reading SB1227 Eggman",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2022-08-30",
+     "motion": "Unfinished Business SB1227 Eggman et al. Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB1227-2021"
+  },
+  {
+   "state": "CA",
+   "session": "2021-2022 Session",
+   "year": "2021",
    "identifier": "SB 1230",
    "title": "Zero-emission and near-zero-emission vehicle incentive programs: requirements.",
    "role": null,
@@ -1807,6 +1951,32 @@
     }
    ],
    "key": "CA-SB1245-2021"
+  },
+  {
+   "state": "CA",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "SB 1247",
+   "title": "Franchises.",
+   "role": null,
+   "date": "2022-08-30",
+   "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220SB1247",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2022-05-24",
+     "motion": "Senate 3rd Reading SB1247 Hueso",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2022-08-30",
+     "motion": "Unfinished Business SB1247 Hueso Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB1247-2021"
   },
   {
    "state": "CA",
@@ -2035,6 +2205,32 @@
     }
    ],
    "key": "CA-SB931-2021"
+  },
+  {
+   "state": "CA",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "SB 932",
+   "title": "General plans: circulation element: bicycle and pedestrian plans and traffic calming plans.",
+   "role": null,
+   "date": "2022-08-30",
+   "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220SB932",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2022-05-25",
+     "motion": "Senate 3rd Reading SB932 Portantino",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2022-08-30",
+     "motion": "Unfinished Business SB932 Portantino et al. Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB932-2021"
   },
   {
    "state": "CA",
@@ -2326,6 +2522,46 @@
    "state": "CA",
    "session": "2021-2022 Session",
    "year": "2021",
+   "identifier": "AB 2094",
+   "title": "General plan: annual report: extremely low-income housing.",
+   "role": null,
+   "date": "2022-08-29",
+   "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220AB2094",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2022-08-29",
+     "motion": "Assembly 3rd Reading AB2094 Robert Rivas et al. By Cortese",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB2094-2021"
+  },
+  {
+   "state": "CA",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "AB 2097",
+   "title": "Residential, commercial, or other development types: parking requirements.",
+   "role": null,
+   "date": "2022-08-29",
+   "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220AB2097",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2022-08-29",
+     "motion": "Assembly 3rd Reading AB2097 Friedman et al. By Skinner",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB2097-2021"
+  },
+  {
+   "state": "CA",
+   "session": "2021-2022 Session",
+   "year": "2021",
    "identifier": "AB 2134",
    "title": "Reproductive health care.",
    "role": null,
@@ -2341,6 +2577,26 @@
     }
    ],
    "key": "CA-AB2134-2021"
+  },
+  {
+   "state": "CA",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "AB 2146",
+   "title": "Neonicotinoid pesticides: prohibited nonagricultural use.",
+   "role": null,
+   "date": "2022-08-29",
+   "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220AB2146",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2022-08-29",
+     "motion": "Assembly 3rd Reading AB2146 Bauer-Kahan et al. By Allen",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB2146-2021"
   },
   {
    "state": "CA",
@@ -2466,6 +2722,46 @@
    "state": "CA",
    "session": "2021-2022 Session",
    "year": "2021",
+   "identifier": "AB 2339",
+   "title": "Housing element: emergency shelters: regional housing need.",
+   "role": null,
+   "date": "2022-08-29",
+   "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220AB2339",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2022-08-29",
+     "motion": "Assembly 3rd Reading AB2339 Bloom By Wiener",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB2339-2021"
+  },
+  {
+   "state": "CA",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "AB 2440",
+   "title": "Responsible Battery Recycling Act of 2022.",
+   "role": null,
+   "date": "2022-08-29",
+   "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220AB2440",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2022-08-29",
+     "motion": "Assembly 3rd Reading AB2440 Irwin et al. By Newman",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB2440-2021"
+  },
+  {
+   "state": "CA",
+   "session": "2021-2022 Session",
+   "year": "2021",
    "identifier": "AB 2653",
    "title": "Planning and Zoning Law: housing elements.",
    "role": null,
@@ -2501,6 +2797,26 @@
     }
    ],
    "key": "CA-AB2761-2021"
+  },
+  {
+   "state": "CA",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "AB 2773",
+   "title": "Stops: notification by peace officers.",
+   "role": null,
+   "date": "2022-08-29",
+   "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220AB2773",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2022-08-29",
+     "motion": "Assembly 3rd Reading AB2773 Holden By Skinner",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB2773-2021"
   },
   {
    "state": "CA",
@@ -2601,6 +2917,32 @@
     }
    ],
    "key": "CA-SB1093-2021"
+  },
+  {
+   "state": "CA",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "SB 6",
+   "title": "Local planning: housing: commercial zones.",
+   "role": null,
+   "date": "2022-08-29",
+   "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220SB6",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-05-24",
+     "motion": "Senate 3rd Reading SB6 Caballero et al",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2022-08-29",
+     "motion": "Unfinished Business SB6 Caballero et al. Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB6-2021"
   },
   {
    "state": "CA",
@@ -2838,6 +3180,52 @@
    "state": "CA",
    "session": "2021-2022 Session",
    "year": "2021",
+   "identifier": "SB 861",
+   "title": "Dementia Care Navigator Grant Pilot Program.",
+   "role": null,
+   "date": "2022-08-25",
+   "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220SB861",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2022-08-25",
+     "motion": "Unfinished Business SB861 Limón et al. Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB861-2021"
+  },
+  {
+   "state": "CA",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "SB 914",
+   "title": "HELP Act.",
+   "role": null,
+   "date": "2022-08-25",
+   "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220SB914",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2022-05-24",
+     "motion": "Senate 3rd Reading SB914 Rubio et al",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2022-08-25",
+     "motion": "Unfinished Business SB914 Rubio et al. Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB914-2021"
+  },
+  {
+   "state": "CA",
+   "session": "2021-2022 Session",
+   "year": "2021",
    "identifier": "SB 923",
    "title": "Gender-affirming care.",
    "role": null,
@@ -2959,6 +3347,26 @@
     }
    ],
    "key": "CA-AB1859-2021"
+  },
+  {
+   "state": "CA",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "AB 2003",
+   "title": "California Workforce Development Board: model career pathways.",
+   "role": null,
+   "date": "2022-08-24",
+   "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220AB2003",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2022-08-24",
+     "motion": "Assembly 3rd Reading AB2003 Mike Fong By Laird",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB2003-2021"
   },
   {
    "state": "CA",
@@ -3424,6 +3832,46 @@
    "state": "CA",
    "session": "2021-2022 Session",
    "year": "2021",
+   "identifier": "AB 2657",
+   "title": "Incarcerated person’s competence.",
+   "role": null,
+   "date": "2022-08-23",
+   "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220AB2657",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2022-08-23",
+     "motion": "Assembly 3rd Reading AB2657 Stone By Skinner",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB2657-2021"
+  },
+  {
+   "state": "CA",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "AB 2832",
+   "title": "Whole Child Community Equity.",
+   "role": null,
+   "date": "2022-08-23",
+   "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220AB2832",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2022-08-23",
+     "motion": "Assembly 3rd Reading AB2832 Robert Rivas et al. By Rubio",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB2832-2021"
+  },
+  {
+   "state": "CA",
+   "session": "2021-2022 Session",
+   "year": "2021",
    "identifier": "AB 2873",
    "title": "California Tax Credit Allocation Committee: low-income housing credit: women, minority, disabled veteran, and LGBT business enterprises.",
    "role": null,
@@ -3439,6 +3887,32 @@
     }
    ],
    "key": "CA-AB2873-2021"
+  },
+  {
+   "state": "CA",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "SB 379",
+   "title": "Residential solar energy systems: permitting.",
+   "role": null,
+   "date": "2022-08-23",
+   "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220SB379",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2022-01-24",
+     "motion": "Senate 3rd Reading SB379 Wiener",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2022-08-23",
+     "motion": "Unfinished Business SB379 Wiener et al. Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB379-2021"
   },
   {
    "state": "CA",
@@ -3470,6 +3944,32 @@
    "state": "CA",
    "session": "2021-2022 Session",
    "year": "2021",
+   "identifier": "SB 856",
+   "title": "Wild pigs: validations.",
+   "role": null,
+   "date": "2022-08-23",
+   "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220SB856",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2022-05-26",
+     "motion": "Senate 3rd Reading SB856 Dodd",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2022-08-23",
+     "motion": "Unfinished Business SB856 Dodd et al. Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB856-2021"
+  },
+  {
+   "state": "CA",
+   "session": "2021-2022 Session",
+   "year": "2021",
    "identifier": "SB 942",
    "title": "Low Carbon Transit Operations Program: free or reduced fare transit program.",
    "role": null,
@@ -3485,6 +3985,26 @@
     }
    ],
    "key": "CA-SB942-2021"
+  },
+  {
+   "state": "CA",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "AB 1384",
+   "title": "Resiliency Through Adaptation, Economic Vitality, and Equity Act of 2022.",
+   "role": null,
+   "date": "2022-08-22",
+   "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220AB1384",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2022-08-22",
+     "motion": "Assembly 3rd Reading AB1384 Gabriel et al. By Allen",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1384-2021"
   },
   {
    "state": "CA",
@@ -3662,6 +4182,26 @@
    "state": "CA",
    "session": "2021-2022 Session",
    "year": "2021",
+   "identifier": "AB 1914",
+   "title": "Resource family approval: training.",
+   "role": null,
+   "date": "2022-08-18",
+   "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220AB1914",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2022-08-18",
+     "motion": "Assembly 3rd Reading AB1914 Davies By Bates",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1914-2021"
+  },
+  {
+   "state": "CA",
+   "session": "2021-2022 Session",
+   "year": "2021",
    "identifier": "AB 2075",
    "title": "Energy: electric vehicle charging standards.",
    "role": null,
@@ -3697,6 +4237,32 @@
     }
    ],
    "key": "CA-ACR95-2021"
+  },
+  {
+   "state": "CA",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "SB 1206",
+   "title": "Hydrofluorocarbon gases: sale or distribution.",
+   "role": null,
+   "date": "2022-08-18",
+   "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220SB1206",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2022-05-25",
+     "motion": "Senate 3rd Reading SB1206 Skinner",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2022-08-18",
+     "motion": "Unfinished Business SB1206 Skinner et al. Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB1206-2021"
   },
   {
    "state": "CA",
@@ -4196,6 +4762,84 @@
   },
   {
    "state": "CA",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "SB 187",
+   "title": "Human services.",
+   "role": null,
+   "date": "2022-06-29",
+   "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220SB187",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-02-22",
+     "motion": "Senate 3rd Reading SB187",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2022-06-29",
+     "motion": "Unfinished Business SB187 B. & F.R. (Skinner) Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB187-2021"
+  },
+  {
+   "state": "CA",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "SB 189",
+   "title": "State Government.",
+   "role": null,
+   "date": "2022-06-29",
+   "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220SB189",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-02-22",
+     "motion": "Senate 3rd Reading SB189",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2022-06-29",
+     "motion": "Unfinished Business SB189 B. & F.R. (Skinner) Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB189-2021"
+  },
+  {
+   "state": "CA",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "SB 191",
+   "title": "Employment.",
+   "role": null,
+   "date": "2022-06-29",
+   "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220SB191",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-02-22",
+     "motion": "Senate 3rd Reading SB191",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2022-06-29",
+     "motion": "Unfinished Business SB191 B. & F.R. (Skinner) Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB191-2021"
+  },
+  {
+   "state": "CA",
    "session": "20212022",
    "year": "2022",
    "identifier": "SCA 10",
@@ -4609,6 +5253,26 @@
    "state": "CA",
    "session": "2021-2022 Session",
    "year": "2021",
+   "identifier": "SB 1351",
+   "title": "California Youth Apprenticeship Program.",
+   "role": null,
+   "date": "2022-05-26",
+   "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220SB1351",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2022-05-26",
+     "motion": "Senate 3rd Reading SB1351 Durazo et al",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB1351-2021"
+  },
+  {
+   "state": "CA",
+   "session": "2021-2022 Session",
+   "year": "2021",
    "identifier": "SB 1391",
    "title": "greenhouse gases: market-based compliance mechanism.",
    "role": null,
@@ -4875,6 +5539,26 @@
    "state": "CA",
    "session": "2021-2022 Session",
    "year": "2021",
+   "identifier": "SB 1067",
+   "title": "Housing development projects: automobile parking requirements.",
+   "role": null,
+   "date": "2022-05-24",
+   "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220SB1067",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2022-05-24",
+     "motion": "Senate 3rd Reading SB1067 Portantino",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB1067-2021"
+  },
+  {
+   "state": "CA",
+   "session": "2021-2022 Session",
+   "year": "2021",
    "identifier": "SB 1217",
    "title": "State-Regional Collaborative for Climate, Equity, and Resilience.",
    "role": null,
@@ -5010,6 +5694,26 @@
     }
    ],
    "key": "CA-SB1319-2021"
+  },
+  {
+   "state": "CA",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "SB 1394",
+   "title": "Conservatorships: gravely disabled persons.",
+   "role": null,
+   "date": "2022-05-23",
+   "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220SB1394",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2022-05-23",
+     "motion": "Senate 3rd Reading SB1394 Eggman",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB1394-2021"
   },
   {
    "state": "CA",
@@ -5341,6 +6045,26 @@
     }
    ],
    "key": "CA-SR73-2022"
+  },
+  {
+   "state": "CA",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "SCR 82",
+   "title": "Joint Rules.",
+   "role": null,
+   "date": "2022-03-17",
+   "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220SCR82",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2022-03-17",
+     "motion": "Unfinished Business SCR82 Atkins Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SCR82-2021"
   },
   {
    "state": "CA",
@@ -6087,6 +6811,26 @@
    "state": "CA",
    "session": "2021-2022 Session",
    "year": "2021",
+   "identifier": "AB 471",
+   "title": "Bureau of Automotive Repair: administration: citations: safety inspections.",
+   "role": null,
+   "date": "2021-09-10",
+   "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220AB471",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-09-10",
+     "motion": "Assembly 3rd Reading AB471 Low et al. By Min",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB471-2021"
+  },
+  {
+   "state": "CA",
+   "session": "2021-2022 Session",
+   "year": "2021",
    "identifier": "AB 680",
    "title": "Greenhouse Gas Reduction Fund: California Jobs Plan Act of 2021.",
    "role": null,
@@ -6229,6 +6973,32 @@
   },
   {
    "state": "CA",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "SB 791",
+   "title": "California Surplus Land Unit.",
+   "role": null,
+   "date": "2021-09-10",
+   "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220SB791",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-06-02",
+     "motion": "Senate 3rd Reading SB791 Cortese",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2021-09-10",
+     "motion": "Unfinished Business SB791 Cortese et al. Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB791-2021"
+  },
+  {
+   "state": "CA",
    "session": "20212022",
    "year": "2021",
    "identifier": "SCR 11",
@@ -6312,6 +7082,26 @@
     }
    ],
    "key": "CA-AB1138-2021"
+  },
+  {
+   "state": "CA",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "AB 1304",
+   "title": "Affirmatively further fair housing: housing element: inventory of land.",
+   "role": null,
+   "date": "2021-09-09",
+   "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220AB1304",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-09-09",
+     "motion": "Assembly 3rd Reading AB1304 Santiago et al. By Wiener",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1304-2021"
   },
   {
    "state": "CA",
@@ -6611,6 +7401,32 @@
    "state": "CA",
    "session": "2021-2022 Session",
    "year": "2021",
+   "identifier": "SB 682",
+   "title": "Childhood chronic health conditions: racial disparities.",
+   "role": null,
+   "date": "2021-09-09",
+   "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220SB682",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-06-02",
+     "motion": "Senate 3rd Reading SB682 Rubio et al",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2021-09-09",
+     "motion": "Unfinished Business SB682 Rubio et al. Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB682-2021"
+  },
+  {
+   "state": "CA",
+   "session": "2021-2022 Session",
+   "year": "2021",
    "identifier": "SB 69",
    "title": "North Coast Railroad Authority: Great Redwood Trail Agency: rail rights-of-way: Sonoma-Marin Area Rail Transit District.",
    "role": null,
@@ -6871,6 +7687,26 @@
    "state": "CA",
    "session": "2021-2022 Session",
    "year": "2021",
+   "identifier": "AB 486",
+   "title": "Elementary and secondary education: omnibus bill.",
+   "role": null,
+   "date": "2021-09-08",
+   "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220AB486",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-09-08",
+     "motion": "Assembly 3rd Reading AB486 ED. (O'Donnell) By Leyva",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB486-2021"
+  },
+  {
+   "state": "CA",
+   "session": "2021-2022 Session",
+   "year": "2021",
    "identifier": "AB 490",
    "title": "Law enforcement agency policies: arrests: positional asphyxia.",
    "role": null,
@@ -6926,6 +7762,32 @@
     }
    ],
    "key": "CA-AB74-2021"
+  },
+  {
+   "state": "CA",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "AB 825",
+   "title": "Personal information: data breaches: genetic data.",
+   "role": null,
+   "date": "2021-09-08",
+   "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220AB825",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-09-08",
+     "motion": "Assembly 3rd Reading AB825 Levine By Umberg",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2021-09-08",
+     "motion": "Assembly 3rd Reading AB825 Levine By Umberg",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB825-2021"
   },
   {
    "state": "CA",
@@ -7018,6 +7880,32 @@
     }
    ],
    "key": "CA-SB494-2021"
+  },
+  {
+   "state": "CA",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "SB 584",
+   "title": "Resource Family Approval Program.",
+   "role": null,
+   "date": "2021-09-08",
+   "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220SB584",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-05-03",
+     "motion": "Senate 3rd Reading SB584 Jones",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2021-09-08",
+     "motion": "Unfinished Business SB584 Jones Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB584-2021"
   },
   {
    "state": "CA",
@@ -7130,6 +8018,26 @@
     }
    ],
    "key": "CA-AB571-2021"
+  },
+  {
+   "state": "CA",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "AB 602",
+   "title": "Development fees: impact fee nexus study.",
+   "role": null,
+   "date": "2021-09-07",
+   "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220AB602",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-09-07",
+     "motion": "Assembly 3rd Reading AB602 Grayson et al. By Caballero",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB602-2021"
   },
   {
    "state": "CA",
@@ -7262,6 +8170,26 @@
     }
    ],
    "key": "CA-SB465-2021"
+  },
+  {
+   "state": "CA",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "SB 578",
+   "title": "Lanterman-Petris-Short Act: hearings.",
+   "role": null,
+   "date": "2021-09-03",
+   "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220SB578",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-09-03",
+     "motion": "Unfinished Business SB578 Jones Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB578-2021"
   },
   {
    "state": "CA",
@@ -7659,6 +8587,26 @@
    "state": "CA",
    "session": "2021-2022 Session",
    "year": "2021",
+   "identifier": "AB 1297",
+   "title": "California Infrastructure and Economic Development Bank: public and economic development facilities: housing.",
+   "role": null,
+   "date": "2021-09-01",
+   "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220AB1297",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-09-01",
+     "motion": "Assembly 3rd Reading AB1297 Holden et al. By Wiener",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1297-2021"
+  },
+  {
+   "state": "CA",
+   "session": "2021-2022 Session",
+   "year": "2021",
    "identifier": "AB 1356",
    "title": "Reproductive health care services.",
    "role": null,
@@ -8029,6 +8977,32 @@
    "state": "CA",
    "session": "2021-2022 Session",
    "year": "2021",
+   "identifier": "SB 9",
+   "title": "Housing development: approvals.",
+   "role": null,
+   "date": "2021-08-30",
+   "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220SB9",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-05-26",
+     "motion": "Senate 3rd Reading SB9 Atkins et al",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2021-08-30",
+     "motion": "Unfinished Business SB9 Atkins et al. Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB9-2021"
+  },
+  {
+   "state": "CA",
+   "session": "2021-2022 Session",
+   "year": "2021",
    "identifier": "AB 1196",
    "title": "Sacramento Regional Transit District: board of directors: voting procedures.",
    "role": null,
@@ -8104,6 +9078,26 @@
     }
    ],
    "key": "CA-AB784-2021"
+  },
+  {
+   "state": "CA",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "AB 803",
+   "title": "Starter Home Revitalization Act of 2021.",
+   "role": null,
+   "date": "2021-08-19",
+   "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220AB803",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-08-19",
+     "motion": "Assembly 3rd Reading AB803 Boerner Horvath By Hertzberg",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB803-2021"
   },
   {
    "state": "CA",
@@ -8306,6 +9300,26 @@
   },
   {
    "state": "CA",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "AB 845",
+   "title": "Disability retirement: COVID-19: presumption.",
+   "role": null,
+   "date": "2021-07-12",
+   "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220AB845",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-07-12",
+     "motion": "Assembly 3rd Reading AB845 Rodriguez By Cortese",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB845-2021"
+  },
+  {
+   "state": "CA",
    "session": "20212022",
    "year": "2021",
    "identifier": "AB 382",
@@ -8422,6 +9436,32 @@
     }
    ],
    "key": "CA-ACR68-2021"
+  },
+  {
+   "state": "CA",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "SB 157",
+   "title": "Crime prevention: enforcement and training programs.",
+   "role": null,
+   "date": "2021-07-01",
+   "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220SB157",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-02-22",
+     "motion": "Senate 3rd Reading SB157",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2021-07-01",
+     "motion": "Unfinished Business SB157 B. & F.R. (Skinner) Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB157-2021"
   },
   {
    "state": "CA",
@@ -8579,6 +9619,26 @@
    "state": "CA",
    "session": "2021-2022 Session",
    "year": "2021",
+   "identifier": "SB 739",
+   "title": "Private golf courses: conversion to housing.",
+   "role": null,
+   "date": "2021-06-03",
+   "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220SB739",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-06-03",
+     "motion": "Senate 3rd Reading SB739 Cortese",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB739-2021"
+  },
+  {
+   "state": "CA",
+   "session": "2021-2022 Session",
+   "year": "2021",
    "identifier": "SB 252",
    "title": "Toxicological testing on dogs and cats.",
    "role": null,
@@ -8654,6 +9714,26 @@
     }
    ],
    "key": "CA-SB538-2021"
+  },
+  {
+   "state": "CA",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "SB 719",
+   "title": "Surplus land: exempt surplus land: eligible military base land.",
+   "role": null,
+   "date": "2021-06-02",
+   "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220SB719",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-06-02",
+     "motion": "Senate 3rd Reading SB719 Min",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB719-2021"
   },
   {
    "state": "CA",
@@ -9020,6 +10100,26 @@
     }
    ],
    "key": "CA-SB437-2021"
+  },
+  {
+   "state": "CA",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "SB 782",
+   "title": "Assisted outpatient treatment programs.",
+   "role": null,
+   "date": "2021-05-10",
+   "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220SB782",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-05-10",
+     "motion": "Senate 3rd Reading SB782 Glazer et al",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB782-2021"
   },
   {
    "state": "CA",
@@ -10037,6 +11137,32 @@
    "state": "CA",
    "session": "2019-2020 Session",
    "year": "2019",
+   "identifier": "SB 940",
+   "title": "Housing Crisis Act of 2019: City of San Jose.",
+   "role": null,
+   "date": "2020-08-31",
+   "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201920200SB940",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2020-06-22",
+     "motion": "Senate 3rd Reading SB940 Beall et al",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2020-08-31",
+     "motion": "Unfinished Business SB940 Beall et al. Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB940-2019"
+  },
+  {
+   "state": "CA",
+   "session": "2019-2020 Session",
+   "year": "2019",
    "identifier": "AB 1470",
    "title": "Cannabis testing.",
    "role": null,
@@ -10427,6 +11553,32 @@
    "state": "CA",
    "session": "2019-2020 Session",
    "year": "2019",
+   "identifier": "SB 587",
+   "title": "California Sea Otter Voluntary Tax Contribution Fund.",
+   "role": null,
+   "date": "2020-08-30",
+   "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201920200SB587",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2020-01-23",
+     "motion": "Senate 3rd Reading SB587 Monning",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2020-08-30",
+     "motion": "Unfinished Business SB587 Monning Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB587-2019"
+  },
+  {
+   "state": "CA",
+   "session": "2019-2020 Session",
+   "year": "2019",
    "identifier": "SB 800",
    "title": "Horse racing: veterinary medical records: racehorse fatalities: racehorse drug testing.",
    "role": null,
@@ -10585,6 +11737,26 @@
    "state": "CA",
    "session": "2019-2020 Session",
    "year": "2019",
+   "identifier": "AB 725",
+   "title": "General plans: housing element: moderate-income and above moderate-income housing: suburban and metropolitan jurisdictions.",
+   "role": null,
+   "date": "2020-08-29",
+   "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201920200AB725",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2020-08-29",
+     "motion": "Assembly 3rd Reading AB725 Wicks et al. By Skinner",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB725-2019"
+  },
+  {
+   "state": "CA",
+   "session": "2019-2020 Session",
+   "year": "2019",
    "identifier": "AB 979",
    "title": "Corporations: boards of directors: underrepresented communities.",
    "role": null,
@@ -10626,6 +11798,32 @@
     }
    ],
    "key": "CA-SB1065-2019"
+  },
+  {
+   "state": "CA",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "SB 912",
+   "title": "California Fostering Connections to Success Act.",
+   "role": null,
+   "date": "2020-08-29",
+   "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201920200SB912",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2020-06-25",
+     "motion": "Senate 3rd Reading SB912 Beall Urgency Clause",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2020-08-29",
+     "motion": "Unfinished Business SB912 Beall et al. Urgency Clause Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB912-2019"
   },
   {
    "state": "CA",
@@ -10803,6 +12001,26 @@
    "state": "CA",
    "session": "2019-2020 Session",
    "year": "2019",
+   "identifier": "AB 1851",
+   "title": "Religious institution affiliated housing development projects: parking requirements.",
+   "role": null,
+   "date": "2020-08-24",
+   "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201920200AB1851",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2020-08-24",
+     "motion": "Assembly 3rd Reading AB1851 Wicks et al. By Wiener",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1851-2019"
+  },
+  {
+   "state": "CA",
+   "session": "2019-2020 Session",
+   "year": "2019",
    "identifier": "AB 3228",
    "title": "Private detention facilities.",
    "role": null,
@@ -10874,6 +12092,32 @@
   },
   {
    "state": "CA",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "SB 118",
+   "title": "Public safety.",
+   "role": null,
+   "date": "2020-08-03",
+   "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201920200SB118",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-04-11",
+     "motion": "Senate 3rd Reading SB118 B. & F.R",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2020-08-03",
+     "motion": "Unfinished Business SB118 B. & F.R. (Mitchell) Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB118-2019"
+  },
+  {
+   "state": "CA",
    "session": "20192020",
    "year": "2020",
    "identifier": "SB 483",
@@ -10937,6 +12181,46 @@
     }
    ],
    "key": "CA-SB977-2019"
+  },
+  {
+   "state": "CA",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "AB 100",
+   "title": "State government.",
+   "role": null,
+   "date": "2020-06-25",
+   "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201920200AB100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2020-06-25",
+     "motion": "Assembly 3rd Reading AB100 BUDGET (Ting)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB100-2019"
+  },
+  {
+   "state": "CA",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "AB 88",
+   "title": "Public safety.",
+   "role": null,
+   "date": "2020-06-25",
+   "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201920200AB88",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2020-06-25",
+     "motion": "Assembly 3rd Reading AB88 BUDGET (Ting)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB88-2019"
   },
   {
    "state": "CA",
@@ -11102,6 +12386,26 @@
     }
    ],
    "key": "CA-SB175-2020"
+  },
+  {
+   "state": "CA",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "SB 809",
+   "title": "State government.",
+   "role": null,
+   "date": "2020-06-18",
+   "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201920200SB809",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2020-06-18",
+     "motion": "Senate 3rd Reading SB809 B. & F.R. (Mitchell)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB809-2019"
   },
   {
    "state": "CA",
@@ -12345,6 +13649,26 @@
    "state": "CA",
    "session": "2019-2020 Session",
    "year": "2019",
+   "identifier": "AB 171",
+   "title": "Employment: sexual harassment.",
+   "role": null,
+   "date": "2019-09-13",
+   "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201920200AB171",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-09-13",
+     "motion": "Assembly 3rd Reading AB171 Gonzalez et al. By Gonzalez",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB171-2019"
+  },
+  {
+   "state": "CA",
+   "session": "2019-2020 Session",
+   "year": "2019",
    "identifier": "AB 1747",
    "title": "California Law Enforcement Telecommunications System: immigration.",
    "role": null,
@@ -12452,6 +13776,26 @@
     }
    ],
    "key": "CA-SB550-2019"
+  },
+  {
+   "state": "CA",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "AB 1355",
+   "title": "Personal information.",
+   "role": null,
+   "date": "2019-09-12",
+   "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201920200AB1355",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-09-12",
+     "motion": "Assembly 3rd Reading AB1355 Chau By Hertzberg",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1355-2019"
   },
   {
    "state": "CA",
@@ -12905,6 +14249,32 @@
    "state": "CA",
    "session": "2019-2020 Session",
    "year": "2019",
+   "identifier": "SB 142",
+   "title": "Employees: lactation accommodation.",
+   "role": null,
+   "date": "2019-09-11",
+   "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201920200SB142",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-05-21",
+     "motion": "Senate 3rd Reading SB142 Wiener et al",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-09-11",
+     "motion": "Unfinished Business SB142 Wiener et al. Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB142-2019"
+  },
+  {
+   "state": "CA",
+   "session": "2019-2020 Session",
+   "year": "2019",
    "identifier": "SB 185",
    "title": "Cannabis: marketing.",
    "role": null,
@@ -13004,6 +14374,32 @@
     }
    ],
    "key": "CA-SB305-2019"
+  },
+  {
+   "state": "CA",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "SB 313",
+   "title": "Animals: prohibition on use in circuses.",
+   "role": null,
+   "date": "2019-09-11",
+   "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201920200SB313",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-05-20",
+     "motion": "Senate 3rd Reading SB313 Hueso",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-09-11",
+     "motion": "Unfinished Business SB313 Hueso Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB313-2019"
   },
   {
    "state": "CA",
@@ -13492,6 +14888,26 @@
     }
    ],
    "key": "CA-AB842-2019"
+  },
+  {
+   "state": "CA",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "AB 865",
+   "title": "Resource families: training.",
+   "role": null,
+   "date": "2019-09-10",
+   "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201920200AB865",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-09-10",
+     "motion": "Assembly 3rd Reading AB865 Reyes By Mitchell",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB865-2019"
   },
   {
    "state": "CA",
@@ -14040,6 +15456,92 @@
     }
    ],
    "key": "CA-SB338-2019"
+  },
+  {
+   "state": "CA",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "SB 40",
+   "title": "Conservatorship: serious mental illness and substance use disorders.",
+   "role": null,
+   "date": "2019-09-06",
+   "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201920200SB40",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-05-20",
+     "motion": "Senate 3rd Reading SB40 Wiener et al. Urgency Clause",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-09-06",
+     "motion": "Unfinished Business SB40 Wiener et al. Urgency Clause Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB40-2019"
+  },
+  {
+   "state": "CA",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "SB 504",
+   "title": "State highways: Route 1: relinquishment.",
+   "role": null,
+   "date": "2019-09-06",
+   "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201920200SB504",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-09-06",
+     "motion": "Unfinished Business SB504 Monning et al. Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB504-2019"
+  },
+  {
+   "state": "CA",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "SB 611",
+   "title": "Housing: elderly and individuals with disabilities.",
+   "role": null,
+   "date": "2019-09-06",
+   "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201920200SB611",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-09-06",
+     "motion": "Unfinished Business SB611 Caballero et al. Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB611-2019"
+  },
+  {
+   "state": "CA",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "AB 1130",
+   "title": "Personal information: data breaches.",
+   "role": null,
+   "date": "2019-09-05",
+   "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201920200AB1130",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-09-05",
+     "motion": "Assembly 3rd Reading AB1130 Levine By Wieckowski",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1130-2019"
   },
   {
    "state": "CA",
@@ -14627,6 +16129,26 @@
    "state": "CA",
    "session": "2019-2020 Session",
    "year": "2019",
+   "identifier": "AB 540",
+   "title": "Postsecondary education: student financial aid: California Dreamer Service Incentive Grant Program.",
+   "role": null,
+   "date": "2019-09-04",
+   "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201920200AB540",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-09-04",
+     "motion": "Assembly 3rd Reading AB540 Limón By Gonzalez",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB540-2019"
+  },
+  {
+   "state": "CA",
+   "session": "2019-2020 Session",
+   "year": "2019",
    "identifier": "AB 61",
    "title": "Gun violence restraining orders.",
    "role": null,
@@ -14682,6 +16204,26 @@
     }
    ],
    "key": "CA-AB677-2019"
+  },
+  {
+   "state": "CA",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "AB 734",
+   "title": "Resource families: supportive services pilot program.",
+   "role": null,
+   "date": "2019-09-04",
+   "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201920200AB734",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-09-04",
+     "motion": "Assembly 3rd Reading AB734 Maienschein et al. By Durazo",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB734-2019"
   },
   {
    "state": "CA",
@@ -14881,6 +16423,26 @@
     }
    ],
    "key": "CA-AB508-2019"
+  },
+  {
+   "state": "CA",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "AB 560",
+   "title": "Public utilities: unionization.",
+   "role": null,
+   "date": "2019-09-03",
+   "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201920200AB560",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-09-03",
+     "motion": "Assembly 3rd Reading AB560 Santiago et al. By Hill",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB560-2019"
   },
   {
    "state": "CA",
@@ -15204,6 +16766,26 @@
    "state": "CA",
    "session": "2019-2020 Session",
    "year": "2019",
+   "identifier": "AB 34",
+   "title": "Pupils: bullying and harassment prevention information.",
+   "role": null,
+   "date": "2019-08-26",
+   "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201920200AB34",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-08-26",
+     "motion": "Assembly 3rd Reading AB34 Ramos et al. By Rubio",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB34-2019"
+  },
+  {
+   "state": "CA",
+   "session": "2019-2020 Session",
+   "year": "2019",
    "identifier": "AB 47",
    "title": "Driver records: points: distracted driving.",
    "role": null,
@@ -15391,6 +16973,32 @@
     }
    ],
    "key": "CA-AB504-2019"
+  },
+  {
+   "state": "CA",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "SB 316",
+   "title": "Pupil and student safety: identification cards: domestic violence hotline telephone number.",
+   "role": null,
+   "date": "2019-08-22",
+   "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201920200SB316",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-05-22",
+     "motion": "Senate 3rd Reading SB316 Rubio et al",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-08-22",
+     "motion": "Unfinished Business SB316 Rubio et al. Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB316-2019"
   },
   {
    "state": "CA",
@@ -15592,6 +17200,26 @@
   },
   {
    "state": "CA",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "SB 99",
+   "title": "General plans: safety element: emergency evacuation routes.",
+   "role": null,
+   "date": "2019-08-12",
+   "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201920200SB99",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-08-12",
+     "motion": "Unfinished Business SB99 Nielsen et al. Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB99-2019"
+  },
+  {
+   "state": "CA",
    "session": "20192020",
    "year": "2019",
    "identifier": "SB 334",
@@ -15693,6 +17321,26 @@
     }
    ],
    "key": "CA-SB544-2019"
+  },
+  {
+   "state": "CA",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "AB 1054",
+   "title": "Public utilities: wildfires and employee protection.",
+   "role": null,
+   "date": "2019-07-08",
+   "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201920200AB1054",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-07-08",
+     "motion": "Assembly 3rd Reading AB1054 Holden et al. By Dodd Urgency Clause",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1054-2019"
   },
   {
    "state": "CA",
@@ -15922,6 +17570,58 @@
    "state": "CA",
    "session": "2019-2020 Session",
    "year": "2019",
+   "identifier": "SB 75",
+   "title": "Education finance: education omnibus budget trailer bill.",
+   "role": null,
+   "date": "2019-06-24",
+   "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201920200SB75",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-04-11",
+     "motion": "Senate 3rd Reading SB75 B. & F.R. (Mitchell)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-06-24",
+     "motion": "Unfinished Business SB75 B. & F.R. (Mitchell) Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB75-2019"
+  },
+  {
+   "state": "CA",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "SB 78",
+   "title": "Health.",
+   "role": null,
+   "date": "2019-06-24",
+   "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201920200SB78",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-04-11",
+     "motion": "Senate 3rd Reading SB78 B. & F.R",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-06-24",
+     "motion": "Unfinished Business SB78 B. & F.R. (Mitchell) Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB78-2019"
+  },
+  {
+   "state": "CA",
+   "session": "2019-2020 Session",
+   "year": "2019",
    "identifier": "SB 79",
    "title": "Mental health.",
    "role": null,
@@ -15989,6 +17689,32 @@
     }
    ],
    "key": "CA-AB91-2019"
+  },
+  {
+   "state": "CA",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "SB 77",
+   "title": "Higher education trailer bill.",
+   "role": null,
+   "date": "2019-06-17",
+   "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201920200SB77",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-04-11",
+     "motion": "Senate 3rd Reading SB77 B. & F.R",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-06-17",
+     "motion": "Unfinished Business SB77 B. & F.R. (Mitchell) Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB77-2019"
   },
   {
    "state": "CA",
@@ -16135,6 +17861,26 @@
     }
    ],
    "key": "CA-SB43-2019"
+  },
+  {
+   "state": "CA",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "SB 474",
+   "title": "Very high fire hazard severity zone: state responsibility area: development prohibition.",
+   "role": null,
+   "date": "2019-05-28",
+   "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201920200SB474",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-05-28",
+     "motion": "Senate 3rd Reading SB474 Stern",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB474-2019"
   },
   {
    "state": "CA",
@@ -16495,6 +18241,26 @@
     }
    ],
    "key": "CA-SB258-2019"
+  },
+  {
+   "state": "CA",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "SB 282",
+   "title": "Supportive housing for parolees.",
+   "role": null,
+   "date": "2019-05-21",
+   "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201920200SB282",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-05-21",
+     "motion": "Senate 3rd Reading SB282 Beall",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB282-2019"
   },
   {
    "state": "CA",
@@ -17858,6 +19624,32 @@
    "state": "CA",
    "session": "2017-2018 Session",
    "year": "2017",
+   "identifier": "AB 1547",
+   "title": "State finance: financing authorities.",
+   "role": null,
+   "date": "2018-08-31",
+   "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180AB1547",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-08-29",
+     "motion": "Assembly 3rd Reading AB1547 Quirk-Silva et al. By Roth Urgency Clause",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2018-08-31",
+     "motion": "Assembly 3rd Reading AB1547 Quirk-Silva et al. By Roth Urgency Clause",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1547-2017"
+  },
+  {
+   "state": "CA",
+   "session": "2017-2018 Session",
+   "year": "2017",
    "identifier": "AB 1919",
    "title": "Price gouging: state of emergency.",
    "role": null,
@@ -18330,6 +20122,32 @@
    "state": "CA",
    "session": "2017-2018 Session",
    "year": "2017",
+   "identifier": "SB 577",
+   "title": "Public postsecondary education: California Community College Teacher Credentialing Partnership Pilot Program.",
+   "role": null,
+   "date": "2018-08-31",
+   "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180SB577",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-08-30",
+     "motion": "That the Assembly amendments be concurred in",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2018-08-31",
+     "motion": "Unfinished Business SB577 Dodd et al. Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB577-2017"
+  },
+  {
+   "state": "CA",
+   "session": "2017-2018 Session",
+   "year": "2017",
    "identifier": "SB 765",
    "title": "Planning and zoning: housing.",
    "role": null,
@@ -18553,6 +20371,32 @@
    "state": "CA",
    "session": "2017-2018 Session",
    "year": "2017",
+   "identifier": "SB 1013",
+   "title": "Fluorinated refrigerants.",
+   "role": null,
+   "date": "2018-08-30",
+   "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180SB1013",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-30",
+     "motion": "Senate 3rd Reading SB1013 Lara et al",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2018-08-30",
+     "motion": "Unfinished Business SB1013 Lara et al. Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB1013-2017"
+  },
+  {
+   "state": "CA",
+   "session": "2017-2018 Session",
+   "year": "2017",
    "identifier": "SB 1072",
    "title": "Regional Climate Collaborative Program: technical assistance.",
    "role": null,
@@ -18574,6 +20418,32 @@
     }
    ],
    "key": "CA-SB1072-2017"
+  },
+  {
+   "state": "CA",
+   "session": "2017-2018 Session",
+   "year": "2017",
+   "identifier": "SB 1087",
+   "title": "PACE program: program administrators.",
+   "role": null,
+   "date": "2018-08-30",
+   "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180SB1087",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-30",
+     "motion": "Senate 3rd Reading SB1087 Roth",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2018-08-30",
+     "motion": "Unfinished Business SB1087 Roth Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB1087-2017"
   },
   {
    "state": "CA",
@@ -18893,6 +20763,26 @@
    "state": "CA",
    "session": "2017-2018 Session",
    "year": "2017",
+   "identifier": "AB 2063",
+   "title": "California Financing Law: PACE program administrators.",
+   "role": null,
+   "date": "2018-08-29",
+   "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180AB2063",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-08-29",
+     "motion": "Assembly 3rd Reading AB2063 Aguiar-Curry et al. By Roth",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB2063-2017"
+  },
+  {
+   "state": "CA",
+   "session": "2017-2018 Session",
+   "year": "2017",
    "identifier": "AB 2162",
    "title": "Planning and zoning: housing development: supportive housing.",
    "role": null,
@@ -18993,6 +20883,26 @@
    "state": "CA",
    "session": "2017-2018 Session",
    "year": "2017",
+   "identifier": "AB 2657",
+   "title": "Pupil discipline: restraint and seclusion.",
+   "role": null,
+   "date": "2018-08-29",
+   "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180AB2657",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-08-29",
+     "motion": "Assembly 3rd Reading AB2657 Weber By Wilk",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB2657-2017"
+  },
+  {
+   "state": "CA",
+   "session": "2017-2018 Session",
+   "year": "2017",
    "identifier": "AB 2698",
    "title": "California state preschool programs: general child care and development programs: mental health consultation services: adjustment factors.",
    "role": null,
@@ -19088,6 +20998,26 @@
     }
    ],
    "key": "CA-AB2973-2017"
+  },
+  {
+   "state": "CA",
+   "session": "2017-2018 Session",
+   "year": "2017",
+   "identifier": "AB 3081",
+   "title": "Employment: sexual harassment.",
+   "role": null,
+   "date": "2018-08-29",
+   "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180AB3081",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-08-29",
+     "motion": "Assembly 3rd Reading AB3081 Gonzalez Fletcher et al. By Leyva",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB3081-2017"
   },
   {
    "state": "CA",
@@ -19199,6 +21129,32 @@
    "state": "CA",
    "session": "2017-2018 Session",
    "year": "2017",
+   "identifier": "SB 937",
+   "title": "Lactation accommodation.",
+   "role": null,
+   "date": "2018-08-29",
+   "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180SB937",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-30",
+     "motion": "Senate 3rd Reading SB937 Wiener et al",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2018-08-29",
+     "motion": "Unfinished Business SB937 Wiener et al. Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB937-2017"
+  },
+  {
+   "state": "CA",
+   "session": "2017-2018 Session",
+   "year": "2017",
    "identifier": "AB 1981",
    "title": "Organic waste: composting.",
    "role": null,
@@ -19254,6 +21210,46 @@
     }
    ],
    "key": "CA-AB2111-2017"
+  },
+  {
+   "state": "CA",
+   "session": "2017-2018 Session",
+   "year": "2017",
+   "identifier": "AB 2125",
+   "title": "Election results: risk-limiting audits.",
+   "role": null,
+   "date": "2018-08-28",
+   "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180AB2125",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-08-28",
+     "motion": "Assembly 3rd Reading AB2125 Quirk By Stern",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB2125-2017"
+  },
+  {
+   "state": "CA",
+   "session": "2017-2018 Session",
+   "year": "2017",
+   "identifier": "AB 2145",
+   "title": "Vehicular air pollution.",
+   "role": null,
+   "date": "2018-08-28",
+   "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180AB2145",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-08-28",
+     "motion": "Assembly 3rd Reading AB2145 Reyes By Lara",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB2145-2017"
   },
   {
    "state": "CA",
@@ -19509,6 +21505,32 @@
    "state": "CA",
    "session": "2017-2018 Session",
    "year": "2017",
+   "identifier": "SB 1035",
+   "title": "General plans.",
+   "role": null,
+   "date": "2018-08-28",
+   "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180SB1035",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-03",
+     "motion": "Senate 3rd Reading SB1035 Jackson",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2018-08-28",
+     "motion": "Unfinished Business SB1035 Jackson Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB1035-2017"
+  },
+  {
+   "state": "CA",
+   "session": "2017-2018 Session",
+   "year": "2017",
    "identifier": "SB 1110",
    "title": "Energy: California Renewables Portfolio Standard Program: local publicly owned electric utilities.",
    "role": null,
@@ -19752,6 +21774,26 @@
     }
    ],
    "key": "CA-AB1013-2017"
+  },
+  {
+   "state": "CA",
+   "session": "2017-2018 Session",
+   "year": "2017",
+   "identifier": "AB 1859",
+   "title": "Customer records.",
+   "role": null,
+   "date": "2018-08-27",
+   "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180AB1859",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-08-27",
+     "motion": "Assembly 3rd Reading AB1859 Chau By Hertzberg",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1859-2017"
   },
   {
    "state": "CA",
@@ -20037,6 +22079,26 @@
    "state": "CA",
    "session": "2017-2018 Session",
    "year": "2017",
+   "identifier": "AB 2998",
+   "title": "Consumer products: flame retardant materials.",
+   "role": null,
+   "date": "2018-08-27",
+   "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180AB2998",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-08-27",
+     "motion": "Assembly 3rd Reading AB2998 Bloom et al. By Mitchell",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB2998-2017"
+  },
+  {
+   "state": "CA",
+   "session": "2017-2018 Session",
+   "year": "2017",
    "identifier": "AB 3177",
    "title": "North County Transit District: contracting.",
    "role": null,
@@ -20097,6 +22159,32 @@
    "state": "CA",
    "session": "2017-2018 Session",
    "year": "2017",
+   "identifier": "SB 1451",
+   "title": "Licenses: sale to underaged persons: penalties.",
+   "role": null,
+   "date": "2018-08-24",
+   "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180SB1451",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-21",
+     "motion": "Senate 3rd Reading SB1451 Fuller",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2018-08-24",
+     "motion": "Unfinished Business SB1451 Fuller Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB1451-2017"
+  },
+  {
+   "state": "CA",
+   "session": "2017-2018 Session",
+   "year": "2017",
    "identifier": "SB 30",
    "title": "Insurance: climate change.",
    "role": null,
@@ -20118,6 +22206,32 @@
     }
    ],
    "key": "CA-SB30-2017"
+  },
+  {
+   "state": "CA",
+   "session": "2017-2018 Session",
+   "year": "2017",
+   "identifier": "SB 473",
+   "title": "California Endangered Species Act.",
+   "role": null,
+   "date": "2018-08-24",
+   "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180SB473",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-05-31",
+     "motion": "Senate 3rd Reading SB473 Hertzberg",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2018-08-24",
+     "motion": "Unfinished Business SB473 Hertzberg Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB473-2017"
   },
   {
    "state": "CA",
@@ -20939,6 +23053,26 @@
    "state": "CA",
    "session": "2017-2018 Session",
    "year": "2017",
+   "identifier": "AB 2863",
+   "title": "Health care coverage: prescriptions.",
+   "role": null,
+   "date": "2018-08-20",
+   "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180AB2863",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-08-20",
+     "motion": "Assembly 3rd Reading AB2863 Nazarian et al. By Wiener",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB2863-2017"
+  },
+  {
+   "state": "CA",
+   "session": "2017-2018 Session",
+   "year": "2017",
    "identifier": "AB 2899",
    "title": "Cannabis: advertisements.",
    "role": null,
@@ -21315,6 +23449,26 @@
    "state": "CA",
    "session": "2017-2018 Session",
    "year": "2017",
+   "identifier": "AB 2263",
+   "title": "Designated historical resource: conversion or adaptation: required parking.",
+   "role": null,
+   "date": "2018-08-09",
+   "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180AB2263",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-08-09",
+     "motion": "Assembly 3rd Reading AB2263 Friedman By Beall",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB2263-2017"
+  },
+  {
+   "state": "CA",
+   "session": "2017-2018 Session",
+   "year": "2017",
    "identifier": "AB 2316",
    "title": "Mental health: county patients’ rights advocates: training materials.",
    "role": null,
@@ -21621,6 +23775,26 @@
    "state": "CA",
    "session": "2017-2018 Session",
    "year": "2017",
+   "identifier": "SB 901",
+   "title": "Wildfires.",
+   "role": null,
+   "date": "2018-07-05",
+   "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180SB901",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-07-05",
+     "motion": "Unfinished Business SB901 Dodd et al. Concurrence",
+     "option": "no",
+     "result": "fail"
+    }
+   ],
+   "key": "CA-SB901-2017"
+  },
+  {
+   "state": "CA",
+   "session": "2017-2018 Session",
+   "year": "2017",
    "identifier": "AB 1796",
    "title": "Rental property: electric vehicle charging stations.",
    "role": null,
@@ -21827,6 +24001,32 @@
    "state": "CA",
    "session": "2017-2018 Session",
    "year": "2017",
+   "identifier": "SB 866",
+   "title": "Employment.",
+   "role": null,
+   "date": "2018-06-18",
+   "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180SB866",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-03",
+     "motion": "Senate 3rd Reading SB866 B. & F.R",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2018-06-18",
+     "motion": "W/O REF. TO FILE SB866 B. & F.R. (Mitchell) Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB866-2017"
+  },
+  {
+   "state": "CA",
+   "session": "2017-2018 Session",
+   "year": "2017",
    "identifier": "SR 111",
    "title": "Relative to Lesbian, Gay, Bisexual, and Transgender (LGBT) Pride Month",
    "role": null,
@@ -21862,6 +24062,26 @@
     }
    ],
    "key": "CA-AB1678-2017"
+  },
+  {
+   "state": "CA",
+   "session": "2017-2018 Session",
+   "year": "2017",
+   "identifier": "AB 1826",
+   "title": "State Capitol Building Annex: state office building.",
+   "role": null,
+   "date": "2018-06-14",
+   "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180AB1826",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-06-14",
+     "motion": "Assembly 3rd Reading AB1826 BUDGET (Ting) By Mitchell",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1826-2017"
   },
   {
    "state": "CA",
@@ -21967,6 +24187,26 @@
    "state": "CA",
    "session": "2017-2018 Session",
    "year": "2017",
+   "identifier": "SB 1206",
+   "title": "No Place Like Home Act of 2018.",
+   "role": null,
+   "date": "2018-05-31",
+   "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180SB1206",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-31",
+     "motion": "Senate 3rd Reading SB1206 De León et al. Urgency Clause",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB1206-2017"
+  },
+  {
+   "state": "CA",
+   "session": "2017-2018 Session",
+   "year": "2017",
    "identifier": "SB1464",
    "title": "Medi-Cal: benefits: enrollees with special dental care needs.",
    "role": "cosponsor",
@@ -22028,6 +24268,26 @@
     }
    ],
    "key": "CA-SB1182-2017"
+  },
+  {
+   "state": "CA",
+   "session": "2017-2018 Session",
+   "year": "2017",
+   "identifier": "SB 1356",
+   "title": "California Community Colleges: Antelope Valley College: Aerospace Institute.",
+   "role": null,
+   "date": "2018-05-30",
+   "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180SB1356",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-30",
+     "motion": "Senate 3rd Reading SB1356 Wilk et al",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB1356-2017"
   },
   {
    "state": "CA",
@@ -22412,6 +24672,26 @@
     }
    ],
    "key": "CA-SCR137-2017"
+  },
+  {
+   "state": "CA",
+   "session": "2017-2018 Session",
+   "year": "2017",
+   "identifier": "SB 860",
+   "title": "State Capitol Building Annex: state office building.",
+   "role": null,
+   "date": "2018-05-03",
+   "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180SB860",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-03",
+     "motion": "Senate 3rd Reading SB860 B. & F.R",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB860-2017"
   },
   {
    "state": "CA",
@@ -23792,6 +26072,32 @@
    "state": "CA",
    "session": "2017-2018 Session",
    "year": "2017",
+   "identifier": "SB 540",
+   "title": "Workforce Housing Opportunity Zone.",
+   "role": null,
+   "date": "2017-09-15",
+   "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180SB540",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-06-01",
+     "motion": "Senate 3rd Reading SB540 Roth et al",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-09-15",
+     "motion": "Unfinished Business SB540 Roth et al. Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB540-2017"
+  },
+  {
+   "state": "CA",
+   "session": "2017-2018 Session",
+   "year": "2017",
    "identifier": "AB 1294",
    "title": "Solid waste: plastic products.",
    "role": null,
@@ -24065,6 +26371,26 @@
     }
    ],
    "key": "CA-AB603-2017"
+  },
+  {
+   "state": "CA",
+   "session": "2017-2018 Session",
+   "year": "2017",
+   "identifier": "AB 699",
+   "title": "Educational equity: immigration and citizenship status.",
+   "role": null,
+   "date": "2017-09-13",
+   "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180AB699",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-09-13",
+     "motion": "Assembly 3rd Reading AB699 O'Donnell et al. By Mendoza",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB699-2017"
   },
   {
    "state": "CA",
@@ -24452,6 +26778,78 @@
    "state": "CA",
    "session": "2017-2018 Session",
    "year": "2017",
+   "identifier": "SB 252",
+   "title": "Water wells.",
+   "role": null,
+   "date": "2017-09-12",
+   "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180SB252",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-05-30",
+     "motion": "Senate 3rd Reading SB252 Dodd",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-09-12",
+     "motion": "Unfinished Business SB252 Dodd Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB252-2017"
+  },
+  {
+   "state": "CA",
+   "session": "2017-2018 Session",
+   "year": "2017",
+   "identifier": "SB 286",
+   "title": "Elections: voting.",
+   "role": null,
+   "date": "2017-09-12",
+   "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180SB286",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-20",
+     "motion": "Senate 3rd Reading SB286 Stern",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-09-12",
+     "motion": "Unfinished Business SB286 Stern et al. Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB286-2017"
+  },
+  {
+   "state": "CA",
+   "session": "2017-2018 Session",
+   "year": "2017",
+   "identifier": "AB 1567",
+   "title": "Public postsecondary education: California State University: California Community Colleges: foster youth: Higher Education Outreach and Assistance Act for Foster Youth.",
+   "role": null,
+   "date": "2017-09-11",
+   "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180AB1567",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-09-11",
+     "motion": "Assembly 3rd Reading AB1567 Holden By Beall",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1567-2017"
+  },
+  {
+   "state": "CA",
+   "session": "2017-2018 Session",
+   "year": "2017",
    "identifier": "AB 1598",
    "title": "Affordable housing authorities.",
    "role": null,
@@ -24492,6 +26890,26 @@
    "state": "CA",
    "session": "2017-2018 Session",
    "year": "2017",
+   "identifier": "AB 262",
+   "title": "Public contracts: bid specifications: Buy Clean California Act.",
+   "role": null,
+   "date": "2017-09-11",
+   "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180AB262",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-09-11",
+     "motion": "Assembly 3rd Reading AB262 Bonta et al. By Galgiani",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB262-2017"
+  },
+  {
+   "state": "CA",
+   "session": "2017-2018 Session",
+   "year": "2017",
    "identifier": "AB 501",
    "title": "Mental health: community care facilities.",
    "role": null,
@@ -24527,6 +26945,26 @@
     }
    ],
    "key": "CA-AB615-2017"
+  },
+  {
+   "state": "CA",
+   "session": "2017-2018 Session",
+   "year": "2017",
+   "identifier": "AB 766",
+   "title": "Foster youth: students of the California State University and California Community Colleges.",
+   "role": null,
+   "date": "2017-09-11",
+   "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180AB766",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-09-11",
+     "motion": "Assembly 3rd Reading AB766 Friedman By Mitchell",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB766-2017"
   },
   {
    "state": "CA",
@@ -24710,6 +27148,26 @@
    "state": "CA",
    "session": "2017-2018 Session",
    "year": "2017",
+   "identifier": "AB 1249",
+   "title": "Property taxation: exemptions: veterans’ organizations.",
+   "role": null,
+   "date": "2017-09-07",
+   "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180AB1249",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-09-07",
+     "motion": "Assembly 3rd Reading AB1249 Gray et al. By Anderson",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1249-2017"
+  },
+  {
+   "state": "CA",
+   "session": "2017-2018 Session",
+   "year": "2017",
    "identifier": "AB 17",
    "title": "Transit Pass Pilot Program: free or reduced-fare transit passes.",
    "role": null,
@@ -24725,6 +27183,26 @@
     }
    ],
    "key": "CA-AB17-2017"
+  },
+  {
+   "state": "CA",
+   "session": "2017-2018 Session",
+   "year": "2017",
+   "identifier": "AB 23",
+   "title": "Educational programs: single gender schools and classes.",
+   "role": null,
+   "date": "2017-09-07",
+   "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180AB23",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-09-07",
+     "motion": "Assembly 3rd Reading AB23 Ridley-Thomas et al. By Mitchell Urgency Clause",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB23-2017"
   },
   {
    "state": "CA",
@@ -24865,6 +27343,26 @@
     }
    ],
    "key": "CA-AB10-2017"
+  },
+  {
+   "state": "CA",
+   "session": "2017-2018 Session",
+   "year": "2017",
+   "identifier": "AB 1031",
+   "title": "Personal income taxes: voluntary contributions: Rare and Endangered Species Preservation Program: Native California Wildlife Rehabilitation Voluntary Tax Contribution Fund.",
+   "role": null,
+   "date": "2017-09-06",
+   "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180AB1031",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-09-06",
+     "motion": "Assembly 3rd Reading AB1031 Waldron et al. By Atkins",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1031-2017"
   },
   {
    "state": "CA",
@@ -25322,6 +27820,26 @@
    "state": "CA",
    "session": "2017-2018 Session",
    "year": "2017",
+   "identifier": "AB 1516",
+   "title": "Maintenance of the codes.",
+   "role": null,
+   "date": "2017-08-31",
+   "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180AB1516",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-08-31",
+     "motion": "Assembly 3rd Reading AB1516 Cunningham By Anderson",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1516-2017"
+  },
+  {
+   "state": "CA",
+   "session": "2017-2018 Session",
+   "year": "2017",
    "identifier": "AB 1613",
    "title": "San Mateo County Transit District: retail transactions and use tax.",
    "role": null,
@@ -25397,6 +27915,26 @@
     }
    ],
    "key": "CA-AB261-2017"
+  },
+  {
+   "state": "CA",
+   "session": "2017-2018 Session",
+   "year": "2017",
+   "identifier": "ACR 8",
+   "title": "Adverse childhood experiences: post-traumatic “street” disorder.",
+   "role": null,
+   "date": "2017-08-31",
+   "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180ACR8",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-08-31",
+     "motion": "Assembly 3rd Reading ACR8 Jones-Sawyer et al. By Hernandez",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-ACR8-2017"
   },
   {
    "state": "CA",
@@ -25760,6 +28298,32 @@
    "state": "CA",
    "session": "2017-2018 Session",
    "year": "2017",
+   "identifier": "SCR 21",
+   "title": "Joint Rules.",
+   "role": null,
+   "date": "2017-07-17",
+   "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180SCR21",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-27",
+     "motion": "Senate 3rd Reading SCR21 De León",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-07-17",
+     "motion": "Unfinished Business SCR21 De León Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SCR21-2017"
+  },
+  {
+   "state": "CA",
+   "session": "2017-2018 Session",
+   "year": "2017",
    "identifier": "SB 374",
    "title": "Health insurance: discriminatory practices: mental health.",
    "role": null,
@@ -25998,6 +28562,26 @@
    "state": "CA",
    "session": "2017-2018 Session",
    "year": "2017",
+   "identifier": "AB 99",
+   "title": "School finance: education omnibus trailer bill.",
+   "role": null,
+   "date": "2017-06-15",
+   "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180AB99",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-06-15",
+     "motion": "Assembly 3rd Reading AB99 Ting et al. By Mitchell",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB99-2017"
+  },
+  {
+   "state": "CA",
+   "session": "2017-2018 Session",
+   "year": "2017",
    "identifier": "SB 90",
    "title": "Public social services: 1991 Realignment Legislation and IHSS Maintenance of Effort and collective bargaining.",
    "role": null,
@@ -26045,6 +28629,32 @@
     }
    ],
    "key": "CA-SB94-2017"
+  },
+  {
+   "state": "CA",
+   "session": "2017-2018 Session",
+   "year": "2017",
+   "identifier": "SB 96",
+   "title": "State Government.",
+   "role": null,
+   "date": "2017-06-15",
+   "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180SB96",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-05-11",
+     "motion": "Senate 3rd Reading SB96 B. & F.R",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-06-15",
+     "motion": "Unfinished Business SB96 B. & F.R. (Mitchell) Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB96-2017"
   },
   {
    "state": "CA",
@@ -26405,6 +29015,26 @@
     }
    ],
    "key": "CA-SB121-2017"
+  },
+  {
+   "state": "CA",
+   "session": "2017-2018 Session",
+   "year": "2017",
+   "identifier": "SB 83",
+   "title": "School finance: education omnibus trailer bill.",
+   "role": null,
+   "date": "2017-05-11",
+   "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180SB83",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-05-11",
+     "motion": "Senate 3rd Reading SB83 B. & F.R",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB83-2017"
   },
   {
    "state": "CA",
@@ -27854,6 +30484,32 @@
    "state": "CA",
    "session": "2015-2016 Session",
    "year": "2015",
+   "identifier": "AB 517",
+   "title": "The California Comprehensive Sexual Health and HIV/AIDS",
+   "role": null,
+   "date": "2016-08-31",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_517&sess=1516&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-09-09",
+     "motion": "Assembly 3rd Reading AB517 Gallagher By Runner",
+     "option": "no",
+     "result": "fail"
+    },
+    {
+     "date": "2016-08-31",
+     "motion": "Assembly 3rd Reading AB517 Gallagher By Nielsen",
+     "option": "no",
+     "result": "fail"
+    }
+   ],
+   "key": "CA-AB517-2015"
+  },
+  {
+   "state": "CA",
+   "session": "2015-2016 Session",
+   "year": "2015",
    "identifier": "ACR 204",
    "title": "Court Adoption and Permanency Month.",
    "role": null,
@@ -27947,6 +30603,32 @@
     }
    ],
    "key": "CA-SB654-2015"
+  },
+  {
+   "state": "CA",
+   "session": "2015-2016 Session",
+   "year": "2015",
+   "identifier": "SB 7",
+   "title": "Housing: water meters: multiunit structures.",
+   "role": null,
+   "date": "2016-08-31",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_7&sess=1516&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-05-04",
+     "motion": "Senate 3rd Reading SB7 Wolk",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2016-08-31",
+     "motion": "Unfinished Business SB7 Wolk Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB7-2015"
   },
   {
    "state": "CA",
@@ -28764,6 +31446,26 @@
    "state": "CA",
    "session": "2015-2016 Session",
    "year": "2015",
+   "identifier": "AB 2651",
+   "title": "Greenway easements.",
+   "role": null,
+   "date": "2016-08-24",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_2651&sess=1516&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-08-24",
+     "motion": "Assembly 3rd Reading AB2651 Gomez By Hertzberg Urgency C",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB2651-2015"
+  },
+  {
+   "state": "CA",
+   "session": "2015-2016 Session",
+   "year": "2015",
    "identifier": "AB 2899",
    "title": "Minimum wage violations: challenges.",
    "role": null,
@@ -28830,6 +31532,32 @@
    "state": "CA",
    "session": "2015-2016 Session",
    "year": "2015",
+   "identifier": "SB 1060",
+   "title": "Postadoption contact: siblings of dependent children or wards.",
+   "role": null,
+   "date": "2016-08-24",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_1060&sess=1516&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-06-01",
+     "motion": "Senate 3rd Reading SB1060 Leno",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2016-08-24",
+     "motion": "Unfinished Business SB1060 Leno Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB1060-2015"
+  },
+  {
+   "state": "CA",
+   "session": "2015-2016 Session",
+   "year": "2015",
    "identifier": "SB 1129",
    "title": "Prostitution: sanctions.",
    "role": null,
@@ -28851,6 +31579,32 @@
     }
    ],
    "key": "CA-SB1129-2015"
+  },
+  {
+   "state": "CA",
+   "session": "2015-2016 Session",
+   "year": "2015",
+   "identifier": "SB 1262",
+   "title": "Water supply planning.",
+   "role": null,
+   "date": "2016-08-24",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_1262&sess=1516&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-05-26",
+     "motion": "Senate 3rd Reading SB1262 Pavley",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2016-08-24",
+     "motion": "Unfinished Business SB1262 Pavley Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB1262-2015"
   },
   {
    "state": "CA",
@@ -30170,6 +32924,26 @@
    "state": "CA",
    "session": "2015-2016 Session",
    "year": "2015",
+   "identifier": "AB 2244",
+   "title": "Court fees: electronic filing.",
+   "role": null,
+   "date": "2016-08-16",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_2244&sess=1516&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-08-16",
+     "motion": "Assembly 3rd Reading AB2244 Gatto",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB2244-2015"
+  },
+  {
+   "state": "CA",
+   "session": "2015-2016 Session",
+   "year": "2015",
    "identifier": "AB 2470",
    "title": "Municipal water districts: water service: Indian tribes.",
    "role": null,
@@ -30205,6 +32979,26 @@
     }
    ],
    "key": "CA-AB1677-2015"
+  },
+  {
+   "state": "CA",
+   "session": "2015-2016 Session",
+   "year": "2015",
+   "identifier": "AB 1687",
+   "title": "Customer records: age information: commercial online entertainment employment service providers.",
+   "role": null,
+   "date": "2016-08-15",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_1687&sess=1516&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-08-15",
+     "motion": "Assembly 3rd Reading AB1687 Calderon By Hertzberg",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1687-2015"
   },
   {
    "state": "CA",
@@ -30285,6 +33079,26 @@
     }
    ],
    "key": "CA-AB2263-2015"
+  },
+  {
+   "state": "CA",
+   "session": "2015-2016 Session",
+   "year": "2015",
+   "identifier": "AB 2337",
+   "title": "Employment protections: victims of domestic violence, sexual assault, or stalking.",
+   "role": null,
+   "date": "2016-08-15",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_2337&sess=1516&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-08-15",
+     "motion": "Assembly 3rd Reading AB2337 Burke By Jackson",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB2337-2015"
   },
   {
    "state": "CA",
@@ -30622,6 +33436,58 @@
    "state": "CA",
    "session": "2015-2016 Session",
    "year": "2015",
+   "identifier": "SB 815",
+   "title": "Medi-Cal: demonstration project.",
+   "role": null,
+   "date": "2016-06-27",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_815&sess=1516&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-05-31",
+     "motion": "Senate 3rd Reading SB815 Hernandez Urgency Clause",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2016-06-27",
+     "motion": "Unfinished Business SB815 Hernandez Urgency Clause Concurr",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB815-2015"
+  },
+  {
+   "state": "CA",
+   "session": "2015-2016 Session",
+   "year": "2015",
+   "identifier": "SB 1005",
+   "title": "Marriage.",
+   "role": null,
+   "date": "2016-06-23",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_1005&sess=1516&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-04-14",
+     "motion": "Senate 3rd Reading SB1005 Jackson",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2016-06-23",
+     "motion": "Unfinished Business SB1005 Jackson Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB1005-2015"
+  },
+  {
+   "state": "CA",
+   "session": "2015-2016 Session",
+   "year": "2015",
    "identifier": "SCR 119",
    "title": "Bebe Moore Campbell National Minority Mental Health",
    "role": null,
@@ -30637,6 +33503,26 @@
     }
    ],
    "key": "CA-SCR119-2015"
+  },
+  {
+   "state": "CA",
+   "session": "2015-2016 Session",
+   "year": "2015",
+   "identifier": "SB 836",
+   "title": "State government.",
+   "role": null,
+   "date": "2016-06-16",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_836&sess=1516&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-06-16",
+     "motion": "Unfinished Business Su p 1SB836 Committee O n B. & F.R.(Leno) \tConcurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB836-2015"
   },
   {
    "state": "CA",
@@ -30763,6 +33649,26 @@
     }
    ],
    "key": "CA-SB1156-2015"
+  },
+  {
+   "state": "CA",
+   "session": "2015-2016 Session",
+   "year": "2015",
+   "identifier": "SB 1317",
+   "title": "Groundwater extraction permit.",
+   "role": null,
+   "date": "2016-06-02",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_1317&sess=1516&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-06-02",
+     "motion": "Senate 3rd Reading SB1317 Wolk",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB1317-2015"
   },
   {
    "state": "CA",
@@ -31268,6 +34174,46 @@
    "state": "CA",
    "session": "2015-2016 Session",
    "year": "2015",
+   "identifier": "AB 156",
+   "title": "Ammunition.",
+   "role": null,
+   "date": "2016-05-19",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_156&sess=1516&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-05-19",
+     "motion": "Assembly 3rd Reading AB156 McCarty By De Le",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB156-2015"
+  },
+  {
+   "state": "CA",
+   "session": "2015-2016 Session",
+   "year": "2015",
+   "identifier": "SB 1235",
+   "title": "Ammunition.",
+   "role": null,
+   "date": "2016-05-19",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_1235&sess=1516&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-05-19",
+     "motion": "Senate 3rd Reading SB1235 De Le",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB1235-2015"
+  },
+  {
+   "state": "CA",
+   "session": "2015-2016 Session",
+   "year": "2015",
    "identifier": "SB 880",
    "title": "Firearms: assault weapons.",
    "role": null,
@@ -31547,6 +34493,26 @@
     }
    ],
    "key": "CA-AJR34-2015"
+  },
+  {
+   "state": "CA",
+   "session": "2015-2016 Session",
+   "year": "2015",
+   "identifier": "SB 1273",
+   "title": "Crisis stabilization units: funding.",
+   "role": null,
+   "date": "2016-04-21",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_1273&sess=1516&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-04-21",
+     "motion": "Senate 3rd Reading SB1273 Moorlach",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB1273-2015"
   },
   {
    "state": "CA",
@@ -32651,6 +35617,26 @@
    "state": "CA",
    "session": "2015-2016 Session",
    "year": "2015",
+   "identifier": "AJR 25",
+   "title": "Access to financial institutions.",
+   "role": null,
+   "date": "2015-09-11",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ajr_25&sess=1516&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-09-11",
+     "motion": "Assembly 3rd Reading AJR25 Lackey By McGuire",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AJR25-2015"
+  },
+  {
+   "state": "CA",
+   "session": "2015-2016 Session",
+   "year": "2015",
    "identifier": "SB 548",
    "title": "Child care: family child care providers: orientation training.",
    "role": null,
@@ -32712,6 +35698,26 @@
     }
    ],
    "key": "CA-SR52-2015"
+  },
+  {
+   "state": "CA",
+   "session": "2015-2016 Session",
+   "year": "2015",
+   "identifier": "AB 1251",
+   "title": "Greenway Development and Sustainment Act.",
+   "role": null,
+   "date": "2015-09-10",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_1251&sess=1516&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-09-10",
+     "motion": "Assembly 3rd Reading AB1251 Gomez By De Le",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1251-2015"
   },
   {
    "state": "CA",
@@ -32852,6 +35858,26 @@
     }
    ],
    "key": "CA-AB693-2015"
+  },
+  {
+   "state": "CA",
+   "session": "2015-2016 Session",
+   "year": "2015",
+   "identifier": "AB 825",
+   "title": "Public Utilities Commission.",
+   "role": null,
+   "date": "2015-09-10",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_825&sess=1516&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-09-10",
+     "motion": "Assembly 3rd Reading AB825 Rendon By Hill",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB825-2015"
   },
   {
    "state": "CA",
@@ -33027,6 +36053,32 @@
    "state": "CA",
    "session": "2015-2016 Session",
    "year": "2015",
+   "identifier": "SB 697",
+   "title": "Public Utilities Commission Accountability Act of 2015: reports: audits: electrical restructuring: charter-party carriers of passengers.",
+   "role": null,
+   "date": "2015-09-10",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_697&sess=1516&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-05-11",
+     "motion": "Senate 3rd Reading SB697 Hertzberg",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2015-09-10",
+     "motion": "Unfinished Business SB697 Hertzberg Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB697-2015"
+  },
+  {
+   "state": "CA",
+   "session": "2015-2016 Session",
+   "year": "2015",
    "identifier": "SR49",
    "title": "Relative to California-Mexico relations",
    "role": "sponsor",
@@ -33142,6 +36194,26 @@
     }
    ],
    "key": "CA-AB260-2015"
+  },
+  {
+   "state": "CA",
+   "session": "2015-2016 Session",
+   "year": "2015",
+   "identifier": "AB 504",
+   "title": "Local planning.",
+   "role": null,
+   "date": "2015-09-09",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_504&sess=1516&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-09-09",
+     "motion": "Assembly 3rd Reading AB504 Gonzalez By Block",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB504-2015"
   },
   {
    "state": "CA",
@@ -33797,6 +36869,46 @@
    "state": "CA",
    "session": "2015-2016 Session",
    "year": "2015",
+   "identifier": "AB 44",
+   "title": "Elections: statewide recounts.",
+   "role": null,
+   "date": "2015-09-03",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_44&sess=1516&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-09-03",
+     "motion": "Assembly 3rd Reading AB44 Mullin By Hertzberg",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB44-2015"
+  },
+  {
+   "state": "CA",
+   "session": "2015-2016 Session",
+   "year": "2015",
+   "identifier": "AB 808",
+   "title": "Automotive fuels and products.",
+   "role": null,
+   "date": "2015-09-03",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_808&sess=1516&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-09-03",
+     "motion": "Assembly 3rd Reading AB808 Ridley-Thomas By Beall",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB808-2015"
+  },
+  {
+   "state": "CA",
+   "session": "2015-2016 Session",
+   "year": "2015",
    "identifier": "SB 29",
    "title": "Peace officer training: mental health.",
    "role": null,
@@ -34099,6 +37211,26 @@
    "state": "CA",
    "session": "2015-2016 Session",
    "year": "2015",
+   "identifier": "AB 1056",
+   "title": "Second Chance Program.",
+   "role": null,
+   "date": "2015-09-01",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_1056&sess=1516&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-09-01",
+     "motion": "Assembly 3rd Reading AB1056 Atkins By Hancock",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1056-2015"
+  },
+  {
+   "state": "CA",
+   "session": "2015-2016 Session",
+   "year": "2015",
    "identifier": "AB 1072",
    "title": "Insurance: firefighters' or police officers' benefit and relief associations.",
    "role": null,
@@ -34352,6 +37484,26 @@
     }
    ],
    "key": "CA-SR44-2015"
+  },
+  {
+   "state": "CA",
+   "session": "2015-2016 Session",
+   "year": "2015",
+   "identifier": "AB 1303",
+   "title": "Subdivision Map Act: map expiration dates.",
+   "role": null,
+   "date": "2015-08-31",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_1303&sess=1516&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-08-31",
+     "motion": "Assembly 3rd Reading AB1303 Gray By Cannella",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1303-2015"
   },
   {
    "state": "CA",
@@ -35167,6 +38319,32 @@
    "state": "CA",
    "session": "2015-2016 Session",
    "year": "2015",
+   "identifier": "SB 222",
+   "title": "Local agencies: school bonds: general obligation bonds: statutory lien.",
+   "role": null,
+   "date": "2015-06-29",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_222&sess=1516&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-04-23",
+     "motion": "Senate 3rd Reading SB222 Block",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2015-06-29",
+     "motion": "Unfinished Business SB222 Block Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB222-2015"
+  },
+  {
+   "state": "CA",
+   "session": "2015-2016 Session",
+   "year": "2015",
    "identifier": "SB 242",
    "title": "School security: surplus military equipment.",
    "role": null,
@@ -35208,6 +38386,26 @@
     }
    ],
    "key": "CA-SR35-2015"
+  },
+  {
+   "state": "CA",
+   "session": "2015-2016 Session",
+   "year": "2015",
+   "identifier": "AB 715",
+   "title": "Residential development: school facilities fees.",
+   "role": null,
+   "date": "2015-06-25",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_715&sess=1516&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-06-25",
+     "motion": "Assembly 3rd Reading AB715 Daly By Liu",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB715-2015"
   },
   {
    "state": "CA",
@@ -35521,6 +38719,26 @@
     }
    ],
    "key": "CA-SB322-2015"
+  },
+  {
+   "state": "CA",
+   "session": "2015-2016 Session",
+   "year": "2015",
+   "identifier": "SB 400",
+   "title": "California Global Warming Solutions Act of 2006:",
+   "role": null,
+   "date": "2015-06-02",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_400&sess=1516&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-06-02",
+     "motion": "Senate 3rd Reading SB400 Lara",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB400-2015"
   },
   {
    "state": "CA",
@@ -35867,6 +39085,26 @@
     }
    ],
    "key": "CA-SCR32-2015"
+  },
+  {
+   "state": "CA",
+   "session": "2015-2016 Session",
+   "year": "2015",
+   "identifier": "SCR 37",
+   "title": "Joint Rules.",
+   "role": null,
+   "date": "2015-04-27",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=scr_37&sess=1516&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-04-27",
+     "motion": "Senate 3rd Reading SCR37 De Le",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SCR37-2015"
   },
   {
    "state": "CA",
@@ -37200,6 +40438,26 @@
    "state": "CA",
    "session": "2013-2014 Session",
    "year": "2013",
+   "identifier": "SB 53",
+   "title": "Ammunition: purchase permits.",
+   "role": null,
+   "date": "2014-08-30",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_53&sess=1314&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2014-08-30",
+     "motion": "SB 53 De Leon  Senate Third Reading  By BONTA",
+     "option": "yes",
+     "result": "fail"
+    }
+   ],
+   "key": "CA-SB53-2013"
+  },
+  {
+   "state": "CA",
+   "session": "2013-2014 Session",
+   "year": "2013",
    "identifier": "AB 1014",
    "title": "Gun violence restraining orders.",
    "role": null,
@@ -37221,6 +40479,58 @@
     }
    ],
    "key": "CA-AB1014-2013"
+  },
+  {
+   "state": "CA",
+   "session": "2013-2014 Session",
+   "year": "2013",
+   "identifier": "AB 278",
+   "title": "California Global Warming Solutions Act of 2006: Low",
+   "role": null,
+   "date": "2014-08-29",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_278&sess=1314&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2013-05-28",
+     "motion": "AB 278 GATTO  Assembly Third Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2014-08-29",
+     "motion": "AB 278 GATTO  Concurrence in Senate Amendments",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB278-2013"
+  },
+  {
+   "state": "CA",
+   "session": "2013-2014 Session",
+   "year": "2013",
+   "identifier": "AB 380",
+   "title": "Spill response for railroads.",
+   "role": null,
+   "date": "2014-08-29",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_380&sess=1314&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2013-05-29",
+     "motion": "AB 380 DICKINSON  Assembly Third Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2014-08-29",
+     "motion": "AB 380 DICKINSON  Concurrence in Senate Amendments",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB380-2013"
   },
   {
    "state": "CA",
@@ -37415,6 +40725,38 @@
    "state": "CA",
    "session": "2013-2014 Session",
    "year": "2013",
+   "identifier": "AB 1340",
+   "title": "Enhanced treatment programs.",
+   "role": null,
+   "date": "2014-08-27",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_1340&sess=1314&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2013-05-30",
+     "motion": "AB 1340 ACHADJIAN  Assembly Third Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2014-08-26",
+     "motion": "Senate amendments be concurred in",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2014-08-27",
+     "motion": "AB 1340 ACHADJIAN  Concurrence in Senate Amendments",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1340-2013"
+  },
+  {
+   "state": "CA",
+   "session": "2013-2014 Session",
+   "year": "2013",
    "identifier": "AB 1678",
    "title": "Women, minority, disabled veteran, and LGBT business enterprise procurement.",
    "role": null,
@@ -37545,6 +40887,32 @@
    "state": "CA",
    "session": "2013-2014 Session",
    "year": "2013",
+   "identifier": "AB 2561",
+   "title": "Personal agriculture: restrictions.",
+   "role": null,
+   "date": "2014-08-27",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_2561&sess=1314&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2014-05-29",
+     "motion": "AB 2561 BRADFORD  Assembly Third Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2014-08-27",
+     "motion": "AB 2561 BRADFORD  Concurrence in Senate Amendments",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB2561-2013"
+  },
+  {
+   "state": "CA",
+   "session": "2013-2014 Session",
+   "year": "2013",
    "identifier": "AB 2593",
    "title": "Greenhouse gases: diversity reporting.",
    "role": null,
@@ -37632,6 +41000,26 @@
     }
    ],
    "key": "CA-SB1265-2013"
+  },
+  {
+   "state": "CA",
+   "session": "2013-2014 Session",
+   "year": "2013",
+   "identifier": "SB 38",
+   "title": "Electrical restructuring.",
+   "role": null,
+   "date": "2014-08-27",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_38&sess=1314&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2014-08-27",
+     "motion": "SB 38 Padilla  Senate Third Reading  By BRADFORD",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB38-2013"
   },
   {
    "state": "CA",
@@ -37860,6 +41248,26 @@
     }
    ],
    "key": "CA-AB1597-2013"
+  },
+  {
+   "state": "CA",
+   "session": "2013-2014 Session",
+   "year": "2013",
+   "identifier": "AB 1710",
+   "title": "Personal information: privacy.",
+   "role": null,
+   "date": "2014-08-25",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_1710&sess=1314&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2014-08-25",
+     "motion": "AB 1710 DICKINSON  Concurrence in Senate Amendments",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1710-2013"
   },
   {
    "state": "CA",
@@ -38138,6 +41546,26 @@
    "state": "CA",
    "session": "2013-2014 Session",
    "year": "2013",
+   "identifier": "AB 1929",
+   "title": "California Housing Finance Agency: MHSA funding: special needs housing for person with mental illness.",
+   "role": null,
+   "date": "2014-08-22",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_1929&sess=1314&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2014-08-22",
+     "motion": "AB 1929 CHAU  Concurrence in Senate Amendments",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1929-2013"
+  },
+  {
+   "state": "CA",
+   "session": "2013-2014 Session",
+   "year": "2013",
    "identifier": "AB 2485",
    "title": "Unlawful detainer: nuisance: controlled substances.",
    "role": null,
@@ -38257,6 +41685,32 @@
     }
    ],
    "key": "CA-SB204-2013"
+  },
+  {
+   "state": "CA",
+   "session": "2013-2014 Session",
+   "year": "2013",
+   "identifier": "AB 1447",
+   "title": "California Global Warming Solutions Act of 2006:",
+   "role": null,
+   "date": "2014-08-20",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_1447&sess=1314&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2014-05-19",
+     "motion": "AB 1447 WALDRON  Assembly Third Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2014-08-20",
+     "motion": "AB 1447 WALDRON  Concurrence in Senate Amendments",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1447-2013"
   },
   {
    "state": "CA",
@@ -38420,6 +41874,26 @@
    "state": "CA",
    "session": "2013-2014 Session",
    "year": "2013",
+   "identifier": "SB 936",
+   "title": "Utilities.",
+   "role": null,
+   "date": "2014-08-19",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_936&sess=1314&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2014-08-19",
+     "motion": "SB 936 Monning  Senate Third Reading  By STONE",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB936-2013"
+  },
+  {
+   "state": "CA",
+   "session": "2013-2014 Session",
+   "year": "2013",
    "identifier": "AB 1658",
    "title": "Foster care: consumer credit reports.",
    "role": null,
@@ -38538,6 +42012,32 @@
    "state": "CA",
    "session": "2013-2014 Session",
    "year": "2013",
+   "identifier": "AB 2631",
+   "title": "Elections: voting machines.",
+   "role": null,
+   "date": "2014-08-18",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_2631&sess=1314&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2014-05-08",
+     "motion": "AB 2631 DABABNEH  Assembly Third Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2014-08-18",
+     "motion": "AB 2631 DABABNEH  Concurrence in Senate Amendments",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB2631-2013"
+  },
+  {
+   "state": "CA",
+   "session": "2013-2014 Session",
+   "year": "2013",
    "identifier": "SB 1063",
    "title": "Voter registration: juvenile detention facilities.",
    "role": null,
@@ -38553,6 +42053,26 @@
     }
    ],
    "key": "CA-SB1063-2013"
+  },
+  {
+   "state": "CA",
+   "session": "2013-2014 Session",
+   "year": "2013",
+   "identifier": "SB 971",
+   "title": "School finance: categorical programs.",
+   "role": null,
+   "date": "2014-08-18",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_971&sess=1314&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2014-08-18",
+     "motion": "SB 971 Huff  Senate Third Reading  By OLSEN",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB971-2013"
   },
   {
    "state": "CA",
@@ -38630,6 +42150,46 @@
     }
    ],
    "key": "CA-AB1721-2013"
+  },
+  {
+   "state": "CA",
+   "session": "2013-2014 Session",
+   "year": "2013",
+   "identifier": "AB 2536",
+   "title": "Employees: emergency rescue personnel.",
+   "role": null,
+   "date": "2014-08-14",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_2536&sess=1314&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2014-08-14",
+     "motion": "AB 2536 MULLIN  Concurrence in Senate Amendments",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB2536-2013"
+  },
+  {
+   "state": "CA",
+   "session": "2013-2014 Session",
+   "year": "2013",
+   "identifier": "AB 569",
+   "title": "Real property: divided lands.",
+   "role": null,
+   "date": "2014-08-14",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_569&sess=1314&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2014-08-14",
+     "motion": "AB 569 CHAU  Concurrence in Senate Amendments",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB569-2013"
   },
   {
    "state": "CA",
@@ -39093,6 +42653,26 @@
    "state": "CA",
    "session": "2013-2014 Session",
    "year": "2013",
+   "identifier": "SB 1027",
+   "title": "Booking photographs: commercial use.",
+   "role": null,
+   "date": "2014-06-30",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_1027&sess=1314&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2014-06-30",
+     "motion": "SB 1027 Hill  Senate Third Reading  By DICKINSON",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB1027-2013"
+  },
+  {
+   "state": "CA",
+   "session": "2013-2014 Session",
+   "year": "2013",
    "identifier": "AB2130",
    "title": "Retail food safety.",
    "role": "sponsor",
@@ -39219,6 +42799,26 @@
    "source": "LegiScan",
    "votes": [],
    "key": "CA-SCR120-2013"
+  },
+  {
+   "state": "CA",
+   "session": "2013-2014 Session",
+   "year": "2013",
+   "identifier": "SB 860",
+   "title": "Education finance: education omnibus trailer bill.",
+   "role": null,
+   "date": "2014-06-15",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_860&sess=1314&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2014-06-15",
+     "motion": "SB 860 B.& F. R.  Senate Third Reading  By SKINNER",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB860-2013"
   },
   {
    "state": "CA",
@@ -39814,6 +43414,26 @@
    "state": "CA",
    "session": "2013-2014 Session",
    "year": "2013",
+   "identifier": "AB 2050",
+   "title": "California Global Warming Solutions Act of 2006: scoping plan.",
+   "role": null,
+   "date": "2014-05-28",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_2050&sess=1314&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2014-05-28",
+     "motion": "AB 2050 QUIRK  Assembly Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB2050-2013"
+  },
+  {
+   "state": "CA",
+   "session": "2013-2014 Session",
+   "year": "2013",
    "identifier": "AB 2065",
    "title": "Legislative Employee Whistleblower Protection Act:",
    "role": null,
@@ -40106,6 +43726,26 @@
    "state": "CA",
    "session": "2013-2014 Session",
    "year": "2013",
+   "identifier": "AB 1465",
+   "title": "Education finance: education omnibus trailer bill.",
+   "role": null,
+   "date": "2014-05-23",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_1465&sess=1314&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2014-05-23",
+     "motion": "AB 1465 BUDGET  Assembly Third Reading  By SKINNER",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1465-2013"
+  },
+  {
+   "state": "CA",
+   "session": "2013-2014 Session",
+   "year": "2013",
    "identifier": "AB 1851",
    "title": "School attendance: interdistrict attendance.",
    "role": null,
@@ -40179,6 +43819,26 @@
    "state": "CA",
    "session": "2013-2014 Session",
    "year": "2013",
+   "identifier": "AB 1922",
+   "title": "Greenway Development and Sustainment Act.",
+   "role": null,
+   "date": "2014-05-19",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_1922&sess=1314&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2014-05-19",
+     "motion": "AB 1922 GOMEZ  Assembly Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1922-2013"
+  },
+  {
+   "state": "CA",
+   "session": "2013-2014 Session",
+   "year": "2013",
    "identifier": "AB 2008",
    "title": "Transit village plans: goods movement.",
    "role": null,
@@ -40214,6 +43874,26 @@
     }
    ],
    "key": "CA-AB2023-2013"
+  },
+  {
+   "state": "CA",
+   "session": "2013-2014 Session",
+   "year": "2013",
+   "identifier": "AB 2194",
+   "title": "Elections: statewide recounts.",
+   "role": null,
+   "date": "2014-05-15",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_2194&sess=1314&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2014-05-15",
+     "motion": "AB 2194 MULLIN  Assembly Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB2194-2013"
   },
   {
    "state": "CA",
@@ -42290,6 +45970,46 @@
    "state": "CA",
    "session": "2013-2014 Session",
    "year": "2013",
+   "identifier": "SB 239",
+   "title": "Medi-Cal: hospitals: quality assurance fees: distinct part skilled nursing facilities.",
+   "role": null,
+   "date": "2013-09-12",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_239&sess=1314&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2013-09-12",
+     "motion": "SB 239 Hernandez  Third Reading Urgency  By MITCHELL",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB239-2013"
+  },
+  {
+   "state": "CA",
+   "session": "2013-2014 Session",
+   "year": "2013",
+   "identifier": "SB 726",
+   "title": "California Global Warming Solutions Act of 2006: Western",
+   "role": null,
+   "date": "2013-09-12",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_726&sess=1314&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2013-09-12",
+     "motion": "SB 726 Lara  Senate Third Reading  By HERNANDEZ",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB726-2013"
+  },
+  {
+   "state": "CA",
+   "session": "2013-2014 Session",
+   "year": "2013",
    "identifier": "SCR 62",
    "title": "Corporations: boards of directors: representation: women.",
    "role": null,
@@ -42880,6 +46600,26 @@
    "state": "CA",
    "session": "2013-2014 Session",
    "year": "2013",
+   "identifier": "SB 198",
+   "title": "Physical Therapy Board of California.",
+   "role": null,
+   "date": "2013-09-10",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_198&sess=1314&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2013-09-10",
+     "motion": "SB 198 Lieu  Senate Third Reading  By WIECKOWSKI",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB198-2013"
+  },
+  {
+   "state": "CA",
+   "session": "2013-2014 Session",
+   "year": "2013",
    "identifier": "SB 205",
    "title": "Prescription drugs: labeling.",
    "role": null,
@@ -43217,6 +46957,46 @@
    "state": "CA",
    "session": "2013-2014 Session",
    "year": "2013",
+   "identifier": "SB 788",
+   "title": "Transportation.",
+   "role": null,
+   "date": "2013-09-09",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_788&sess=1314&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2013-09-09",
+     "motion": "SB 788 T.& H.  Senate Third Reading  By LOWENTHAL",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB788-2013"
+  },
+  {
+   "state": "CA",
+   "session": "2013-2014 Session",
+   "year": "2013",
+   "identifier": "SB 820",
+   "title": "State government.",
+   "role": null,
+   "date": "2013-09-09",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_820&sess=1314&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2013-09-09",
+     "motion": "SB 820 G.O.  Third Reading Urgency  By FRAZIER",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB820-2013"
+  },
+  {
+   "state": "CA",
+   "session": "2013-2014 Session",
+   "year": "2013",
    "identifier": "AB 1121",
    "title": "Gender identity: petition for change of name.",
    "role": null,
@@ -43474,6 +47254,26 @@
    "state": "CA",
    "session": "2013-2014 Session",
    "year": "2013",
+   "identifier": "SB 288",
+   "title": "Employment protections: time off.",
+   "role": null,
+   "date": "2013-09-03",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_288&sess=1314&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2013-09-03",
+     "motion": "SB 288 Lieu  Senate Third Reading  By LOWENTHAL",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB288-2013"
+  },
+  {
+   "state": "CA",
+   "session": "2013-2014 Session",
+   "year": "2013",
    "identifier": "SB 364",
    "title": "Mental health.",
    "role": null,
@@ -43540,6 +47340,32 @@
    "state": "CA",
    "session": "2013-2014 Session",
    "year": "2013",
+   "identifier": "AB 1359",
+   "title": "Quimby Act: use of fees.",
+   "role": null,
+   "date": "2013-08-30",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_1359&sess=1314&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2013-05-30",
+     "motion": "AB 1359 HERNANDEZ  Assembly Third Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2013-08-30",
+     "motion": "AB 1359 HERNANDEZ  Concurrence in Senate Amendments",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1359-2013"
+  },
+  {
+   "state": "CA",
+   "session": "2013-2014 Session",
+   "year": "2013",
    "identifier": "AB 154",
    "title": "Abortion.",
    "role": null,
@@ -43587,6 +47413,26 @@
     }
    ],
    "key": "CA-AB549-2013"
+  },
+  {
+   "state": "CA",
+   "session": "2013-2014 Session",
+   "year": "2013",
+   "identifier": "AB 753",
+   "title": "Cognitively impaired adults: caregiver resource centers.",
+   "role": null,
+   "date": "2013-08-30",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_753&sess=1314&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2013-08-30",
+     "motion": "AB 753 LOWENTHAL  Concurrence in Senate Amendments",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB753-2013"
   },
   {
    "state": "CA",
@@ -43690,6 +47536,26 @@
     }
    ],
    "key": "CA-AB1411-2013"
+  },
+  {
+   "state": "CA",
+   "session": "2013-2014 Session",
+   "year": "2013",
+   "identifier": "SB 161",
+   "title": "Stop-loss insurance coverage.",
+   "role": null,
+   "date": "2013-08-26",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_161&sess=1314&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2013-08-26",
+     "motion": "SB 161 Hernandez  Senate Third Reading  By PEREA",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB161-2013"
   },
   {
    "state": "CA",
@@ -44412,6 +48278,26 @@
    "state": "CA",
    "session": "2013-2014 Session",
    "year": "2013",
+   "identifier": "AB 880",
+   "title": "Medi-Cal program costs: large employer responsibility.",
+   "role": null,
+   "date": "2013-06-27",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_880&sess=1314&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2013-06-27",
+     "motion": "AB 880 GOMEZ  Third Reading Urgency",
+     "option": "yes",
+     "result": "fail"
+    }
+   ],
+   "key": "CA-AB880-2013"
+  },
+  {
+   "state": "CA",
+   "session": "2013-2014 Session",
+   "year": "2013",
    "identifier": "ABX11",
    "title": "Medi-Cal: eligibility.",
    "role": "cosponsor",
@@ -44445,6 +48331,32 @@
     }
    ],
    "key": "CA-ABX11-2013"
+  },
+  {
+   "state": "CA",
+   "session": "2013-2014 Session",
+   "year": "2013",
+   "identifier": "AJR 20",
+   "title": "Federal Direct Stafford Loans: interest rates.",
+   "role": null,
+   "date": "2013-06-27",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ajr_20&sess=1314&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2013-06-06",
+     "motion": "AJR 20 PEREZ, J.  Assembly Third Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2013-06-27",
+     "motion": "AJR 20 PEREZ, J.  Concurrence in Senate Amendments",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AJR20-2013"
   },
   {
    "state": "CA",
@@ -44497,6 +48409,46 @@
    "source": "LegiScan",
    "votes": [],
    "key": "CA-SCR37-2013"
+  },
+  {
+   "state": "CA",
+   "session": "2013-2014 Session",
+   "year": "2013",
+   "identifier": "SB 78",
+   "title": "Public health: Medi-Cal managed care plan taxes.",
+   "role": null,
+   "date": "2013-06-15",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_78&sess=1314&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2013-06-15",
+     "motion": "SB 78 B.& F. R.  Senate Third Reading  By BLUMENFIELD",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB78-2013"
+  },
+  {
+   "state": "CA",
+   "session": "2013-2014 Session",
+   "year": "2013",
+   "identifier": "SBX 11",
+   "title": "Medi-Cal: eligibility.",
+   "role": null,
+   "date": "2013-06-15",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sbx1_1&sess=1314&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2013-06-15",
+     "motion": "SB1 Hernandez  Senate Third Reading  By PAN  First Extraordinary \tSession",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SBX11-2013"
   },
   {
    "state": "CA",
@@ -44811,6 +48763,26 @@
    "state": "CA",
    "session": "2013-2014 Session",
    "year": "2013",
+   "identifier": "AB 527",
+   "title": "California Global Warming Solutions Act of 2006: Western",
+   "role": null,
+   "date": "2013-05-30",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_527&sess=1314&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2013-05-30",
+     "motion": "AB 527 GAINES  Assembly Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB527-2013"
+  },
+  {
+   "state": "CA",
+   "session": "2013-2014 Session",
+   "year": "2013",
    "identifier": "AB 530",
    "title": "Vote by mail ballots: telephone applications.",
    "role": null,
@@ -44866,6 +48838,26 @@
     }
    ],
    "key": "CA-AB641-2013"
+  },
+  {
+   "state": "CA",
+   "session": "2013-2014 Session",
+   "year": "2013",
+   "identifier": "AB 985",
+   "title": "California Global Warming Solutions Act of 2006: market-based compliance mechanisms.",
+   "role": null,
+   "date": "2013-05-30",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_985&sess=1314&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2013-05-30",
+     "motion": "AB 985 COOLEY  Assembly Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB985-2013"
   },
   {
    "state": "CA",
@@ -44951,6 +48943,26 @@
     }
    ],
    "key": "CA-AB1413-2013"
+  },
+  {
+   "state": "CA",
+   "session": "2013-2014 Session",
+   "year": "2013",
+   "identifier": "AB 147",
+   "title": "Economic development projects.",
+   "role": null,
+   "date": "2013-05-29",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_147&sess=1314&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2013-05-29",
+     "motion": "AB 147 PEREZ, V.M.  Assembly Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB147-2013"
   },
   {
    "state": "CA",
@@ -45083,6 +49095,26 @@
     }
    ],
    "key": "CA-AB835-2013"
+  },
+  {
+   "state": "CA",
+   "session": "2013-2014 Session",
+   "year": "2013",
+   "identifier": "AB 754",
+   "title": "Income taxes: voluntary contributions: California Beach and Coastal Enhancement Account.",
+   "role": null,
+   "date": "2013-05-23",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_754&sess=1314&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2013-05-23",
+     "motion": "AB 754 MURATSUCHI  Assembly Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB754-2013"
   },
   {
    "state": "CA",
@@ -45233,6 +49265,26 @@
    "state": "CA",
    "session": "2013-2014 Session",
    "year": "2013",
+   "identifier": "AJR 11",
+   "title": "Bankruptcy.",
+   "role": null,
+   "date": "2013-05-16",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ajr_11&sess=1314&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2013-05-16",
+     "motion": "AJR 11 WIECKOWSKI  Assembly Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AJR11-2013"
+  },
+  {
+   "state": "CA",
+   "session": "2013-2014 Session",
+   "year": "2013",
    "identifier": "AB 226",
    "title": "Classified employees: school police: workweek.",
    "role": null,
@@ -45268,6 +49320,26 @@
     }
    ],
    "key": "CA-AB797-2013"
+  },
+  {
+   "state": "CA",
+   "session": "2013-2014 Session",
+   "year": "2013",
+   "identifier": "AB 83",
+   "title": "Public health: Medi-Cal managed care plan taxes.",
+   "role": null,
+   "date": "2013-05-13",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_83&sess=1314&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2013-05-13",
+     "motion": "AB 83 BUDGET  Assembly Third Reading  By BLUMENFIELD",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB83-2013"
   },
   {
    "state": "CA",
@@ -45650,6 +49722,26 @@
    "state": "CA",
    "session": "2013-2014 Session",
    "year": "2013",
+   "identifier": "AB 737",
+   "title": "Space flight liability.",
+   "role": null,
+   "date": "2013-04-18",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_737&sess=1314&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2013-04-18",
+     "motion": "AB 737 FOX  Third Reading Urgency",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB737-2013"
+  },
+  {
+   "state": "CA",
+   "session": "2013-2014 Session",
+   "year": "2013",
    "identifier": "ACR12",
    "title": "Arts Education Month: March 2013.",
    "role": "cosponsor",
@@ -45691,6 +49783,26 @@
     }
    ],
    "key": "CA-AB206-2013"
+  },
+  {
+   "state": "CA",
+   "session": "2013-2014 Session",
+   "year": "2013",
+   "identifier": "AB 69",
+   "title": "California Global Warming Solutions Act of 2006: market-based compliance mechanisms: exemption.",
+   "role": null,
+   "date": "2013-04-15",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_69&sess=1314&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2013-04-15",
+     "motion": "AB 69 PEREA  Assembly Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB69-2013"
   },
   {
    "state": "CA",
@@ -46828,6 +50940,32 @@
    "state": "CA",
    "session": "2011-2012 Session",
    "year": "2011",
+   "identifier": "AB 1532",
+   "title": "California Global Warming Solutions Act of 2006:",
+   "role": null,
+   "date": "2012-08-31",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_1532&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-05-29",
+     "motion": "AB 1532 PEREZ, J.  Assembly Third Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-08-31",
+     "motion": "AB 1532 PEREZ, J.  Concurrence in Senate Amendments",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1532-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
    "identifier": "AB 1599",
    "title": "Mortgages and deeds of trust: foreclosure.",
    "role": null,
@@ -46849,6 +50987,26 @@
     }
    ],
    "key": "CA-AB1599-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB 1225",
+   "title": "Intercity rail agreements.",
+   "role": null,
+   "date": "2012-08-31",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_1225&sess=1112&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-08-31",
+     "motion": "SB 1225 Padilla  Senate Third Reading  By GALGIANI",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB1225-2011"
   },
   {
    "state": "CA",
@@ -46955,6 +51113,58 @@
     }
    ],
    "key": "CA-AB1699-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 1712",
+   "title": "Minors and nonminor dependents: out-of-home placement.",
+   "role": null,
+   "date": "2012-08-30",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_1712&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-05-30",
+     "motion": "AB 1712 BEALL  Third Reading Urgency",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-08-30",
+     "motion": "AB 1712 BEALL  Concurrence in Senate Amendments",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1712-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 1779",
+   "title": "Intercity rail agreements.",
+   "role": null,
+   "date": "2012-08-30",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_1779&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-05-30",
+     "motion": "AB 1779 GALGIANI  Assembly Third Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-08-30",
+     "motion": "AB 1779 GALGIANI  Concurrence in Senate Amendments",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1779-2011"
   },
   {
    "state": "CA",
@@ -47098,6 +51308,32 @@
    "state": "CA",
    "session": "2011-2012 Session",
    "year": "2011",
+   "identifier": "AB 1488",
+   "title": "State Department of State Hospitals.",
+   "role": null,
+   "date": "2012-08-29",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_1488&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-03-22",
+     "motion": "AB 1488 BUDGET  Assembly Third Reading  By BLUMENFIELD",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-08-29",
+     "motion": "AB 1488 BUDGET  Concurrence in Senate Amendments By BLUMENFIELD",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1488-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
    "identifier": "AB 16",
    "title": "High-Speed Rail Authority.",
    "role": null,
@@ -47170,6 +51406,32 @@
    "state": "CA",
    "session": "2011-2012 Session",
    "year": "2011",
+   "identifier": "AB 2132",
+   "title": "Public postsecondary education: tenure policy.",
+   "role": null,
+   "date": "2012-08-29",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_2132&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-05-30",
+     "motion": "AB 2132 LARA  Assembly Third Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-08-29",
+     "motion": "AB 2132 LARA  Concurrence in Senate Amendments",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB2132-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
    "identifier": "AB 2200",
    "title": "Vehicles: high-occupancy vehicle lanes.",
    "role": null,
@@ -47222,6 +51484,32 @@
    "state": "CA",
    "session": "2011-2012 Session",
    "year": "2011",
+   "identifier": "AB 540",
+   "title": "Medi-Cal: alcohol and drug screening and brief",
+   "role": null,
+   "date": "2012-08-29",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_540&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-05-31",
+     "motion": "AB 540 BEALL  Assembly Third Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-08-29",
+     "motion": "AB 540 BEALL  Concurrence in Senate Amendments",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB540-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
    "identifier": "AB 733",
    "title": "Pupil records: privacy rights.",
    "role": null,
@@ -47257,6 +51545,26 @@
     }
    ],
    "key": "CA-AJR47-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB 71",
+   "title": "State agencies: boards, commissions, and reports.",
+   "role": null,
+   "date": "2012-08-29",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_71&sess=1112&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-08-29",
+     "motion": "SB 71 Leno  Senate Third Reading  By BLUMENFIELD",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB71-2011"
   },
   {
    "state": "CA",
@@ -47406,6 +51714,26 @@
    "state": "CA",
    "session": "2011-2012 Session",
    "year": "2011",
+   "identifier": "AB 2243",
+   "title": "Space flight: Space Flight Liability and Immunity Act.",
+   "role": null,
+   "date": "2012-08-28",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_2243&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-08-28",
+     "motion": "AB 2243 KNIGHT  Concurrence in Senate Amendments",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB2243-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
    "identifier": "AB 2371",
    "title": "Veterans: criminal defendants: mental health issues and",
    "role": null,
@@ -47453,6 +51781,26 @@
     }
    ],
    "key": "CA-AB2399-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 2531",
+   "title": "State hospitals: prohibited items.",
+   "role": null,
+   "date": "2012-08-28",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_2531&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-08-28",
+     "motion": "AB 2531 ALLEN  Concurrence in Senate Amendments",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB2531-2011"
   },
   {
    "state": "CA",
@@ -47565,6 +51913,32 @@
     }
    ],
    "key": "CA-AB1436-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 1575",
+   "title": "Pupil fees.",
+   "role": null,
+   "date": "2012-08-27",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_1575&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-05-31",
+     "motion": "AB 1575 LARA  Assembly Third Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-08-27",
+     "motion": "AB 1575 LARA  Concurrence in Senate Amendments",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1575-2011"
   },
   {
    "state": "CA",
@@ -47683,6 +52057,32 @@
     }
    ],
    "key": "CA-AB2610-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 801",
+   "title": "Illegal dumping enforcement officers and code",
+   "role": null,
+   "date": "2012-08-27",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_801&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-08-13",
+     "motion": "AB 801 SWANSON  Concurrence in Senate Amendments",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-08-27",
+     "motion": "AB 801 SWANSON  Concurrence in Senate Amendments",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB801-2011"
   },
   {
    "state": "CA",
@@ -47901,6 +52301,26 @@
     }
    ],
    "key": "CA-SB379-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB 760",
+   "title": "Sexually violent predators: evaluations.",
+   "role": null,
+   "date": "2012-08-23",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_760&sess=1112&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-08-23",
+     "motion": "SB 760 Alquist  Third Reading Urgency  By CEDILLO",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB760-2011"
   },
   {
    "state": "CA",
@@ -48336,6 +52756,26 @@
    "source": "LegiScan",
    "votes": [],
    "key": "CA-AR41-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SCR 78",
+   "title": "Highways: memorial designations.",
+   "role": null,
+   "date": "2012-08-20",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=scr_78&sess=1112&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-08-20",
+     "motion": "SCR 78 La Malfa  Senate Third Reading  By NIELSEN",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SCR78-2011"
   },
   {
    "state": "CA",
@@ -48840,6 +53280,92 @@
    "state": "CA",
    "session": "2011-2012 Session",
    "year": "2011",
+   "identifier": "SB 1008",
+   "title": "Public social services: Medi-Cal.",
+   "role": null,
+   "date": "2012-06-27",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_1008&sess=1112&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-06-27",
+     "motion": "SB 1008 B.& F. R.  Senate Third Reading  By BLUMENFIELD",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB1008-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB 1021",
+   "title": "Public safety.",
+   "role": null,
+   "date": "2012-06-27",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_1021&sess=1112&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-06-27",
+     "motion": "SB 1021 B.& F. R.  Senate Third Reading  By BLUMENFIELD",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB1021-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB 1038",
+   "title": "State government.",
+   "role": null,
+   "date": "2012-06-27",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_1038&sess=1112&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-06-27",
+     "motion": "SB 1038 B.& F. R.  Senate Third Reading  By BLUMENFIELD",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB1038-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 389",
+   "title": "Bleeding disorders.",
+   "role": null,
+   "date": "2012-06-25",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_389&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-04-28",
+     "motion": "AB 389 MITCHELL  Assembly Third Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-06-25",
+     "motion": "AB 389 MITCHELL  Concurrence in Senate Amendments",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB389-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
    "identifier": "ACR154",
    "title": "American Stroke Month 2012.",
    "role": "sponsor",
@@ -49298,6 +53824,26 @@
    "state": "CA",
    "session": "2011-2012 Session",
    "year": "2011",
+   "identifier": "AB 1545",
+   "title": "Economic development projects.",
+   "role": null,
+   "date": "2012-05-30",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_1545&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-05-30",
+     "motion": "AB 1545 PEREZ, V.M.  Assembly Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1545-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
    "identifier": "AB 1553",
    "title": "Medi-Cal: managed care: exemption from plan enrollment.",
    "role": null,
@@ -49398,6 +53944,26 @@
    "state": "CA",
    "session": "2011-2012 Session",
    "year": "2011",
+   "identifier": "AB 2029",
+   "title": "Bail Fugitive Recovery Persons Act.",
+   "role": null,
+   "date": "2012-05-30",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_2029&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-05-30",
+     "motion": "AB 2029 AMMIANO  Assembly Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB2029-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
    "identifier": "AB 2039",
    "title": "Family and medical leave.",
    "role": null,
@@ -49439,6 +54005,26 @@
     }
    ],
    "key": "CA-AB2392-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 2529",
+   "title": "California Global Warming Solutions Act of 2006:",
+   "role": null,
+   "date": "2012-05-30",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_2529&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-05-30",
+     "motion": "AB 2529 WIECKOWSKI  Assembly Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB2529-2011"
   },
   {
    "state": "CA",
@@ -49623,6 +54209,26 @@
    "state": "CA",
    "session": "2011-2012 Session",
    "year": "2011",
+   "identifier": "AB 2382",
+   "title": "Department of Transportation: Innovative Delivery Team",
+   "role": null,
+   "date": "2012-05-21",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_2382&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-05-21",
+     "motion": "AB 2382 GORDON  Assembly Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB2382-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
    "identifier": "ACR130",
    "title": "California Public Safety Telecommunicators Week.",
    "role": "sponsor",
@@ -49723,6 +54329,46 @@
    "source": "LegiScan",
    "votes": [],
    "key": "CA-ACR122-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 2518",
+   "title": "Vacation ownership and time-shares: owners list.",
+   "role": null,
+   "date": "2012-05-10",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_2518&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-05-10",
+     "motion": "AB 2518 HALL  Assembly Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB2518-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 2684",
+   "title": "Civil actions: interpreter costs: indigent.",
+   "role": null,
+   "date": "2012-05-10",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_2684&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-05-10",
+     "motion": "AB 2684 JUD.  Assembly Third Reading  By FEUER",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB2684-2011"
   },
   {
    "state": "CA",
@@ -51335,6 +55981,84 @@
    "state": "CA",
    "session": "2011-2012 Session",
    "year": "2011",
+   "identifier": "AB 1403",
+   "title": "Civil actions.",
+   "role": null,
+   "date": "2011-09-08",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_1403&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-05-19",
+     "motion": "AB 1403 JUD.  Assembly Third Reading  By FEUER",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-09-08",
+     "motion": "AB 1403 Judiciary  Concurrence in Senate Amendments",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1403-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 239",
+   "title": "Crime laboratories: oversight.",
+   "role": null,
+   "date": "2011-09-08",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_239&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-05-31",
+     "motion": "AB 239 AMMIANO  Assembly Third Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-09-08",
+     "motion": "AB 239 AMMIANO  Concurrence in Senate Amendments",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB239-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 325",
+   "title": "Employee's right to bereavement leave.",
+   "role": null,
+   "date": "2011-09-08",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_325&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-05-19",
+     "motion": "AB 325 LOWENTHAL  Assembly Third Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-09-08",
+     "motion": "AB 325 LOWENTHAL  Concurrence in Senate Amendments",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB325-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
    "identifier": "AB 615",
    "title": "High-speed rail.",
    "role": null,
@@ -51448,6 +56172,26 @@
    "source": "LegiScan",
    "votes": [],
    "key": "CA-SCR59-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 656",
+   "title": "Committees and commissions: repeal.",
+   "role": null,
+   "date": "2011-09-07",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_656&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-09-07",
+     "motion": "AB 656 HUBER  Concurrence in Senate Amendments",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB656-2011"
   },
   {
    "state": "CA",
@@ -51586,6 +56330,32 @@
     }
    ],
    "key": "CA-AB1358-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 165",
+   "title": "Pupil fees.",
+   "role": null,
+   "date": "2011-09-06",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_165&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-06-02",
+     "motion": "AB 165 LARA  Assembly Third Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-09-06",
+     "motion": "AB 165 LARA  Concurrence in Senate Amendments",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB165-2011"
   },
   {
    "state": "CA",
@@ -51983,6 +56753,32 @@
    "state": "CA",
    "session": "2011-2012 Session",
    "year": "2011",
+   "identifier": "AB 564",
+   "title": "Income taxes: voluntary contributions: Municipal Shelter",
+   "role": null,
+   "date": "2011-08-31",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_564&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-05-31",
+     "motion": "AB 564 SMYTH  Assembly Third Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-08-31",
+     "motion": "AB 564 SMYTH  Concurrence in Senate Amendments",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB564-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
    "identifier": "AB 607",
    "title": "Vehicles: public transit buses: illuminated signs.",
    "role": null,
@@ -52156,6 +56952,26 @@
     }
    ],
    "key": "CA-SB3-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB 335",
+   "title": "Medi-Cal: hospitals: quality assurance fee.",
+   "role": null,
+   "date": "2011-08-29",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_335&sess=1112&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-08-29",
+     "motion": "SB 335 Hernandez  Third Reading Urgency  By MONNING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB335-2011"
   },
   {
    "state": "CA",
@@ -53246,6 +58062,26 @@
    "state": "CA",
    "session": "2011-2012 Session",
    "year": "2011",
+   "identifier": "AB 380",
+   "title": "Resources: watersheds.",
+   "role": null,
+   "date": "2011-05-31",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_380&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-05-31",
+     "motion": "AB 380 CHESBRO  Assembly Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB380-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
    "identifier": "AB 508",
    "title": "Displaced public transit, solid waste handling, and",
    "role": null,
@@ -53312,6 +58148,26 @@
    "state": "CA",
    "session": "2011-2012 Session",
    "year": "2011",
+   "identifier": "AB 971",
+   "title": "Personal income tax: voluntary contributions: California",
+   "role": null,
+   "date": "2011-05-31",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_971&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-05-31",
+     "motion": "AB 971 MONNING  Assembly Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB971-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
    "identifier": "AB 1131",
    "title": "Telecommunications: location of mobile telephony service",
    "role": null,
@@ -53347,6 +58203,26 @@
     }
    ],
    "key": "CA-AB679-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "AB 559",
+   "title": "Civil actions: costs.",
+   "role": null,
+   "date": "2011-05-26",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_559&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-05-26",
+     "motion": "AB 559 SWANSON  Assembly Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB559-2011"
   },
   {
    "state": "CA",
@@ -53789,6 +58665,58 @@
    "state": "CA",
    "session": "2011-2012 Session",
    "year": "2011",
+   "identifier": "AB 113",
+   "title": "Health: hospitals: Medi-Cal.",
+   "role": null,
+   "date": "2011-04-07",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_113&sess=1112&house=A",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-02-22",
+     "motion": "AB 113 BUDGET  Assembly Third Reading  By BLUMENFIELD",
+     "option": "yes",
+     "result": "fail"
+    },
+    {
+     "date": "2011-04-07",
+     "motion": "Senate amendments be concurred in",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-04-07",
+     "motion": "AB 113 MONNING  Concurrence- Urgency Added",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB113-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SB 90",
+   "title": "Health: hospitals: Medi-Cal.",
+   "role": null,
+   "date": "2011-04-07",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_90&sess=1112&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-04-07",
+     "motion": "SB 90 Steinberg  Third Reading Urgency  By MONNING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB90-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
    "identifier": "ACR17",
    "title": "Campus Safety Month.",
    "role": "sponsor",
@@ -53810,6 +58738,26 @@
    "source": "LegiScan",
    "votes": [],
    "key": "CA-ACR18-2011"
+  },
+  {
+   "state": "CA",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "SBX 11",
+   "title": "Partnership academies: Clean Technology and Renewable",
+   "role": null,
+   "date": "2011-03-31",
+   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sbx1_1&sess=1112&house=S",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-03-31",
+     "motion": "SB1 Steinberg  Senate Third Reading  By SOLORIO  First \tExtraordinary Session",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SBX11-2011"
   },
   {
    "state": "CA",

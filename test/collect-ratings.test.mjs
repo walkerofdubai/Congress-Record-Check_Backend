@@ -86,7 +86,7 @@ test('the ratings become the Ratings lean; every group without a reader says why
   assert.deepEqual(ratingsLean([{org:'SBA',lean:'conservative',grade:'F'},{org:'LCV',lean:'liberal',score:94},{org:'RFA',lean:'liberal',score:100}]).lean,-96);
   const g=probedGroups();
   for(const [k,x] of Object.entries(g))assert.ok(['blocked','none','states','no-list','permission','to-build','old','image','unreadable','not-found'].includes(x.status),k);
-  assert.equal(g.aflcio.status,'blocked');assert.equal(g.hrc.status,'permission');assert.equal(g.chamber.status,'not-found');for(const k of ['heritage','clubforgrowth','ppaction','afp','goa','ara','rlc','ajp','jbs','progressivepunch','standwithcrypto','c4ip','cpac','numbersusa','niac','humane','frc'])assert.ok(!g[k],`${k} has a reader`);
+  assert.equal(g.aflcio.status,'blocked');assert.equal(g.aclu.status,'permission');assert.equal(g.chamber.status,'none');assert.equal(g.defenders.status,'none');for(const k of ['heritage','clubforgrowth','ppaction','afp','goa','ara','rlc','ajp','jbs','progressivepunch','standwithcrypto','c4ip','cpac','numbersusa','niac','humane','frc'])assert.ok(!g[k],`${k} has a reader`);
   assert.equal(g.giffords.status,'states');assert.ok(HIDDEN.has('states')&&HIDDEN.has('none')&&HIDDEN.has('old'),'groups with no current ratings of members are not shown');
   for(const r of READERS)assert.ok(!g[r.key],`${r.key} has a reader`);
 });
@@ -214,13 +214,14 @@ test('Council for Innovation Promotion: its member list page by page, grades and
   await assert.rejects(collect(READERS.find(r=>r.key==='c4ip'),people,{wait:0,fetchPage:refused,browse:async()=>[pg(0)]}),/loaded 48 of its 96 members/);
 });
 
-test('CPAC: its database\'s ratings of Congress, read in a browser, the latest year\'s and the lifetime rating by Bioguide ID',async()=>{
-  const answer={url:'https://www.cpac.org/_api/cloud-data/v2/items/query?.r=x',text:JSON.stringify({dataItems:itemsAt(sample('cpac-data-2.json'),'dataItems')})};
-  const list=cloudItems([answer,answer]);assert.ok(list.length>=400,'the same item twice counts once');
-  const rows=readCpac(list);
-  assert.deepEqual(rows[0],{name:'Alma Adams',state:'NC',chamber:'H',bioguide:'A000370',score:0,lifetime:2,year:2025,url:'https://www.cpac.org/bio/a000370'});
-  const got=await collect(READERS.find(r=>r.key==='cpac'),people,{wait:0,fetchPage:async()=>{throw new Error('not asked directly');},browse:async()=>[answer]});
-  const by=Object.fromEntries(got.matched.map(m=>[m.id,m.row]));assert.deepEqual([by.collins.score,by.collins.lifetime,by.mcollins.score],[50,43,90]);
+test('CPAC: its ratings site\'s own JSON (ratings.cpac.org), read directly: the latest year\'s and the lifetime rating by Bioguide ID',async()=>{
+  const law=[{ratings_mycpac_id:'C001035',Name:'Susan M. Collins',Party:'R',state_code:'ME'},{ratings_mycpac_id:'ak-jamie-allard',Name:'Jamie Allard',Party:'R',state_code:'AK'}];
+  const asked=[];
+  const fetchPage=async u=>{asked.push(u);return JSON.stringify(/Lawmakers/.test(u)?law:/%222026%22|:2026/.test(decodeURIComponent(u))?[]:[{ratings_mycpac_id:'C001035',year:2025,score:50,lifetimeScore:43,Title:'Sen.'},{ratings_mycpac_id:'ak-jamie-allard',year:2025,score:88,Title:'Rep.'}]);};
+  const got=await collect(READERS.find(r=>r.key==='cpac'),people,{wait:0,fetchPage,today:new Date('2026-12-19')});
+  assert.equal(got.rows.length,1,'a state legislator\'s id is not a member of Congress');
+  const by=Object.fromEntries(got.matched.map(m=>[m.id,m.row]));assert.deepEqual([by.collins.score,by.collins.lifetime,by.collins.year],[50,43,2025]);
+  assert.ok(asked.some(u=>/2026/.test(decodeURIComponent(u))),'the newest year is asked for first, then the one before');
 });
 
 test('NumbersUSA: the grades service its grade cards page draws from, this Congress, by grade',async()=>{

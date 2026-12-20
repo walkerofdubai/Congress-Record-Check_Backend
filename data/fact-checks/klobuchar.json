@@ -2,7 +2,7 @@
  "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
  "person": "klobuchar",
  "name": "Amy Klobuchar",
- "built": "2026-12-02",
+ "built": "2026-12-20",
  "claims": [
   {
    "claim": "People with insurance through the Affordable Care Act will see a “75% increase in premiums starting Nov. 1” if enhanced subsidies are not extended, including “twice as much in the rural areas.”",
@@ -19,14 +19,6 @@
    "publisher": "PolitiFact",
    "rating": "Mostly True",
    "url": "https://politifact.com/factchecks/2022/nov/01/amy-klobuchar/election-officials-lawmakers-congress-have-faced-i/"
-  },
-  {
-   "claim": "“The facts are clear here. This is unbelievable. You have the wife of a sitting Supreme Court justice advocating for an insurrection, advocating for overturning a legal election to the sitting president’s chief of staff.”",
-   "claimant": "Amy Klobuchar",
-   "date": "2022-04-05",
-   "publisher": "The Washington Post",
-   "rating": "Two Pinocchios",
-   "url": "https://www.washingtonpost.com/politics/2022/04/05/klobuchar-claims-ginni-thomas-advocated-an-insurrection/"
   },
   {
    "claim": "\"Over time there have been 160-some carve-outs to the filibuster.\"",
@@ -85,11 +77,11 @@
    "url": "https://politifact.com/factchecks/2020/feb/20/amy-klobuchar/amy-klobuchar-says-majority-trump-voters-hunters-w/"
   },
   {
-   "claim": "To bring in less expensive drugs from other countries, \"you don't need Congress to get this done. The president can do this herself.",
+   "claim": "\"(Trump) said he would bring pharmaceutical costs down. He hasn't done that.\"",
    "claimant": "Amy Klobuchar",
    "date": "2020-01-23",
    "publisher": "PolitiFact",
-   "rating": "Correct, for Canada",
+   "rating": "Correct",
    "url": "https://politifact.com/article/2020/jan/23/stump-speech-analyzer-amy-klobuchar/"
   },
   {
@@ -157,28 +149,12 @@
    "url": "https://politifact.com/article/2019/apr/03/hate-crimes-are-increasingly-reported-us/"
   },
   {
-   "claim": "“If you look at the data, you will see there was a 65 percent decrease in incarceration of African Americans when you go from the beginning of my term to the end.”",
-   "claimant": "Amy Klobuchar",
-   "date": "2019-03-21",
-   "publisher": "The Washington Post",
-   "rating": "Four Pinocchios",
-   "url": "https://www.washingtonpost.com/politics/2019/03/21/klobuchar-cites-bad-data-claim-credit-reducing-black-incarceration/"
-  },
-  {
-   "claim": "Prescription drugs “are nearly 20 percent of our health care costs now when you include hospital prescription drugs.”",
+   "claim": "Prescription drugs \"are nearly 20 percent of our health care costs now when you include hospital prescription drugs.\"",
    "claimant": "Amy Klobuchar",
    "date": "2019-02-25",
    "publisher": "PolitiFact",
    "rating": "Mostly True",
    "url": "https://politifact.com/factchecks/2019/feb/22/amy-klobuchar/20-health-costs-are-prescription-drugs-presidentia/"
-  },
-  {
-   "claim": "\"Comprehensive immigration reform, the bill we had back in 2013 ... brought the debt down $158 billion.\"",
-   "claimant": "Amy Klobuchar",
-   "date": "2019-02-20",
-   "publisher": "PolitiFact",
-   "rating": "Half True",
-   "url": "https://politifact.com/factchecks/2019/feb/20/amy-klobuchar/would-2013-immigration-bill-have-saved-158-b/"
   },
   {
    "claim": "\"Human trafficking is the third-biggest criminal enterprise in the world.\"",
@@ -187,6 +163,14 @@
    "publisher": "PolitiFact",
    "rating": "Mostly True",
    "url": "https://politifact.com/article/2016/jul/26/fact-checking-bill-clinton-second-night-democratic/"
+  },
+  {
+   "claim": "\"Human trafficking is the third-biggest criminal enterprise in the world.\"",
+   "claimant": "Amy Klobuchar",
+   "date": "2016-07-27",
+   "publisher": "PolitiFact",
+   "rating": "Mostly True",
+   "url": "https://politifact.com/factchecks/2016/jul/27/amy-klobuchar/yes-human-trafficking-ranks-3-world-crime/"
   }
  ]
 }

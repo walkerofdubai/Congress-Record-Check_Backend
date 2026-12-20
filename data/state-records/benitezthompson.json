@@ -2,10 +2,10 @@
  "about": "The state legislature bills this person sponsored or cosponsored, with their votes on them, from Open States and LegiScan as the local refresh collected them, and (with --legiscan, since Dec. 2, 2026) the other bills on the issue questions they voted on (role null), with the votes that decided them. Written by npm run state:export (scripts/export-state-records.mjs); matched to the alignment questions with npm run state:acts.",
  "person": "benitezthompson",
  "name": "Teresa Benitez-Thompson",
- "built": "2026-12-03",
+ "built": "2026-12-17",
  "counts": {
-  "bills": 672,
-  "votes": 557
+  "bills": 832,
+  "votes": 724
  },
  "bills": [
   {
@@ -161,7 +161,14 @@
    "date": "2021-06-11",
    "url": "https://openstates.org/nv/bills/81/SB318/",
    "source": "Open States",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2021-05-30",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-SB318-2021"
   },
   {
@@ -174,7 +181,14 @@
    "date": "2021-06-11",
    "url": "https://openstates.org/nv/bills/81/SB420/",
    "source": "Open States",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2021-05-30",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-SB420-2021"
   },
   {
@@ -213,7 +227,14 @@
    "date": "2021-06-04",
    "url": "https://openstates.org/nv/bills/81/AB220/",
    "source": "Open States",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2021-05-26",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB220-2021"
   },
   {
@@ -252,7 +273,14 @@
    "date": "2021-06-04",
    "url": "https://openstates.org/nv/bills/81/SB96/",
    "source": "Open States",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2021-05-31",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-SB96-2021"
   },
   {
@@ -265,7 +293,20 @@
    "date": "2021-06-02",
    "url": "https://openstates.org/nv/bills/81/AB321/",
    "source": "Open States",
-   "votes": [],
+   "votes": [
+    {
+     "date": "2021-05-26",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2021-05-26",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
    "key": "NV-AB321-2021"
   },
   {
@@ -324,6 +365,52 @@
    "state": "NV",
    "session": "81st Legislature (2021)",
    "year": "2021",
+   "identifier": "AB 495",
+   "title": "Revises provisions relating to governmental financial administration. (BDR 32-1034)",
+   "role": null,
+   "date": "2021-05-31",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/8244/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-05-31",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-AB495-2021"
+  },
+  {
+   "state": "NV",
+   "session": "81st Legislature (2021)",
+   "year": "2021",
+   "identifier": "SB 108",
+   "title": "Establishes provisions relating to juveniles. (BDR 5-549)",
+   "role": null,
+   "date": "2021-05-31",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/7413/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-05-31",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2021-05-31",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-SB108-2021"
+  },
+  {
+   "state": "NV",
+   "session": "81st Legislature (2021)",
+   "year": "2021",
    "identifier": "SB 154",
    "title": "Makes changes related to Medicaid coverage of certain treatments administered at institutions for mental diseases. (BDR 38-451)",
    "role": null,
@@ -344,6 +431,26 @@
    "state": "NV",
    "session": "81st Legislature (2021)",
    "year": "2021",
+   "identifier": "SB 158",
+   "title": "Revises requirements to receive assistance from the Kinship Guardianship Assistance Program. (BDR 38-504)",
+   "role": null,
+   "date": "2021-05-31",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/7558/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-05-31",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-SB158-2021"
+  },
+  {
+   "state": "NV",
+   "session": "81st Legislature (2021)",
+   "year": "2021",
    "identifier": "SB 164",
    "title": "Revises provisions relating to prostitution. (BDR 15-57)",
    "role": null,
@@ -359,6 +466,46 @@
     }
    ],
    "key": "NV-SB164-2021"
+  },
+  {
+   "state": "NV",
+   "session": "81st Legislature (2021)",
+   "year": "2021",
+   "identifier": "SB 175",
+   "title": "Enacts provisions relating to lupus. (BDR 40-8)",
+   "role": null,
+   "date": "2021-05-31",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/7589/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-05-31",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-SB175-2021"
+  },
+  {
+   "state": "NV",
+   "session": "81st Legislature (2021)",
+   "year": "2021",
+   "identifier": "SB 212",
+   "title": "Revises provisions relating to the use of force by peace officers. (BDR 14-215)",
+   "role": null,
+   "date": "2021-05-31",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/7673/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-05-31",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-SB212-2021"
   },
   {
    "state": "NV",
@@ -419,6 +566,86 @@
     }
    ],
    "key": "NV-SB325-2021"
+  },
+  {
+   "state": "NV",
+   "session": "81st Legislature (2021)",
+   "year": "2021",
+   "identifier": "SB 34",
+   "title": "Makes various changes relating to agriculture. (BDR 50-330)",
+   "role": null,
+   "date": "2021-05-31",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/7209/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-05-31",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-SB34-2021"
+  },
+  {
+   "state": "NV",
+   "session": "81st Legislature (2021)",
+   "year": "2021",
+   "identifier": "SB 341",
+   "title": "Revises provisions relating to health care. (BDR 40-62)",
+   "role": null,
+   "date": "2021-05-31",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/7983/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-05-31",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-SB341-2021"
+  },
+  {
+   "state": "NV",
+   "session": "81st Legislature (2021)",
+   "year": "2021",
+   "identifier": "SB 347",
+   "title": "Revises provisions governing sexual misconduct in institutions of the Nevada System of Higher Education. (BDR 34-237)",
+   "role": null,
+   "date": "2021-05-31",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/7996/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-05-31",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-SB347-2021"
+  },
+  {
+   "state": "NV",
+   "session": "81st Legislature (2021)",
+   "year": "2021",
+   "identifier": "SB 353",
+   "title": "Requires the Department of Education to review certain assessments. (BDR 34-528)",
+   "role": null,
+   "date": "2021-05-31",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/8011/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-05-31",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-SB353-2021"
   },
   {
    "state": "NV",
@@ -504,6 +731,26 @@
    "state": "NV",
    "session": "81st Legislature (2021)",
    "year": "2021",
+   "identifier": "SB 448",
+   "title": "Revises provisions governing public utilities. (BDR 58-46)",
+   "role": null,
+   "date": "2021-05-31",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/8201/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-05-31",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-SB448-2021"
+  },
+  {
+   "state": "NV",
+   "session": "81st Legislature (2021)",
+   "year": "2021",
    "identifier": "SB 463",
    "title": "Makes an appropriation to the Department of Education for transfer to certain charter schools. (BDR S-1181)",
    "role": null,
@@ -519,6 +766,46 @@
     }
    ],
    "key": "NV-SB463-2021"
+  },
+  {
+   "state": "NV",
+   "session": "81st Legislature (2021)",
+   "year": "2021",
+   "identifier": "SB 51",
+   "title": "Revises provisions relating to sex- or gender-based harassment in the Executive Department of the State Government. (BDR 23-243)",
+   "role": null,
+   "date": "2021-05-31",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/7229/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-05-31",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-SB51-2021"
+  },
+  {
+   "state": "NV",
+   "session": "81st Legislature (2021)",
+   "year": "2021",
+   "identifier": "SB 68",
+   "title": "Revises provisions governing public investments. (BDR 31-399)",
+   "role": null,
+   "date": "2021-05-31",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/7274/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-05-31",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-SB68-2021"
   },
   {
    "state": "NV",
@@ -559,6 +846,46 @@
     }
    ],
    "key": "NV-SB70-2021"
+  },
+  {
+   "state": "NV",
+   "session": "81st Legislature (2021)",
+   "year": "2021",
+   "identifier": "SB 236",
+   "title": "Makes various changes relating to public safety. (BDR 23-217)",
+   "role": null,
+   "date": "2021-05-30",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/7752/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-05-30",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-SB236-2021"
+  },
+  {
+   "state": "NV",
+   "session": "81st Legislature (2021)",
+   "year": "2021",
+   "identifier": "SB 340",
+   "title": "Revises provision relating to the wages and working conditions of certain employees. (BDR 53-573)",
+   "role": null,
+   "date": "2021-05-30",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/7977/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-05-30",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-SB340-2021"
   },
   {
    "state": "NV",
@@ -622,6 +949,66 @@
   },
   {
    "state": "NV",
+   "session": "81st Legislature (2021)",
+   "year": "2021",
+   "identifier": "SB 445",
+   "title": "Revises provisions relating to state purchasing. (BDR 27-1075)",
+   "role": null,
+   "date": "2021-05-30",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/8196/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-05-30",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-SB445-2021"
+  },
+  {
+   "state": "NV",
+   "session": "81st Legislature (2021)",
+   "year": "2021",
+   "identifier": "SB 453",
+   "title": "Revises provisions relating to certain persons licensed or certified by the Division of Financial Institutions of the Department of Business and Industry or the Commissioner of Financial Institutions. (BDR 55-1095)",
+   "role": null,
+   "date": "2021-05-30",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/8212/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-05-30",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-SB453-2021"
+  },
+  {
+   "state": "NV",
+   "session": "81st Legislature (2021)",
+   "year": "2021",
+   "identifier": "SB 456",
+   "title": "Revises provisions relating to the State Dental Health Officer. (BDR 40-1159)",
+   "role": null,
+   "date": "2021-05-30",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/8225/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-05-30",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-SB456-2021"
+  },
+  {
+   "state": "NV",
    "session": "81",
    "year": "2021",
    "identifier": "AJR 1",
@@ -674,6 +1061,26 @@
   },
   {
    "state": "NV",
+   "session": "81st Legislature (2021)",
+   "year": "2021",
+   "identifier": "AB 315",
+   "title": "Revises provisions relating to certain public employees. (BDR 23-647)",
+   "role": null,
+   "date": "2021-05-28",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/7832/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-05-28",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-AB315-2021"
+  },
+  {
+   "state": "NV",
    "session": "81",
    "year": "2021",
    "identifier": "AB 327",
@@ -707,6 +1114,66 @@
   },
   {
    "state": "NV",
+   "session": "81st Legislature (2021)",
+   "year": "2021",
+   "identifier": "AB 383",
+   "title": "Establishes provisions governing the energy efficiency of certain appliances. (BDR 58-490)",
+   "role": null,
+   "date": "2021-05-28",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/7985/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-05-28",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-AB383-2021"
+  },
+  {
+   "state": "NV",
+   "session": "81st Legislature (2021)",
+   "year": "2021",
+   "identifier": "AB 387",
+   "title": "Revises provisions relating to midwives. (BDR 54-225)",
+   "role": null,
+   "date": "2021-05-28",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/7993/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-05-28",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-AB387-2021"
+  },
+  {
+   "state": "NV",
+   "session": "81st Legislature (2021)",
+   "year": "2021",
+   "identifier": "AB 432",
+   "title": "Revises provisions relating to elections. (BDR 24-1039)",
+   "role": null,
+   "date": "2021-05-28",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/8087/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-05-28",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-AB432-2021"
+  },
+  {
+   "state": "NV",
    "session": "81",
    "year": "2021",
    "identifier": "AB 91",
@@ -717,6 +1184,26 @@
    "source": "Open States",
    "votes": [],
    "key": "NV-AB91-2021"
+  },
+  {
+   "state": "NV",
+   "session": "81st Legislature (2021)",
+   "year": "2021",
+   "identifier": "SB 409",
+   "title": "Revises provisions relating to state governmental administration. (BDR 23-1074)",
+   "role": null,
+   "date": "2021-05-28",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/8137/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-05-28",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-SB409-2021"
   },
   {
    "state": "NV",
@@ -737,6 +1224,26 @@
     }
    ],
    "key": "NV-SB415-2021"
+  },
+  {
+   "state": "NV",
+   "session": "81st Legislature (2021)",
+   "year": "2021",
+   "identifier": "AB 262",
+   "title": "Revises provisions governing education. (BDR 34-946)",
+   "role": null,
+   "date": "2021-05-27",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/7728/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-05-27",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-AB262-2021"
   },
   {
    "state": "NV",
@@ -841,6 +1348,26 @@
    "state": "NV",
    "session": "81st Legislature (2021)",
    "year": "2021",
+   "identifier": "AB 224",
+   "title": "Provides for access to menstrual products in certain public schools. (BDR 34-767)",
+   "role": null,
+   "date": "2021-05-26",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/7661/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-05-26",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-AB224-2021"
+  },
+  {
+   "state": "NV",
+   "session": "81st Legislature (2021)",
+   "year": "2021",
    "identifier": "AB 270",
    "title": "Revises provisions governing the preservation of the Nevada State Prison and the Stewart Indian School. (BDR 18-646)",
    "role": null,
@@ -856,6 +1383,66 @@
     }
    ],
    "key": "NV-AB270-2021"
+  },
+  {
+   "state": "NV",
+   "session": "81st Legislature (2021)",
+   "year": "2021",
+   "identifier": "AB 349",
+   "title": "Revises provisions governing motor vehicles. (BDR 43-58)",
+   "role": null,
+   "date": "2021-05-26",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/7897/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-05-26",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-AB349-2021"
+  },
+  {
+   "state": "NV",
+   "session": "81st Legislature (2021)",
+   "year": "2021",
+   "identifier": "AB 376",
+   "title": "Enacts the Keep Nevada Working Act and makes various other changes relating to immigration. (BDR 18-737)",
+   "role": null,
+   "date": "2021-05-26",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/7955/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-05-26",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-AB376-2021"
+  },
+  {
+   "state": "NV",
+   "session": "81st Legislature (2021)",
+   "year": "2021",
+   "identifier": "AB 482",
+   "title": "Revises provisions relating to state business licenses. (BDR 7-1144)",
+   "role": null,
+   "date": "2021-05-26",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/8202/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-05-26",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-AB482-2021"
   },
   {
    "state": "NV",
@@ -900,6 +1487,86 @@
    "state": "NV",
    "session": "81st Legislature (2021)",
    "year": "2021",
+   "identifier": "SB 109",
+   "title": "Revises provisions relating to the collection of certain information by governmental agencies. (BDR 19-95)",
+   "role": null,
+   "date": "2021-05-21",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/7414/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-05-21",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-SB109-2021"
+  },
+  {
+   "state": "NV",
+   "session": "81st Legislature (2021)",
+   "year": "2021",
+   "identifier": "SB 138",
+   "title": "Revises provisions relating to planned development. (BDR 22-566)",
+   "role": null,
+   "date": "2021-05-21",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/7514/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-05-21",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-SB138-2021"
+  },
+  {
+   "state": "NV",
+   "session": "81st Legislature (2021)",
+   "year": "2021",
+   "identifier": "SB 150",
+   "title": "Makes changes to provisions relating to housing. (BDR 22-221)",
+   "role": null,
+   "date": "2021-05-21",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/7544/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-05-21",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-SB150-2021"
+  },
+  {
+   "state": "NV",
+   "session": "81st Legislature (2021)",
+   "year": "2021",
+   "identifier": "SB 160",
+   "title": "Revises provisions relating to education. (BDR 34-819)",
+   "role": null,
+   "date": "2021-05-21",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/7560/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-05-21",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-SB160-2021"
+  },
+  {
+   "state": "NV",
+   "session": "81st Legislature (2021)",
+   "year": "2021",
    "identifier": "SB 168",
    "title": "Revises provisions relating to cannabis. (BDR 56-135)",
    "role": null,
@@ -915,6 +1582,66 @@
     }
    ],
    "key": "NV-SB168-2021"
+  },
+  {
+   "state": "NV",
+   "session": "81st Legislature (2021)",
+   "year": "2021",
+   "identifier": "SB 172",
+   "title": "Revises provisions relating to education. (BDR 34-185)",
+   "role": null,
+   "date": "2021-05-21",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/7581/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-05-21",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-SB172-2021"
+  },
+  {
+   "state": "NV",
+   "session": "81st Legislature (2021)",
+   "year": "2021",
+   "identifier": "SB 173",
+   "title": "Revises provisions relating to education. (BDR S-1003)",
+   "role": null,
+   "date": "2021-05-21",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/7587/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-05-21",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-SB173-2021"
+  },
+  {
+   "state": "NV",
+   "session": "81st Legislature (2021)",
+   "year": "2021",
+   "identifier": "SB 186",
+   "title": "Revises provisions relating to property. (BDR 10-582)",
+   "role": null,
+   "date": "2021-05-21",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/7616/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-05-21",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-SB186-2021"
   },
   {
    "state": "NV",
@@ -940,6 +1667,86 @@
    "state": "NV",
    "session": "81st Legislature (2021)",
    "year": "2021",
+   "identifier": "SB 209",
+   "title": "Revises provisions relating to employment. (BDR 53-953)",
+   "role": null,
+   "date": "2021-05-21",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/7670/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-05-21",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-SB209-2021"
+  },
+  {
+   "state": "NV",
+   "session": "81st Legislature (2021)",
+   "year": "2021",
+   "identifier": "SB 222",
+   "title": "Revises provisions relating to governmental administration. (BDR 18-245)",
+   "role": null,
+   "date": "2021-05-21",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/7699/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-05-21",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-SB222-2021"
+  },
+  {
+   "state": "NV",
+   "session": "81st Legislature (2021)",
+   "year": "2021",
+   "identifier": "SB 237",
+   "title": "Revises provisions relating to businesses. (BDR 7-548)",
+   "role": null,
+   "date": "2021-05-21",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/7753/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-05-21",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-SB237-2021"
+  },
+  {
+   "state": "NV",
+   "session": "81st Legislature (2021)",
+   "year": "2021",
+   "identifier": "SB 245",
+   "title": "Makes changes regarding employment. (BDR 53-829)",
+   "role": null,
+   "date": "2021-05-21",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/7766/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-05-21",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-SB245-2021"
+  },
+  {
+   "state": "NV",
+   "session": "81st Legislature (2021)",
+   "year": "2021",
    "identifier": "SB 248",
    "title": "Revises provisions relating to the collection of medical debt. (BDR 54-576)",
    "role": null,
@@ -955,6 +1762,46 @@
     }
    ],
    "key": "NV-SB248-2021"
+  },
+  {
+   "state": "NV",
+   "session": "81st Legislature (2021)",
+   "year": "2021",
+   "identifier": "SB 249",
+   "title": "Revises provisions relating to education. (BDR 34-81)",
+   "role": null,
+   "date": "2021-05-21",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/7771/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-05-21",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-SB249-2021"
+  },
+  {
+   "state": "NV",
+   "session": "81st Legislature (2021)",
+   "year": "2021",
+   "identifier": "SB 260",
+   "title": "Revises provisions relating to Internet privacy. (BDR 52-253)",
+   "role": null,
+   "date": "2021-05-21",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/7805/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-05-21",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-SB260-2021"
   },
   {
    "state": "NV",
@@ -980,6 +1827,46 @@
    "state": "NV",
    "session": "81st Legislature (2021)",
    "year": "2021",
+   "identifier": "SB 288",
+   "title": "Revises provisions relating to transportation network companies. (BDR 58-935)",
+   "role": null,
+   "date": "2021-05-21",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/7891/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-05-21",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-SB288-2021"
+  },
+  {
+   "state": "NV",
+   "session": "81st Legislature (2021)",
+   "year": "2021",
+   "identifier": "SB 293",
+   "title": "Revises provisions relating to employment. (BDR 53-907)",
+   "role": null,
+   "date": "2021-05-21",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/7896/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-05-21",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-SB293-2021"
+  },
+  {
+   "state": "NV",
+   "session": "81st Legislature (2021)",
+   "year": "2021",
    "identifier": "SB 294",
    "title": "Revises provisions governing collective bargaining by local government employers. (BDR 23-254)",
    "role": null,
@@ -995,6 +1882,66 @@
     }
    ],
    "key": "NV-SB294-2021"
+  },
+  {
+   "state": "NV",
+   "session": "81st Legislature (2021)",
+   "year": "2021",
+   "identifier": "SB 309",
+   "title": "Establishes a reinvestment advisory committee in certain larger counties. (BDR 38-956)",
+   "role": null,
+   "date": "2021-05-21",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/7926/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-05-21",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-SB309-2021"
+  },
+  {
+   "state": "NV",
+   "session": "81st Legislature (2021)",
+   "year": "2021",
+   "identifier": "SB 327",
+   "title": "Revises provisions relating to discriminatory practices. (BDR 53-574)",
+   "role": null,
+   "date": "2021-05-21",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/7961/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-05-21",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-SB327-2021"
+  },
+  {
+   "state": "NV",
+   "session": "81st Legislature (2021)",
+   "year": "2021",
+   "identifier": "SB 354",
+   "title": "Revises provisions relating to education. (BDR 34-842)",
+   "role": null,
+   "date": "2021-05-21",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/8012/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-05-21",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-SB354-2021"
   },
   {
    "state": "NV",
@@ -1040,6 +1987,46 @@
    "state": "NV",
    "session": "81st Legislature (2021)",
    "year": "2021",
+   "identifier": "SB 364",
+   "title": "Revises provisions relating to emergency medical care for a victim of sexual assault or attempted sexual assault. (BDR 40-1004)",
+   "role": null,
+   "date": "2021-05-21",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/8034/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-05-21",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-SB364-2021"
+  },
+  {
+   "state": "NV",
+   "session": "81st Legislature (2021)",
+   "year": "2021",
+   "identifier": "SB 391",
+   "title": "Revises provisions relating to dentistry. (BDR 40-455)",
+   "role": null,
+   "date": "2021-05-21",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/8096/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-05-21",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-SB391-2021"
+  },
+  {
+   "state": "NV",
+   "session": "81st Legislature (2021)",
+   "year": "2021",
    "identifier": "SB 396",
    "title": "Revises provisions relating to the purchasing of prescription drugs. (BDR 38-443)",
    "role": null,
@@ -1080,6 +2067,26 @@
    "state": "NV",
    "session": "81st Legislature (2021)",
    "year": "2021",
+   "identifier": "SB 408",
+   "title": "Revises provisions relating to the State Board of Pharmacy. (BDR 54-1098)",
+   "role": null,
+   "date": "2021-05-21",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/8124/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-05-21",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-SB408-2021"
+  },
+  {
+   "state": "NV",
+   "session": "81st Legislature (2021)",
+   "year": "2021",
    "identifier": "SB 44",
    "title": "Revises provisions governing behavioral health professionals. (BDR 54-428)",
    "role": null,
@@ -1095,26 +2102,6 @@
     }
    ],
    "key": "NV-SB44-2021"
-  },
-  {
-   "state": "NV",
-   "session": "81st Legislature (2021)",
-   "year": "2021",
-   "identifier": "SB 49",
-   "title": "Revises provisions relating to cannabis. (BDR 56-268)",
-   "role": null,
-   "date": "2021-05-21",
-   "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/7227/Overview",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2021-05-21",
-     "motion": "Assembly Final Passage",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "NV-SB49-2021"
   },
   {
    "state": "NV",
@@ -1140,6 +2127,66 @@
    "state": "NV",
    "session": "81st Legislature (2021)",
    "year": "2021",
+   "identifier": "AB 393",
+   "title": "Makes various changes relating to criminal justice. (BDR 14-484)",
+   "role": null,
+   "date": "2021-05-20",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/8004/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-05-20",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-AB393-2021"
+  },
+  {
+   "state": "NV",
+   "session": "81st Legislature (2021)",
+   "year": "2021",
+   "identifier": "SB 66",
+   "title": "Enacts provisions relating to access to the Internet and telecommunications technology for pupils. (BDR 34-430)",
+   "role": null,
+   "date": "2021-05-20",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/7255/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-05-20",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-SB66-2021"
+  },
+  {
+   "state": "NV",
+   "session": "81st Legislature (2021)",
+   "year": "2021",
+   "identifier": "SB 72",
+   "title": "Makes various changes relating to common-interest communities. (BDR 10-318)",
+   "role": null,
+   "date": "2021-05-20",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/7278/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-05-20",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-SB72-2021"
+  },
+  {
+   "state": "NV",
+   "session": "81st Legislature (2021)",
+   "year": "2021",
    "identifier": "AB 149",
    "title": "Requires the Cannabis Compliance Board to create an electronic database containing certain information relating to testing conducted by cannabis independent testing laboratories. (BDR 56-693)",
    "role": null,
@@ -1155,6 +2202,26 @@
     }
    ],
    "key": "NV-AB149-2021"
+  },
+  {
+   "state": "NV",
+   "session": "81st Legislature (2021)",
+   "year": "2021",
+   "identifier": "SB 36",
+   "title": "Revises provisions relating to plans for responses to crises, emergencies and suicides by schools. (BDR 34-296)",
+   "role": null,
+   "date": "2021-05-19",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/7211/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-05-19",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-SB36-2021"
   },
   {
    "state": "NV",
@@ -1195,6 +2262,86 @@
     }
    ],
    "key": "NV-SB146-2021"
+  },
+  {
+   "state": "NV",
+   "session": "81st Legislature (2021)",
+   "year": "2021",
+   "identifier": "SB 148",
+   "title": "Establishes provisions regarding the reporting of hate crimes. (BDR 15-715)",
+   "role": null,
+   "date": "2021-05-17",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/7537/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-05-17",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-SB148-2021"
+  },
+  {
+   "state": "NV",
+   "session": "81st Legislature (2021)",
+   "year": "2021",
+   "identifier": "SB 156",
+   "title": "Revises provisions relating to crisis stabilization centers. (BDR 40-488)",
+   "role": null,
+   "date": "2021-05-17",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/7556/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-05-17",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-SB156-2021"
+  },
+  {
+   "state": "NV",
+   "session": "81st Legislature (2021)",
+   "year": "2021",
+   "identifier": "SB 42",
+   "title": "Revises provisions relating to certain court rules and decisions. (BDR 1-389)",
+   "role": null,
+   "date": "2021-05-17",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/7218/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-05-17",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-SB42-2021"
+  },
+  {
+   "state": "NV",
+   "session": "81st Legislature (2021)",
+   "year": "2021",
+   "identifier": "SB 9",
+   "title": "Makes certain changes relating to securities. (BDR 7-423)",
+   "role": null,
+   "date": "2021-05-17",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/7184/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-05-17",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-SB9-2021"
   },
   {
    "state": "NV",
@@ -1286,6 +2433,86 @@
    "state": "NV",
    "session": "81st Legislature (2021)",
    "year": "2021",
+   "identifier": "AB 167",
+   "title": "Establishes provisions relating to education. (BDR 34-749)",
+   "role": null,
+   "date": "2021-04-29",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/7516/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-04-29",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-AB167-2021"
+  },
+  {
+   "state": "NV",
+   "session": "81st Legislature (2021)",
+   "year": "2021",
+   "identifier": "AB 194",
+   "title": "Revises provisions governing the suspension and expulsion of pupils. (BDR 34-176)",
+   "role": null,
+   "date": "2021-04-29",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/7585/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-04-29",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-AB194-2021"
+  },
+  {
+   "state": "NV",
+   "session": "81st Legislature (2021)",
+   "year": "2021",
+   "identifier": "AB 452",
+   "title": "Revises provisions relating to environmental protection. (BDR 40-1093)",
+   "role": null,
+   "date": "2021-04-29",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/8128/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-04-29",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-AB452-2021"
+  },
+  {
+   "state": "NV",
+   "session": "81st Legislature (2021)",
+   "year": "2021",
+   "identifier": "AB 121",
+   "title": "Revises certain provisions relating to elections. (BDR 24-774)",
+   "role": null,
+   "date": "2021-04-28",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/7442/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-04-28",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-AB121-2021"
+  },
+  {
+   "state": "NV",
+   "session": "81st Legislature (2021)",
+   "year": "2021",
    "identifier": "AB 102",
    "title": "Revises requirements for the issuance of certain annual permits for entering, camping and boating in state parks and recreational areas. (BDR 35-877)",
    "role": null,
@@ -1301,6 +2528,46 @@
     }
    ],
    "key": "NV-AB102-2021"
+  },
+  {
+   "state": "NV",
+   "session": "81st Legislature (2021)",
+   "year": "2021",
+   "identifier": "AB 115",
+   "title": "Revises provisions relating to domestic relations. (BDR 11-118)",
+   "role": null,
+   "date": "2021-04-20",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/7435/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-04-20",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-AB115-2021"
+  },
+  {
+   "state": "NV",
+   "session": "81st Legislature (2021)",
+   "year": "2021",
+   "identifier": "AB 146",
+   "title": "Revises provisions relating to water. (BDR 40-123)",
+   "role": null,
+   "date": "2021-04-20",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/7475/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-04-20",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-AB146-2021"
   },
   {
    "state": "NV",
@@ -1326,6 +2593,26 @@
    "state": "NV",
    "session": "81st Legislature (2021)",
    "year": "2021",
+   "identifier": "AB 180",
+   "title": "Revises provisions governing policies to supplement Medicare. (BDR 57-857)",
+   "role": null,
+   "date": "2021-04-20",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/7548/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-04-20",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-AB180-2021"
+  },
+  {
+   "state": "NV",
+   "session": "81st Legislature (2021)",
+   "year": "2021",
    "identifier": "AB 211",
    "title": "Revises provisions relating to land use planning. (BDR 22-795)",
    "role": null,
@@ -1341,6 +2628,86 @@
     }
    ],
    "key": "NV-AB211-2021"
+  },
+  {
+   "state": "NV",
+   "session": "81st Legislature (2021)",
+   "year": "2021",
+   "identifier": "AB 243",
+   "title": "Revises provisions relating to the administration of justice. (BDR 14-785)",
+   "role": null,
+   "date": "2021-04-20",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/7698/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-04-20",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-AB243-2021"
+  },
+  {
+   "state": "NV",
+   "session": "81st Legislature (2021)",
+   "year": "2021",
+   "identifier": "AB 257",
+   "title": "Establishes provisions governing indoor air quality in public schools. (BDR 34-212)",
+   "role": null,
+   "date": "2021-04-20",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/7721/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-04-20",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-AB257-2021"
+  },
+  {
+   "state": "NV",
+   "session": "81st Legislature (2021)",
+   "year": "2021",
+   "identifier": "AB 268",
+   "title": "Establishes provisions relating to peace officers. (BDR 23-234)",
+   "role": null,
+   "date": "2021-04-20",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/7735/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-04-20",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-AB268-2021"
+  },
+  {
+   "state": "NV",
+   "session": "81st Legislature (2021)",
+   "year": "2021",
+   "identifier": "AB 3",
+   "title": "Revises provisions concerning the electronic transmission of certain maps and other documents relating to the approval of divisions of land. (BDR 22-406)",
+   "role": null,
+   "date": "2021-04-20",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/7225/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-04-20",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-AB3-2021"
   },
   {
    "state": "NV",
@@ -1366,6 +2733,26 @@
    "state": "NV",
    "session": "81st Legislature (2021)",
    "year": "2021",
+   "identifier": "AB 330",
+   "title": "Establishes provisions governing occupational training and licensing. (BDR 54-759)",
+   "role": null,
+   "date": "2021-04-20",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/7854/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-04-20",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-AB330-2021"
+  },
+  {
+   "state": "NV",
+   "session": "81st Legislature (2021)",
+   "year": "2021",
    "identifier": "AB 333",
    "title": "Makes changes to provisions relating to land use planning. (BDR 22-357)",
    "role": null,
@@ -1381,6 +2768,106 @@
     }
    ],
    "key": "NV-AB333-2021"
+  },
+  {
+   "state": "NV",
+   "session": "81st Legislature (2021)",
+   "year": "2021",
+   "identifier": "AB 345",
+   "title": "Revises provisions relating to drug paraphernalia. (BDR 40-978)",
+   "role": null,
+   "date": "2021-04-20",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/7883/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-04-20",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-AB345-2021"
+  },
+  {
+   "state": "NV",
+   "session": "81st Legislature (2021)",
+   "year": "2021",
+   "identifier": "AB 360",
+   "title": "Revises provisions relating to tobacco products. (BDR 32-864)",
+   "role": null,
+   "date": "2021-04-20",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/7923/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-04-20",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-AB360-2021"
+  },
+  {
+   "state": "NV",
+   "session": "81st Legislature (2021)",
+   "year": "2021",
+   "identifier": "AB 378",
+   "title": "Revises various provisions relating to public lands. (BDR 26-718)",
+   "role": null,
+   "date": "2021-04-20",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/7978/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-04-20",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-AB378-2021"
+  },
+  {
+   "state": "NV",
+   "session": "81st Legislature (2021)",
+   "year": "2021",
+   "identifier": "AB 384",
+   "title": "Revises provisions governing sexual misconduct in institutions of the Nevada System of Higher Education. (BDR 34-939)",
+   "role": null,
+   "date": "2021-04-20",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/7988/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-04-20",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-AB384-2021"
+  },
+  {
+   "state": "NV",
+   "session": "81st Legislature (2021)",
+   "year": "2021",
+   "identifier": "AB 397",
+   "title": "Revises provisions relating to county clerks. (BDR 20-1026)",
+   "role": null,
+   "date": "2021-04-20",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/8009/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-04-20",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-AB397-2021"
   },
   {
    "state": "NV",
@@ -1466,6 +2953,66 @@
    "state": "NV",
    "session": "81st Legislature (2021)",
    "year": "2021",
+   "identifier": "AB 444",
+   "title": "Revises provisions governing limousines. (BDR 58-1020)",
+   "role": null,
+   "date": "2021-04-20",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/8113/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-04-20",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-AB444-2021"
+  },
+  {
+   "state": "NV",
+   "session": "81st Legislature (2021)",
+   "year": "2021",
+   "identifier": "AB 87",
+   "title": "Makes various changes to provisions governing the vacation or abandonment of certain easements. (BDR 22-460)",
+   "role": null,
+   "date": "2021-04-20",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/7367/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-04-20",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-AB87-2021"
+  },
+  {
+   "state": "NV",
+   "session": "81st Legislature (2021)",
+   "year": "2021",
+   "identifier": "AB 96",
+   "title": "Revises provisions relating to emergency response employees. (BDR 40-96)",
+   "role": null,
+   "date": "2021-04-20",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/7394/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-04-20",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-AB96-2021"
+  },
+  {
+   "state": "NV",
+   "session": "81st Legislature (2021)",
+   "year": "2021",
    "identifier": "AB 181",
    "title": "Revises provisions relating to mental health. (BDR 40-522)",
    "role": null,
@@ -1526,6 +3073,46 @@
    "state": "NV",
    "session": "81st Legislature (2021)",
    "year": "2021",
+   "identifier": "AB 67",
+   "title": "Revises provisions relating to education. (BDR 34-293)",
+   "role": null,
+   "date": "2021-04-16",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/7320/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-04-16",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-AB67-2021"
+  },
+  {
+   "state": "NV",
+   "session": "81st Legislature (2021)",
+   "year": "2021",
+   "identifier": "AB 186",
+   "title": "Establishes provisions relating to the issuance of citations and arrests by peace officers. (BDR 23-634)",
+   "role": null,
+   "date": "2021-04-15",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/7571/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-04-15",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-AB186-2021"
+  },
+  {
+   "state": "NV",
+   "session": "81st Legislature (2021)",
+   "year": "2021",
    "identifier": "AB 190",
    "title": "Provides certain employees with the right to use sick leave to assist certain family members with medical needs. (BDR 53-379)",
    "role": null,
@@ -1581,6 +3168,106 @@
     }
    ],
    "key": "NV-AB205-2021"
+  },
+  {
+   "state": "NV",
+   "session": "81st Legislature (2021)",
+   "year": "2021",
+   "identifier": "AB 212",
+   "title": "Makes various changes relating to court interpreters. (BDR 1-758)",
+   "role": null,
+   "date": "2021-04-15",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/7624/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-04-15",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-AB212-2021"
+  },
+  {
+   "state": "NV",
+   "session": "81st Legislature (2021)",
+   "year": "2021",
+   "identifier": "AB 228",
+   "title": "Establishes provisions relating to children's advocacy centers. (BDR 38-358)",
+   "role": null,
+   "date": "2021-04-15",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/7667/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-04-15",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-AB228-2021"
+  },
+  {
+   "state": "NV",
+   "session": "81st Legislature (2021)",
+   "year": "2021",
+   "identifier": "AB 237",
+   "title": "Revises various provisions relating to real property. (BDR 10-22)",
+   "role": null,
+   "date": "2021-04-15",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/7685/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-04-15",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-AB237-2021"
+  },
+  {
+   "state": "NV",
+   "session": "81st Legislature (2021)",
+   "year": "2021",
+   "identifier": "AB 250",
+   "title": "Revises provisions relating to insurance to supplement Medicare. (BDR 57-142)",
+   "role": null,
+   "date": "2021-04-15",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/7710/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-04-15",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-AB250-2021"
+  },
+  {
+   "state": "NV",
+   "session": "81st Legislature (2021)",
+   "year": "2021",
+   "identifier": "AB 261",
+   "title": "Revises provisions governing education to provide diversity and inclusivity in the academic standards and curriculum. (BDR 34-672)",
+   "role": null,
+   "date": "2021-04-15",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/7727/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-04-15",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-AB261-2021"
   },
   {
    "state": "NV",
@@ -1666,6 +3353,166 @@
    "state": "NV",
    "session": "81st Legislature (2021)",
    "year": "2021",
+   "identifier": "AB 88",
+   "title": "Makes various changes relating to governmental entities. (BDR 34-147)",
+   "role": null,
+   "date": "2021-04-15",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/7369/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-04-15",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-AB88-2021"
+  },
+  {
+   "state": "NV",
+   "session": "81st Legislature (2021)",
+   "year": "2021",
+   "identifier": "AB 19",
+   "title": "Revises provisions relating to educational subjects and standards. (BDR 34-325)",
+   "role": null,
+   "date": "2021-04-14",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/7261/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-04-14",
+     "motion": "Assembly Final Passage",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-AB19-2021"
+  },
+  {
+   "state": "NV",
+   "session": "81st Legislature (2021)",
+   "year": "2021",
+   "identifier": "AB 31",
+   "title": "Revises provisions governing the Nevada Petroleum Products Inspection Act. (BDR 51-276)",
+   "role": null,
+   "date": "2021-04-14",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/7282/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-04-14",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-AB31-2021"
+  },
+  {
+   "state": "NV",
+   "session": "81st Legislature (2021)",
+   "year": "2021",
+   "identifier": "AB 4",
+   "title": "Revises provisions relating to the Nevada Insurance Guaranty Association. (BDR 57-314)",
+   "role": null,
+   "date": "2021-04-14",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/7231/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-04-14",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-AB4-2021"
+  },
+  {
+   "state": "NV",
+   "session": "81st Legislature (2021)",
+   "year": "2021",
+   "identifier": "AB 412",
+   "title": "Revises provisions governing motor vehicles. (BDR 43-1050)",
+   "role": null,
+   "date": "2021-04-14",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/8038/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-04-14",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-AB412-2021"
+  },
+  {
+   "state": "NV",
+   "session": "81st Legislature (2021)",
+   "year": "2021",
+   "identifier": "AB 23",
+   "title": "Revises provisions regarding the procedure to commit an incompetent criminal defendant. (BDR 14-291)",
+   "role": null,
+   "date": "2021-04-13",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/7265/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-04-13",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-AB23-2021"
+  },
+  {
+   "state": "NV",
+   "session": "81st Legislature (2021)",
+   "year": "2021",
+   "identifier": "AB 25",
+   "title": "Revises provisions relating to the conditional release of certain persons found to be incompetent. (BDR 14-295)",
+   "role": null,
+   "date": "2021-04-13",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/7267/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-04-13",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-AB25-2021"
+  },
+  {
+   "state": "NV",
+   "session": "81st Legislature (2021)",
+   "year": "2021",
+   "identifier": "AB 304",
+   "title": "Revises provisions governing peace officers. (BDR 23-918)",
+   "role": null,
+   "date": "2021-04-13",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/7808/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-04-13",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-AB304-2021"
+  },
+  {
+   "state": "NV",
+   "session": "81st Legislature (2021)",
+   "year": "2021",
    "identifier": "AB 366",
    "title": "Revises provisions governing mental health records. (BDR 54-456)",
    "role": null,
@@ -1701,6 +3548,26 @@
     }
    ],
    "key": "NV-AB395-2021"
+  },
+  {
+   "state": "NV",
+   "session": "81st Legislature (2021)",
+   "year": "2021",
+   "identifier": "AB 64",
+   "title": "Revises provisions relating to certain crimes. (BDR 15-407)",
+   "role": null,
+   "date": "2021-04-13",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/7317/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-04-13",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-AB64-2021"
   },
   {
    "state": "NV",
@@ -1796,6 +3663,26 @@
   },
   {
    "state": "NV",
+   "session": "81st Legislature (2021)",
+   "year": "2021",
+   "identifier": "AB 103",
+   "title": "Revises provisions governing the preservation of certain prehistoric sites. (BDR 33-763)",
+   "role": null,
+   "date": "2021-03-22",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/7404/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-03-22",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-AB103-2021"
+  },
+  {
+   "state": "NV",
    "session": "81",
    "year": "2021",
    "identifier": "SCR 3",
@@ -1806,6 +3693,26 @@
    "source": "Open States",
    "votes": [],
    "key": "NV-SCR3-2021"
+  },
+  {
+   "state": "NV",
+   "session": "81st Legislature (2021)",
+   "year": "2021",
+   "identifier": "AB 24",
+   "title": "Revises provisions relating to a forensic facility to which certain offenders and defendants with a mental illness may be committed. (BDR 14-292)",
+   "role": null,
+   "date": "2021-03-04",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/7266/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-03-04",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-AB24-2021"
   },
   {
    "state": "NV",
@@ -1832,6 +3739,46 @@
    "source": "Open States",
    "votes": [],
    "key": "NV-SCR2-2020"
+  },
+  {
+   "state": "NV",
+   "session": "32nd Special Session (2020)",
+   "year": "2020",
+   "identifier": "SB 2",
+   "title": "Revises provisions relating to peace officers. (BDR 23-11)",
+   "role": null,
+   "date": "2020-08-04",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/32nd2020Special/Bill/7153/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2020-08-04",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-SB2-2020"
+  },
+  {
+   "state": "NV",
+   "session": "32nd Special Session (2020)",
+   "year": "2020",
+   "identifier": "SB 3",
+   "title": "Revises provisions relating to unemployment compensation. (BDR 53-10)",
+   "role": null,
+   "date": "2020-08-04",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/32nd2020Special/Bill/7155/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2020-08-04",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-SB3-2020"
   },
   {
    "state": "NV",
@@ -2242,6 +4189,46 @@
    "state": "NV",
    "session": "80th Legislature (2019)",
    "year": "2019",
+   "identifier": "SB 123",
+   "title": "Revises provisions relating to elections. (BDR 24-726)",
+   "role": null,
+   "date": "2019-06-03",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/80th2019/Bill/6130/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-06-03",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-SB123-2019"
+  },
+  {
+   "state": "NV",
+   "session": "80th Legislature (2019)",
+   "year": "2019",
+   "identifier": "SB 162",
+   "title": "Revises provisions relating to electronic transactions. (BDR 59-876)",
+   "role": null,
+   "date": "2019-06-03",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/80th2019/Bill/6233/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-06-03",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-SB162-2019"
+  },
+  {
+   "state": "NV",
+   "session": "80th Legislature (2019)",
+   "year": "2019",
    "identifier": "SB 198",
    "title": "Requires analysis and reporting concerning the eligibility of children for Medicaid. (BDR S-744)",
    "role": null,
@@ -2257,26 +4244,6 @@
     }
    ],
    "key": "NV-SB198-2019"
-  },
-  {
-   "state": "NV",
-   "session": "80th Legislature (2019)",
-   "year": "2019",
-   "identifier": "SB 3",
-   "title": "Revises provisions governing postconviction petitions for a writ of habeas corpus that challenge the computation of time served in incarceration by an offender. (BDR 3-411)",
-   "role": null,
-   "date": "2019-06-03",
-   "url": "https://www.leg.state.nv.us/App/NELIS/REL/80th2019/Bill/5858/Overview",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2019-06-03",
-     "motion": "Assembly Final Passage",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "NV-SB3-2019"
   },
   {
    "state": "NV",
@@ -2322,6 +4289,106 @@
    "state": "NV",
    "session": "80th Legislature (2019)",
    "year": "2019",
+   "identifier": "SB 547",
+   "title": "Revises provisions relating to providers of new electric resources. (BDR 58-913)",
+   "role": null,
+   "date": "2019-06-03",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/80th2019/Bill/7057/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-06-03",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-SB547-2019"
+  },
+  {
+   "state": "NV",
+   "session": "80th Legislature (2019)",
+   "year": "2019",
+   "identifier": "SB 551",
+   "title": "Revises provisions relating to state financial administration. (BDR 32-1286)",
+   "role": null,
+   "date": "2019-06-03",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/80th2019/Bill/7071/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-06-03",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-SB551-2019"
+  },
+  {
+   "state": "NV",
+   "session": "80th Legislature (2019)",
+   "year": "2019",
+   "identifier": "SB 557",
+   "title": "Revises provisions relating to campaign practices. (BDR 24-1272)",
+   "role": null,
+   "date": "2019-06-03",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/80th2019/Bill/7086/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-06-03",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-SB557-2019"
+  },
+  {
+   "state": "NV",
+   "session": "80th Legislature (2019)",
+   "year": "2019",
+   "identifier": "SB 80",
+   "title": "Revises provisions relating to providing a safe and respectful learning environment. (BDR 34-502)",
+   "role": null,
+   "date": "2019-06-03",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/80th2019/Bill/6022/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-06-03",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-SB80-2019"
+  },
+  {
+   "state": "NV",
+   "session": "80th Legislature (2019)",
+   "year": "2019",
+   "identifier": "AB 529",
+   "title": "Revises provisions governing the Nevada Athletic Commission. (BDR 41-1207)",
+   "role": null,
+   "date": "2019-06-02",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/80th2019/Bill/7043/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-06-02",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-AB529-2019"
+  },
+  {
+   "state": "NV",
+   "session": "80th Legislature (2019)",
+   "year": "2019",
    "identifier": "SB 135",
    "title": "Provides for collective bargaining by state employees. (BDR 23-650)",
    "role": null,
@@ -2337,6 +4404,26 @@
     }
    ],
    "key": "NV-SB135-2019"
+  },
+  {
+   "state": "NV",
+   "session": "80th Legislature (2019)",
+   "year": "2019",
+   "identifier": "SB 174",
+   "title": "Provides for an audit of certain services provided to persons with autism spectrum disorders. (BDR S-680)",
+   "role": null,
+   "date": "2019-06-02",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/80th2019/Bill/6273/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-06-02",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-SB174-2019"
   },
   {
    "state": "NV",
@@ -2362,6 +4449,26 @@
    "state": "NV",
    "session": "80th Legislature (2019)",
    "year": "2019",
+   "identifier": "SB 485",
+   "title": "Revises provisions relating to the education of certain children from Nevada who are patients or residents of certain hospitals or facilities. (BDR 34-397)",
+   "role": null,
+   "date": "2019-06-02",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/80th2019/Bill/6926/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-06-02",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-SB485-2019"
+  },
+  {
+   "state": "NV",
+   "session": "80th Legislature (2019)",
+   "year": "2019",
    "identifier": "SB 530",
    "title": "Makes a supplemental appropriation to the Nevada Supreme Court for a projected shortfall related to judicial selection processes. (BDR S-1250)",
    "role": null,
@@ -2377,6 +4484,26 @@
     }
    ],
    "key": "NV-SB530-2019"
+  },
+  {
+   "state": "NV",
+   "session": "80th Legislature (2019)",
+   "year": "2019",
+   "identifier": "SB 555",
+   "title": "Ensures sufficient funding for K-12 public education for the 2019-2021 biennium. (BDR 34-1279)",
+   "role": null,
+   "date": "2019-06-02",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/80th2019/Bill/7082/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-06-02",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-SB555-2019"
   },
   {
    "state": "NV",
@@ -2422,6 +4549,26 @@
    "state": "NV",
    "session": "80th Legislature (2019)",
    "year": "2019",
+   "identifier": "SB 89",
+   "title": "Makes various changes relating to education. (BDR 34-331)",
+   "role": null,
+   "date": "2019-06-01",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/80th2019/Bill/6036/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-06-01",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-SB89-2019"
+  },
+  {
+   "state": "NV",
+   "session": "80th Legislature (2019)",
+   "year": "2019",
    "identifier": "SB 111",
    "title": "Revises provisions governing collective bargaining by local government employers. (BDR 31-651)",
    "role": null,
@@ -2457,6 +4604,26 @@
     }
    ],
    "key": "NV-SB153-2019"
+  },
+  {
+   "state": "NV",
+   "session": "80th Legislature (2019)",
+   "year": "2019",
+   "identifier": "SB 545",
+   "title": "Revises provisions governing the distribution of certain tax proceeds. (BDR 32-1241)",
+   "role": null,
+   "date": "2019-05-31",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/80th2019/Bill/7054/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-05-31",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-SB545-2019"
   },
   {
    "state": "NV",
@@ -2542,6 +4709,26 @@
    "state": "NV",
    "session": "80th Legislature (2019)",
    "year": "2019",
+   "identifier": "SB 321",
+   "title": "Abolishes the Achievement School District. (BDR 34-682)",
+   "role": null,
+   "date": "2019-05-30",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/80th2019/Bill/6586/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-05-30",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-SB321-2019"
+  },
+  {
+   "state": "NV",
+   "session": "80th Legislature (2019)",
+   "year": "2019",
    "identifier": "SB 346",
    "title": "Revises provisions related to marijuana. (BDR 40-1065)",
    "role": null,
@@ -2577,6 +4764,26 @@
     }
    ],
    "key": "NV-SB350-2019"
+  },
+  {
+   "state": "NV",
+   "session": "80th Legislature (2019)",
+   "year": "2019",
+   "identifier": "SB 497",
+   "title": "Eliminates certain filing requirements related to the commerce tax. (BDR 32-1198)",
+   "role": null,
+   "date": "2019-05-30",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/80th2019/Bill/6957/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-05-30",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-SB497-2019"
   },
   {
    "state": "NV",
@@ -2622,6 +4829,46 @@
    "state": "NV",
    "session": "80th Legislature (2019)",
    "year": "2019",
+   "identifier": "AB 168",
+   "title": "Revises provisions governing the discipline of pupils. (BDR 34-539)",
+   "role": null,
+   "date": "2019-05-28",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/80th2019/Bill/6255/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-05-28",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-AB168-2019"
+  },
+  {
+   "state": "NV",
+   "session": "80th Legislature (2019)",
+   "year": "2019",
+   "identifier": "AB 236",
+   "title": "Makes various changes related to criminal law and criminal procedure. (BDR 14-564)",
+   "role": null,
+   "date": "2019-05-28",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/80th2019/Bill/6419/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-05-28",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-AB236-2019"
+  },
+  {
+   "state": "NV",
+   "session": "80th Legislature (2019)",
+   "year": "2019",
    "identifier": "AB 264",
    "title": "Makes various changes relating to relations between state agencies and Indian nations or tribes. (BDR 18-671)",
    "role": null,
@@ -2637,6 +4884,46 @@
     }
    ],
    "key": "NV-AB264-2019"
+  },
+  {
+   "state": "NV",
+   "session": "80th Legislature (2019)",
+   "year": "2019",
+   "identifier": "AB 319",
+   "title": "Revises provisions governing professional licensing. (BDR 54-314)",
+   "role": null,
+   "date": "2019-05-28",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/80th2019/Bill/6580/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-05-28",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-AB319-2019"
+  },
+  {
+   "state": "NV",
+   "session": "80th Legislature (2019)",
+   "year": "2019",
+   "identifier": "AB 425",
+   "title": "Revises provisions governing public safety. (BDR 14-945)",
+   "role": null,
+   "date": "2019-05-28",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/80th2019/Bill/6804/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-05-28",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-AB425-2019"
   },
   {
    "state": "NV",
@@ -2855,6 +5142,26 @@
    "state": "NV",
    "session": "80th Legislature (2019)",
    "year": "2019",
+   "identifier": "SB 163",
+   "title": "Revises provisions relating to technology used by certain business entities. (BDR 7-877)",
+   "role": null,
+   "date": "2019-05-24",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/80th2019/Bill/6234/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-05-24",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-SB163-2019"
+  },
+  {
+   "state": "NV",
+   "session": "80th Legislature (2019)",
+   "year": "2019",
    "identifier": "SB 164",
    "title": "Recognizes certain virtual currencies as a form of intangible personal property for purposes of taxation. (BDR 32-878)",
    "role": null,
@@ -2875,6 +5182,46 @@
    "state": "NV",
    "session": "80th Legislature (2019)",
    "year": "2019",
+   "identifier": "SB 242",
+   "title": "Revises provisions relating to peace officers. (BDR 23-1066)",
+   "role": null,
+   "date": "2019-05-24",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/80th2019/Bill/6410/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-05-24",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-SB242-2019"
+  },
+  {
+   "state": "NV",
+   "session": "80th Legislature (2019)",
+   "year": "2019",
+   "identifier": "SB 258",
+   "title": "Revises provisions relating to applied behavior analysis. (BDR 39-248)",
+   "role": null,
+   "date": "2019-05-24",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/80th2019/Bill/6440/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-05-24",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-SB258-2019"
+  },
+  {
+   "state": "NV",
+   "session": "80th Legislature (2019)",
+   "year": "2019",
    "identifier": "SB 29",
    "title": "Makes various changes relating to unarmed combat. (BDR 41-363)",
    "role": null,
@@ -2890,6 +5237,46 @@
     }
    ],
    "key": "NV-SB29-2019"
+  },
+  {
+   "state": "NV",
+   "session": "80th Legislature (2019)",
+   "year": "2019",
+   "identifier": "SB 424",
+   "title": "Revises provisions governing community-based living arrangement services. (BDR 39-964)",
+   "role": null,
+   "date": "2019-05-24",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/80th2019/Bill/6784/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-05-24",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-SB424-2019"
+  },
+  {
+   "state": "NV",
+   "session": "80th Legislature (2019)",
+   "year": "2019",
+   "identifier": "SB 428",
+   "title": "Revises provisions relating to transportation. (BDR 43-725)",
+   "role": null,
+   "date": "2019-05-24",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/80th2019/Bill/6807/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-05-24",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-SB428-2019"
   },
   {
    "state": "NV",
@@ -2935,6 +5322,46 @@
    "state": "NV",
    "session": "80th Legislature (2019)",
    "year": "2019",
+   "identifier": "SB 451",
+   "title": "Authorizes variable-length renewal of charter contracts. (BDR 34-391)",
+   "role": null,
+   "date": "2019-05-24",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/80th2019/Bill/6912/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-05-24",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-SB451-2019"
+  },
+  {
+   "state": "NV",
+   "session": "80th Legislature (2019)",
+   "year": "2019",
+   "identifier": "SB 453",
+   "title": "Revises the eligibility requirements for the Governor Guinn Millennium Scholarship Program. (BDR 34-383)",
+   "role": null,
+   "date": "2019-05-24",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/80th2019/Bill/6913/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-05-24",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-SB453-2019"
+  },
+  {
+   "state": "NV",
+   "session": "80th Legislature (2019)",
+   "year": "2019",
    "identifier": "SB 473",
    "title": "Revises certain definitions of affordable housing for the purpose of consistency. (BDR 22-377)",
    "role": null,
@@ -2970,6 +5397,66 @@
     }
    ],
    "key": "NV-SB48-2019"
+  },
+  {
+   "state": "NV",
+   "session": "80th Legislature (2019)",
+   "year": "2019",
+   "identifier": "SB 480",
+   "title": "Revises provisions relating to courts. (BDR 1-978)",
+   "role": null,
+   "date": "2019-05-24",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/80th2019/Bill/6917/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-05-24",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-SB480-2019"
+  },
+  {
+   "state": "NV",
+   "session": "80th Legislature (2019)",
+   "year": "2019",
+   "identifier": "SB 481",
+   "title": "Revises provisions relating to health insurance. (BDR 57-788)",
+   "role": null,
+   "date": "2019-05-24",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/80th2019/Bill/6922/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-05-24",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-SB481-2019"
+  },
+  {
+   "state": "NV",
+   "session": "80th Legislature (2019)",
+   "year": "2019",
+   "identifier": "SB 482",
+   "title": "Revises provisions relating to health insurance. (BDR 57-531)",
+   "role": null,
+   "date": "2019-05-24",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/80th2019/Bill/6923/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-05-24",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-SB482-2019"
   },
   {
    "state": "NV",
@@ -3135,6 +5622,86 @@
    "state": "NV",
    "session": "80th Legislature (2019)",
    "year": "2019",
+   "identifier": "SB 367",
+   "title": "Authorizes a tenant of certain low-income housing to keep a pet within the tenant's residence. (BDR 25-750)",
+   "role": null,
+   "date": "2019-05-23",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/80th2019/Bill/6666/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-05-23",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-SB367-2019"
+  },
+  {
+   "state": "NV",
+   "session": "80th Legislature (2019)",
+   "year": "2019",
+   "identifier": "SB 368",
+   "title": "Revises provisions relating to protections for victims of crime. (BDR 3-166)",
+   "role": null,
+   "date": "2019-05-23",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/80th2019/Bill/6667/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-05-23",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-SB368-2019"
+  },
+  {
+   "state": "NV",
+   "session": "80th Legislature (2019)",
+   "year": "2019",
+   "identifier": "SB 382",
+   "title": "Revises provisions relating to real property. (BDR 9-1067)",
+   "role": null,
+   "date": "2019-05-23",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/80th2019/Bill/6693/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-05-23",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-SB382-2019"
+  },
+  {
+   "state": "NV",
+   "session": "80th Legislature (2019)",
+   "year": "2019",
+   "identifier": "SB 394",
+   "title": "Revises provisions relating to rules of the road. (BDR 43-826)",
+   "role": null,
+   "date": "2019-05-23",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/80th2019/Bill/6719/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-05-23",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-SB394-2019"
+  },
+  {
+   "state": "NV",
+   "session": "80th Legislature (2019)",
+   "year": "2019",
    "identifier": "SB 403",
    "title": "Revises provisions relating to data privacy for pupils. (BDR 34-309)",
    "role": null,
@@ -3150,6 +5717,26 @@
     }
    ],
    "key": "NV-SB403-2019"
+  },
+  {
+   "state": "NV",
+   "session": "80th Legislature (2019)",
+   "year": "2019",
+   "identifier": "SB 41",
+   "title": "Revises provisions relating to the licensure of teachers and other educational personnel. (BDR 34-337)",
+   "role": null,
+   "date": "2019-05-23",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/80th2019/Bill/5960/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-05-23",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-SB41-2019"
   },
   {
    "state": "NV",
@@ -3190,6 +5777,26 @@
     }
    ],
    "key": "NV-SB103-2019"
+  },
+  {
+   "state": "NV",
+   "session": "80th Legislature (2019)",
+   "year": "2019",
+   "identifier": "SB 104",
+   "title": "Revises provisions concerning the statewide low-income housing database maintained by the Housing Division of the Department of Business and Industry. (BDR 25-378)",
+   "role": null,
+   "date": "2019-05-22",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/80th2019/Bill/6092/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-05-22",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-SB104-2019"
   },
   {
    "state": "NV",
@@ -3255,6 +5862,46 @@
    "state": "NV",
    "session": "80th Legislature (2019)",
    "year": "2019",
+   "identifier": "SB 231",
+   "title": "Revises provisions relating to certain construction. (BDR 28-910)",
+   "role": null,
+   "date": "2019-05-20",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/80th2019/Bill/6381/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-05-20",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-SB231-2019"
+  },
+  {
+   "state": "NV",
+   "session": "80th Legislature (2019)",
+   "year": "2019",
+   "identifier": "SB 416",
+   "title": "Revises provisions relating to the Public Employees' Retirement System (PERS). (BDR 23-895)",
+   "role": null,
+   "date": "2019-05-20",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/80th2019/Bill/6761/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-05-20",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-SB416-2019"
+  },
+  {
+   "state": "NV",
+   "session": "80th Legislature (2019)",
+   "year": "2019",
    "identifier": "SB 158",
    "title": "Revises the definition of the term supervisory employee for purposes of provisions relating to collective bargaining. (BDR 23-789)",
    "role": null,
@@ -3290,6 +5937,66 @@
     }
    ],
    "key": "NV-SB173-2019"
+  },
+  {
+   "state": "NV",
+   "session": "80th Legislature (2019)",
+   "year": "2019",
+   "identifier": "SB 182",
+   "title": "Revises provisions relating to peace officers. (BDR 23-561)",
+   "role": null,
+   "date": "2019-05-16",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/80th2019/Bill/6310/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-05-16",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-SB182-2019"
+  },
+  {
+   "state": "NV",
+   "session": "80th Legislature (2019)",
+   "year": "2019",
+   "identifier": "SB 192",
+   "title": "Revises provisions relating to health care. (BDR 53-781)",
+   "role": null,
+   "date": "2019-05-16",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/80th2019/Bill/6334/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-05-16",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-SB192-2019"
+  },
+  {
+   "state": "NV",
+   "session": "80th Legislature (2019)",
+   "year": "2019",
+   "identifier": "SB 291",
+   "title": "Revises provisions governing the testing of infants for preventable or inheritable disorders. (BDR 40-111)",
+   "role": null,
+   "date": "2019-05-16",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/80th2019/Bill/6521/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-05-16",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-SB291-2019"
   },
   {
    "state": "NV",
@@ -3435,6 +6142,26 @@
    "state": "NV",
    "session": "80th Legislature (2019)",
    "year": "2019",
+   "identifier": "AB 151",
+   "title": "Provides for the protection of children who are victims of commercial sexual exploitation. (BDR 38-457)",
+   "role": null,
+   "date": "2019-05-08",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/80th2019/Bill/6227/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-05-08",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-AB151-2019"
+  },
+  {
+   "state": "NV",
+   "session": "80th Legislature (2019)",
+   "year": "2019",
    "identifier": "AB 510",
    "title": "Makes an appropriation to the Department of Motor Vehicles for the Automatic Voter Registration Initiative. (BDR S-1190)",
    "role": null,
@@ -3490,6 +6217,26 @@
     }
    ],
    "key": "NV-SB154-2019"
+  },
+  {
+   "state": "NV",
+   "session": "80th Legislature (2019)",
+   "year": "2019",
+   "identifier": "SB 74",
+   "title": "Revises provisions governing eviction actions. (BDR 3-492)",
+   "role": null,
+   "date": "2019-05-07",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/80th2019/Bill/6005/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-05-07",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-SB74-2019"
   },
   {
    "state": "NV",
@@ -3568,6 +6315,86 @@
    "state": "NV",
    "session": "80th Legislature (2019)",
    "year": "2019",
+   "identifier": "AB 132",
+   "title": "Revises provisions governing employment practices. (BDR 53-29)",
+   "role": null,
+   "date": "2019-04-23",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/80th2019/Bill/6191/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-04-23",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-AB132-2019"
+  },
+  {
+   "state": "NV",
+   "session": "80th Legislature (2019)",
+   "year": "2019",
+   "identifier": "AB 137",
+   "title": "Revises provisions relating to certain polling places. (BDR 24-800)",
+   "role": null,
+   "date": "2019-04-23",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/80th2019/Bill/6204/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-04-23",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-AB137-2019"
+  },
+  {
+   "state": "NV",
+   "session": "80th Legislature (2019)",
+   "year": "2019",
+   "identifier": "AB 140",
+   "title": "Prohibits discrimination against certain persons in certain proceedings relating to children. (BDR 11-172)",
+   "role": null,
+   "date": "2019-04-23",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/80th2019/Bill/6207/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-04-23",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-AB140-2019"
+  },
+  {
+   "state": "NV",
+   "session": "80th Legislature (2019)",
+   "year": "2019",
+   "identifier": "AB 152",
+   "title": "Revises provisions relating to cultural resources and certain grave sites. (BDR 33-868)",
+   "role": null,
+   "date": "2019-04-23",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/80th2019/Bill/6228/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-04-23",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-AB152-2019"
+  },
+  {
+   "state": "NV",
+   "session": "80th Legislature (2019)",
+   "year": "2019",
    "identifier": "AB 166",
    "title": "Revises provisions relating to prostitution. (BDR 15-861)",
    "role": null,
@@ -3608,6 +6435,106 @@
    "state": "NV",
    "session": "80th Legislature (2019)",
    "year": "2019",
+   "identifier": "AB 204",
+   "title": "Revises provisions relating to health care. (BDR 54-932)",
+   "role": null,
+   "date": "2019-04-23",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/80th2019/Bill/6319/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-04-23",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-AB204-2019"
+  },
+  {
+   "state": "NV",
+   "session": "80th Legislature (2019)",
+   "year": "2019",
+   "identifier": "AB 219",
+   "title": "Makes various changes relating to education. (BDR 34-673)",
+   "role": null,
+   "date": "2019-04-23",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/80th2019/Bill/6380/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-04-23",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-AB219-2019"
+  },
+  {
+   "state": "NV",
+   "session": "80th Legislature (2019)",
+   "year": "2019",
+   "identifier": "AB 23",
+   "title": "Authorizes Department of Motor Vehicles to adopt regulations relating to certain electronically controlled vehicles and transportation devices. (BDR 43-365)",
+   "role": null,
+   "date": "2019-04-23",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/80th2019/Bill/5920/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-04-23",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-AB23-2019"
+  },
+  {
+   "state": "NV",
+   "session": "80th Legislature (2019)",
+   "year": "2019",
+   "identifier": "AB 254",
+   "title": "Revises provisions relating to sickle cell disease and its variants. (BDR 40-20)",
+   "role": null,
+   "date": "2019-04-23",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/80th2019/Bill/6459/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-04-23",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-AB254-2019"
+  },
+  {
+   "state": "NV",
+   "session": "80th Legislature (2019)",
+   "year": "2019",
+   "identifier": "AB 270",
+   "title": "Revises provisions related to transportation. (BDR 22-579)",
+   "role": null,
+   "date": "2019-04-23",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/80th2019/Bill/6493/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-04-23",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-AB270-2019"
+  },
+  {
+   "state": "NV",
+   "session": "80th Legislature (2019)",
+   "year": "2019",
    "identifier": "AB 272",
    "title": "Requires law enforcement agencies in certain counties to participate in the National Integrated Ballistic Information Network. (BDR 15-603)",
    "role": null,
@@ -3643,6 +6570,86 @@
     }
    ],
    "key": "NV-AB275-2019"
+  },
+  {
+   "state": "NV",
+   "session": "80th Legislature (2019)",
+   "year": "2019",
+   "identifier": "AB 378",
+   "title": "Makes various changes relating to the transportation and admission of certain persons alleged to be a danger to themselves or others to certain facilities or hospitals. (BDR 34-711)",
+   "role": null,
+   "date": "2019-04-23",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/80th2019/Bill/6714/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-04-23",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-AB378-2019"
+  },
+  {
+   "state": "NV",
+   "session": "80th Legislature (2019)",
+   "year": "2019",
+   "identifier": "AB 387",
+   "title": "Establishes a program to provide services to families of certain children with a mental illness or emotional disturbance. (BDR 39-1000)",
+   "role": null,
+   "date": "2019-04-23",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/80th2019/Bill/6742/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-04-23",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-AB387-2019"
+  },
+  {
+   "state": "NV",
+   "session": "80th Legislature (2019)",
+   "year": "2019",
+   "identifier": "AB 393",
+   "title": "Provides protections to certain governmental and tribal employees and certain other persons during a government shutdown. (BDR 3-1015)",
+   "role": null,
+   "date": "2019-04-23",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/80th2019/Bill/6750/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-04-23",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-AB393-2019"
+  },
+  {
+   "state": "NV",
+   "session": "80th Legislature (2019)",
+   "year": "2019",
+   "identifier": "AB 403",
+   "title": "Revises provisions relating to certain traffic offenses. (BDR 43-42)",
+   "role": null,
+   "date": "2019-04-23",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/80th2019/Bill/6770/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-04-23",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-AB403-2019"
   },
   {
    "state": "NV",
@@ -3768,6 +6775,46 @@
    "state": "NV",
    "session": "80th Legislature (2019)",
    "year": "2019",
+   "identifier": "AB 86",
+   "title": "Revises provisions relating to governmental purchasing. (BDR 27-182)",
+   "role": null,
+   "date": "2019-04-23",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/80th2019/Bill/6042/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-04-23",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-AB86-2019"
+  },
+  {
+   "state": "NV",
+   "session": "80th Legislature (2019)",
+   "year": "2019",
+   "identifier": "SB 358",
+   "title": "Revises provisions relating to the renewable energy portfolio standard. (BDR 58-301)",
+   "role": null,
+   "date": "2019-04-19",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/80th2019/Bill/6651/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-04-19",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-SB358-2019"
+  },
+  {
+   "state": "NV",
+   "session": "80th Legislature (2019)",
+   "year": "2019",
    "identifier": "AB 1",
    "title": "Revises provisions governing the adoption of certain regulations by the State Environmental Commission or a local air pollution control board. (BDR 40-360)",
    "role": null,
@@ -3848,6 +6895,26 @@
    "state": "NV",
    "session": "80th Legislature (2019)",
    "year": "2019",
+   "identifier": "AB 266",
+   "title": "Revises provisions governing the sealing of records relating to evictions. (BDR 3-809)",
+   "role": null,
+   "date": "2019-04-17",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/80th2019/Bill/6481/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-04-17",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-AB266-2019"
+  },
+  {
+   "state": "NV",
+   "session": "80th Legislature (2019)",
+   "year": "2019",
    "identifier": "AB 340",
    "title": "Makes various changes concerning the acquisition and use of opioid antagonists by schools. (BDR 40-849)",
    "role": null,
@@ -3888,6 +6955,26 @@
    "state": "NV",
    "session": "80th Legislature (2019)",
    "year": "2019",
+   "identifier": "AB 88",
+   "title": "Revises provisions relating to public schools. (BDR 34-333)",
+   "role": null,
+   "date": "2019-04-17",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/80th2019/Bill/6044/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-04-17",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-AB88-2019"
+  },
+  {
+   "state": "NV",
+   "session": "80th Legislature (2019)",
+   "year": "2019",
    "identifier": "AB 90",
    "title": "Provides certain employees with the right to use sick leave to assist certain family members with medical needs. (BDR 53-169)",
    "role": null,
@@ -3908,6 +6995,26 @@
    "state": "NV",
    "session": "80th Legislature (2019)",
    "year": "2019",
+   "identifier": "AB 10",
+   "title": "Revises provisions governing the duties of the Director of the Department of Corrections when an offender is released from prison. (BDR 16-204)",
+   "role": null,
+   "date": "2019-04-16",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/80th2019/Bill/5895/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-04-16",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-AB10-2019"
+  },
+  {
+   "state": "NV",
+   "session": "80th Legislature (2019)",
+   "year": "2019",
    "identifier": "AB 16",
    "title": "Increases the time for law enforcement officers to execute and return search warrants to obtain DNA samples. (BDR 14-423)",
    "role": null,
@@ -3923,6 +7030,46 @@
     }
    ],
    "key": "NV-AB16-2019"
+  },
+  {
+   "state": "NV",
+   "session": "80th Legislature (2019)",
+   "year": "2019",
+   "identifier": "AB 186",
+   "title": "Makes various changes related to elections. (BDR 24-678)",
+   "role": null,
+   "date": "2019-04-16",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/80th2019/Bill/6289/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-04-16",
+     "motion": "Assembly Final Passage",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-AB186-2019"
+  },
+  {
+   "state": "NV",
+   "session": "80th Legislature (2019)",
+   "year": "2019",
+   "identifier": "AB 221",
+   "title": "Revises provisions relating to gaming employees. (BDR 41-716)",
+   "role": null,
+   "date": "2019-04-16",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/80th2019/Bill/6384/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-04-16",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-AB221-2019"
   },
   {
    "state": "NV",
@@ -3968,6 +7115,46 @@
    "state": "NV",
    "session": "80th Legislature (2019)",
    "year": "2019",
+   "identifier": "AB 478",
+   "title": "Requires annual completion by all peace officers of continuing education in certain subjects. (BDR 23-1002)",
+   "role": null,
+   "date": "2019-04-16",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/80th2019/Bill/6919/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-04-16",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-AB478-2019"
+  },
+  {
+   "state": "NV",
+   "session": "80th Legislature (2019)",
+   "year": "2019",
+   "identifier": "AB 64",
+   "title": "Revises provisions governing the funding provided to school districts for pupils enrolled in full-time programs of distance education. (BDR 34-455)",
+   "role": null,
+   "date": "2019-04-16",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/80th2019/Bill/5989/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-04-16",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-AB64-2019"
+  },
+  {
+   "state": "NV",
+   "session": "80th Legislature (2019)",
+   "year": "2019",
    "identifier": "AB 85",
    "title": "Revises provisions governing mental health. (BDR 39-443)",
    "role": null,
@@ -4001,6 +7188,26 @@
    "state": "NV",
    "session": "80th Legislature (2019)",
    "year": "2019",
+   "identifier": "AB 206",
+   "title": "Revises provisions relating to emergency management. (BDR 36-864)",
+   "role": null,
+   "date": "2019-03-29",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/80th2019/Bill/6321/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-03-29",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-AB206-2019"
+  },
+  {
+   "state": "NV",
+   "session": "80th Legislature (2019)",
+   "year": "2019",
    "identifier": "ACR8",
    "title": "Directs the Legislative Commission to appoint a committee to conduct an interim study concerning compensation of on-call employees in the State of Nevada. (BDR R-1120)",
    "role": "sponsor",
@@ -4009,6 +7216,46 @@
    "source": "LegiScan",
    "votes": [],
    "key": "NV-ACR8-2019"
+  },
+  {
+   "state": "NV",
+   "session": "80th Legislature (2019)",
+   "year": "2019",
+   "identifier": "AB 12",
+   "title": "Revises provisions relating to veterans. (BDR 37-195)",
+   "role": null,
+   "date": "2019-03-19",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/80th2019/Bill/5897/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-03-19",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-AB12-2019"
+  },
+  {
+   "state": "NV",
+   "session": "80th Legislature (2019)",
+   "year": "2019",
+   "identifier": "AB 189",
+   "title": "Revises provisions relating to warrants for the search of a person. (BDR 14-958)",
+   "role": null,
+   "date": "2019-03-19",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/80th2019/Bill/6292/Overview",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-03-19",
+     "motion": "Assembly Final Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NV-AB189-2019"
   },
   {
    "state": "NV",

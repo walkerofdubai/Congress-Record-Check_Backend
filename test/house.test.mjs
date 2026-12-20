@@ -8,7 +8,7 @@ import configFile from '../data/config.json' with {type:'json'};
 const config=withRemovedConfig(configFile);
 import houseFile from '../public/house.json' with {type:'json'};
 const house=withRemovedHouse(houseFile);
-import {addMembers,memberEntry,houseFecId,seatOf,isDelegate} from '../scripts/build-house.mjs';
+import {addMembers,memberEntry,houseFecId,houseFecPast,seatOf,isDelegate} from '../scripts/build-house.mjs';
 import {initialize,statement,LIGHT_KINDS} from '../src/refresh.mjs';
 import {openDatabase} from '../scripts/sqlite.mjs';
 
@@ -65,4 +65,18 @@ test('refresh: when someone leaves the config, their own checks and results go; 
   const left=(await statement(db,"SELECT id FROM jobs WHERE subject='gonehouse'").all()).results;
   assert.deepEqual(left,[]);assert.equal((await statement(db,"SELECT COUNT(*) n FROM snapshots WHERE job_id='cosponsored:gonehouse'").first()).n,0);
   assert.ok((await statement(db,"SELECT id FROM jobs WHERE id='house-fd'").first()),'a global check stays');
+});
+
+test('house: every House ID a member has in their state is kept, so the FEC files find their checks (Kathy Castor)',async()=>{
+  const {membersByCandidate}=await import('../scripts/build-corporate-pacs.mjs');
+  const x={id:{bioguide:'C001066',fec:['H6FL11126','H6FL11134']},name:{first:'Kathy',last:'Castor',official_full:'Kathy Castor'},terms:[{type:'rep',state:'FL',district:14,party:'Democrat',start:'2025-01-03',end:'2027-01-03'}]};
+  assert.equal(houseFecId(x),'H6FL11134','the one picked can be the old one');
+  assert.deepEqual(houseFecPast(x),['H6FL11126']);
+  const e=memberEntry(x,'castor',true);assert.deepEqual([e.fecCand,e.fecCandPast],['H6FL11134',['H6FL11126']]);
+  assert.equal(membersByCandidate({senators:[]},{members:[e]}).get('H6FL11126'),'castor','her checks under either ID are hers');
+  assert.equal(memberEntry(leg('N000005','Lee','OH',4),'lee',false).fecCandPast,undefined,'one ID, nothing added');
+  // In the file: the six whose checks went to the other ID (checked against the FEC's 2026 bulk files, Dec. 10, 2026).
+  const house=JSON.parse(await fs.readFile(new URL('../public/house.json',import.meta.url),'utf8')).members;
+  for(const [id,cand] of [['castor','H6FL11126'],['mcclintock','H8CA04152'],['schweikert','H4AZ06045'],['amodei','H2NV02395'],['foster','H8IL14067'],['frankel','H2FL14053']])
+    assert.ok(house.find(m=>m.id===id).fecCandPast.includes(cand),id);
 });

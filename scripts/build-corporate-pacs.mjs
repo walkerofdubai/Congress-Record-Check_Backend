@@ -47,6 +47,7 @@
 // .local/fec-conduits/<cycle>/, and a past cycle's are read once). A cycle that can't be read keeps the last file's.
 //   {about, built, cycles: [1980, …, 2026], from, through, people: {id: 1} for every member read,
 //    trackers: {key: {id: [PAC dollars, number of its PACs, first cycle, last cycle]}}, only members who took some,
+//    byCycle: {cycle: {trackers, ie, ieAgainst}} for the last three cycles (see cycleTotals),
 //    routed: {aipac: {cycle: {id: dollars}}} for the cycles read, routedCycles: [the cycles read],
 //    routedMissing: [the cycles since 2022 not read], linked: {id: [their other candidate IDs]}}
 // Files for cycles before the last three are downloaded once (delete them from .local/fec-bulk/ to read them again);
@@ -93,6 +94,31 @@ export function committeeCheck(line,cmteCand=null){
   const cand=/^[HSP]\d[A-Z0-9]+$/.test(c[16]||'')?c[16]:cmteCand?.get(c[15])||null;if(!cand)return null;
   return {cand,cmte:c[0],amount,date:c[13]};
 }
+// One itpas2.txt line -> {cand, cmte, amount, date} for an independent expenditure FOR a candidate (24E: ads, mail and the
+// like a PAC or super PAC paid for on its own, never to the campaign), or null. Spending against a candidate (24A) is not
+// counted for their opponent. Added Dec. 15, 2026, kept apart from checks: TrackAIPAC's totals include it.
+export function independentSupport(line,cmteCand=null){
+  const c=String(line).split('|');
+  if(c.length<22||c[5]!=='24E'||c[19])return null;
+  const amount=Number(c[14]);if(!Number.isFinite(amount)||amount===0)return null;
+  const cand=/^[HSP]\d[A-Z0-9]+$/.test(c[16]||'')?c[16]:null;if(!cand)return null;
+  return {cand,cmte:c[0],amount,date:c[13]};
+}
+// One itpas2.txt line -> {opposed, cmte, amount, date} for an independent expenditure AGAINST a candidate (24A), or null.
+// TrackAIPAC credits it to the candidate's PRIMARY opponents (the same race, the same party; not the other party's nominee, and
+// presidential races left out), which is how its totals for Haley Stevens ($36.3M) and Wesley Bell ($19.0M) come out, while a
+// general-election opponent's ads (Kevin Cramer, David McCormick) stay out of theirs; checked against all 422 members: kept as its own line here
+// (Dec. 15, 2026), apart from spending for a candidate and from checks.
+export function independentOppose(line){
+  const c=String(line).split('|');
+  if(c.length<22||c[5]!=='24A'||c[19])return null;
+  const amount=Number(c[14]);if(!Number.isFinite(amount)||amount===0)return null;
+  const opposed=/^[HS]\d[A-Z0-9]+$/.test(c[16]||'')?c[16]:null;if(!opposed)return null;
+  return {opposed,cmte:c[0],amount,date:c[13]};
+}
+// The members in the same race as an opposed candidate: {opposed: cand, race: {cand: 'state|office|district'}, runners:
+// {race key: [cands]}} -> the other candidates who ran in that race, from the cn file (candidates by election year).
+export const rivalsOf=(opposed,raceOf,inRace)=>{const k=raceOf.get(opposed);return k?(inRace.get(k)||[]).filter(c=>c!==opposed):[];};
 // The same, for a corporate PAC's check only (kinds: committee id -> kind).
 export function corporateCheck(line,kinds,cmteCand=null){const x=committeeCheck(line,cmteCand);return x&&kinds.get(x.cmte)==='corporate'?x:null;}
 // The trackers a giving committee belongs to (by its ID or its name, as each Tracker matches its PACs, and by its kind:
@@ -182,7 +208,7 @@ export function corporateTotals(checks,byCand){
 // MMDDYYYY -> YYYY-MM-DD ('' if not a date)
 const iso=dt=>/^\d{8}$/.test(dt||'')?`${dt.slice(4)}-${dt.slice(0,2)}-${dt.slice(2,4)}`:'';
 
-async function download(name,cycle,dir,refresh,maxAge=WEEK){
+export async function download(name,cycle,dir,refresh,maxAge=WEEK){
   const file=path.join(dir,name);
   if(maxAge===Infinity)refresh=false;
   const old=fs.existsSync(file)&&Date.now()-fs.statSync(file).mtimeMs>maxAge;
@@ -346,7 +372,7 @@ export function careerIds(byCand,linked={},legIds={}){
 // totals() -> {key: {id: [PAC dollars, its PACs that gave, first cycle, last cycle]}}, only members who took some (refunds
 // subtracted; a cycle counts for first and last when it left them with money from the tracker).
 export function careerSums(byCand){
-  const acc=Object.fromEntries(TRACKERS.map(t=>[t.key,new Map()]));
+  const acc=Object.fromEntries([...TRACKERS.map(t=>t.key),'corporate'].map(k=>[k,new Map()]));
   return {
     add(checks,cycle){
       const by=new Map();
@@ -360,6 +386,13 @@ export function careerSums(byCand){
       return out;
     }};
 }
+// One cycle's own totals, counted like the career's: {trackers: {key: {id: [PAC dollars, its PACs that gave]}}, ie: {key: {id:
+// dollars}}, ieAgainst: {key: {id: dollars}}}, only members who got some (a cycle's refunds subtracted).
+export function cycleTotals(checks,ies,opps,byCand,cycle){
+  const a=careerSums(byCand),b=careerSums(byCand),c=careerSums(byCand);a.add(checks,cycle);b.add(ies,cycle);c.add(opps,cycle);
+  const flat=t=>Object.fromEntries(Object.entries(t).map(([k,m])=>[k,Object.fromEntries(Object.entries(m).map(([id,v])=>[id,v[0]]))]));
+  return {trackers:a.totals(),ie:flat(b.totals()),ieAgainst:flat(c.totals())};
+}
 // AIPAC's passed-on gifts by cycle: this run's (got: {cycle: {id: dollars}}) and, for a cycle this run couldn't read, the
 // last file's. {routed: {aipac: {cycle: {...}}}, routedCycles, routedMissing}.
 export function careerRouted(got,prev,cycles){
@@ -372,20 +405,58 @@ export function careerRouted(got,prev,cycles){
 // (null when they weren't read); prev: the last file; legIds: congress-legislators' IDs by member.
 export async function careerHistory({cycle,dir,refresh=false,byCand,through='',links,legIds={},routedNow=null,prev=null,prevDonors=null,apiKey=false,donorDir=path.join(ROOT,'.local','fec-donors'),get=undefined,log=console.log}){
   const cycles=careerCycles(cycle),recent=new Set(cycles.slice(-HISTORY_CYCLES));let last=through;
-  const {both,linked}=careerIds(byCand,links?.linked,legIds),sums=careerSums(both),got={};
+  const {both,linked}=careerIds(byCand,links?.linked,legIds),sums=careerSums(both),ieSums=careerSums(both),oppSums=careerSums(both),got={},byCycle={};
   if(routedNow)got[cycle]=routedNow;
   const today=new Date().toISOString().slice(0,10);
+  // A member's party, from the newest candidate file, for a candidate ID the older files don't list (Glenn Ivey's 2022 ID, H2MD04315:
+  // the FEC's 2022 file has no line for it, so his race was unknown and the $4.26M spent against his primary opponent was lost).
+  const memberParty=new Map();
+  try{const cn=await download(`cn${String(cycle).slice(2)}.zip`,cycle,dir,refresh,WEEK);
+    for await(const line of lines(cn.file,'cn.txt')){const a=line.split('|');const id=both.get(a[0]);if(id&&a[2])memberParty.set(id,a[2]);}}catch{}
   for(const cy of cycles){
     const yy=String(cy).slice(2),age=recent.has(cy)?WEEK:Infinity;
-    const cm=await download(`cm${yy}.zip`,cy,dir,refresh,age),pas2=await download(`pas2${yy}.zip`,cy,dir,refresh,age),names=new Map(),kinds=new Map(),cmteCand=new Map(),keysOf=new Map(),checks=[];
+    const cm=await download(`cm${yy}.zip`,cy,dir,refresh,age),pas2=await download(`pas2${yy}.zip`,cy,dir,refresh,age),names=new Map(),kinds=new Map(),cmteCand=new Map(),keysOf=new Map(),checks=[],ies=[],opps=[],raceOf=new Map(),inRace=new Map(),partyOf=new Map(),seen=new Set(),opposedRows=[],listed=new Set();
     for await(const line of lines(cm.file,'cm.txt')){const k=committeeKind(line);if(!k)continue;names.set(k[0],k[2]);kinds.set(k[0],k[1]);if(k[3])cmteCand.set(k[0],k[3]);}
+    // The races of the cycle: only candidates who ran in this election (the cn file's election year is this cycle's) and
+    // raised at least $25,000 from individuals (the weball file), which a retired incumbent still on file doesn't, so a senator not up this cycle, or one who retired but is
+    // still on file, is never counted as a rival. A cycle whose files can't be read counts no opposed spending.
+    let racesOk=false;
+    try{
+      const live=new Set();
+      const wb=await download(`weball${yy}.zip`,cy,dir,refresh,age);
+      for await(const line of lines(wb.file,`weball${yy}.txt`)){const a=line.split('|');if(a[0]&&Number(a[17])>=25000)live.add(a[0]);}
+      const cn=await download(`cn${yy}.zip`,cy,dir,refresh,age);
+      for await(const line of lines(cn.file,'cn.txt')){const a=line.split('|');listed.add(a[0]);if(!/^[HS]\d/.test(a[0]||'')||a[5]==='P'||Number(a[3])!==cy||!live.has(a[0]))continue;const k=`${a[4]}|${a[5]}|${a[6]}`;raceOf.set(a[0],k);partyOf.set(a[0],a[2]);(inRace.get(k)||inRace.set(k,[]).get(k)).push(a[0]);}
+      racesOk=true;
+    }catch(e){log(`  ${cy}: the candidate files couldn't be read (${e.message}); spending against opponents isn't counted for that cycle.`);}
     for await(const line of lines(pas2.file,'itpas2.txt')){
-      const x=committeeCheck(line,cmteCand);if(!x||!both.has(x.cand))continue;
-      if(!keysOf.has(x.cmte))keysOf.set(x.cmte,trackersOf(x.cmte,names.get(x.cmte),kinds.get(x.cmte)));
-      const keys=keysOf.get(x.cmte);if(!keys.length)continue;checks.push({...x,keys});
-      if(cy===cycle){const d=iso(x.date);if(d>last&&d<=today)last=d;}
+      const op=independentOppose(line);
+      if(op){
+        if(!keysOf.has(op.cmte))keysOf.set(op.cmte,trackersOf(op.cmte,names.get(op.cmte),kinds.get(op.cmte)));
+        const keys=keysOf.get(op.cmte);
+        if(racesOk&&keys.length)opposedRows.push({...op,keys});
+        continue;
+      }
+      {const cd=String(line).split('|')[16];if(both.has(cd))seen.add(cd);}
+      const x=committeeCheck(line,cmteCand),ie=x?null:independentSupport(line);const y=x||ie;if(!y||!both.has(y.cand))continue;
+      if(!keysOf.has(y.cmte))keysOf.set(y.cmte,trackersOf(y.cmte,names.get(y.cmte),kinds.get(y.cmte)));
+      // Corporate PACs' checks are a career total too (Dec. 16, 2026): the key 'corporate' beside any tracker keys.
+      const corp=!!x&&kinds.get(y.cmte)==='corporate',keys=corp?[...keysOf.get(y.cmte),'corporate']:keysOf.get(y.cmte);if(!keys.length)continue;(x?checks:ies).push({...y,keys:x?keys:keys.filter(k=>k!=='corporate')});
+      if(cy===cycle){const d=iso(y.date);if(d>last&&d<=today)last=d;}
     }
-    sums.add(checks,cy);
+    // The rivals of each opposed candidate: those the cycle's candidate file puts in the same race and party, and a member whose ID
+    // that file doesn't list at all (not one it listed and left out: a retired senator) but who was paid for or against this cycle, whose ID names the same state, office and district, and whose party
+    // (from the newest file) is the opposed candidate's.
+    const idRace=c=>c[0]==='H'?`${c.slice(2,4)}|H|${c.slice(4,6)}`:`${c.slice(2,4)}|S|00`;
+    for(const op of opposedRows){
+      const k=raceOf.get(op.opposed),party=partyOf.get(op.opposed),rivals=new Set(rivalsOf(op.opposed,raceOf,inRace).filter(r=>both.has(r)&&partyOf.get(r)&&partyOf.get(r)===party));
+      if(k)for(const c of seen)if(!listed.has(c)&&c!==op.opposed&&idRace(c)===k&&party&&memberParty.get(both.get(c))===party)rivals.add(c);
+      const done=new Set();   // a member who files under two IDs is credited once
+      for(const rival of rivals){const m=both.get(rival);if(done.has(m))continue;done.add(m);opps.push({cand:rival,cmte:op.cmte,amount:op.amount,date:op.date,keys:op.keys});}
+    }
+    sums.add(checks,cy);ieSums.add(ies,cy);oppSums.add(opps,cy);
+    // The last three cycles on their own, for the Last 5 years and This election cycle switch (Dec. 18, 2026).
+    if(recent.has(cy))byCycle[cy]=cycleTotals(checks,ies,opps,both,cy);
     // AIPAC's passed-on gifts in an earlier cycle since 2022, from its payments that cycle.
     if(cy>=AIPAC_FROM&&cy<cycle&&apiKey){
       try{
@@ -397,9 +468,9 @@ export async function careerHistory({cycle,dir,refresh=false,byCand,through='',l
     if(cy%10===0||cy===cycle)log(`  Career totals: read through ${cy-1}–${cy}.`);
   }
   const named=await namedDonors({cycles,byCand:both,prev:prevDonors,apiKey,dir:donorDir,refresh,get,log});
-  return {about:'Each sitting member\'s career totals from each tracker: PAC checks in every cycle since 1980 (the FEC\'s bulk files), under every candidate ID they\'ve had, and the gifts AIPAC passed on since its PAC began giving (2022), for the Career Totals page. See scripts/build-corporate-pacs.mjs.',
-    built:today,cycles,from:`${cycles[0]-1}-01-01`,through:last||null,
-    people:Object.fromEntries([...new Set(byCand.values())].map(id=>[id,1])),trackers:sums.totals(),...careerRouted(got,prev,cycles),linked,...named};
+  return {about:'Each sitting member\'s career totals from each tracker and from corporate PACs: PAC checks in every cycle since 1980 (the FEC\'s bulk files), under every candidate ID they\'ve had, and the gifts AIPAC passed on since its PAC began giving (2022), for the Career Totals page. See scripts/build-corporate-pacs.mjs.',
+    built:today,cycles,byCycle,from:`${cycles[0]-1}-01-01`,through:last||null,
+    people:Object.fromEntries([...new Set(byCand.values())].map(id=>[id,1])),trackers:sums.totals(),ie:ieSums.totals(),ieAgainst:oppSums.totals(),...careerRouted(got,prev,cycles),linked,...named};
 }
 // Every tracker's named donors' own checks to each member's campaigns, in every cycle (with the FEC key). A donor whose
 // gifts couldn't all be read keeps the last file's. {donors: {tracker: {member: {cycle: {donor key: dollars}}}},

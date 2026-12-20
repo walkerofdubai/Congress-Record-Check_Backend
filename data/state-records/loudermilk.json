@@ -1,0 +1,4110 @@
+{
+ "about": "The state legislature bills this person sponsored or cosponsored, with their votes on them, from Open States and LegiScan as the local refresh collected them, and (with --legiscan, since Dec. 2, 2026) the other bills on the issue questions they voted on (role null), with the votes that decided them. Written by npm run state:export (scripts/export-state-records.mjs); matched to the alignment questions with npm run state:acts.",
+ "person": "loudermilk",
+ "name": "Barry Loudermilk",
+ "built": "2026-12-17",
+ "counts": {
+  "bills": 269,
+  "votes": 88
+ },
+ "bills": [
+  {
+   "state": "GA",
+   "session": "2013-2014 Regular Session",
+   "year": "2013",
+   "identifier": "SB206",
+   "title": "Interstate Cooperation; provide for delegation from the State of Georgia to certain conventions",
+   "role": "sponsor",
+   "date": "2014-04-29",
+   "url": "https://legiscan.com/GA/bill/SB206/2013",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2013-03-07",
+     "motion": "Senate Vote #138",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "GA-SB206-2013"
+  },
+  {
+   "state": "GA",
+   "session": "2013-2014 Regular Session",
+   "year": "2013",
+   "identifier": "SB98",
+   "title": "\"Federal Abortion Mandate Opt-out Act\"",
+   "role": "sponsor",
+   "date": "2014-04-21",
+   "url": "https://legiscan.com/GA/bill/SB98/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SB98-2013"
+  },
+  {
+   "state": "GA",
+   "session": "2013-2014 Regular Session",
+   "year": "2013",
+   "identifier": "SB167",
+   "title": "Education; declare certain actions void ab initio relating to adoption of certain curricula",
+   "role": "sponsor",
+   "date": "2014-02-25",
+   "url": "https://legiscan.com/GA/bill/SB167/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SB167-2013"
+  },
+  {
+   "state": "GA",
+   "session": "2013-2014 Regular Session",
+   "year": "2013",
+   "identifier": "SB231",
+   "title": "Georgia Driver's Education Commission; additional sums collected on fines; extend the sunset provisions",
+   "role": "sponsor",
+   "date": "2013-05-06",
+   "url": "https://legiscan.com/GA/bill/SB231/2013",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2013-03-07",
+     "motion": "Senate Vote #144",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2013-03-29",
+     "motion": "Senate Vote #409",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "GA-SB231-2013"
+  },
+  {
+   "state": "GA",
+   "session": "2013-2014 Regular Session",
+   "year": "2013",
+   "identifier": "SB238",
+   "title": "Nelson, City of; powers and duties of mayor; provisions; revise",
+   "role": "sponsor",
+   "date": "2013-04-24",
+   "url": "https://legiscan.com/GA/bill/SB238/2013",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2013-03-20",
+     "motion": "Senate Vote #188",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "GA-SB238-2013"
+  },
+  {
+   "state": "GA",
+   "session": "2013-2014 Regular Session",
+   "year": "2013",
+   "identifier": "SB249",
+   "title": "Holly Springs, City of; election of councilmembers from wards",
+   "role": "sponsor",
+   "date": "2013-04-24",
+   "url": "https://legiscan.com/GA/bill/SB249/2013",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2013-03-14",
+     "motion": "Senate Vote #180",
+     "option": "absent",
+     "result": "pass"
+    }
+   ],
+   "key": "GA-SB249-2013"
+  },
+  {
+   "state": "GA",
+   "session": "2013-2014 Regular Session",
+   "year": "2013",
+   "identifier": "SR228",
+   "title": "Health Insurance; requesting the repeal of the $100 billion federal sales tax imposed by Affordable Care Act",
+   "role": "sponsor",
+   "date": "2013-03-28",
+   "url": "https://legiscan.com/GA/bill/SR228/2013",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2013-03-28",
+     "motion": "Senate Vote #321",
+     "option": "absent",
+     "result": "pass"
+    }
+   ],
+   "key": "GA-SR228-2013"
+  },
+  {
+   "state": "GA",
+   "session": "2013-2014 Regular Session",
+   "year": "2013",
+   "identifier": "SR678",
+   "title": "Crow, Thomas Alexander; recognize",
+   "role": "sponsor",
+   "date": "2013-03-28",
+   "url": "https://legiscan.com/GA/bill/SR678/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SR678-2013"
+  },
+  {
+   "state": "GA",
+   "session": "2013-2014 Regular Session",
+   "year": "2013",
+   "identifier": "SR680",
+   "title": "Gresh, Ms. Kim; recognize",
+   "role": "sponsor",
+   "date": "2013-03-28",
+   "url": "https://legiscan.com/GA/bill/SR680/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SR680-2013"
+  },
+  {
+   "state": "GA",
+   "session": "2013-2014 Regular Session",
+   "year": "2013",
+   "identifier": "SB267",
+   "title": "Health Insurance Plans; authorize local school boards; health insurance coverage from a private provider for public school teacher and employees",
+   "role": "sponsor",
+   "date": "2013-03-25",
+   "url": "https://legiscan.com/GA/bill/SB267/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SB267-2013"
+  },
+  {
+   "state": "GA",
+   "session": "2013-2014 Regular Session",
+   "year": "2013",
+   "identifier": "SR628",
+   "title": "Boy Scouts of America; commend",
+   "role": "sponsor",
+   "date": "2013-03-25",
+   "url": "https://legiscan.com/GA/bill/SR628/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SR628-2013"
+  },
+  {
+   "state": "GA",
+   "session": "2013-2014 Regular Session",
+   "year": "2013",
+   "identifier": "SR642",
+   "title": "Senate Human Embryonic Research Study Committee; create",
+   "role": "sponsor",
+   "date": "2013-03-25",
+   "url": "https://legiscan.com/GA/bill/SR642/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SR642-2013"
+  },
+  {
+   "state": "GA",
+   "session": "2013-2014 Regular Session",
+   "year": "2013",
+   "identifier": "SB265",
+   "title": "Professions/Businesses; license requirements for low-voltage electrical contracting",
+   "role": "sponsor",
+   "date": "2013-03-22",
+   "url": "https://legiscan.com/GA/bill/SB265/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SB265-2013"
+  },
+  {
+   "state": "GA",
+   "session": "2013-2014 Regular Session",
+   "year": "2013",
+   "identifier": "SR612",
+   "title": "Cosper, Captain James Paul; recognize",
+   "role": "sponsor",
+   "date": "2013-03-22",
+   "url": "https://legiscan.com/GA/bill/SR612/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SR612-2013"
+  },
+  {
+   "state": "GA",
+   "session": "2013-2014 Regular Session",
+   "year": "2013",
+   "identifier": "SR615",
+   "title": "Welcome Home Vietnam Veterans; encourage parades and similar events",
+   "role": "sponsor",
+   "date": "2013-03-22",
+   "url": "https://legiscan.com/GA/bill/SR615/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SR615-2013"
+  },
+  {
+   "state": "GA",
+   "session": "2013-2014 Regular Session",
+   "year": "2013",
+   "identifier": "SR616",
+   "title": "Georgia Military Veterans Hall of Fame; commend",
+   "role": "sponsor",
+   "date": "2013-03-22",
+   "url": "https://legiscan.com/GA/bill/SR616/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SR616-2013"
+  },
+  {
+   "state": "GA",
+   "session": "2013-2014 Regular Session",
+   "year": "2013",
+   "identifier": "SR584",
+   "title": "Bigalke, Pastor Ron J.; recognize",
+   "role": "sponsor",
+   "date": "2013-03-21",
+   "url": "https://legiscan.com/GA/bill/SR584/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SR584-2013"
+  },
+  {
+   "state": "GA",
+   "session": "2013-2014 Regular Session",
+   "year": "2013",
+   "identifier": "SR590",
+   "title": "165th Airlift Wing of the Georgia Air National Guard; recognize",
+   "role": "sponsor",
+   "date": "2013-03-21",
+   "url": "https://legiscan.com/GA/bill/SR590/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SR590-2013"
+  },
+  {
+   "state": "GA",
+   "session": "2013-2014 Regular Session",
+   "year": "2013",
+   "identifier": "SB260",
+   "title": "Probate Court of Cobb County; change the compensation; chief deputy, the chief investigator, and executive assistant to the sheriff",
+   "role": "sponsor",
+   "date": "2013-03-20",
+   "url": "https://legiscan.com/GA/bill/SB260/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SB260-2013"
+  },
+  {
+   "state": "GA",
+   "session": "2013-2014 Regular Session",
+   "year": "2013",
+   "identifier": "SR594",
+   "title": "Taxpayer Protection Amendment of 2011; provide for limitations on state government taxation/expenditures -CA",
+   "role": "sponsor",
+   "date": "2013-03-20",
+   "url": "https://legiscan.com/GA/bill/SR594/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SR594-2013"
+  },
+  {
+   "state": "GA",
+   "session": "2013-2014 Regular Session",
+   "year": "2013",
+   "identifier": "SR509",
+   "title": "Kennesaw State University; recognize",
+   "role": "sponsor",
+   "date": "2013-03-12",
+   "url": "https://legiscan.com/GA/bill/SR509/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SR509-2013"
+  },
+  {
+   "state": "GA",
+   "session": "2013-2014 Regular Session",
+   "year": "2013",
+   "identifier": "SR515",
+   "title": "Boylan, CAP, Colonel Tonya R.; honoring",
+   "role": "sponsor",
+   "date": "2013-03-12",
+   "url": "https://legiscan.com/GA/bill/SR515/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SR515-2013"
+  },
+  {
+   "state": "GA",
+   "session": "2013-2014 Regular Session",
+   "year": "2013",
+   "identifier": "SR516",
+   "title": "Hanks, J. Daniel; recognize",
+   "role": "sponsor",
+   "date": "2013-03-12",
+   "url": "https://legiscan.com/GA/bill/SR516/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SR516-2013"
+  },
+  {
+   "state": "GA",
+   "session": "2013-2014 Regular Session",
+   "year": "2013",
+   "identifier": "SB85",
+   "title": "Physicians; authorize the administration of vaccines by pharmacists or nurses; vaccine protocol agreements",
+   "role": "sponsor",
+   "date": "2013-03-07",
+   "url": "https://legiscan.com/GA/bill/SB85/2013",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2013-03-07",
+     "motion": "Senate Vote #150",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "GA-SB85-2013"
+  },
+  {
+   "state": "GA",
+   "session": "2013-2014 Regular Session",
+   "year": "2013",
+   "identifier": "SR371",
+   "title": "U.S. Congress; making renewed application to call for a convention for purpose of proposing an amendment to U.S. Constitution",
+   "role": "sponsor",
+   "date": "2013-03-07",
+   "url": "https://legiscan.com/GA/bill/SR371/2013",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2013-03-07",
+     "motion": "Senate Vote #127",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "GA-SR371-2013"
+  },
+  {
+   "state": "GA",
+   "session": "2013-2014 Regular Session",
+   "year": "2013",
+   "identifier": "SR439",
+   "title": "Callahan, Police Officer Sean; Deputy Sheriff Brian Lamar Mahaffey; honoring",
+   "role": "sponsor",
+   "date": "2013-03-07",
+   "url": "https://legiscan.com/GA/bill/SR439/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SR439-2013"
+  },
+  {
+   "state": "GA",
+   "session": "2013-2014 Regular Session",
+   "year": "2013",
+   "identifier": "SB163",
+   "title": "Community Health, Dept. of; required to study and identify options for Medicaid reform",
+   "role": "sponsor",
+   "date": "2013-03-05",
+   "url": "https://legiscan.com/GA/bill/SB163/2013",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2013-03-05",
+     "motion": "Senate Vote #114",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "GA-SB163-2013"
+  },
+  {
+   "state": "GA",
+   "session": "2013-2014 Regular Session",
+   "year": "2013",
+   "identifier": "SB99",
+   "title": "Taxation/Revenue; allow such taxes to be imposed at a rate of less than 1 percent",
+   "role": "sponsor",
+   "date": "2013-03-05",
+   "url": "https://legiscan.com/GA/bill/SB99/2013",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2013-03-05",
+     "motion": "Senate Vote #109",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "GA-SB99-2013"
+  },
+  {
+   "state": "GA",
+   "session": "2013-2014 Regular Session",
+   "year": "2013",
+   "identifier": "SR429",
+   "title": "Civil Air Patrol Day; recognize March 13",
+   "role": "sponsor",
+   "date": "2013-03-04",
+   "url": "https://legiscan.com/GA/bill/SR429/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SR429-2013"
+  },
+  {
+   "state": "GA",
+   "session": "2013-2014 Regular Session",
+   "year": "2013",
+   "identifier": "SR420",
+   "title": "Paramount Right to Life; this state shall recognize human beings as persons at any state of development -CA",
+   "role": "sponsor",
+   "date": "2013-02-28",
+   "url": "https://legiscan.com/GA/bill/SR420/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SR420-2013"
+  },
+  {
+   "state": "GA",
+   "session": "2013-2014 Regular Session",
+   "year": "2013",
+   "identifier": "SB68",
+   "title": "Celebrate Freedom Week; establish; posting of historical documents",
+   "role": "sponsor",
+   "date": "2013-02-26",
+   "url": "https://legiscan.com/GA/bill/SB68/2013",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2013-02-26",
+     "motion": "Senate Vote #71",
+     "option": "absent",
+     "result": "pass"
+    }
+   ],
+   "key": "GA-SB68-2013"
+  },
+  {
+   "state": "GA",
+   "session": "2013-2014 Regular Session",
+   "year": "2013",
+   "identifier": "SB205",
+   "title": "Professions/Businesses; change the expiration/renewal dates for certain licenses/certificates issued by certain professional licensing boards",
+   "role": "sponsor",
+   "date": "2013-02-25",
+   "url": "https://legiscan.com/GA/bill/SB205/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SB205-2013"
+  },
+  {
+   "state": "GA",
+   "session": "2013-2014 Regular Session",
+   "year": "2013",
+   "identifier": "SB208",
+   "title": "State Defense Force; remove restrictions; public officers/employees; absent for service",
+   "role": "sponsor",
+   "date": "2013-02-25",
+   "url": "https://legiscan.com/GA/bill/SB208/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SB208-2013"
+  },
+  {
+   "state": "GA",
+   "session": "2013-2014 Regular Session",
+   "year": "2013",
+   "identifier": "SB203",
+   "title": "Curriculum Content Standards Advisory Council; establishment; review/revise competencies/content standards",
+   "role": "sponsor",
+   "date": "2013-02-22",
+   "url": "https://legiscan.com/GA/bill/SB203/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SB203-2013"
+  },
+  {
+   "state": "GA",
+   "session": "2013-2014 Regular Session",
+   "year": "2013",
+   "identifier": "SB196",
+   "title": "State Road and Tollway Authority; authorize motorcycles to operate in toll lanes/toll roads without payment of a toll",
+   "role": "sponsor",
+   "date": "2013-02-21",
+   "url": "https://legiscan.com/GA/bill/SB196/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SB196-2013"
+  },
+  {
+   "state": "GA",
+   "session": "2013-2014 Regular Session",
+   "year": "2013",
+   "identifier": "SB197",
+   "title": "Firearms; provide that information relating to persons issued weapons carry licenses shall be confidential",
+   "role": "sponsor",
+   "date": "2013-02-21",
+   "url": "https://legiscan.com/GA/bill/SB197/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SB197-2013"
+  },
+  {
+   "state": "GA",
+   "session": "2013-2014 Regular Session",
+   "year": "2013",
+   "identifier": "SB188",
+   "title": "Firearms; carrying/possession for persons possessing valid weapons carry licenses; provide exemption from the application of certain laws",
+   "role": "sponsor",
+   "date": "2013-02-20",
+   "url": "https://legiscan.com/GA/bill/SB188/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SB188-2013"
+  },
+  {
+   "state": "GA",
+   "session": "2013-2014 Regular Session",
+   "year": "2013",
+   "identifier": "SB164",
+   "title": "State Employees Health Insurance Plan; define a certain term",
+   "role": "sponsor",
+   "date": "2013-02-13",
+   "url": "https://legiscan.com/GA/bill/SB164/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SB164-2013"
+  },
+  {
+   "state": "GA",
+   "session": "2013-2014 Regular Session",
+   "year": "2013",
+   "identifier": "SB127",
+   "title": "Limited Liability of Certain Property Owners; revise definition of recreational purposes",
+   "role": "sponsor",
+   "date": "2013-02-08",
+   "url": "https://legiscan.com/GA/bill/SB127/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SB127-2013"
+  },
+  {
+   "state": "GA",
+   "session": "2013-2014 Regular Session",
+   "year": "2013",
+   "identifier": "SR188",
+   "title": "Georgia, State of; U.S. Dept. of State; Republic of Georgia; recognize law enforcement cooperation",
+   "role": "sponsor",
+   "date": "2013-02-07",
+   "url": "https://legiscan.com/GA/bill/SR188/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SR188-2013"
+  },
+  {
+   "state": "GA",
+   "session": "2013-2014 Regular Session",
+   "year": "2013",
+   "identifier": "SB102",
+   "title": "Elections; Secretary of State; modify the training of certain election registrars and superintendents of elections",
+   "role": "sponsor",
+   "date": "2013-02-01",
+   "url": "https://legiscan.com/GA/bill/SB102/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SB102-2013"
+  },
+  {
+   "state": "GA",
+   "session": "2013-2014 Regular Session",
+   "year": "2013",
+   "identifier": "SB88",
+   "title": "Offenses Against Public Order and Safety; firearm; federal law/regulation; provisions",
+   "role": "sponsor",
+   "date": "2013-01-31",
+   "url": "https://legiscan.com/GA/bill/SB88/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SB88-2013"
+  },
+  {
+   "state": "GA",
+   "session": "2013-2014 Regular Session",
+   "year": "2013",
+   "identifier": "SB74",
+   "title": "Firearms; authorize persons between the ages of 18 and 21 to carry under certain circumstances; provide issuance of a permit",
+   "role": "sponsor",
+   "date": "2013-01-29",
+   "url": "https://legiscan.com/GA/bill/SB74/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SB74-2013"
+  },
+  {
+   "state": "GA",
+   "session": "2013-2014 Regular Session",
+   "year": "2013",
+   "identifier": "SR48",
+   "title": "National Guard Day; recognize January 29",
+   "role": "sponsor",
+   "date": "2013-01-29",
+   "url": "https://legiscan.com/GA/bill/SR48/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SR48-2013"
+  },
+  {
+   "state": "GA",
+   "session": "2013-2014 Regular Session",
+   "year": "2013",
+   "identifier": "SR66",
+   "title": "Georgia Peach Festival and 2012 Georgia Peach Queens; commend",
+   "role": "sponsor",
+   "date": "2013-01-29",
+   "url": "https://legiscan.com/GA/bill/SR66/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SR66-2013"
+  },
+  {
+   "state": "GA",
+   "session": "2013-2014 Regular Session",
+   "year": "2013",
+   "identifier": "SB63",
+   "title": "State Government; federal health care reform legislation; legislative findings",
+   "role": "sponsor",
+   "date": "2013-01-18",
+   "url": "https://legiscan.com/GA/bill/SB63/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SB63-2013"
+  },
+  {
+   "state": "GA",
+   "session": "2013-2014 Regular Session",
+   "year": "2013",
+   "identifier": "SR22",
+   "title": "Oltjenbruns, Timothy A.; recognize",
+   "role": "sponsor",
+   "date": "2013-01-17",
+   "url": "https://legiscan.com/GA/bill/SR22/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SR22-2013"
+  },
+  {
+   "state": "GA",
+   "session": "2013-2014 Regular Session",
+   "year": "2013",
+   "identifier": "SR23",
+   "title": "Conley, Zachariah A.; recognize",
+   "role": "sponsor",
+   "date": "2013-01-17",
+   "url": "https://legiscan.com/GA/bill/SR23/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SR23-2013"
+  },
+  {
+   "state": "GA",
+   "session": "2013-2014 Regular Session",
+   "year": "2013",
+   "identifier": "SR24",
+   "title": "Weaver, Jacob A.; recognize",
+   "role": "sponsor",
+   "date": "2013-01-17",
+   "url": "https://legiscan.com/GA/bill/SR24/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SR24-2013"
+  },
+  {
+   "state": "GA",
+   "session": "2013-2014 Regular Session",
+   "year": "2013",
+   "identifier": "SR28",
+   "title": "Involuntary Servitude; expressing remorse for the state's past practice",
+   "role": "sponsor",
+   "date": "2013-01-17",
+   "url": "https://legiscan.com/GA/bill/SR28/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SR28-2013"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SB33",
+   "title": "Waste Reduction Act of 2011; Zero-Base Budgeting Act; application to the budget process; analysis of departmental/program objectives",
+   "role": "sponsor",
+   "date": "2012-05-02",
+   "url": "https://legiscan.com/GA/bill/SB33/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-03-01",
+     "motion": "Senate Vote #52 - Passage By Substitute",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-04-14",
+     "motion": "Senate Vote #355 - Agree To House Substitute As Amended",
+     "option": "nv",
+     "result": "pass"
+    },
+    {
+     "date": "2012-03-29",
+     "motion": "Senate Vote #869 - Adopt Conference Committee Report",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "GA-SB33-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SB332",
+   "title": "County Sales/Use Tax; expand the matters included in annual reporting of the expenditure of certain special purpose local option sales tax proceeds",
+   "role": "sponsor",
+   "date": "2012-05-02",
+   "url": "https://legiscan.com/GA/bill/SB332/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-02-22",
+     "motion": "Senate Vote #494 - Passage By Substitute",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-03-27",
+     "motion": "Senate Vote #804 - Agree To House Substitute As Amended",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "GA-SB332-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SB333",
+   "title": "Property; notices of sales made on foreclosure under power of sale shall be provided to all debtors",
+   "role": "sponsor",
+   "date": "2012-05-02",
+   "url": "https://legiscan.com/GA/bill/SB333/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-02-09",
+     "motion": "Senate Vote #466 - Passage",
+     "option": "nv",
+     "result": "pass"
+    },
+    {
+     "date": "2012-03-29",
+     "motion": "Senate Vote #890 - Agree To House Amendment",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "GA-SB333-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SB431",
+   "title": "Forgery and Fraudulent Practices; add medical identity fraud to the provisions relating to identity fraud; definitions",
+   "role": "sponsor",
+   "date": "2012-05-02",
+   "url": "https://legiscan.com/GA/bill/SB431/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-03-05",
+     "motion": "Senate Vote #568 - Passage",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-03-29",
+     "motion": "Senate Vote #833 - Agree To House Substitute As Amended",
+     "option": "nv",
+     "result": "pass"
+    }
+   ],
+   "key": "GA-SB431-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SB432",
+   "title": "Crimes and Offenses; define a certain term; political subdivision shall not enact any ordinance more restrictive of sale/possession of knife than general law",
+   "role": "sponsor",
+   "date": "2012-05-02",
+   "url": "https://legiscan.com/GA/bill/SB432/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-03-07",
+     "motion": "Senate Vote #590 - Passage By Substitute",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-03-07",
+     "motion": "Senate Vote #589 - Passage By Substitute",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "GA-SB432-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "HB1115",
+   "title": "Public utilities and public transportation; telecommunications; revise and update certain provisions",
+   "role": "sponsor",
+   "date": "2012-05-01",
+   "url": "https://legiscan.com/GA/bill/HB1115/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-03-26",
+     "motion": "Senate Vote #721 - Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "GA-HB1115-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "HB39",
+   "title": "Education; unexcused absence notices made by United States mail; provide",
+   "role": "sponsor",
+   "date": "2012-05-01",
+   "url": "https://legiscan.com/GA/bill/HB39/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-03-19",
+     "motion": "Senate Vote #639 - Passage By Substitute",
+     "option": "absent",
+     "result": "pass"
+    }
+   ],
+   "key": "GA-HB39-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SB227",
+   "title": "Education; declarations of intent/attendance records for home study programs; submitted to Dept. of Education rather than local school superintendents",
+   "role": "sponsor",
+   "date": "2012-04-25",
+   "url": "https://legiscan.com/GA/bill/SB227/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-02-02",
+     "motion": "Senate Vote #449 - Passage By Substitute",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-03-29",
+     "motion": "Senate Vote #868 - Agree To House Substitute",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "GA-SB227-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SB533",
+   "title": "Floyd County; provide for nonpartisan elections",
+   "role": "sponsor",
+   "date": "2012-04-12",
+   "url": "https://legiscan.com/GA/bill/SB533/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-03-22",
+     "motion": "Senate Vote #669 - Local Consent Calendar",
+     "option": "nv",
+     "result": "pass"
+    }
+   ],
+   "key": "GA-SB533-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SR1310",
+   "title": "Lieutenant Colonel Shirley Arnold; recognize",
+   "role": "sponsor",
+   "date": "2012-03-29",
+   "url": "https://legiscan.com/GA/bill/SR1310/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SR1310-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "HB 1089",
+   "title": "Local government; zoning proposal review procedures; repeal section and reserve",
+   "role": null,
+   "date": "2012-03-27",
+   "url": "https://www.legis.ga.gov/legislation/36333",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-03-27",
+     "motion": "Senate Vote #791 - Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "GA-HB1089-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "HB 827",
+   "title": "Traffic offenses; fleeing or attempting to elude a pursuing police vehicle; modify provisions",
+   "role": null,
+   "date": "2012-03-27",
+   "url": "https://www.legis.ga.gov/legislation/35396",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-03-27",
+     "motion": "Senate Vote #764 - Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "GA-HB827-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "HB 1166",
+   "title": "Insurance; individual health insurance coverage to children through child-only health plans; provide",
+   "role": null,
+   "date": "2012-03-26",
+   "url": "https://www.legis.ga.gov/legislation/36578",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-03-26",
+     "motion": "Senate Vote #722 - Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "GA-HB1166-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "HB 635",
+   "title": "Macon Water Commissioners - Pension Plan; change provisions",
+   "role": null,
+   "date": "2012-03-26",
+   "url": "https://www.legis.ga.gov/legislation/34210",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-03-26",
+     "motion": "Senate Vote #688 - Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "GA-HB635-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "HB 728",
+   "title": "Property; covenants; clarify provisions",
+   "role": null,
+   "date": "2012-03-26",
+   "url": "https://www.legis.ga.gov/legislation/35111",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-03-26",
+     "motion": "Senate Vote #692 - Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "GA-HB728-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SR1244",
+   "title": "Piedmont Newnan Hospital and Piedmont Healthcare; recognize",
+   "role": "sponsor",
+   "date": "2012-03-26",
+   "url": "https://legiscan.com/GA/bill/SR1244/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SR1244-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "HB 863",
+   "title": "State purchasing; purchases without competitive bidding; change certain provisions",
+   "role": null,
+   "date": "2012-03-20",
+   "url": "https://www.legis.ga.gov/legislation/35525",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-03-20",
+     "motion": "Senate Vote #653 - Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "GA-HB863-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SR1194",
+   "title": "Hayslett, Ms. Marlitt; recognize",
+   "role": "sponsor",
+   "date": "2012-03-20",
+   "url": "https://legiscan.com/GA/bill/SR1194/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SR1194-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SR1195",
+   "title": "Johnson, Mr. Richie; recognize",
+   "role": "sponsor",
+   "date": "2012-03-20",
+   "url": "https://legiscan.com/GA/bill/SR1195/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SR1195-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "HB 895",
+   "title": "Sexual Offender Registration Review Board; gathering information relating to sexual offenders; provide more effective methods",
+   "role": null,
+   "date": "2012-03-13",
+   "url": "https://www.legis.ga.gov/legislation/35634",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-03-13",
+     "motion": "Senate Vote #627 - Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "GA-HB895-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SR1148",
+   "title": "Fire Station 19 Firefighters; recognize",
+   "role": "sponsor",
+   "date": "2012-03-13",
+   "url": "https://legiscan.com/GA/bill/SR1148/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SR1148-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SR1134",
+   "title": "Kittle, Mr. Fred; recognize",
+   "role": "sponsor",
+   "date": "2012-03-12",
+   "url": "https://legiscan.com/GA/bill/SR1134/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SR1134-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "HB792",
+   "title": "Nonpublic Postsecondary Educational Institutions Act of 1990; operate by means of accreditation; provide authorization",
+   "role": "sponsor",
+   "date": "2012-03-07",
+   "url": "https://legiscan.com/GA/bill/HB792/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-03-26",
+     "motion": "Senate Vote #699 - Passage By Substitute",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "GA-HB792-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SB 460",
+   "title": "Insurance; provide a religious exception; requirement that every health benefit policy provide coverage for contraceptives",
+   "role": null,
+   "date": "2012-03-07",
+   "url": "https://www.legis.ga.gov/legislation/36234",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-03-07",
+     "motion": "Senate Vote #585 - Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "GA-SB460-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SB493",
+   "title": "Firearms; authorize persons between the ages of 18 and 21 to carry firearms under certain circumstances",
+   "role": "sponsor",
+   "date": "2012-03-07",
+   "url": "https://legiscan.com/GA/bill/SB493/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-03-07",
+     "motion": "Senate Vote #587 - Adoption Of Amend #2a By Sen From The 34th To Amend #2 By Sen From The 34th",
+     "option": "no",
+     "result": "fail"
+    },
+    {
+     "date": "2012-03-07",
+     "motion": "Senate Vote #588 - Adoption Of Amendment #2 By The Senator From The 34th",
+     "option": "no",
+     "result": "fail"
+    },
+    {
+     "date": "2012-03-07",
+     "motion": "Senate Vote #589 - Passage As Amended",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-03-07",
+     "motion": "Senate Vote #586 - Adoption Of Amend #2a By Sen From The 34th To Amend #2 By Sen From The 34th",
+     "option": "no",
+     "result": "fail"
+    }
+   ],
+   "key": "GA-SB493-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SR1104",
+   "title": "State/Local Officers; urge members of GA National Guard and State Defense Force not to assist or cooperate with armed forces of United States",
+   "role": "sponsor",
+   "date": "2012-03-07",
+   "url": "https://legiscan.com/GA/bill/SR1104/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SR1104-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SR766",
+   "title": "U.S. Congress; urged to adopt/submit to states a balanced budget amendment to U.S. Constitution and balance current budget",
+   "role": "sponsor",
+   "date": "2012-03-07",
+   "url": "https://legiscan.com/GA/bill/SR766/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-03-07",
+     "motion": "Senate Vote #611 - Adoption By Substitute",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-03-07",
+     "motion": "Senate Vote #610 - Adoption By Substitute",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "GA-SR766-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "HB1056",
+   "title": "Ad valorem taxation; motor vehicles; clarify application to be consistent with federal provisions",
+   "role": "sponsor",
+   "date": "2012-03-05",
+   "url": "https://legiscan.com/GA/bill/HB1056/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-HB1056-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SB288",
+   "title": "Physicians; authorize the administration of vaccines by pharmacists/nurses; vaccine protocol agreements with physicians",
+   "role": "sponsor",
+   "date": "2012-03-05",
+   "url": "https://legiscan.com/GA/bill/SB288/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-03-05",
+     "motion": "Senate Vote #559 - Passage By Substitute",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "GA-SB288-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SB458",
+   "title": "Government; modify provisions; verification requirements, procedures, and conditions for applicants for public benefits",
+   "role": "sponsor",
+   "date": "2012-03-05",
+   "url": "https://legiscan.com/GA/bill/SB458/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-03-05",
+     "motion": "Senate Vote #572 - Passage By Substitute",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "GA-SB458-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SB513",
+   "title": "State Government; general provisions; define certain terms",
+   "role": "sponsor",
+   "date": "2012-03-05",
+   "url": "https://legiscan.com/GA/bill/SB513/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SB513-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SB424",
+   "title": "Foundations of American Law and Government Displays; revise provisions",
+   "role": "sponsor",
+   "date": "2012-02-29",
+   "url": "https://legiscan.com/GA/bill/SB424/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-02-29",
+     "motion": "Senate Vote #547 - Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "GA-SB424-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SR1073",
+   "title": "Civil Air Patrol; recognize",
+   "role": "sponsor",
+   "date": "2012-02-29",
+   "url": "https://legiscan.com/GA/bill/SR1073/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SR1073-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SR1075",
+   "title": "Coosa High School Cheerleading Squad; recognize",
+   "role": "sponsor",
+   "date": "2012-02-29",
+   "url": "https://legiscan.com/GA/bill/SR1075/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SR1075-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SB496",
+   "title": "'Alternative Homestead Option Sales and Use Tax Act'; enact",
+   "role": "sponsor",
+   "date": "2012-02-28",
+   "url": "https://legiscan.com/GA/bill/SB496/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SB496-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SB508",
+   "title": "Local Government; public advertisements; provide for certain requirements",
+   "role": "sponsor",
+   "date": "2012-02-28",
+   "url": "https://legiscan.com/GA/bill/SB508/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SB508-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SR1069",
+   "title": "Community Affairs Dept. & Georgia Environmental Finance Authority; urge to set aside the adoption; Ga. amendments to the 2009 International Energy Conservation Code",
+   "role": "sponsor",
+   "date": "2012-02-28",
+   "url": "https://legiscan.com/GA/bill/SR1069/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SR1069-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SB486",
+   "title": "State Transportation Board; provide that member who seeks to qualify for elective office shall first resign from the board",
+   "role": "sponsor",
+   "date": "2012-02-27",
+   "url": "https://legiscan.com/GA/bill/SB486/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SB486-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SB488",
+   "title": "Prescription Drugs; reference product license holder; immunity from liability; use of a biosimilar biological product",
+   "role": "sponsor",
+   "date": "2012-02-27",
+   "url": "https://legiscan.com/GA/bill/SB488/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SB488-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SR1053",
+   "title": "Senate Science and Technologies Innovation Study Commission; create",
+   "role": "sponsor",
+   "date": "2012-02-27",
+   "url": "https://legiscan.com/GA/bill/SR1053/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SR1053-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SR1054",
+   "title": "\"Government Fiscal Responsibility Amendment\"; provide procedures, conditions, and limitations",
+   "role": "sponsor",
+   "date": "2012-02-27",
+   "url": "https://legiscan.com/GA/bill/SR1054/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SR1054-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SR1032",
+   "title": "Newton, James; commend",
+   "role": "sponsor",
+   "date": "2012-02-24",
+   "url": "https://legiscan.com/GA/bill/SR1032/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SR1032-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SR1033",
+   "title": "Mason, Isabel; commend",
+   "role": "sponsor",
+   "date": "2012-02-24",
+   "url": "https://legiscan.com/GA/bill/SR1033/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SR1033-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SR1037",
+   "title": "Comcast; recognize",
+   "role": "sponsor",
+   "date": "2012-02-24",
+   "url": "https://legiscan.com/GA/bill/SR1037/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SR1037-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SB478",
+   "title": "Education; provide authorization to operate by means of accreditation for nonpublic postsecondary institutions; certain requirements",
+   "role": "sponsor",
+   "date": "2012-02-23",
+   "url": "https://legiscan.com/GA/bill/SB478/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SB478-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SR1024",
+   "title": "Ruskell, Mark; commend",
+   "role": "sponsor",
+   "date": "2012-02-23",
+   "url": "https://legiscan.com/GA/bill/SR1024/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SR1024-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SB 390",
+   "title": "Agriculture; provide immunity from civil liability for the agency designated to provide for seed certification",
+   "role": null,
+   "date": "2012-02-21",
+   "url": "https://www.legis.ga.gov/legislation/35698",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-02-21",
+     "motion": "Senate Vote #490 - Passage",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "GA-SB390-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SB463",
+   "title": "Transportation Dept.; procedures for design-build contracts; revise",
+   "role": "sponsor",
+   "date": "2012-02-21",
+   "url": "https://legiscan.com/GA/bill/SB463/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SB463-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SB451",
+   "title": "HOPE Scholarships; home study students; min. SAT or ACT score for purposes of eligibility; revise requirements",
+   "role": "sponsor",
+   "date": "2012-02-17",
+   "url": "https://legiscan.com/GA/bill/SB451/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SB451-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SB454",
+   "title": "Telecommunications; revise and update certain provisions; remove telegraph companies from jurisdiction of Public Service Commission",
+   "role": "sponsor",
+   "date": "2012-02-17",
+   "url": "https://legiscan.com/GA/bill/SB454/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SB454-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SB457",
+   "title": "Elections; provide all offices in this state shall be elected on a partisan basis; exceptions; referendums and procedures",
+   "role": "sponsor",
+   "date": "2012-02-17",
+   "url": "https://legiscan.com/GA/bill/SB457/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SB457-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SR889",
+   "title": "Joint Commission on Recommendation; create",
+   "role": "sponsor",
+   "date": "2012-02-17",
+   "url": "https://legiscan.com/GA/bill/SR889/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SR889-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SR917",
+   "title": "Oritz, Abraham; Outstanding Scholar; commend",
+   "role": "sponsor",
+   "date": "2012-02-17",
+   "url": "https://legiscan.com/GA/bill/SR917/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SR917-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SB434",
+   "title": "\"Federal Abortion Mandate Opt-out Act\"; opt out of funding certain abortions through certain qualified health plans",
+   "role": "sponsor",
+   "date": "2012-02-16",
+   "url": "https://legiscan.com/GA/bill/SB434/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SB434-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SR865",
+   "title": "Trion High School Cheerleading Squad; recognize",
+   "role": "sponsor",
+   "date": "2012-02-16",
+   "url": "https://legiscan.com/GA/bill/SR865/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SR865-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SR866",
+   "title": "Gordon Lee Softbal Team; recognize",
+   "role": "sponsor",
+   "date": "2012-02-16",
+   "url": "https://legiscan.com/GA/bill/SR866/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SR866-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SR867",
+   "title": "Heritage High School Girls Cross Country Team; congratulate",
+   "role": "sponsor",
+   "date": "2012-02-16",
+   "url": "https://legiscan.com/GA/bill/SR867/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SR867-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SR869",
+   "title": "Georgia Students of Classical Conversations, Inc.; commend",
+   "role": "sponsor",
+   "date": "2012-02-16",
+   "url": "https://legiscan.com/GA/bill/SR869/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SR869-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SB421",
+   "title": "Motor Vehicles; add certain persons; authorized to receive motor vehicle registration records",
+   "role": "sponsor",
+   "date": "2012-02-15",
+   "url": "https://legiscan.com/GA/bill/SB421/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SB421-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SB426",
+   "title": "\"The Teach Freedom Act\"; enact; modify requirements for instruction in U.S. history, American government and civics, economics, and social studies",
+   "role": "sponsor",
+   "date": "2012-02-15",
+   "url": "https://legiscan.com/GA/bill/SB426/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SB426-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SB 357",
+   "title": "Agriculture; repeal the \"Georgia Treated Timber Products Act of 1973\"",
+   "role": null,
+   "date": "2012-02-09",
+   "url": "https://www.legis.ga.gov/legislation/35465",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-02-09",
+     "motion": "Senate Vote #467 - Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "GA-SB357-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SR800",
+   "title": "Sherwood Baptist Church; recognize",
+   "role": "sponsor",
+   "date": "2012-02-07",
+   "url": "https://legiscan.com/GA/bill/SR800/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SR800-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SB374",
+   "title": "Water Resources; exempt water withdrawals; Tennessee River basin restrictions on transfers of water",
+   "role": "sponsor",
+   "date": "2012-02-02",
+   "url": "https://legiscan.com/GA/bill/SB374/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SB374-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SR779",
+   "title": "Forsyth, Jennifer; recognize",
+   "role": "sponsor",
+   "date": "2012-02-02",
+   "url": "https://legiscan.com/GA/bill/SR779/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SR779-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SR781",
+   "title": "Tennessee River Basin; urge the performance of a feasible study of withdrawal, storage, and distribution of waters",
+   "role": "sponsor",
+   "date": "2012-02-02",
+   "url": "https://legiscan.com/GA/bill/SR781/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SR781-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SB340",
+   "title": "Property; covenants; provisions; adopted prior to the adoption of zoning laws",
+   "role": "sponsor",
+   "date": "2012-01-25",
+   "url": "https://legiscan.com/GA/bill/SB340/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SB340-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SR719",
+   "title": "Tourism Promotion Joint Study Commission; create",
+   "role": "sponsor",
+   "date": "2012-01-25",
+   "url": "https://legiscan.com/GA/bill/SR719/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SR719-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SR724",
+   "title": "Boynton Bandits; recognize",
+   "role": "sponsor",
+   "date": "2012-01-25",
+   "url": "https://legiscan.com/GA/bill/SR724/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SR724-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SR725",
+   "title": "Norton Search Team, Inc.; recognize",
+   "role": "sponsor",
+   "date": "2012-01-25",
+   "url": "https://legiscan.com/GA/bill/SR725/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SR725-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SR696",
+   "title": "2011 Calhoun High School Football Team; recognize",
+   "role": "sponsor",
+   "date": "2012-01-24",
+   "url": "https://legiscan.com/GA/bill/SR696/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SR696-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SR702",
+   "title": "2011 Woodstock Middle School Academic Bowl Team; recognize",
+   "role": "sponsor",
+   "date": "2012-01-24",
+   "url": "https://legiscan.com/GA/bill/SR702/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SR702-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SR68",
+   "title": "Science and Technology Strategic Initiative Joint Study Commission; create",
+   "role": "sponsor",
+   "date": "2011-05-13",
+   "url": "https://legiscan.com/GA/bill/SR68/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-03-16",
+     "motion": "Senate Vote #192 - Adoption By Substitute",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "GA-SR68-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SB94",
+   "title": "Firearms; carrying/possession; change certain definitions",
+   "role": "sponsor",
+   "date": "2011-05-11",
+   "url": "https://legiscan.com/GA/bill/SB94/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-02-28",
+     "motion": "Senate Vote #49 - Passage As Amended",
+     "option": "absent",
+     "result": "pass"
+    },
+    {
+     "date": "2011-04-14",
+     "motion": "Senate Vote #344 - Agree To House Substitute",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "GA-SB94-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "HB 454",
+   "title": "Presidential preference primary; date and publishing of candidates list; provide",
+   "role": null,
+   "date": "2011-04-14",
+   "url": "https://www.legis.ga.gov/legislation/33403",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-04-14",
+     "motion": "Senate Vote #384 - Passage",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "GA-HB454-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "HB 162",
+   "title": "Sexual offender registry; photograph minor without parent permission; prohibit",
+   "role": null,
+   "date": "2011-04-12",
+   "url": "https://www.legis.ga.gov/legislation/32370",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-04-12",
+     "motion": "Senate Vote #319 - Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "GA-HB162-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "HB 314",
+   "title": "Jessie's Law; enact",
+   "role": null,
+   "date": "2011-04-12",
+   "url": "https://www.legis.ga.gov/legislation/32975",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-04-12",
+     "motion": "Senate Vote #332 - Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "GA-HB314-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "HB 168",
+   "title": "Revenue and tax; incorporate certain federal provisions into Georgia Law; define terms",
+   "role": null,
+   "date": "2011-04-11",
+   "url": "https://www.legis.ga.gov/legislation/32426",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-04-11",
+     "motion": "Senate Vote #263 - Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "GA-HB168-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "HB 324",
+   "title": "Developmentally disabled; revise definitions; amend various titles",
+   "role": null,
+   "date": "2011-04-11",
+   "url": "https://www.legis.ga.gov/legislation/32985",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-04-11",
+     "motion": "Senate Vote #274 - Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "GA-HB324-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "HB 200",
+   "title": "Crimes and offenses; discourage human trafficking; increase penalties; provisions",
+   "role": null,
+   "date": "2011-03-29",
+   "url": "https://www.legis.ga.gov/legislation/32503",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-03-29",
+     "motion": "Senate Vote #218 - Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "GA-HB200-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "HB 226",
+   "title": "Georgia Council on Developmental Disabilities; regulate individual accounts; provisions",
+   "role": null,
+   "date": "2011-03-28",
+   "url": "https://www.legis.ga.gov/legislation/32586",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-03-28",
+     "motion": "Senate Vote #212 - Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "GA-HB226-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "HB 223",
+   "title": "Building codes; certain farm buildings or structures; provide exemption",
+   "role": null,
+   "date": "2011-03-23",
+   "url": "https://www.legis.ga.gov/legislation/32583",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-03-23",
+     "motion": "Senate Vote #209 - Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "GA-HB223-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SR228",
+   "title": "Water Supply; urge the performance of a feasibility study of withdrawal, storage, and distribution of waters; Tennessee River basin",
+   "role": "sponsor",
+   "date": "2011-03-22",
+   "url": "https://legiscan.com/GA/bill/SR228/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-03-22",
+     "motion": "Senate Vote #205 - Adoption As Amended",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "GA-SR228-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SB210",
+   "title": "Torts; provide for liability for violations of laws relating to abortion; definitions; wrongful death of an unborn child",
+   "role": "sponsor",
+   "date": "2011-03-16",
+   "url": "https://legiscan.com/GA/bill/SB210/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-03-16",
+     "motion": "Senate Vote #180 - Passage By Substitute",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "GA-SB210-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SB219",
+   "title": "Interstate Compact on Educational Opportunity for Military Children; adopt; provide for purpose/policy of said impact",
+   "role": "sponsor",
+   "date": "2011-03-16",
+   "url": "https://legiscan.com/GA/bill/SB219/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-03-16",
+     "motion": "Senate Vote #184 - Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "GA-SB219-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SB62",
+   "title": "State; no private property shall be alienated to any other state; exercise of state sovereignty/jurisdiction without consent of General Assembly",
+   "role": "sponsor",
+   "date": "2011-03-16",
+   "url": "https://legiscan.com/GA/bill/SB62/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-03-16",
+     "motion": "Senate Vote #149 - Passage By Substitute",
+     "option": "absent",
+     "result": "pass"
+    }
+   ],
+   "key": "GA-SB62-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SB138",
+   "title": "License Plates; require a sworn statement by an applicant for a tag renewal",
+   "role": "sponsor",
+   "date": "2011-03-14",
+   "url": "https://legiscan.com/GA/bill/SB138/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-03-14",
+     "motion": "Senate Vote #128 - Passage By Substitute",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "GA-SB138-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SB 193",
+   "title": "Civil Practice; update administrative provisions; reimbursement to counties for habeas corpus costs",
+   "role": null,
+   "date": "2011-03-14",
+   "url": "https://www.legis.ga.gov/legislation/33388",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-03-14",
+     "motion": "Senate Vote #139 - Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "GA-SB193-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SB 245",
+   "title": "Mental Health; revise the definition of \"developmental disability\"",
+   "role": null,
+   "date": "2011-03-14",
+   "url": "https://www.legis.ga.gov/legislation/33576",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-03-14",
+     "motion": "Senate Vote #140 - Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "GA-SB245-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SB98",
+   "title": "Firearms; provide exemption from application of certain laws for persons possessing valid weapons carry licenses; exceptions",
+   "role": "sponsor",
+   "date": "2011-03-14",
+   "url": "https://legiscan.com/GA/bill/SB98/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-03-14",
+     "motion": "Senate Vote #125 - Passage By Substitute",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "GA-SB98-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SR393",
+   "title": "Senate Residential and General Contractors Licensing Study Committee; create",
+   "role": "sponsor",
+   "date": "2011-03-14",
+   "url": "https://legiscan.com/GA/bill/SR393/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SR393-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SR398",
+   "title": "Scenic Hometown Highway; dedicate",
+   "role": "sponsor",
+   "date": "2011-03-14",
+   "url": "https://legiscan.com/GA/bill/SR398/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SR398-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SR379",
+   "title": "U.S. Dept. of the Interior, Minerals Management Service; urged to include all outer continental shelf planning; five-year plan for offshore development",
+   "role": "sponsor",
+   "date": "2011-03-11",
+   "url": "https://legiscan.com/GA/bill/SR379/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SR379-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SB162",
+   "title": "Rules of the Road; provide driving under influence of alcohol/drugs by illegal alien is a felony",
+   "role": "sponsor",
+   "date": "2011-03-10",
+   "url": "https://legiscan.com/GA/bill/SB162/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-03-10",
+     "motion": "Senate Vote #108 - Motion To Table",
+     "option": "no",
+     "result": "fail"
+    },
+    {
+     "date": "2011-03-10",
+     "motion": "Senate Vote #109 - Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "GA-SB162-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SB255",
+   "title": "Education; public high schools shall provide students, parents, and guardians option; not releasing personal information to military recruiters",
+   "role": "sponsor",
+   "date": "2011-03-10",
+   "url": "https://legiscan.com/GA/bill/SB255/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SB255-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SR353",
+   "title": "General Assembly; authorize to impose limits on the amount of tuition; University of System of Georgia; may increase on an annual basis CA",
+   "role": "sponsor",
+   "date": "2011-03-08",
+   "url": "https://legiscan.com/GA/bill/SR353/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SR353-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SR354",
+   "title": "Suddeth, Lauren Alaina; recognize",
+   "role": "sponsor",
+   "date": "2011-03-08",
+   "url": "https://legiscan.com/GA/bill/SR354/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SR354-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SB61",
+   "title": "Commerce; provide incandescent light bulbs manufactured in Georgia not exported from the state shall not be subject to federal regulation",
+   "role": "sponsor",
+   "date": "2011-03-07",
+   "url": "https://legiscan.com/GA/bill/SB61/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-03-07",
+     "motion": "Senate Vote #79 - Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "GA-SB61-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SB9",
+   "title": "Georgia Energy Freedom Act; cap and trade system; permit Governor to delay implementation; comprehensive assessment",
+   "role": "sponsor",
+   "date": "2011-03-07",
+   "url": "https://legiscan.com/GA/bill/SB9/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-03-07",
+     "motion": "Senate Vote #78 - Passage By Substitute",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "GA-SB9-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SR335",
+   "title": "Huneke, II, Mr. Michael; recognize",
+   "role": "sponsor",
+   "date": "2011-03-07",
+   "url": "https://legiscan.com/GA/bill/SR335/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SR335-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SB209",
+   "title": "Pain-Capable Unborn Child Protection Act; enact; regulate the performance of abortions",
+   "role": "sponsor",
+   "date": "2011-03-04",
+   "url": "https://legiscan.com/GA/bill/SB209/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SB209-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SR318",
+   "title": "Civil Air Patrol; recognize",
+   "role": "sponsor",
+   "date": "2011-03-04",
+   "url": "https://legiscan.com/GA/bill/SR318/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SR318-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SR273",
+   "title": "Carden, Lindsey Brooke; commend",
+   "role": "sponsor",
+   "date": "2011-03-03",
+   "url": "https://legiscan.com/GA/bill/SR273/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SR273-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SB21",
+   "title": "Revenue, Dept. of; no audit shall be conducted after three years following the filing of sales and use tax return or report",
+   "role": "sponsor",
+   "date": "2011-03-02",
+   "url": "https://legiscan.com/GA/bill/SB21/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-03-02",
+     "motion": "Senate Vote #56 - Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "GA-SB21-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SB142",
+   "title": "Motor Vehicles; traffic-control signal monitoring devices; remove provisions",
+   "role": "sponsor",
+   "date": "2011-02-24",
+   "url": "https://legiscan.com/GA/bill/SB142/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SB142-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SB8",
+   "title": "State Accounting Officer; contract with a third party to audit state contracts; annual report",
+   "role": "sponsor",
+   "date": "2011-02-24",
+   "url": "https://legiscan.com/GA/bill/SB8/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-02-24",
+     "motion": "Senate Vote #41 - Passage As Amended",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "GA-SB8-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SB132",
+   "title": "Water Resources; exempt water withdrawals from a certain portion of the Tennessee River basin",
+   "role": "sponsor",
+   "date": "2011-02-23",
+   "url": "https://legiscan.com/GA/bill/SB132/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SB132-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SR229",
+   "title": "Trion High School Cheerleading Squad; recognize",
+   "role": "sponsor",
+   "date": "2011-02-23",
+   "url": "https://legiscan.com/GA/bill/SR229/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SR229-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SR230",
+   "title": "McGuiness, Mrs. Kimberly; commend",
+   "role": "sponsor",
+   "date": "2011-02-23",
+   "url": "https://legiscan.com/GA/bill/SR230/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SR230-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SB116",
+   "title": "Sound Money In Banking Act; require any bank serving as a depository; offer/accept gold/silver coin for deposit",
+   "role": "sponsor",
+   "date": "2011-02-22",
+   "url": "https://legiscan.com/GA/bill/SB116/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SB116-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SB104",
+   "title": "State Government; prohibit policies by local governments that limit/restrict the enforcement of immigration laws; definitions",
+   "role": "sponsor",
+   "date": "2011-02-17",
+   "url": "https://legiscan.com/GA/bill/SB104/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SB104-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SB106",
+   "title": "Contractors; State Licensing Board for Residential and General Contractors; change certain duties",
+   "role": "sponsor",
+   "date": "2011-02-17",
+   "url": "https://legiscan.com/GA/bill/SB106/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SB106-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SR153",
+   "title": "Paramount Right to Life; without regard to age, race, sex, health, function or condition of dependency-CA",
+   "role": "sponsor",
+   "date": "2011-02-15",
+   "url": "https://legiscan.com/GA/bill/SR153/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SR153-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SB65",
+   "title": "Employment Security; provide that benefits shall not be paid to noncitizens who are not employed legally",
+   "role": "sponsor",
+   "date": "2011-02-10",
+   "url": "https://legiscan.com/GA/bill/SB65/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SB65-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SB59",
+   "title": "License Plates; require a sworn statement by an applicant for a tag renewal",
+   "role": "sponsor",
+   "date": "2011-02-09",
+   "url": "https://legiscan.com/GA/bill/SB59/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SB59-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SB60",
+   "title": "Rules of the Road; change the inference for identifying driver in cases involving traffic-control signal monitoring devices",
+   "role": "sponsor",
+   "date": "2011-02-09",
+   "url": "https://legiscan.com/GA/bill/SB60/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SB60-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SR122",
+   "title": "Senate Tenth Amendment Enforcement Study Committee; create",
+   "role": "sponsor",
+   "date": "2011-02-09",
+   "url": "https://legiscan.com/GA/bill/SR122/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SR122-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SR126",
+   "title": "Technology Leadership Coalition's High-Tech Day; recognize February 9",
+   "role": "sponsor",
+   "date": "2011-02-09",
+   "url": "https://legiscan.com/GA/bill/SR126/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SR126-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SB51",
+   "title": "American Laws for Georgia Courts Act; no court shall enforce a foreign law if doing so would violate a right guaranteed by the Constitution",
+   "role": "sponsor",
+   "date": "2011-02-07",
+   "url": "https://legiscan.com/GA/bill/SB51/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SB51-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SR105",
+   "title": "Corpe, Dr. Raymond; condolences",
+   "role": "sponsor",
+   "date": "2011-02-07",
+   "url": "https://legiscan.com/GA/bill/SR105/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SR105-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SB29",
+   "title": "Federal Abortion-Mandate Opt-Out Act; opt out of funding certain abortions through certain qualified health plans",
+   "role": "sponsor",
+   "date": "2011-01-31",
+   "url": "https://legiscan.com/GA/bill/SB29/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SB29-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SR73",
+   "title": "Boy Scouts of America Day; recognize February 8",
+   "role": "sponsor",
+   "date": "2011-01-31",
+   "url": "https://legiscan.com/GA/bill/SR73/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SR73-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SR74",
+   "title": "Home Education Day; recognize",
+   "role": "sponsor",
+   "date": "2011-01-31",
+   "url": "https://legiscan.com/GA/bill/SR74/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SR74-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SR79",
+   "title": "Greater Rome Chamber of Commerce; recognize",
+   "role": "sponsor",
+   "date": "2011-01-31",
+   "url": "https://legiscan.com/GA/bill/SR79/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SR79-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SB27",
+   "title": "Georgia Public Works and Contractor Protection Act; redefine a certain term; provisions",
+   "role": "sponsor",
+   "date": "2011-01-27",
+   "url": "https://legiscan.com/GA/bill/SB27/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SB27-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SB7",
+   "title": "Workers' Compensation; benefits not paid to noncitizens who are not employed legally",
+   "role": "sponsor",
+   "date": "2011-01-25",
+   "url": "https://legiscan.com/GA/bill/SB7/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SB7-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2011-2012 Regular Session",
+   "year": "2011",
+   "identifier": "SR11",
+   "title": "School Choice Day; recognize January 25",
+   "role": "sponsor",
+   "date": "2011-01-24",
+   "url": "https://legiscan.com/GA/bill/SR11/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-SR11-2011"
+  },
+  {
+   "state": "GA",
+   "session": "2009-2010 Regular Session",
+   "year": "2009",
+   "identifier": "HB249",
+   "title": "Public Retirement Systems Investment Authority Law; define certain terms; provisions",
+   "role": "sponsor",
+   "date": "2010-05-24",
+   "url": "https://legiscan.com/GA/bill/HB249/2009",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2010-02-16",
+     "motion": "House Vote #576 - Pass",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "GA-HB249-2009"
+  },
+  {
+   "state": "GA",
+   "session": "2009-2010 Regular Session",
+   "year": "2009",
+   "identifier": "HR1686",
+   "title": "LCPC Seth Sharp Memorial Intersection; Bartow County; dedicate",
+   "role": "sponsor",
+   "date": "2010-05-24",
+   "url": "https://legiscan.com/GA/bill/HR1686/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-HR1686-2009"
+  },
+  {
+   "state": "GA",
+   "session": "2009-2010 Regular Session",
+   "year": "2009",
+   "identifier": "HB1118",
+   "title": "Child Support Recovery Act; IV-D agency support orders; change provisions",
+   "role": "sponsor",
+   "date": "2010-05-20",
+   "url": "https://legiscan.com/GA/bill/HB1118/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-HB1118-2009"
+  },
+  {
+   "state": "GA",
+   "session": "2009-2010 Regular Session",
+   "year": "2009",
+   "identifier": "HB1388",
+   "title": "Development authorities; change a certain definition",
+   "role": "sponsor",
+   "date": "2010-05-20",
+   "url": "https://legiscan.com/GA/bill/HB1388/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-HB1388-2009"
+  },
+  {
+   "state": "GA",
+   "session": "2009-2010 Regular Session",
+   "year": "2009",
+   "identifier": "HB1516",
+   "title": "Presidential Preference Primary; establish candidate qualifications; provide",
+   "role": "sponsor",
+   "date": "2010-04-21",
+   "url": "https://legiscan.com/GA/bill/HB1516/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-HB1516-2009"
+  },
+  {
+   "state": "GA",
+   "session": "2009-2010 Regular Session",
+   "year": "2009",
+   "identifier": "HR2045",
+   "title": "Pratt, Mr. Larry; City Manager of Adairsville; retirement; recognize",
+   "role": "sponsor",
+   "date": "2010-04-20",
+   "url": "https://legiscan.com/GA/bill/HR2045/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-HR2045-2009"
+  },
+  {
+   "state": "GA",
+   "session": "2009-2010 Regular Session",
+   "year": "2009",
+   "identifier": "HR1924",
+   "title": "Georgia's political bloggers; commend",
+   "role": "sponsor",
+   "date": "2010-04-01",
+   "url": "https://legiscan.com/GA/bill/HR1924/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-HR1924-2009"
+  },
+  {
+   "state": "GA",
+   "session": "2009-2010 Regular Session",
+   "year": "2009",
+   "identifier": "HR1930",
+   "title": "Loudermilk, Miss Sara Christiana; commend",
+   "role": "sponsor",
+   "date": "2010-04-01",
+   "url": "https://legiscan.com/GA/bill/HR1930/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-HR1930-2009"
+  },
+  {
+   "state": "GA",
+   "session": "2009-2010 Regular Session",
+   "year": "2009",
+   "identifier": "HR1931",
+   "title": "Parker, Mrs. Linda H.; commend",
+   "role": "sponsor",
+   "date": "2010-04-01",
+   "url": "https://legiscan.com/GA/bill/HR1931/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-HR1931-2009"
+  },
+  {
+   "state": "GA",
+   "session": "2009-2010 Regular Session",
+   "year": "2009",
+   "identifier": "HR1866",
+   "title": "Baker, Thurbert E.; impeachment charges; bring",
+   "role": "sponsor",
+   "date": "2010-03-31",
+   "url": "https://legiscan.com/GA/bill/HR1866/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-HR1866-2009"
+  },
+  {
+   "state": "GA",
+   "session": "2009-2010 Regular Session",
+   "year": "2009",
+   "identifier": "HB1459",
+   "title": "Brief period of quiet reflection; accommodate freedom of religion; clarify",
+   "role": "sponsor",
+   "date": "2010-03-24",
+   "url": "https://legiscan.com/GA/bill/HB1459/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-HB1459-2009"
+  },
+  {
+   "state": "GA",
+   "session": "2009-2010 Regular Session",
+   "year": "2009",
+   "identifier": "HR1770",
+   "title": "Georgia Supreme Court Chief Justice; Georgia is republic, not democracy; inform",
+   "role": "sponsor",
+   "date": "2010-03-24",
+   "url": "https://legiscan.com/GA/bill/HR1770/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-HR1770-2009"
+  },
+  {
+   "state": "GA",
+   "session": "2009-2010 Regular Session",
+   "year": "2009",
+   "identifier": "HB1457",
+   "title": "Public high schools; option to not release information to military recruiters; provide",
+   "role": "sponsor",
+   "date": "2010-03-22",
+   "url": "https://legiscan.com/GA/bill/HB1457/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-HB1457-2009"
+  },
+  {
+   "state": "GA",
+   "session": "2009-2010 Regular Session",
+   "year": "2009",
+   "identifier": "HR1765",
+   "title": "Civil Air Patrol; commend and invite members to House",
+   "role": "sponsor",
+   "date": "2010-03-22",
+   "url": "https://legiscan.com/GA/bill/HR1765/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-HR1765-2009"
+  },
+  {
+   "state": "GA",
+   "session": "2009-2010 Regular Session",
+   "year": "2009",
+   "identifier": "HR1777",
+   "title": "Civil Air Patrol; service to Georgia; recognize",
+   "role": "sponsor",
+   "date": "2010-03-22",
+   "url": "https://legiscan.com/GA/bill/HR1777/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-HR1777-2009"
+  },
+  {
+   "state": "GA",
+   "session": "2009-2010 Regular Session",
+   "year": "2009",
+   "identifier": "HB1432",
+   "title": "University System of Georgia; American Sign Language credit; require",
+   "role": "sponsor",
+   "date": "2010-03-17",
+   "url": "https://legiscan.com/GA/bill/HB1432/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-HB1432-2009"
+  },
+  {
+   "state": "GA",
+   "session": "2009-2010 Regular Session",
+   "year": "2009",
+   "identifier": "HR1687",
+   "title": "First SGT John David Blair Memorial Intersection; Gordon County; dedicate",
+   "role": "sponsor",
+   "date": "2010-03-17",
+   "url": "https://legiscan.com/GA/bill/HR1687/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-HR1687-2009"
+  },
+  {
+   "state": "GA",
+   "session": "2009-2010 Regular Session",
+   "year": "2009",
+   "identifier": "HR1712",
+   "title": "SGT Jeffery Jordan Memorial Intersection; Floyd County; dedicate",
+   "role": "sponsor",
+   "date": "2010-03-17",
+   "url": "https://legiscan.com/GA/bill/HR1712/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-HR1712-2009"
+  },
+  {
+   "state": "GA",
+   "session": "2009-2010 Regular Session",
+   "year": "2009",
+   "identifier": "HR1724",
+   "title": "Sergeant Billy Freeman Chapter 317; National Korean War Veterans Assoc.; commend",
+   "role": "sponsor",
+   "date": "2010-03-17",
+   "url": "https://legiscan.com/GA/bill/HR1724/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-HR1724-2009"
+  },
+  {
+   "state": "GA",
+   "session": "2009-2010 Regular Session",
+   "year": "2009",
+   "identifier": "HB1377",
+   "title": "Residential contractor; raise dollar cap of activity or work performed; change definition",
+   "role": "sponsor",
+   "date": "2010-03-16",
+   "url": "https://legiscan.com/GA/bill/HB1377/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-HB1377-2009"
+  },
+  {
+   "state": "GA",
+   "session": "2009-2010 Regular Session",
+   "year": "2009",
+   "identifier": "HB1411",
+   "title": "Quiet reflection period; accommodate freedom of religion; clarify",
+   "role": "sponsor",
+   "date": "2010-03-16",
+   "url": "https://legiscan.com/GA/bill/HB1411/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-HB1411-2009"
+  },
+  {
+   "state": "GA",
+   "session": "2009-2010 Regular Session",
+   "year": "2009",
+   "identifier": "HR1654",
+   "title": "Smith, Chief Hubert L. \"Frog\"; commend and invite to House",
+   "role": "sponsor",
+   "date": "2010-03-16",
+   "url": "https://legiscan.com/GA/bill/HR1654/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-HR1654-2009"
+  },
+  {
+   "state": "GA",
+   "session": "2009-2010 Regular Session",
+   "year": "2009",
+   "identifier": "HR1681",
+   "title": "Motor fuel tax; jet and aviation gasoline; maintain public-use airports; provide - CA",
+   "role": "sponsor",
+   "date": "2010-03-16",
+   "url": "https://legiscan.com/GA/bill/HR1681/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-HR1681-2009"
+  },
+  {
+   "state": "GA",
+   "session": "2009-2010 Regular Session",
+   "year": "2009",
+   "identifier": "HR1680",
+   "title": "Hunt, Reverend Dr. Johnny M.; commend",
+   "role": "sponsor",
+   "date": "2010-03-11",
+   "url": "https://legiscan.com/GA/bill/HR1680/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-HR1680-2009"
+  },
+  {
+   "state": "GA",
+   "session": "2009-2010 Regular Session",
+   "year": "2009",
+   "identifier": "HB1336",
+   "title": "Georgia Technology Authority; new duties and procedures; provisions",
+   "role": "sponsor",
+   "date": "2010-03-10",
+   "url": "https://legiscan.com/GA/bill/HB1336/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-HB1336-2009"
+  },
+  {
+   "state": "GA",
+   "session": "2009-2010 Regular Session",
+   "year": "2009",
+   "identifier": "HB1259",
+   "title": "Georgia Employer and Worker Protection Act of 2010; enact",
+   "role": "sponsor",
+   "date": "2010-03-08",
+   "url": "https://legiscan.com/GA/bill/HB1259/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-HB1259-2009"
+  },
+  {
+   "state": "GA",
+   "session": "2009-2010 Regular Session",
+   "year": "2009",
+   "identifier": "HB1305",
+   "title": "Local government entities; citizens have right to speak at meetings; provide",
+   "role": "sponsor",
+   "date": "2010-03-08",
+   "url": "https://legiscan.com/GA/bill/HB1305/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-HB1305-2009"
+  },
+  {
+   "state": "GA",
+   "session": "2009-2010 Regular Session",
+   "year": "2009",
+   "identifier": "HR1452",
+   "title": "Jones, Reverend Warren L.; commend and invite to House",
+   "role": "sponsor",
+   "date": "2010-03-08",
+   "url": "https://legiscan.com/GA/bill/HR1452/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-HR1452-2009"
+  },
+  {
+   "state": "GA",
+   "session": "2009-2010 Regular Session",
+   "year": "2009",
+   "identifier": "HB1215",
+   "title": "Elections; use of direct recording electronic voting systems and machines; eliminate",
+   "role": "sponsor",
+   "date": "2010-02-17",
+   "url": "https://legiscan.com/GA/bill/HB1215/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-HB1215-2009"
+  },
+  {
+   "state": "GA",
+   "session": "2009-2010 Regular Session",
+   "year": "2009",
+   "identifier": "HB1180",
+   "title": "Income tax; public safety income not subject to tax; provisions",
+   "role": "sponsor",
+   "date": "2010-02-16",
+   "url": "https://legiscan.com/GA/bill/HB1180/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-HB1180-2009"
+  },
+  {
+   "state": "GA",
+   "session": "2009-2010 Regular Session",
+   "year": "2009",
+   "identifier": "HB1155",
+   "title": "Prenatal Nondiscrimination Act; enact",
+   "role": "sponsor",
+   "date": "2010-02-10",
+   "url": "https://legiscan.com/GA/bill/HB1155/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-HB1155-2009"
+  },
+  {
+   "state": "GA",
+   "session": "2009-2010 Regular Session",
+   "year": "2009",
+   "identifier": "HB1110",
+   "title": "Local boards of education; members employed by school system; prohibit",
+   "role": "sponsor",
+   "date": "2010-02-08",
+   "url": "https://legiscan.com/GA/bill/HB1110/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-HB1110-2009"
+  },
+  {
+   "state": "GA",
+   "session": "2009-2010 Regular Session",
+   "year": "2009",
+   "identifier": "HR1294",
+   "title": "John McHugh, Secretary of the Army; Fort Hood shootings; unborn child as victim; urge",
+   "role": "sponsor",
+   "date": "2010-02-04",
+   "url": "https://legiscan.com/GA/bill/HR1294/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-HR1294-2009"
+  },
+  {
+   "state": "GA",
+   "session": "2009-2010 Regular Session",
+   "year": "2009",
+   "identifier": "HB1001",
+   "title": "Income tax; certain qualified investments; income tax credit; provisions",
+   "role": "sponsor",
+   "date": "2010-01-28",
+   "url": "https://legiscan.com/GA/bill/HB1001/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-HB1001-2009"
+  },
+  {
+   "state": "GA",
+   "session": "2009-2010 Regular Session",
+   "year": "2009",
+   "identifier": "HB1004",
+   "title": "Identity theft; illegal for state to require social security or birth date as identification; provide",
+   "role": "sponsor",
+   "date": "2010-01-28",
+   "url": "https://legiscan.com/GA/bill/HB1004/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-HB1004-2009"
+  },
+  {
+   "state": "GA",
+   "session": "2009-2010 Regular Session",
+   "year": "2009",
+   "identifier": "HB1022",
+   "title": "Local Government Equipment Financing Authority Act; enact",
+   "role": "sponsor",
+   "date": "2010-01-28",
+   "url": "https://legiscan.com/GA/bill/HB1022/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-HB1022-2009"
+  },
+  {
+   "state": "GA",
+   "session": "2009-2010 Regular Session",
+   "year": "2009",
+   "identifier": "HB869",
+   "title": "General Assembly; salary reduction of members; provide",
+   "role": "sponsor",
+   "date": "2009-11-16",
+   "url": "https://legiscan.com/GA/bill/HB869/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-HB869-2009"
+  },
+  {
+   "state": "GA",
+   "session": "2009-2010 Regular Session",
+   "year": "2009",
+   "identifier": "HB550",
+   "title": "Insurance; mutual life insurer; additional method of payment; provide",
+   "role": "sponsor",
+   "date": "2009-05-04",
+   "url": "https://legiscan.com/GA/bill/HB550/2009",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2009-03-10",
+     "motion": "House Vote #173 - Pass",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2009-03-30",
+     "motion": "House Vote #376 - Agree Sen Am",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "GA-HB550-2009"
+  },
+  {
+   "state": "GA",
+   "session": "2009-2010 Regular Session",
+   "year": "2009",
+   "identifier": "HB302",
+   "title": "Telecommunications; charge for third party service; change requirements",
+   "role": "sponsor",
+   "date": "2009-04-30",
+   "url": "https://legiscan.com/GA/bill/HB302/2009",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2009-03-04",
+     "motion": "House Vote #117 - Pass",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "GA-HB302-2009"
+  },
+  {
+   "state": "GA",
+   "session": "2009-2010 Regular Session",
+   "year": "2009",
+   "identifier": "HB860",
+   "title": "Churches; determine whether to permit or exclude persons licensed to carry firearms to carry them on church premises; authorize",
+   "role": "sponsor",
+   "date": "2009-04-03",
+   "url": "https://legiscan.com/GA/bill/HB860/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-HB860-2009"
+  },
+  {
+   "state": "GA",
+   "session": "2009-2010 Regular Session",
+   "year": "2009",
+   "identifier": "HR1022",
+   "title": "Orr, Mr. John; Mr. Paul DiGiroiamo; commend",
+   "role": "sponsor",
+   "date": "2009-04-03",
+   "url": "https://legiscan.com/GA/bill/HR1022/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-HR1022-2009"
+  },
+  {
+   "state": "GA",
+   "session": "2009-2010 Regular Session",
+   "year": "2009",
+   "identifier": "HR960",
+   "title": "Hall, John; commend",
+   "role": "sponsor",
+   "date": "2009-04-03",
+   "url": "https://legiscan.com/GA/bill/HR960/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-HR960-2009"
+  },
+  {
+   "state": "GA",
+   "session": "2009-2010 Regular Session",
+   "year": "2009",
+   "identifier": "HR961",
+   "title": "Caldwell, Mr. Harold Edwin; condolences",
+   "role": "sponsor",
+   "date": "2009-04-03",
+   "url": "https://legiscan.com/GA/bill/HR961/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-HR961-2009"
+  },
+  {
+   "state": "GA",
+   "session": "2009-2010 Regular Session",
+   "year": "2009",
+   "identifier": "HR962",
+   "title": "Scruggs, Master Sergeant Joe Ed; condolences",
+   "role": "sponsor",
+   "date": "2009-04-03",
+   "url": "https://legiscan.com/GA/bill/HR962/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-HR962-2009"
+  },
+  {
+   "state": "GA",
+   "session": "2009-2010 Regular Session",
+   "year": "2009",
+   "identifier": "HR963",
+   "title": "Richardson, Dr. Randy; Berry College Forensics Team; commend & congratulate",
+   "role": "sponsor",
+   "date": "2009-04-03",
+   "url": "https://legiscan.com/GA/bill/HR963/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-HR963-2009"
+  },
+  {
+   "state": "GA",
+   "session": "2009-2010 Regular Session",
+   "year": "2009",
+   "identifier": "HR965",
+   "title": "Walker, Steven; commend",
+   "role": "sponsor",
+   "date": "2009-04-03",
+   "url": "https://legiscan.com/GA/bill/HR965/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-HR965-2009"
+  },
+  {
+   "state": "GA",
+   "session": "2009-2010 Regular Session",
+   "year": "2009",
+   "identifier": "HR966",
+   "title": "Youngerberg, Thomas; commend",
+   "role": "sponsor",
+   "date": "2009-04-03",
+   "url": "https://legiscan.com/GA/bill/HR966/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-HR966-2009"
+  },
+  {
+   "state": "GA",
+   "session": "2009-2010 Regular Session",
+   "year": "2009",
+   "identifier": "HR967",
+   "title": "Roye, Joshua; commend",
+   "role": "sponsor",
+   "date": "2009-04-03",
+   "url": "https://legiscan.com/GA/bill/HR967/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-HR967-2009"
+  },
+  {
+   "state": "GA",
+   "session": "2009-2010 Regular Session",
+   "year": "2009",
+   "identifier": "HR978",
+   "title": "Davis, Juliana Rose; commend",
+   "role": "sponsor",
+   "date": "2009-04-03",
+   "url": "https://legiscan.com/GA/bill/HR978/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-HR978-2009"
+  },
+  {
+   "state": "GA",
+   "session": "2009-2010 Regular Session",
+   "year": "2009",
+   "identifier": "HR979",
+   "title": "Hopkins, Sam; commend",
+   "role": "sponsor",
+   "date": "2009-04-03",
+   "url": "https://legiscan.com/GA/bill/HR979/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-HR979-2009"
+  },
+  {
+   "state": "GA",
+   "session": "2009-2010 Regular Session",
+   "year": "2009",
+   "identifier": "HR980",
+   "title": "Studdard, Cathy; commend",
+   "role": "sponsor",
+   "date": "2009-04-03",
+   "url": "https://legiscan.com/GA/bill/HR980/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-HR980-2009"
+  },
+  {
+   "state": "GA",
+   "session": "2009-2010 Regular Session",
+   "year": "2009",
+   "identifier": "HR981",
+   "title": "Greer, Ms. Jennifer; commend",
+   "role": "sponsor",
+   "date": "2009-04-03",
+   "url": "https://legiscan.com/GA/bill/HR981/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-HR981-2009"
+  },
+  {
+   "state": "GA",
+   "session": "2009-2010 Regular Session",
+   "year": "2009",
+   "identifier": "HR928",
+   "title": "Young Marines of Rome Georgia; commend",
+   "role": "sponsor",
+   "date": "2009-04-01",
+   "url": "https://legiscan.com/GA/bill/HR928/2009",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2009-04-01",
+     "motion": "House Vote #420 - Privileged Resolutions",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "GA-HR928-2009"
+  },
+  {
+   "state": "GA",
+   "session": "2009-2010 Regular Session",
+   "year": "2009",
+   "identifier": "HR933",
+   "title": "Allaire, Krystin Elizabeth; 2009 STAR Student; commend",
+   "role": "sponsor",
+   "date": "2009-04-01",
+   "url": "https://legiscan.com/GA/bill/HR933/2009",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2009-04-01",
+     "motion": "House Vote #420 - Privileged Resolutions",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "GA-HR933-2009"
+  },
+  {
+   "state": "GA",
+   "session": "2009-2010 Regular Session",
+   "year": "2009",
+   "identifier": "HR934",
+   "title": "Kirk, Jeffery; 2009 STAR Teacher; commend",
+   "role": "sponsor",
+   "date": "2009-04-01",
+   "url": "https://legiscan.com/GA/bill/HR934/2009",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2009-04-01",
+     "motion": "House Vote #420 - Privileged Resolutions",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "GA-HR934-2009"
+  },
+  {
+   "state": "GA",
+   "session": "2009-2010 Regular Session",
+   "year": "2009",
+   "identifier": "HR935",
+   "title": "McGraw, Dr. Robert; 2009 STAR Teacher; commend",
+   "role": "sponsor",
+   "date": "2009-04-01",
+   "url": "https://legiscan.com/GA/bill/HR935/2009",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2009-04-01",
+     "motion": "House Vote #420 - Privileged Resolutions",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "GA-HR935-2009"
+  },
+  {
+   "state": "GA",
+   "session": "2009-2010 Regular Session",
+   "year": "2009",
+   "identifier": "HR936",
+   "title": "Payne, Jackie; 2009 STAR Teacher; commend",
+   "role": "sponsor",
+   "date": "2009-04-01",
+   "url": "https://legiscan.com/GA/bill/HR936/2009",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2009-04-01",
+     "motion": "House Vote #420 - Privileged Resolutions",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "GA-HR936-2009"
+  },
+  {
+   "state": "GA",
+   "session": "2009-2010 Regular Session",
+   "year": "2009",
+   "identifier": "HR938",
+   "title": "Henderson, Mrs. Suzie; commend",
+   "role": "sponsor",
+   "date": "2009-04-01",
+   "url": "https://legiscan.com/GA/bill/HR938/2009",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2009-04-01",
+     "motion": "House Vote #420 - Privileged Resolutions",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "GA-HR938-2009"
+  },
+  {
+   "state": "GA",
+   "session": "2009-2010 Regular Session",
+   "year": "2009",
+   "identifier": "HR941",
+   "title": "Johnson, Zachary Greg; 2009 STAR Student; commend",
+   "role": "sponsor",
+   "date": "2009-04-01",
+   "url": "https://legiscan.com/GA/bill/HR941/2009",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2009-04-01",
+     "motion": "House Vote #420 - Privileged Resolutions",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "GA-HR941-2009"
+  },
+  {
+   "state": "GA",
+   "session": "2009-2010 Regular Session",
+   "year": "2009",
+   "identifier": "HR946",
+   "title": "Puff, Sharlie M.; 2009 STAR Student; commend",
+   "role": "sponsor",
+   "date": "2009-04-01",
+   "url": "https://legiscan.com/GA/bill/HR946/2009",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2009-04-01",
+     "motion": "House Vote #420 - Privileged Resolutions",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "GA-HR946-2009"
+  },
+  {
+   "state": "GA",
+   "session": "2009-2010 Regular Session",
+   "year": "2009",
+   "identifier": "HR135",
+   "title": "Capitol Arts Standards Commission; Admiral John Henry Towers portrait; urge",
+   "role": "sponsor",
+   "date": "2009-03-30",
+   "url": "https://legiscan.com/GA/bill/HR135/2009",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2009-03-30",
+     "motion": "House Vote #354 - Adopt",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "GA-HR135-2009"
+  },
+  {
+   "state": "GA",
+   "session": "2009-2010 Regular Session",
+   "year": "2009",
+   "identifier": "HR578",
+   "title": "United States Fish and Wildlife Service; scientific study in Etowah River Basin; request",
+   "role": "sponsor",
+   "date": "2009-03-30",
+   "url": "https://legiscan.com/GA/bill/HR578/2009",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2009-03-30",
+     "motion": "House Vote #357 - Adopt",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "GA-HR578-2009"
+  },
+  {
+   "state": "GA",
+   "session": "2009-2010 Regular Session",
+   "year": "2009",
+   "identifier": "HR850",
+   "title": "German federal government; home school; recognize rights of parents; request",
+   "role": "sponsor",
+   "date": "2009-03-30",
+   "url": "https://legiscan.com/GA/bill/HR850/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-HR850-2009"
+  },
+  {
+   "state": "GA",
+   "session": "2009-2010 Regular Session",
+   "year": "2009",
+   "identifier": "HR774",
+   "title": "House Study Committee on Compliance by Local Governments with the Red Light Camera Law; create",
+   "role": "sponsor",
+   "date": "2009-03-26",
+   "url": "https://legiscan.com/GA/bill/HR774/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-HR774-2009"
+  },
+  {
+   "state": "GA",
+   "session": "2009-2010 Regular Session",
+   "year": "2009",
+   "identifier": "HR793",
+   "title": "Mitcham, Mr. Timothy R.; commend",
+   "role": "sponsor",
+   "date": "2009-03-26",
+   "url": "https://legiscan.com/GA/bill/HR793/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-HR793-2009"
+  },
+  {
+   "state": "GA",
+   "session": "2009-2010 Regular Session",
+   "year": "2009",
+   "identifier": "HR805",
+   "title": "Malone, Mr. Jack Davis; honor",
+   "role": "sponsor",
+   "date": "2009-03-26",
+   "url": "https://legiscan.com/GA/bill/HR805/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-HR805-2009"
+  },
+  {
+   "state": "GA",
+   "session": "2009-2010 Regular Session",
+   "year": "2009",
+   "identifier": "HR732",
+   "title": "Maule, Leanne; 2009 Cartersville High School Teacher of the Year; commend",
+   "role": "sponsor",
+   "date": "2009-03-20",
+   "url": "https://legiscan.com/GA/bill/HR732/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-HR732-2009"
+  },
+  {
+   "state": "GA",
+   "session": "2009-2010 Regular Session",
+   "year": "2009",
+   "identifier": "HB44",
+   "title": "Budget Act; application of zero-based budgeting; provisions",
+   "role": "sponsor",
+   "date": "2009-03-12",
+   "url": "https://legiscan.com/GA/bill/HB44/2009",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2009-03-12",
+     "motion": "House Vote #223 - Pass",
+     "option": "nv",
+     "result": "pass"
+    }
+   ],
+   "key": "GA-HB44-2009"
+  },
+  {
+   "state": "GA",
+   "session": "2009-2010 Regular Session",
+   "year": "2009",
+   "identifier": "HR606",
+   "title": "General Assembly; Georgia Department of Transportation; develop plan for maglev train; express",
+   "role": "sponsor",
+   "date": "2009-03-12",
+   "url": "https://legiscan.com/GA/bill/HR606/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-HR606-2009"
+  },
+  {
+   "state": "GA",
+   "session": "2009-2010 Regular Session",
+   "year": "2009",
+   "identifier": "HR614",
+   "title": "Mills, Mr. Alex H.; recognize",
+   "role": "sponsor",
+   "date": "2009-03-10",
+   "url": "https://legiscan.com/GA/bill/HR614/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-HR614-2009"
+  },
+  {
+   "state": "GA",
+   "session": "2009-2010 Regular Session",
+   "year": "2009",
+   "identifier": "HR577",
+   "title": "Rafferty, Jax Gabriel; birth; celebrate",
+   "role": "sponsor",
+   "date": "2009-03-05",
+   "url": "https://legiscan.com/GA/bill/HR577/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-HR577-2009"
+  },
+  {
+   "state": "GA",
+   "session": "2009-2010 Regular Session",
+   "year": "2009",
+   "identifier": "HR500",
+   "title": "Bryant, Ms. Martha; commend",
+   "role": "sponsor",
+   "date": "2009-02-26",
+   "url": "https://legiscan.com/GA/bill/HR500/2009",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2009-02-26",
+     "motion": "House Vote #89 - Privileged Resolutions",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "GA-HR500-2009"
+  },
+  {
+   "state": "GA",
+   "session": "2009-2010 Regular Session",
+   "year": "2009",
+   "identifier": "HR470",
+   "title": "States' sovereignty; based on constitutional principles; affirm",
+   "role": "sponsor",
+   "date": "2009-02-25",
+   "url": "https://legiscan.com/GA/bill/HR470/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-HR470-2009"
+  },
+  {
+   "state": "GA",
+   "session": "2009-2010 Regular Session",
+   "year": "2009",
+   "identifier": "HB466",
+   "title": "State income tax; federal reserve banks in Georgia shall not be exempt; provide",
+   "role": "sponsor",
+   "date": "2009-02-18",
+   "url": "https://legiscan.com/GA/bill/HB466/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-HB466-2009"
+  },
+  {
+   "state": "GA",
+   "session": "2009-2010 Regular Session",
+   "year": "2009",
+   "identifier": "HR317",
+   "title": "Doug Ferguson Memorial Bridge; dedicate",
+   "role": "sponsor",
+   "date": "2009-02-18",
+   "url": "https://legiscan.com/GA/bill/HR317/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-HR317-2009"
+  },
+  {
+   "state": "GA",
+   "session": "2009-2010 Regular Session",
+   "year": "2009",
+   "identifier": "HB418",
+   "title": "Property owners' associations; suspension of lot owners' payment obligations; provide",
+   "role": "sponsor",
+   "date": "2009-02-17",
+   "url": "https://legiscan.com/GA/bill/HB418/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-HB418-2009"
+  },
+  {
+   "state": "GA",
+   "session": "2009-2010 Regular Session",
+   "year": "2009",
+   "identifier": "HB423",
+   "title": "State Board of Education; home study student; dual enrollment program; provide",
+   "role": "sponsor",
+   "date": "2009-02-17",
+   "url": "https://legiscan.com/GA/bill/HB423/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-HB423-2009"
+  },
+  {
+   "state": "GA",
+   "session": "2009-2010 Regular Session",
+   "year": "2009",
+   "identifier": "HB430",
+   "title": "Constitutional Tender Act; enact",
+   "role": "sponsor",
+   "date": "2009-02-17",
+   "url": "https://legiscan.com/GA/bill/HB430/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-HB430-2009"
+  },
+  {
+   "state": "GA",
+   "session": "2009-2010 Regular Session",
+   "year": "2009",
+   "identifier": "HB351",
+   "title": "Family-planning services; define certain terms; change certain provisions",
+   "role": "sponsor",
+   "date": "2009-02-10",
+   "url": "https://legiscan.com/GA/bill/HB351/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-HB351-2009"
+  },
+  {
+   "state": "GA",
+   "session": "2009-2010 Regular Session",
+   "year": "2009",
+   "identifier": "HB296",
+   "title": "Highway work zones; speeding; change certain provisions",
+   "role": "sponsor",
+   "date": "2009-02-05",
+   "url": "https://legiscan.com/GA/bill/HB296/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-HB296-2009"
+  },
+  {
+   "state": "GA",
+   "session": "2009-2010 Regular Session",
+   "year": "2009",
+   "identifier": "HB236",
+   "title": "Georgia Government Accountability Act; enact",
+   "role": "sponsor",
+   "date": "2009-02-02",
+   "url": "https://legiscan.com/GA/bill/HB236/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-HB236-2009"
+  },
+  {
+   "state": "GA",
+   "session": "2009-2010 Regular Session",
+   "year": "2009",
+   "identifier": "HB250",
+   "title": "Proposing amendments to state Constitution; hold a Convention; provisions",
+   "role": "sponsor",
+   "date": "2009-02-02",
+   "url": "https://legiscan.com/GA/bill/HB250/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-HB250-2009"
+  },
+  {
+   "state": "GA",
+   "session": "2009-2010 Regular Session",
+   "year": "2009",
+   "identifier": "HR187",
+   "title": "Home Education Day at the state capitol; Feb. 4, 2009; declare",
+   "role": "sponsor",
+   "date": "2009-02-02",
+   "url": "https://legiscan.com/GA/bill/HR187/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-HR187-2009"
+  },
+  {
+   "state": "GA",
+   "session": "2009-2010 Regular Session",
+   "year": "2009",
+   "identifier": "HR156",
+   "title": "Gratton, Edwin Howard (Buddy), Jr.; commend",
+   "role": "sponsor",
+   "date": "2009-01-28",
+   "url": "https://legiscan.com/GA/bill/HR156/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-HR156-2009"
+  },
+  {
+   "state": "GA",
+   "session": "2009-2010 Regular Session",
+   "year": "2009",
+   "identifier": "HR92",
+   "title": "Edwin Price Hamilton Memorial Bridge; dedicate",
+   "role": "sponsor",
+   "date": "2009-01-16",
+   "url": "https://legiscan.com/GA/bill/HR92/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-HR92-2009"
+  },
+  {
+   "state": "GA",
+   "session": "2009-2010 Regular Session",
+   "year": "2009",
+   "identifier": "HB61",
+   "title": "Sales and use tax; second motor fuel tax; change certain provisions",
+   "role": "sponsor",
+   "date": "2009-01-14",
+   "url": "https://legiscan.com/GA/bill/HB61/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-HB61-2009"
+  },
+  {
+   "state": "GA",
+   "session": "2009-2010 Regular Session",
+   "year": "2009",
+   "identifier": "HR27",
+   "title": "State and local taxes, fees, and property liens; abolish and prohibit; change provisions - CA",
+   "role": "sponsor",
+   "date": "2009-01-14",
+   "url": "https://legiscan.com/GA/bill/HR27/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-HR27-2009"
+  },
+  {
+   "state": "GA",
+   "session": "2009-2010 Regular Session",
+   "year": "2009",
+   "identifier": "HR32",
+   "title": "Governor; urged to proceed with leases for exploration and drilling for oil and natural gas off Georgia coast",
+   "role": "sponsor",
+   "date": "2009-01-14",
+   "url": "https://legiscan.com/GA/bill/HR32/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-HR32-2009"
+  },
+  {
+   "state": "GA",
+   "session": "2009-2010 Regular Session",
+   "year": "2009",
+   "identifier": "HR11",
+   "title": "Taxpayer Dividend Amendment of 2010; enact - CA",
+   "role": "sponsor",
+   "date": "2009-01-08",
+   "url": "https://legiscan.com/GA/bill/HR11/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-HR11-2009"
+  },
+  {
+   "state": "GA",
+   "session": "2009-2010 Regular Session",
+   "year": "2009",
+   "identifier": "HR12",
+   "title": "Eligibility to vote; verification of citizenship; provisions - CA",
+   "role": "sponsor",
+   "date": "2009-01-08",
+   "url": "https://legiscan.com/GA/bill/HR12/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-HR12-2009"
+  },
+  {
+   "state": "GA",
+   "session": "2009-2010 Regular Session",
+   "year": "2009",
+   "identifier": "HR10",
+   "title": "Joint Study Committee for Clean Energy Technology; create",
+   "role": "sponsor",
+   "date": "2009-01-06",
+   "url": "https://legiscan.com/GA/bill/HR10/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-HR10-2009"
+  },
+  {
+   "state": "GA",
+   "session": "2009-2010 Regular Session",
+   "year": "2009",
+   "identifier": "HB38",
+   "title": "Microchip Consent Act of 2009; enact",
+   "role": "sponsor",
+   "date": "2008-12-30",
+   "url": "https://legiscan.com/GA/bill/HB38/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-HB38-2009"
+  },
+  {
+   "state": "GA",
+   "session": "2009-2010 Regular Session",
+   "year": "2009",
+   "identifier": "HB31",
+   "title": "Motor vehicles; traffic-control signal monitoring devices; repeal provisions",
+   "role": "sponsor",
+   "date": "2008-12-09",
+   "url": "https://legiscan.com/GA/bill/HB31/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "GA-HB31-2009"
+  }
+ ]
+}

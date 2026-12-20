@@ -1,0 +1,136 @@
+{
+ "about": "Vote claims Claude linked to one federal bill and the record decided (scripts/claim-check.mjs), waiting for a person to approve them in the review desk (npm run review:desk); \"read\" lists the sentences already read, so none is read twice. Nothing here counts on the site until it is approved into data/record-claims.json.",
+ "built": "2026-12-06",
+ "items": [
+  {
+   "person": "adams",
+   "claim": "Alma voted for the Emmitt Till Anti-lynching Act and she will support efforts to oversee the Department of Justice (DOJ), ensuring that they’re enforcing federal hate crime laws and aggressively prosecuting white supremacist violence.",
+   "date": "2022-11-04",
+   "url": "https://web.archive.org/web/20221104215907/https://almaadamsforcongress.com/issues/",
+   "where": "Campaign website, 2022: Issues - Alma Adams, US Congress, North Carolina's 12th District",
+   "bill": "117-hr-55",
+   "named": "Emmitt Till Anti-lynching Act",
+   "titles": [
+    "Emmett Till Antilynching Act",
+    "Emmett Till Antilynching Act"
+   ],
+   "said": "Yea",
+   "record": {
+    "text": "Voted yes on suspend the rules and pass, as amended of H.R. 55 (117th Congress; House, February 28, 2022).",
+    "url": "https://voteview.com/rollcall/RH1170494",
+    "votes": [
+     {
+      "bill": "117-hr-55",
+      "chamber": "H",
+      "roll": 494,
+      "date": "2022-02-28",
+      "cast": "Yea",
+      "url": "https://voteview.com/rollcall/RH1170494"
+     }
+    ]
+   },
+   "matches": true,
+   "why": "Their final votes match what they said.",
+   "linkedBy": "claude",
+   "found": "2026-12-06"
+  },
+  {
+   "person": "aharris",
+   "claim": "That’s why I voted for major tax-reform that lowered taxes for most Maryland families, and supported efforts of Republicans in Maryland to make necessary state tax code changes.",
+   "date": "2018-10-23",
+   "url": "https://web.archive.org/web/20181023203758/https://www.andyharris.com/issues",
+   "where": "Campaign website, 2018: Andyharris | ISSUES",
+   "bill": "115-hr-1",
+   "named": "major tax-reform",
+   "titles": [
+    "An Act to provide for reconciliation pursuant to titles II and V of the concurrent resolution on the budget for fiscal year 2018.",
+    "Tax Cuts and Jobs Act"
+   ],
+   "said": "Yea",
+   "record": {
+    "text": "Voted yes on passage of H.R. 1 (115th Congress; House, November 16, 2017), and 2 more final votes on it the same way.",
+    "url": "https://voteview.com/rollcall/RH1150636",
+    "votes": [
+     {
+      "bill": "115-hr-1",
+      "chamber": "H",
+      "roll": 636,
+      "date": "2017-11-16",
+      "cast": "Yea",
+      "url": "https://voteview.com/rollcall/RH1150636"
+     },
+     {
+      "bill": "115-hr-1",
+      "chamber": "H",
+      "roll": 691,
+      "date": "2017-12-19",
+      "cast": "Yea",
+      "url": "https://voteview.com/rollcall/RH1150691"
+     },
+     {
+      "bill": "115-hr-1",
+      "chamber": "H",
+      "roll": 698,
+      "date": "2017-12-20",
+      "cast": "Yea",
+      "url": "https://voteview.com/rollcall/RH1150698"
+     }
+    ]
+   },
+   "matches": true,
+   "why": "Their final votes match what they said.",
+   "linkedBy": "claude",
+   "found": "2026-12-06"
+  }
+ ],
+ "read": {
+  "adams|https://web.archive.org/web/20221104215907/https://almaadamsforcongress.com/issues/|Alma voted for the Emmitt Till Anti-lynching Act and she will support efforts to oversee the Department of Justice (DOJ), ensuring that they’re enforcing federal hate crime laws and aggressively prosecuting white supremacist violence.": {
+   "at": "2026-12-06",
+   "why": "queued for review"
+  },
+  "aguilar|https://web.archive.org/web/20161029050239/http://www.peteaguilar.com/plans/protecting-our-seniors|I have voted against Republican efforts that would turn Medicare into a voucher program, which would force seniors to shop for health insurance on the private market and pay thousands more in out-of-pocket expenses for the same level of coverage.": {
+   "at": "2026-12-06",
+   "why": "not a claim about their own vote on one bill in Congress: Republican efforts on Medicare across budget votes, not one bill"
+  },
+  "aharris|https://web.archive.org/web/20181023203758/https://www.andyharris.com/issues|That’s why I voted for major tax-reform that lowered taxes for most Maryland families, and supported efforts of Republicans in Maryland to make necessary state tax code changes.": {
+   "at": "2026-12-06",
+   "why": "queued for review"
+  },
+  "amo|https://www.govinfo.gov/content/pkg/CREC-2026-03-05/html/CREC-2026-03-05-pt1-PgH2454-5.htm|I have voted yes on the War Powers Resolution to stop Trump from further destabilizing the Middle East, to prevent more casualties, and to stop this madness.": {
+   "at": "2026-12-06",
+   "why": "not a claim about their own vote on one bill in Congress: which War Powers Resolution it was isn't clear from the sentence"
+  },
+  "amodei|https://web.archive.org/web/20221108094422/https://amodeifornevada.com/|I’m proud to represent Nevada’s 2nd Congressional District and call Nevada my life-long home, and I’m committed to improving the lives of my constituents by solving issues the old-fashioned way – listening to the concerns of the Nevadans I serve, keeping an open dialogue, and always explaining why I voted the way I did.": {
+   "at": "2026-12-06",
+   "why": "not a claim about their own vote on one bill in Congress: not a claim about a vote"
+  },
+  "asmith|https://web.archive.org/web/20261103034805/https://joinadrian.com/issues/|In Congress, Adrian voted to finish the wall, increase funding for the Border Patrol to stop illegal immigration and drugs, remove illegal immigrants from the census, and ensure only U.S. citizens can vote.": {
+   "at": "2026-12-06",
+   "why": "not a claim about their own vote on one bill in Congress: several bills in one sentence"
+  },
+  "auchincloss|https://web.archive.org/web/20221107141450/https://www.jakeforma.com/|On the city council, I voted with Green Newton priorities 100% of the time.": {
+   "at": "2026-12-06",
+   "why": "not a claim about their own vote on one bill in Congress: a city council vote"
+  },
+  "babin|https://web.archive.org/web/20181105164029/http://babinforcongress.com/|I have also consistently voted to cut off taxpayer funding for Planned Parenthood – the largest abortion provider in the nation.": {
+   "at": "2026-12-06",
+   "why": "not a claim about their own vote on one bill in Congress: many votes, not one bill"
+  },
+  "balderson|https://web.archive.org/web/20181028055547/https://baldersonforcongress.com/|In the State Senate, Troy voted to cut taxes by $5 billion, eliminate Ohio’s staggering deficit, and replenish the rainy-day fund, all without raising taxes.": {
+   "at": "2026-12-06",
+   "why": "not a claim about their own vote on one bill in Congress: a state senate vote"
+  },
+  "barr|https://web.archive.org/web/20261101021830/https://barrforsenate.com/issues/|Andy voted for the largest border security bill in history that sent record resources to the Department of Homeland Security (DHS) to seal our border in 2025.": {
+   "at": "2026-12-06",
+   "why": "\"the largest border security bill in history\" doesn't share a word with 119-hr-1's titles (An act to provide for reconciliation pursuant to title II of H. Con. Res. 14.; FEHB Protection Act of 2025): the link may be wrong"
+  },
+  "bell|https://web.archive.org/web/20261103133635/https://www.bell4mo.com/issues/|Wesley voted against gutting Medicaid, and has been one of the loudest voices in Congress demanding that these dangerous cuts be reversed.": {
+   "at": "2026-12-06",
+   "why": "\"gutting Medicaid\" doesn't share a word with 119-hr-1's titles (An act to provide for reconciliation pursuant to title II of H. Con. Res. 14.; FEHB Protection Act of 2025): the link may be wrong"
+  },
+  "benitezthompson|https://web.archive.org/web/20261103232345/https://electteresa.com/policy/|I have been fighting for quality health care for a long time: I voted to create public-option healthcare program, which covers 10,000 people through the Battle Born State Plan; made sure you can’t be charged out of pocket cost for contraception and extended the period of time you can get a prescription for contraception; voted for measures to address Nevada’s high maternal mortality rates; and voted for a package of legislation to create transparency in drug pricing.": {
+   "at": "2026-12-06",
+   "why": "not a claim about their own vote on one bill in Congress: state legislature votes"
+  }
+ }
+}

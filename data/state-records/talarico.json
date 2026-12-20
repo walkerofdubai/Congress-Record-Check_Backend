@@ -2,10 +2,10 @@
  "about": "The state legislature bills this person sponsored or cosponsored, with their votes on them, from Open States and LegiScan as the local refresh collected them, and (with --legiscan, since Dec. 2, 2026) the other bills on the issue questions they voted on (role null), with the votes that decided them. Written by npm run state:export (scripts/export-state-records.mjs); matched to the alignment questions with npm run state:acts.",
  "person": "talarico",
  "name": "James Talarico",
- "built": "2026-12-03",
+ "built": "2026-12-11",
  "counts": {
-  "bills": 1379,
-  "votes": 1260
+  "bills": 1567,
+  "votes": 1460
  },
  "bills": [
   {
@@ -493,6 +493,340 @@
   },
   {
    "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 14",
+   "title": "Relating to support for the development of the nuclear energy industry.",
+   "role": null,
+   "date": "2025-05-30",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB14",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-04-23",
+     "motion": "Read 3rd time RV#371",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2025-05-30",
+     "motion": "House concurs in Senate amendment(s) RV#4096",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB14-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 149",
+   "title": "Relating to regulation of the use of artificial intelligence systems in this state; providing civil penalties.",
+   "role": null,
+   "date": "2025-05-30",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB149",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-30",
+     "motion": "House concurs in Senate amendment(s) RV#4059",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB149-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 2854",
+   "title": "Relating to the required approval of certain hospital visits as a condition of release on parole or to mandatory supervision for certain releasees and to the hospital's liability for damages resulting from those visits.",
+   "role": null,
+   "date": "2025-05-30",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB2854",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-15",
+     "motion": "Read 3rd time RV#2692",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2025-05-30",
+     "motion": "House concurs in Senate amendment(s) RV#4061",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2025-05-30",
+     "motion": "House concurs in Senate amendment(s) RV#4081",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB2854-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 5658",
+   "title": "Relating to the creation of the Craver Ranch Municipal Management District No. 1; providing authority to issue bonds; providing authority to impose assessments and fees; granting a limited power of eminent domain.",
+   "role": null,
+   "date": "2025-05-30",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB5658",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-07",
+     "motion": "Read 3rd time RV#1573",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2025-05-30",
+     "motion": "House concurs in Senate amendment(s) RV#4075",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB5658-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 5666",
+   "title": "Relating to the creation of the Fenske Road Municipal Utility District of Harris County; granting a limited power of eminent domain; providing authority to issue bonds; providing authority to impose assessments, fees, and taxes.",
+   "role": null,
+   "date": "2025-05-30",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB5666",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-07",
+     "motion": "Read 3rd time RV#1573",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2025-05-30",
+     "motion": "House concurs in Senate amendment(s) RV#4072",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB5666-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 5677",
+   "title": "Relating to the creation of the Pura Vida Municipal Management District No. 1; providing authority to issue bonds; providing authority to impose assessments, fees, and taxes; granting a limited power of eminent domain.",
+   "role": null,
+   "date": "2025-05-30",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB5677",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-30",
+     "motion": "House concurs in Senate amendment(s) RV#4076",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB5677-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 5682",
+   "title": "Relating to the creation of the Colmena Ranch Municipal Management District No. 1; granting a limited power of eminent domain; providing authority to issue bonds; providing authority to impose assessments and fees.",
+   "role": null,
+   "date": "2025-05-30",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB5682",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-30",
+     "motion": "House concurs in Senate amendment(s) RV#4082",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB5682-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 100",
+   "title": "Relating to the purchase, adoption, and use of instructional materials by public schools.",
+   "role": null,
+   "date": "2025-05-29",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-04-16",
+     "motion": "Read 3rd time RV#218",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2025-05-29",
+     "motion": "House concurs in Senate amendment(s) RV#4040",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB100-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 2038",
+   "title": "Relating to the issuance by the Texas Medical Board of certain licenses to practice medicine and the authority of an insured to select certain license holders under the insured's health policy; requiring an occupational license; authorizing fees.",
+   "role": null,
+   "date": "2025-05-29",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB2038",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-06",
+     "motion": "Read 3rd time RV#1404",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2025-05-29",
+     "motion": "House concurs in Senate amendment(s) RV#4025",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB2038-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 24",
+   "title": "Relating to procedures for changes to a zoning regulation or district boundary.",
+   "role": null,
+   "date": "2025-05-29",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB24",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-29",
+     "motion": "House concurs in Senate amendment(s) RV#4016",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB24-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 2853",
+   "title": "Relating to student union building fees at The University of Texas at El Paso.",
+   "role": null,
+   "date": "2025-05-29",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB2853",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-29",
+     "motion": "House concurs in Senate amendment(s) RV#4037",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB2853-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 3966",
+   "title": "Relating to requiring owners or operators of commercial passenger bus services to provide certain notifications to residents concerning operations.",
+   "role": null,
+   "date": "2025-05-29",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB3966",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-15",
+     "motion": "Read 3rd time RV#2637",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2025-05-29",
+     "motion": "House concurs in Senate amendment(s) RV#4022",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB3966-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 5680",
+   "title": "Relating to the creation of the Bayou Belle Municipal Management District No. 1; granting a limited power of eminent domain; providing authority to issue bonds; providing authority to impose assessments, fees, and taxes.",
+   "role": null,
+   "date": "2025-05-29",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB5680",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-29",
+     "motion": "House concurs in Senate amendment(s) RV#4021",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB5680-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 783",
+   "title": "Relating to civil liability for online impersonation.",
+   "role": null,
+   "date": "2025-05-29",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB783",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-08",
+     "motion": "Read 3rd time RV#1807",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2025-05-29",
+     "motion": "House concurs in Senate amendment(s) RV#4030",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB783-2025"
+  },
+  {
+   "state": "TX",
    "session": "89R",
    "year": "2025",
    "identifier": "HB 21",
@@ -629,6 +963,46 @@
   },
   {
    "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "SB 1242",
+   "title": "Relating to the acquisition of land and facilities by the Texas State Technical College System.",
+   "role": null,
+   "date": "2025-05-27",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB1242",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-27",
+     "motion": "Read 3rd time RV#3677",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-SB1242-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "SB 1343",
+   "title": "Relating to the notice requirements of a data broker registration statement and Internet website.",
+   "role": null,
+   "date": "2025-05-27",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB1343",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-27",
+     "motion": "Read 3rd time RV#3678",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-SB1343-2025"
+  },
+  {
+   "state": "TX",
    "session": "89R",
    "year": "2025",
    "identifier": "SB 455",
@@ -649,6 +1023,26 @@
   },
   {
    "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "SB 546",
+   "title": "Relating to seat belts on buses that transport children.",
+   "role": null,
+   "date": "2025-05-27",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB546",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-27",
+     "motion": "Read 3rd time RV#3665",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-SB546-2025"
+  },
+  {
+   "state": "TX",
    "session": "89R",
    "year": "2025",
    "identifier": "SB 2857",
@@ -662,6 +1056,66 @@
   },
   {
    "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "SB 12",
+   "title": "Relating to parental rights in public education, to certain public school requirements and prohibitions regarding instruction, diversity, equity, and inclusion duties, and social transitioning, and to student clubs at public schools.",
+   "role": null,
+   "date": "2025-05-25",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB12",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-25",
+     "motion": "Read 3rd time RV#3506",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-SB12-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "SB 261",
+   "title": "Relating to a prohibition on the offering for sale and the sale of cell-cultured protein for human consumption; providing civil and criminal penalties.",
+   "role": null,
+   "date": "2025-05-25",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB261",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-25",
+     "motion": "Read 3rd time RV#3505",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-SB261-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "SB 8",
+   "title": "Relating to agreements between certain sheriffs and the United States Immigration and Customs Enforcement to enforce federal immigration law and a grant program to cover the costs of implementing those agreements.",
+   "role": null,
+   "date": "2025-05-25",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB8",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-25",
+     "motion": "Read 3rd time RV#3502",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-SB8-2025"
+  },
+  {
+   "state": "TX",
    "session": "89R",
    "year": "2025",
    "identifier": "HR 1028",
@@ -672,6 +1126,132 @@
    "source": "Open States",
    "votes": [],
    "key": "TX-HR1028-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "SB 1398",
+   "title": "Relating to certain procedures in a suit affecting the parent-child relationship for a child placed in the conservatorship of the Department of Family and Protective Services and the provision of family preservation services and community-based foster care.",
+   "role": null,
+   "date": "2025-05-24",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB1398",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-24",
+     "motion": "Read 3rd time RV#3455",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-SB1398-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "SB 1453",
+   "title": "Relating to the current debt rate and tax rate of a taxing unit for ad valorem tax purposes.",
+   "role": null,
+   "date": "2025-05-24",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB1453",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-24",
+     "motion": "Read 3rd time RV#3453",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-SB1453-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "SB 1723",
+   "title": "Relating to rapid DNA analysis by certain law enforcement agencies, the establishment of a related pilot program, and the content of certain DNA databases.",
+   "role": null,
+   "date": "2025-05-24",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB1723",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-24",
+     "motion": "Read 3rd time RV#3461",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-SB1723-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "SB 1862",
+   "title": "Relating to interstate notification by the voter registrar of certain applicants for voter registration.",
+   "role": null,
+   "date": "2025-05-24",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB1862",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-24",
+     "motion": "Read 3rd time RV#3451",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-SB1862-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "SB 777",
+   "title": "Relating to compensation and employment condition standards by municipal charter or collective bargaining agreement and to impasse resolution in collective bargaining with certain political subdivisions.",
+   "role": null,
+   "date": "2025-05-24",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB777",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-24",
+     "motion": "Read 3rd time RV#3447",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-SB777-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 4238",
+   "title": "Relating to the collection of consumer debt incurred by certain individuals as a result of identity theft.",
+   "role": null,
+   "date": "2025-05-23",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB4238",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-04-30",
+     "motion": "Read 3rd time RV#1059",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2025-05-23",
+     "motion": "House concurs in Senate amendment(s) RV#3429",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB4238-2025"
   },
   {
    "state": "TX",
@@ -707,6 +1287,386 @@
   },
   {
    "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "SB 1278",
+   "title": "Relating to an affirmative defense to prosecution for victims of trafficking of persons or compelling prostitution.",
+   "role": null,
+   "date": "2025-05-23",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB1278",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-23",
+     "motion": "Read 3rd time RV#3356",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-SB1278-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "SB 1401",
+   "title": "Relating to the creation of the Texas Mental Health Profession Pipeline Program by the Texas Higher Education Coordinating Board.",
+   "role": null,
+   "date": "2025-05-23",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB1401",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-23",
+     "motion": "Read 3rd time RV#3326",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-SB1401-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "SB 1470",
+   "title": "Relating to requiring the Department of Public Safety to share data for the purpose of maintaining the statewide voter registration list.",
+   "role": null,
+   "date": "2025-05-23",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB1470",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-23",
+     "motion": "Read 3rd time RV#3337",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-SB1470-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "SB 1498",
+   "title": "Relating to civil asset forfeiture of digital currency or other similar property.",
+   "role": null,
+   "date": "2025-05-23",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB1498",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-23",
+     "motion": "Read 3rd time RV#3338",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-SB1498-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "SB 1574",
+   "title": "Relating to a centers of excellence program developed by the Texas Judicial Council for certain justices and judges.",
+   "role": null,
+   "date": "2025-05-23",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB1574",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-23",
+     "motion": "Read 3rd time RV#3352",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-SB1574-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "SB 1737",
+   "title": "Relating to service retirement benefits payable by the Employees Retirement System of Texas to certain law enforcement officers and custodial officers.",
+   "role": null,
+   "date": "2025-05-23",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB1737",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-23",
+     "motion": "Read 3rd time RV#3347",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-SB1737-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "SB 2069",
+   "title": "Relating to the establishment of a work group to conduct a study on the feasibility of implementing an acute psychiatric bed registry.",
+   "role": null,
+   "date": "2025-05-23",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB2069",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-23",
+     "motion": "Read 3rd time RV#3346",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-SB2069-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "SB 2078",
+   "title": "Relating to the regulation of composting in certain counties; authorizing a civil penalty.",
+   "role": null,
+   "date": "2025-05-23",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB2078",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-23",
+     "motion": "Read 3rd time RV#3345",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-SB2078-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "SB 2127",
+   "title": "Relating to the assignment of certain retired and former justices and judges.",
+   "role": null,
+   "date": "2025-05-23",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB2127",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-23",
+     "motion": "Read 3rd time RV#3353",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-SB2127-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "SB 2569",
+   "title": "Relating to the reporting requirement for certain law enforcement agencies regarding the agencies' use or operation of an unmanned aircraft.",
+   "role": null,
+   "date": "2025-05-23",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB2569",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-23",
+     "motion": "Read 3rd time RV#3368",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-SB2569-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "SB 2580",
+   "title": "Relating to the definition of a designated law enforcement office or agency for purposes of certain laws governing the installation and use of tracking equipment and access to certain communications.",
+   "role": null,
+   "date": "2025-05-23",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB2580",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-23",
+     "motion": "Read 3rd time RV#3367",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-SB2580-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "SB 2570",
+   "title": "Relating to a legal justification for the use of force with a less-lethal force weapon by a correctional facility guard or a peace officer.",
+   "role": null,
+   "date": "2025-05-22",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB2570",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-22",
+     "motion": "Read 3rd time RV#3210",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-SB2570-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "SB 33",
+   "title": "Relating to certain prohibited transactions and logistical support between a governmental entity and an abortion assistance entity or abortion provider for the procurement of an abortion or related services.",
+   "role": null,
+   "date": "2025-05-22",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB33",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-22",
+     "motion": "Read 3rd time RV#3195",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-SB33-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 5655",
+   "title": "Relating to the creation of the Fort Bend County Water Control and Improvement District No. 13; granting a limited power of eminent domain; providing authority to issue bonds; providing authority to impose assessments, fees, and taxes.",
+   "role": null,
+   "date": "2025-05-21",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB5655",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-21",
+     "motion": "Read 3rd time RV#3115",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB5655-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "SB 1371",
+   "title": "Relating to the operation of certain metropolitan transit authorities.",
+   "role": null,
+   "date": "2025-05-21",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB1371",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-21",
+     "motion": "Read 3rd time RV#3157",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-SB1371-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "SB 1535",
+   "title": "Relating to the establishment by the Texas Workforce Commission of an advanced nuclear energy workforce development program.",
+   "role": null,
+   "date": "2025-05-21",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB1535",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-21",
+     "motion": "Read 3rd time RV#3131",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-SB1535-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "SB 21",
+   "title": "Relating to the establishment and administration of the Texas Strategic Bitcoin Reserve for the purpose of investing in cryptocurrency and the investment authority of the comptroller of public accounts over the reserve and certain other state funds.",
+   "role": null,
+   "date": "2025-05-21",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB21",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-21",
+     "motion": "Read 3rd time RV#3153",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-SB21-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "SB 896",
+   "title": "Relating to the enrollment period for newborns under certain health benefit plans.",
+   "role": null,
+   "date": "2025-05-21",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB896",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-21",
+     "motion": "Read 3rd time RV#3144",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-SB896-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "SB 991",
+   "title": "Relating to the inclusion of chronically absent and truant students as students at risk of dropping out of school and the collection and reporting of data regarding those students.",
+   "role": null,
+   "date": "2025-05-21",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB991",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-21",
+     "motion": "Read 3rd time RV#3151",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-SB991-2025"
+  },
+  {
+   "state": "TX",
    "session": "89R",
    "year": "2025",
    "identifier": "SJR 34",
@@ -724,6 +1684,198 @@
     }
    ],
    "key": "TX-SJR34-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 109",
+   "title": "Relating to the construction, expansion, and operation of certain inpatient mental health facilities and the designation of residential treatment facilities for certain juveniles.",
+   "role": null,
+   "date": "2025-05-20",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB109",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-04-29",
+     "motion": "Read 3rd time RV#748",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2025-05-20",
+     "motion": "House concurs in Senate amendment(s) RV#3112",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB109-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "SB 1239",
+   "title": "Relating to choice of law and assignment or acquisition of claims and demands in connection with certificated and uncertificated securities.",
+   "role": null,
+   "date": "2025-05-20",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB1239",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-20",
+     "motion": "Read 3rd time RV#3035",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-SB1239-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "SB 207",
+   "title": "Relating to excused absences from public school for certain students to attend mental health care appointments.",
+   "role": null,
+   "date": "2025-05-20",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB207",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-20",
+     "motion": "Read 3rd time RV#3025",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-SB207-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "SB 2143",
+   "title": "Relating to the authority of a county to commission certain individuals as peace officers and establish certain law enforcement agencies.",
+   "role": null,
+   "date": "2025-05-20",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB2143",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-20",
+     "motion": "Read 3rd time RV#3032",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-SB2143-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "SB 493",
+   "title": "Relating to protection of certain disclosures and communications by pharmacists and pharmacies regarding prescription drug benefits.",
+   "role": null,
+   "date": "2025-05-20",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB493",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-20",
+     "motion": "Read 3rd time RV#3042",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-SB493-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "SB 687",
+   "title": "Relating to liability for land surveying services in or in connection with certain construction or services contracts.",
+   "role": null,
+   "date": "2025-05-20",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB687",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-20",
+     "motion": "Read 3rd time RV#3004",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-SB687-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "SB 843",
+   "title": "Relating to a Texas Education Agency database of school district and open-enrollment charter school bonds, taxes, and bond-related projects.",
+   "role": null,
+   "date": "2025-05-20",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB843",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-20",
+     "motion": "Read 3rd time RV#3015",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-SB843-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "SB 958",
+   "title": "Relating to the eligibility of certain victims of trafficking of persons or compelling prostitution for an order of nondisclosure of criminal history record information.",
+   "role": null,
+   "date": "2025-05-20",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB958",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-20",
+     "motion": "Read 3rd time RV#3047",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-SB958-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 142",
+   "title": "Relating to the Health and Human Services Commission's office of inspector general, the review of certain Medicaid claims, and the recovery of certain overpayments under Medicaid.",
+   "role": null,
+   "date": "2025-05-19",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB142",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-04-16",
+     "motion": "Read 3rd time RV#224",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2025-05-19",
+     "motion": "House concurs in Senate amendment(s) RV#2991",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB142-2025"
   },
   {
    "state": "TX",
@@ -747,6 +1899,226 @@
   },
   {
    "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 115",
+   "title": "Relating to postconviction applications for a writ of habeas corpus.",
+   "role": null,
+   "date": "2025-05-15",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB115",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-15",
+     "motion": "Read 3rd time RV#2625",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB115-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 2868",
+   "title": "Relating to the consideration of the proportion of long-term debt and equity capitalization in establishing the rates of certain electric utilities.",
+   "role": null,
+   "date": "2025-05-15",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB2868",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-15",
+     "motion": "Read 3rd time RV#2626",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB2868-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 4233",
+   "title": "Relating to reporting and auditing requirements for digital asset service providers.",
+   "role": null,
+   "date": "2025-05-15",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB4233",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-15",
+     "motion": "Read 3rd time RV#2687",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB4233-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 4271",
+   "title": "Relating to public meetings held by the Texas Commission on Environmental Quality on requests for authorization to operate a composting facility.",
+   "role": null,
+   "date": "2025-05-15",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB4271",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-15",
+     "motion": "Read 3rd time RV#2678",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB4271-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 4518",
+   "title": "Relating to the formation of decentralized unincorporated nonprofit associations and the use of distributed ledger or blockchain technology for certain business purposes; authorizing fees.",
+   "role": null,
+   "date": "2025-05-15",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB4518",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-15",
+     "motion": "Read 3rd time RV#2643",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB4518-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 4535",
+   "title": "Relating to COVID-19 vaccine administration requirements.",
+   "role": null,
+   "date": "2025-05-15",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB4535",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-15",
+     "motion": "Read 3rd time RV#2611",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB4535-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 4879",
+   "title": "Relating to the creation of a grant program to assist local law enforcement agencies in testing certain substances suspected of containing delta-9 tetrahydrocannabinol.",
+   "role": null,
+   "date": "2025-05-15",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB4879",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-15",
+     "motion": "Read 3rd time RV#2629",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB4879-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 5228",
+   "title": "Relating to the collection of certain incident-based data reported to the Texas Commission on Law Enforcement.",
+   "role": null,
+   "date": "2025-05-15",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB5228",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-15",
+     "motion": "Read 3rd time RV#2657",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB5228-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 5678",
+   "title": "Relating to the creation of the Rivers Market Place Municipal Management District; providing authority to issue bonds; providing authority to impose assessments, fees, and taxes; granting a limited power of eminent domain.",
+   "role": null,
+   "date": "2025-05-15",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB5678",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-15",
+     "motion": "Read 3rd time RV#2633",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB5678-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "SB 1265",
+   "title": "Relating to certain duties of the Texas Workforce Commission with respect to child-care resources.",
+   "role": null,
+   "date": "2025-05-15",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB1265",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-15",
+     "motion": "Read 3rd time RV#2598",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-SB1265-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "SB 462",
+   "title": "Relating to establishing a child-care services waiting list priority for the children of certain child-care workers.",
+   "role": null,
+   "date": "2025-05-15",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB462",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-15",
+     "motion": "Read 3rd time RV#2605",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-SB462-2025"
+  },
+  {
+   "state": "TX",
    "session": "89R",
    "year": "2025",
    "identifier": "SJR 3",
@@ -764,6 +2136,26 @@
     }
    ],
    "key": "TX-SJR3-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 1142",
+   "title": "Relating to coverage for mental health conditions and substance use disorders under certain governmental health benefit plans.",
+   "role": null,
+   "date": "2025-05-14",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB1142",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-14",
+     "motion": "Read 3rd time RV#2471",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB1142-2025"
   },
   {
    "state": "TX",
@@ -852,6 +2244,46 @@
   },
   {
    "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 1586",
+   "title": "Relating to an exemption from required immunizations for school enrollment.",
+   "role": null,
+   "date": "2025-05-14",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB1586",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-14",
+     "motion": "Read 3rd time RV#2465",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB1586-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 1621",
+   "title": "Relating to a matching grant program for technological enhancements at hospitals providing mental health care services.",
+   "role": null,
+   "date": "2025-05-14",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB1621",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-14",
+     "motion": "Read 3rd time RV#2473",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB1621-2025"
+  },
+  {
+   "state": "TX",
    "session": "89R",
    "year": "2025",
    "identifier": "HB 168",
@@ -878,6 +2310,26 @@
   },
   {
    "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 3420",
+   "title": "Relating to certain mental health policies and services for peace officers, fire fighters, and telecommunicators.",
+   "role": null,
+   "date": "2025-05-14",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB3420",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-14",
+     "motion": "Read 3rd time RV#2450",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB3420-2025"
+  },
+  {
+   "state": "TX",
    "session": "89R",
    "year": "2025",
    "identifier": "HB 4442",
@@ -891,6 +2343,46 @@
   },
   {
    "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 4611",
+   "title": "Relating to certain voluntary registries in relation to the adoption of or the termination of parental rights regarding a child.",
+   "role": null,
+   "date": "2025-05-14",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB4611",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-14",
+     "motion": "Read 3rd time RV#2435",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB4611-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 4687",
+   "title": "Relating to the applicability of certain immunity and liability laws to certain charter school campuses or programs.",
+   "role": null,
+   "date": "2025-05-14",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB4687",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-14",
+     "motion": "Read 3rd time RV#2447",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB4687-2025"
+  },
+  {
+   "state": "TX",
    "session": "89R",
    "year": "2025",
    "identifier": "HJR 112",
@@ -901,6 +2393,106 @@
    "source": "Open States",
    "votes": [],
    "key": "TX-HJR112-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "SB 2306",
+   "title": "Relating to the provision of adoption cost information by a licensed child-placing agency.",
+   "role": null,
+   "date": "2025-05-14",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB2306",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-14",
+     "motion": "Read 3rd time RV#2424",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-SB2306-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "SB 617",
+   "title": "Relating to hearing and public notice requirements regarding the conversion by a municipality of certain properties to house homeless individuals.",
+   "role": null,
+   "date": "2025-05-14",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB617",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-14",
+     "motion": "Read 3rd time RV#2422",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-SB617-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 1896",
+   "title": "Relating to a mental health leave policy for certain public safety employees.",
+   "role": null,
+   "date": "2025-05-13",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB1896",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-13",
+     "motion": "Read 3rd time RV#2274",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB1896-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 214",
+   "title": "Relating to the prosecution of certain criminal offenses regarding the acquisition of firearms, firearm and ammunition smuggling, and terrorism.",
+   "role": null,
+   "date": "2025-05-13",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB214",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-13",
+     "motion": "Read 3rd time RV#2289",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB214-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 2713",
+   "title": "Relating to the repeal of a municipal civil service system for firefighters and police officers in certain municipalities.",
+   "role": null,
+   "date": "2025-05-13",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB2713",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-13",
+     "motion": "Read 3rd time RV#2306",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB2713-2025"
   },
   {
    "state": "TX",
@@ -930,6 +2522,46 @@
   },
   {
    "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 3053",
+   "title": "Relating to municipal and county firearm buyback programs.",
+   "role": null,
+   "date": "2025-05-13",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB3053",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-13",
+     "motion": "Read 3rd time RV#2266",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB3053-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 3151",
+   "title": "Relating to expedited credentialing of certain federally qualified health center providers by Medicaid managed care organizations.",
+   "role": null,
+   "date": "2025-05-13",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB3151",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-13",
+     "motion": "Read 3rd time RV#2283",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB3151-2025"
+  },
+  {
+   "state": "TX",
    "session": "89R",
    "year": "2025",
    "identifier": "HB 3312",
@@ -940,6 +2572,86 @@
    "source": "Open States",
    "votes": [],
    "key": "TX-HB3312-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 46",
+   "title": "Relating to the medical use of low-THC cannabis under and the administration of the Texas Compassionate-Use Program; requiring registration.",
+   "role": null,
+   "date": "2025-05-13",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB46",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-13",
+     "motion": "Read 3rd time RV#2257",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB46-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 4995",
+   "title": "Relating to the carrying of handguns by tactical medical professionals while on duty providing support to tactical units of law enforcement agencies.",
+   "role": null,
+   "date": "2025-05-13",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB4995",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-13",
+     "motion": "Read 3rd time RV#2308",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB4995-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "SB 2308",
+   "title": "Relating to the establishment of a consortium to conduct United States Food and Drug Administration's drug development clinical trials with ibogaine to secure the administration's approval of the medication's use for treatment of opioid use disorder, co-occurring substance use disorder, and any other neurological or mental health conditions for which ibogaine demonstrates efficacy and to the administration of that treatment.",
+   "role": null,
+   "date": "2025-05-13",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB2308",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-13",
+     "motion": "Read 3rd time RV#2324",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-SB2308-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 2761",
+   "title": "Relating to the prosecution of the offenses of trafficking of persons, continuous trafficking of persons, and compelling prostitution.",
+   "role": null,
+   "date": "2025-05-12",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB2761",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-12",
+     "motion": "Read 3rd time RV#2131",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB2761-2025"
   },
   {
    "state": "TX",
@@ -963,6 +2675,86 @@
   },
   {
    "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 3984",
+   "title": "Relating to the review of claims and recovery of overpayments by Medicaid recovery audit contractors.",
+   "role": null,
+   "date": "2025-05-12",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB3984",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-12",
+     "motion": "Read 3rd time RV#2148",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB3984-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 4506",
+   "title": "Relating to electronic delivery of notice for certain municipal zoning changes.",
+   "role": null,
+   "date": "2025-05-12",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB4506",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-12",
+     "motion": "Read 3rd time RV#2127",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB4506-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 4903",
+   "title": "Relating to the establishment of the Quad-Agency Child Care Initiative and the Quad-Agency Child Care Initiative Commission.",
+   "role": null,
+   "date": "2025-05-12",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB4903",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-12",
+     "motion": "Read 3rd time RV#2140",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB4903-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "SB 1257",
+   "title": "Relating to required health benefit plan coverage for gender transition adverse effects and reversals.",
+   "role": null,
+   "date": "2025-05-12",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB1257",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-12",
+     "motion": "Read 3rd time RV#2153",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-SB1257-2025"
+  },
+  {
+   "state": "TX",
    "session": "89R",
    "year": "2025",
    "identifier": "HB 1044",
@@ -973,6 +2765,206 @@
    "source": "Open States",
    "votes": [],
    "key": "TX-HB1044-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 1837",
+   "title": "Relating to the enforcement and prevention of offenses involving the manufacture or delivery of controlled substances listed in Penalty Group 1 or 1-B, law enforcement officer safety in handling those substances, and the manufacture and proper use of opioid antagonists.",
+   "role": null,
+   "date": "2025-05-10",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB1837",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-10",
+     "motion": "Read 3rd time RV#1994",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB1837-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 2271",
+   "title": "Relating to collecting and sharing capacity and enrollment information for certain day-care centers.",
+   "role": null,
+   "date": "2025-05-10",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB2271",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-10",
+     "motion": "Read 3rd time RV#1995",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB2271-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 2294",
+   "title": "Relating to reimbursement rates for child-care providers participating in the Texas Rising Star Program.",
+   "role": null,
+   "date": "2025-05-10",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB2294",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-10",
+     "motion": "Read 3rd time RV#1991",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB2294-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 3462",
+   "title": "Relating to the use or purchase or other acquisition of property under the Public Property Finance Act.",
+   "role": null,
+   "date": "2025-05-10",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB3462",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-10",
+     "motion": "Read 3rd time RV#2007",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB3462-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 5651",
+   "title": "Relating to the creation of the Montgomery County Water Control and Improvement District No. 7; granting a limited power of eminent domain; providing authority to issue bonds; providing authority to impose assessments, fees, and taxes.",
+   "role": null,
+   "date": "2025-05-10",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB5651",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-10",
+     "motion": "Read 3rd time RV#1985",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB5651-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 5670",
+   "title": "Relating to the creation of the Montgomery County Municipal Utility District No. 259; granting a limited power of eminent domain; providing authority to issue bonds; providing authority to impose assessments, fees, and taxes.",
+   "role": null,
+   "date": "2025-05-10",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB5670",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-10",
+     "motion": "Read 3rd time RV#1985",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB5670-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 5674",
+   "title": "Relating to the creation of the River Ranch Municipal Utility District No. 1; granting a limited power of eminent domain; providing authority to issue bonds; providing authority to impose assessments, fees, and taxes.",
+   "role": null,
+   "date": "2025-05-10",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB5674",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-10",
+     "motion": "Read 3rd time RV#1985",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB5674-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 5676",
+   "title": "Relating to the eminent domain authority of the Williamson County Municipal Utility District No. 40.",
+   "role": null,
+   "date": "2025-05-10",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB5676",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-10",
+     "motion": "Read 3rd time RV#1985",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB5676-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 5679",
+   "title": "Relating to the creation of the Hills of Walnut Creek Municipal Utility District of Parker County; granting a limited power of eminent domain; providing authority to issue bonds; providing authority to impose assessments, fees, and taxes.",
+   "role": null,
+   "date": "2025-05-10",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB5679",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-10",
+     "motion": "Read 3rd time RV#1985",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB5679-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 5688",
+   "title": "Relating to the creation of the San Benito Municipal Utility District No. 1; granting a limited power of eminent domain; providing authority to issue bonds; providing authority to impose assessments, fees, and taxes.",
+   "role": null,
+   "date": "2025-05-10",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB5688",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-10",
+     "motion": "Read 3rd time RV#1985",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB5688-2025"
   },
   {
    "state": "TX",
@@ -1041,6 +3033,26 @@
   },
   {
    "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "SB 1349",
+   "title": "Relating to creating the criminal offenses of transnational repression and unauthorized enforcement of foreign law and to a study and law enforcement training regarding transnational repression.",
+   "role": null,
+   "date": "2025-05-09",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB1349",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-09",
+     "motion": "Read 3rd time RV#1889",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-SB1349-2025"
+  },
+  {
+   "state": "TX",
    "session": "89R",
    "year": "2025",
    "identifier": "HB 1061",
@@ -1051,6 +3063,26 @@
    "source": "Open States",
    "votes": [],
    "key": "TX-HB1061-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 1181",
+   "title": "Relating to the assignment of certain retired and former justices and judges.",
+   "role": null,
+   "date": "2025-05-08",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB1181",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-08",
+     "motion": "Read 3rd time RV#1781",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB1181-2025"
   },
   {
    "state": "TX",
@@ -1080,6 +3112,306 @@
   },
   {
    "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 2298",
+   "title": "Relating to a health care facility grant program supporting the use of artificial intelligence technology in scanning medical images for cancer detection.",
+   "role": null,
+   "date": "2025-05-08",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB2298",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-08",
+     "motion": "Read 3rd time RV#1767",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB2298-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 2785",
+   "title": "Relating to the display of certain information on the secretary of state's Internet website prior to the completion of an online voter registration application.",
+   "role": null,
+   "date": "2025-05-08",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB2785",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-08",
+     "motion": "Read 3rd time RV#1784",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB2785-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 30",
+   "title": "Relating to the effect of a disaster and associated costs on the calculation of certain tax rates and the procedure for adoption of a tax rate by a taxing unit.",
+   "role": null,
+   "date": "2025-05-08",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB30",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-08",
+     "motion": "Read 3rd time RV#1794",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB30-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 3358",
+   "title": "Relating to the definition of an emergency service provider for purposes of critical incident stress management and crisis response services.",
+   "role": null,
+   "date": "2025-05-08",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB3358",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-08",
+     "motion": "Read 3rd time RV#1836",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB3358-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 3371",
+   "title": "Relating to the recovery of certain state border security expenditures from the federal government.",
+   "role": null,
+   "date": "2025-05-08",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB3371",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-08",
+     "motion": "Read 3rd time RV#1842",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB3371-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 3594",
+   "title": "Relating to the administration of a retirement health care plan for firefighters and police officers in certain municipalities.",
+   "role": null,
+   "date": "2025-05-08",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB3594",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-08",
+     "motion": "Read 3rd time RV#1777",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB3594-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 4730",
+   "title": "Relating to the voluntary relinquishment of parental rights, adoption, and the regulation of child-placing agencies.",
+   "role": null,
+   "date": "2025-05-08",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB4730",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-08",
+     "motion": "Read 3rd time RV#1818",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB4730-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 5033",
+   "title": "Relating to the authority of this state to implement a motor vehicle emissions inspection and maintenance program.",
+   "role": null,
+   "date": "2025-05-08",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB5033",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-08",
+     "motion": "Read 3rd time RV#1814",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB5033-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 510",
+   "title": "Relating to the issuance of a certified birth record to a homeless individual.",
+   "role": null,
+   "date": "2025-05-08",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB510",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-08",
+     "motion": "Read 3rd time RV#1779",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB510-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 5155",
+   "title": "Relating to the continuation of the maternal opioid misuse model of care for certain Medicaid recipients.",
+   "role": null,
+   "date": "2025-05-08",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB5155",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-08",
+     "motion": "Read 3rd time RV#1810",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB5155-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 74",
+   "title": "Relating to the creation of the Puerto Verde Port Authority District; providing authority to issue bonds; providing authority to impose assessments, fees, and taxes; granting a limited power of eminent domain.",
+   "role": null,
+   "date": "2025-05-08",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB74",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-08",
+     "motion": "Read 3rd time RV#1817",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB74-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "SB 855",
+   "title": "Relating to the authority of certain medical consenters to assume financial responsibility for certain out-of-network medical care provided to children in foster care.",
+   "role": null,
+   "date": "2025-05-08",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB855",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-08",
+     "motion": "Read 3rd time RV#1749",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-SB855-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 1237",
+   "title": "Relating to the renewal by the Texas Commission on Environmental Quality of certain expired occupational licenses and registrations.",
+   "role": null,
+   "date": "2025-05-07",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB1237",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-07",
+     "motion": "Read 3rd time RV#1573",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB1237-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 2310",
+   "title": "Relating to developing a strategic plan for the improvement and expansion of early learning and educational opportunities for young children with disabilities.",
+   "role": null,
+   "date": "2025-05-07",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB2310",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-07",
+     "motion": "Read 3rd time RV#1622",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB2310-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 2513",
+   "title": "Relating to a paid leave of absence for public employees serving as fire protection personnel who are engaged in certain military service.",
+   "role": null,
+   "date": "2025-05-07",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB2513",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-07",
+     "motion": "Read 3rd time RV#1623",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB2513-2025"
+  },
+  {
+   "state": "TX",
    "session": "89R",
    "year": "2025",
    "identifier": "HB 3673",
@@ -1093,6 +3425,46 @@
   },
   {
    "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 426",
+   "title": "Relating to Medicaid and child health plan program coverage and reimbursement for childhood cranial remolding orthosis.",
+   "role": null,
+   "date": "2025-05-07",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB426",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-07",
+     "motion": "Read 3rd time RV#1584",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB426-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 4529",
+   "title": "Relating to the regulation of child-care facilities that maintain a certificate to operate issued by the United States Department of Defense.",
+   "role": null,
+   "date": "2025-05-07",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB4529",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-07",
+     "motion": "Read 3rd time RV#1592",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB4529-2025"
+  },
+  {
+   "state": "TX",
    "session": "89R",
    "year": "2025",
    "identifier": "HB 5146",
@@ -1103,6 +3475,146 @@
    "source": "Open States",
    "votes": [],
    "key": "TX-HB5146-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 5342",
+   "title": "Relating to the provision of behavioral health crisis services, including measures to fund and support the 988 Suicide and Crisis Lifeline and related services.",
+   "role": null,
+   "date": "2025-05-07",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB5342",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-07",
+     "motion": "Read 3rd time RV#1612",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB5342-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 5650",
+   "title": "Relating to the creation of the Travis County Municipal Utility District No. 40; granting a limited power of eminent domain; providing authority to issue bonds; providing authority to impose assessments, fees, and taxes.",
+   "role": null,
+   "date": "2025-05-07",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB5650",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-07",
+     "motion": "Read 3rd time RV#1573",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB5650-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 5652",
+   "title": "Relating to the creation of the Montgomery County Municipal Utility District No. 258; granting a limited power of eminent domain; providing authority to issue bonds; providing authority to impose assessments, fees, and taxes.",
+   "role": null,
+   "date": "2025-05-07",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB5652",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-07",
+     "motion": "Read 3rd time RV#1573",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB5652-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 5654",
+   "title": "Relating to the creation of the Montgomery County Municipal Utility District No. 263; granting a limited power of eminent domain; providing authority to issue bonds; providing authority to impose assessments, fees, and taxes.",
+   "role": null,
+   "date": "2025-05-07",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB5654",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-07",
+     "motion": "Read 3rd time RV#1573",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB5654-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 5656",
+   "title": "Relating to the creation of the Fort Bend County Municipal Utility District No. 263; granting a limited power of eminent domain; providing authority to issue bonds; providing authority to impose assessments, fees, and taxes.",
+   "role": null,
+   "date": "2025-05-07",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB5656",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-07",
+     "motion": "Read 3rd time RV#1573",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB5656-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 5661",
+   "title": "Relating to the creation of the Fort Bend County Municipal Utility District No. 286; granting a limited power of eminent domain; providing authority to issue bonds; providing authority to impose assessments, fees, and taxes.",
+   "role": null,
+   "date": "2025-05-07",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB5661",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-07",
+     "motion": "Read 3rd time RV#1573",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB5661-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 5665",
+   "title": "Relating to the creation of the Waller County Municipal Utility District No. 70; granting a limited power of eminent domain; providing authority to issue bonds; providing authority to impose assessments, fees, and taxes.",
+   "role": null,
+   "date": "2025-05-07",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB5665",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-07",
+     "motion": "Read 3rd time RV#1573",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB5665-2025"
   },
   {
    "state": "TX",
@@ -1132,6 +3644,106 @@
   },
   {
    "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "SB 1316",
+   "title": "Relating to a prohibition on e-cigarette advertising in certain locations.",
+   "role": null,
+   "date": "2025-05-07",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB1316",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-07",
+     "motion": "Read 3rd time RV#1573",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-SB1316-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 1169",
+   "title": "Relating to the adoption of a comprehensive plan to protect oil and gas infrastructure in this state.",
+   "role": null,
+   "date": "2025-05-06",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB1169",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-06",
+     "motion": "Read 3rd time RV#1436",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB1169-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 129",
+   "title": "Relating to a prohibition on certain governmental contracts with foreign adversary companies and federally banned companies; authorizing a civil penalty.",
+   "role": null,
+   "date": "2025-05-06",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB129",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-06",
+     "motion": "Read 3rd time RV#1400",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB129-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 184",
+   "title": "Relating to student loan repayment assistance for certain prosecuting attorneys who are employed as part of the border prosecution unit.",
+   "role": null,
+   "date": "2025-05-06",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB184",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-06",
+     "motion": "Read 3rd time RV#1441",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB184-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 247",
+   "title": "Relating to an exemption from ad valorem taxation of the amount of the appraised value of real property located in certain counties that arises from the installation or construction on the property of border security infrastructure and related improvements and to the consideration of the price paid by certain governmental entities for a parcel of or easement in real property purchased for the purpose of installing or constructing such infrastructure when appraising other real property.",
+   "role": null,
+   "date": "2025-05-06",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB247",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-06",
+     "motion": "Read 3rd time RV#1443",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB247-2025"
+  },
+  {
+   "state": "TX",
    "session": "89R",
    "year": "2025",
    "identifier": "HB 2777",
@@ -1142,6 +3754,206 @@
    "source": "Open States",
    "votes": [],
    "key": "TX-HB2777-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 3512",
+   "title": "Relating to artificial intelligence training programs for certain employees and officials of state agencies and local governments.",
+   "role": null,
+   "date": "2025-05-06",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB3512",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-06",
+     "motion": "Read 3rd time RV#1418",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB3512-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 3560",
+   "title": "Relating to the licensing of mental hospitals and mental health facilities and the definition of facility for the purposes of the employee misconduct registry.",
+   "role": null,
+   "date": "2025-05-06",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB3560",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-06",
+     "motion": "Read 3rd time RV#1438",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB3560-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 3597",
+   "title": "Relating to public hearing requirements for issuing a license for or expanding certain residential child-care facilities.",
+   "role": null,
+   "date": "2025-05-06",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB3597",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-06",
+     "motion": "Read 3rd time RV#1416",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB3597-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 3686",
+   "title": "Relating to the information included on an identification card issued to certain retired peace and law enforcement officers.",
+   "role": null,
+   "date": "2025-05-06",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB3686",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-06",
+     "motion": "Read 3rd time RV#1406",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB3686-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 3860",
+   "title": "Relating to the eligibility of an inmate for certain occupational licenses and the practice of certain occupations by an inmate of the Texas Department of Criminal Justice.",
+   "role": null,
+   "date": "2025-05-06",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB3860",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-06",
+     "motion": "Read 3rd time RV#1439",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB3860-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 4273",
+   "title": "Relating to fraud prevention and verifying eligibility for benefits under Medicaid.",
+   "role": null,
+   "date": "2025-05-06",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB4273",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-06",
+     "motion": "Read 3rd time RV#1468",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB4273-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 4325",
+   "title": "Relating to civil liability for prohibited barratry.",
+   "role": null,
+   "date": "2025-05-06",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB4325",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-06",
+     "motion": "Read 3rd time RV#1466",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB4325-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 449",
+   "title": "Relating to the unlawful production or distribution of sexually explicit media using deep fake technology.",
+   "role": null,
+   "date": "2025-05-06",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB449",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-06",
+     "motion": "Read 3rd time RV#1445",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB449-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 4665",
+   "title": "Relating to providing training for employees and operators of certain child-care facilities.",
+   "role": null,
+   "date": "2025-05-06",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB4665",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-06",
+     "motion": "Read 3rd time RV#1462",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB4665-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 5180",
+   "title": "Relating to the issuance of a diploma to a student graduating from a public institution of higher education that has undergone a merger, acquisition, or name change.",
+   "role": null,
+   "date": "2025-05-06",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB5180",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-06",
+     "motion": "Read 3rd time RV#1459",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB5180-2025"
   },
   {
    "state": "TX",
@@ -1158,6 +3970,386 @@
   },
   {
    "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 1043",
+   "title": "Relating to a study by the General Land Office in partnership with a working group consisting of the Texas Department of Insurance, Department of Information Resources, and other entities on the establishment and implementation of a distributed ledger-based title registry pilot program.",
+   "role": null,
+   "date": "2025-05-02",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB1043",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-02",
+     "motion": "Read 3rd time RV#1302",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB1043-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 1201",
+   "title": "Relating to a pilot program to provide Medicaid coverage of doula services.",
+   "role": null,
+   "date": "2025-05-02",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB1201",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-02",
+     "motion": "Read 3rd time RV#1337",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB1201-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 1593",
+   "title": "Relating to an advisory committee to study suicide prevention and peer support programs in fire departments in this state.",
+   "role": null,
+   "date": "2025-05-02",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB1593",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-02",
+     "motion": "Read 3rd time RV#1332",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB1593-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 2402",
+   "title": "Relating to the determination of fees, charges, and rates for certain benefits under Medicaid.",
+   "role": null,
+   "date": "2025-05-02",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB2402",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-02",
+     "motion": "Read 3rd time RV#1271",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB2402-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 334",
+   "title": "Relating to the establishment of a county employee family leave pool program.",
+   "role": null,
+   "date": "2025-05-02",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB334",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-02",
+     "motion": "Read 3rd time RV#1297",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB334-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 4960",
+   "title": "Relating to political advertising distributed or broadcast as part of a mass text message campaign and civil penalties for required disclosures on certain political advertising.",
+   "role": null,
+   "date": "2025-05-02",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB4960",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-02",
+     "motion": "Read 3rd time RV#1335",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB4960-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 5246",
+   "title": "Relating to the administration, powers, and duties of the Texas Space Commission and Texas Aerospace Research and Space Economy Consortium, to other governmental entities regarding aerospace, aviation, and space exploration initiatives and activities, and to the abolishment of the spaceport trust fund.",
+   "role": null,
+   "date": "2025-05-02",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB5246",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-02",
+     "motion": "Read 3rd time RV#1317",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB5246-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "SB 65",
+   "title": "Relating to the adoption of uniform rules for hours of work for certain county employees.",
+   "role": null,
+   "date": "2025-05-02",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB65",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-02",
+     "motion": "Read 3rd time RV#1341",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-SB65-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 119",
+   "title": "Relating to the registration as a lobbyist of persons who engage in certain lobbying activities on behalf of a foreign adversary and to prohibitions on the receipt of compensation related to those lobbying activities; providing a civil penalty.",
+   "role": null,
+   "date": "2025-04-30",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB119",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-04-30",
+     "motion": "Read 3rd time RV#965",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB119-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 1232",
+   "title": "Relating to the reporting of violations of law under the whistleblower protection laws.",
+   "role": null,
+   "date": "2025-04-30",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB1232",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-04-30",
+     "motion": "Read 3rd time RV#1006",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB1232-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 132",
+   "title": "Relating to the confidentiality of information used to prevent, detect, respond to, or investigate a hostile act of a foreign adversary of the United States.",
+   "role": null,
+   "date": "2025-04-30",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB132",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-04-30",
+     "motion": "Read 3rd time RV#968",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB132-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 1868",
+   "title": "Relating to a study on changes to performance tier funding for dual credit or dual enrollment courses under the public junior college state finance program and the capacity of the state's workforce to teach dual credit or dual enrollment courses.",
+   "role": null,
+   "date": "2025-04-30",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB1868",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-04-30",
+     "motion": "Read 3rd time RV#1030",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB1868-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 1965",
+   "title": "Relating to a study on mental health services provided to veterans through the Texas Veterans Commission.",
+   "role": null,
+   "date": "2025-04-30",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB1965",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-04-30",
+     "motion": "Read 3rd time RV#1010",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB1965-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 2622",
+   "title": "Relating to the transport of female patients to a mental health facility or residential care facility.",
+   "role": null,
+   "date": "2025-04-30",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB2622",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-04-30",
+     "motion": "Read 3rd time RV#1038",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB2622-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 2756",
+   "title": "Relating to training on de-escalation, crisis intervention, and behavioral health for correctional officers and certain other employees of the Texas Department of Criminal Justice.",
+   "role": null,
+   "date": "2025-04-30",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB2756",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-04-30",
+     "motion": "Read 3rd time RV#969",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB2756-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 3309",
+   "title": "Relating to the use of automated traffic control systems by local authorities and law enforcement agencies.",
+   "role": null,
+   "date": "2025-04-30",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB3309",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-04-30",
+     "motion": "Read 3rd time RV#1004",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB3309-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 3511",
+   "title": "Relating to the participation of electric vehicles in the ERCOT market.",
+   "role": null,
+   "date": "2025-04-30",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB3511",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-04-30",
+     "motion": "Read 3rd time RV#994",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB3511-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 405",
+   "title": "Relating to fees on and grants for fuel ethanol, renewable methane, biodiesel, and renewable diesel.",
+   "role": null,
+   "date": "2025-04-30",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB405",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-04-30",
+     "motion": "Read 3rd time RV#1017",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB405-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 4643",
+   "title": "Relating to access to criminal history record information that relates to providers and provider applicants under Medicaid and other public benefits programs administered by the Health and Human Services Commission.",
+   "role": null,
+   "date": "2025-04-30",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB4643",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-04-30",
+     "motion": "Read 3rd time RV#1062",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB4643-2025"
+  },
+  {
+   "state": "TX",
    "session": "89R",
    "year": "2025",
    "identifier": "HB 5148",
@@ -1168,6 +4360,126 @@
    "source": "Open States",
    "votes": [],
    "key": "TX-HB5148-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 552",
+   "title": "Relating to a study by the Texas A&M AgriLife Extension Service to determine standards for the appraisal for ad valorem tax purposes of certain agricultural land used to raise or keep bees.",
+   "role": null,
+   "date": "2025-04-30",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB552",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-04-30",
+     "motion": "Read 3rd time RV#980",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB552-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "SB 1194",
+   "title": "Relating to creating the Central Texas Water Alliance; providing authority to issue bonds; granting the power of eminent domain; providing authority to impose fees.",
+   "role": null,
+   "date": "2025-04-30",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB1194",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-04-30",
+     "motion": "Read 3rd time RV#949",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-SB1194-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "SB 769",
+   "title": "Relating to a report by the Texas Higher Education Coordinating Board regarding enrollment and success in higher education for students with disabilities.",
+   "role": null,
+   "date": "2025-04-30",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB769",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-04-30",
+     "motion": "Read 3rd time RV#944",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-SB769-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "SB 897",
+   "title": "Relating to the administration of a grant program to support community mental health programs assisting veterans and their families.",
+   "role": null,
+   "date": "2025-04-30",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB897",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-04-30",
+     "motion": "Read 3rd time RV#945",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-SB897-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 114",
+   "title": "Relating to the transfer of functions relating to certain veteran mental health programs and plans to the Texas Veterans Commission.",
+   "role": null,
+   "date": "2025-04-29",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB114",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-04-29",
+     "motion": "Read 3rd time RV#717",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB114-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 1244",
+   "title": "Relating to the eligibility of land to continue to be appraised for ad valorem tax purposes as qualified open-space land following a transfer to a person who uses the land in materially the same way as the former owner and to late applications for such appraisal filed by the new owner of the land.",
+   "role": null,
+   "date": "2025-04-29",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB1244",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-04-29",
+     "motion": "Read 3rd time RV#775",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB1244-2025"
   },
   {
    "state": "TX",
@@ -1184,6 +4496,66 @@
   },
   {
    "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 1893",
+   "title": "Relating to the disclosure under the public information law of a motor vehicle license plate number captured in a video recording obtained or maintained by a law enforcement agency.",
+   "role": null,
+   "date": "2025-04-29",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB1893",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-04-29",
+     "motion": "Read 3rd time RV#734",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB1893-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 2789",
+   "title": "Relating to the regulation of child welfare, including licensure, community-based care contractors, family homes, and child-care facilities.",
+   "role": null,
+   "date": "2025-04-29",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB2789",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-04-29",
+     "motion": "Read 3rd time RV#719",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB2789-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 3163",
+   "title": "Relating to the county in which an application for court-ordered mental health services must be filed.",
+   "role": null,
+   "date": "2025-04-29",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB3163",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-04-29",
+     "motion": "Read 3rd time RV#723",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB3163-2025"
+  },
+  {
+   "state": "TX",
    "session": "89R",
    "year": "2025",
    "identifier": "HB 3792",
@@ -1194,6 +4566,66 @@
    "source": "Open States",
    "votes": [],
    "key": "TX-HB3792-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 421",
+   "title": "Relating to the creation of certain explicit deep fake material; providing a private cause of action.",
+   "role": null,
+   "date": "2025-04-29",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB421",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-04-29",
+     "motion": "Read 3rd time RV#756",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB421-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 499",
+   "title": "Relating to a warning label on certain social media platforms concerning the association between a minor's social media usage and significant mental health issues.",
+   "role": null,
+   "date": "2025-04-29",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB499",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-04-29",
+     "motion": "Read 3rd time RV#721",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB499-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "SB 1038",
+   "title": "Relating to administrative remedies for certain fraud and abuse violations under Medicaid; providing administrative penalties.",
+   "role": null,
+   "date": "2025-04-29",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB1038",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-04-29",
+     "motion": "Read 3rd time RV#796",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-SB1038-2025"
   },
   {
    "state": "TX",
@@ -1223,6 +4655,166 @@
   },
   {
    "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 145",
+   "title": "Relating to risk mitigation planning and associated liability for providers of electric service; providing an administrative penalty.",
+   "role": null,
+   "date": "2025-04-25",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB145",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-04-25",
+     "motion": "Read 3rd time RV#555",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB145-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 1851",
+   "title": "Relating to the disposition of certain surplus motor vehicles and other law enforcement equipment by the Texas Facilities Commission to certain school districts.",
+   "role": null,
+   "date": "2025-04-25",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB1851",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-04-25",
+     "motion": "Read 3rd time RV#584",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB1851-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 2003",
+   "title": "Relating to provision to the Texas Department of Transportation of information regarding certain high-speed rail projects.",
+   "role": null,
+   "date": "2025-04-25",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB2003",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-04-25",
+     "motion": "Read 3rd time RV#574",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB2003-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 2415",
+   "title": "Relating to the designation of a portion of Farm-to-Market Road 969 in Travis County as the Senior Police Officer Lewis \"Andy\" Traylor Memorial Highway.",
+   "role": null,
+   "date": "2025-04-25",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB2415",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-04-25",
+     "motion": "Read 3rd time RV#552",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB2415-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 2495",
+   "title": "Relating to certain rights of a child or a parent or the sole managing conservator of a child in relation to the child's enrollment in school.",
+   "role": null,
+   "date": "2025-04-25",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB2495",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-04-25",
+     "motion": "Read 3rd time RV#577",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB2495-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 2735",
+   "title": "Relating to a prohibition on e-cigarette advertising in certain locations.",
+   "role": null,
+   "date": "2025-04-25",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB2735",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-04-25",
+     "motion": "Read 3rd time RV#552",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB2735-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 2798",
+   "title": "Relating to disclosures and other requirements concerning virtual currency kiosk transactions; authorizing a fee.",
+   "role": null,
+   "date": "2025-04-25",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB2798",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-04-25",
+     "motion": "Read 3rd time RV#586",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB2798-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 2818",
+   "title": "Relating to the artificial intelligence division within the Department of Information Resources.",
+   "role": null,
+   "date": "2025-04-25",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB2818",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-04-25",
+     "motion": "Read 3rd time RV#578",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB2818-2025"
+  },
+  {
+   "state": "TX",
    "session": "89R",
    "year": "2025",
    "identifier": "HB 1035",
@@ -1249,6 +4841,106 @@
   },
   {
    "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 11",
+   "title": "Relating to licensing reciprocity agreements entered into by the Texas Department of Licensing and Regulation.",
+   "role": null,
+   "date": "2025-04-24",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB11",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-04-24",
+     "motion": "Read 3rd time RV#464",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB11-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 1716",
+   "title": "Relating to the provision of counseling services by certain providers under Medicaid and reimbursement for those services.",
+   "role": null,
+   "date": "2025-04-24",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB1716",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-04-24",
+     "motion": "Read 3rd time RV#486",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB1716-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 1866",
+   "title": "Relating to the state law enforcement authority of federal National Park Service law enforcement officers.",
+   "role": null,
+   "date": "2025-04-24",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB1866",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-04-24",
+     "motion": "Read 3rd time RV#489",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB1866-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 2103",
+   "title": "Relating to the adoption of a mental health leave policy for certain jailers.",
+   "role": null,
+   "date": "2025-04-24",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB2103",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-04-24",
+     "motion": "Read 3rd time RV#491",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB2103-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 136",
+   "title": "Relating to Medicaid coverage and reimbursement for lactation consultation services.",
+   "role": null,
+   "date": "2025-04-23",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB136",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-04-23",
+     "motion": "Read 3rd time RV#380",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB136-2025"
+  },
+  {
+   "state": "TX",
    "session": "89R",
    "year": "2025",
    "identifier": "HB 2269",
@@ -1259,6 +4951,26 @@
    "source": "Open States",
    "votes": [],
    "key": "TX-HB2269-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 484",
+   "title": "Relating to the use of cigarettes, e-cigarettes, and tobacco products on the campus of a public institution of higher education.",
+   "role": null,
+   "date": "2025-04-23",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB484",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-04-23",
+     "motion": "Read 3rd time RV#402",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB484-2025"
   },
   {
    "state": "TX",
@@ -1298,6 +5010,106 @@
    "source": "Open States",
    "votes": [],
    "key": "TX-HB2433-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 141",
+   "title": "Relating to the adoption of the revised Interstate Compact for the Placement of Children by the State of Texas; making conforming changes.",
+   "role": null,
+   "date": "2025-04-17",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB141",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-04-17",
+     "motion": "Read 3rd time RV#310",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB141-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "SB 2",
+   "title": "Relating to the establishment of an education savings account program.",
+   "role": null,
+   "date": "2025-04-17",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB2",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-04-17",
+     "motion": "Read 3rd time RV#300",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-SB2-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 1393",
+   "title": "Relating to daylight saving time.",
+   "role": null,
+   "date": "2025-04-16",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB1393",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-04-16",
+     "motion": "Read 3rd time RV#221",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB1393-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 210",
+   "title": "Relating to contracting with a school district or open-enrollment charter school by a vendor with whom a member of the board of trustees or governing body of the district or school or a related individual has certain business interests; creating a criminal offense.",
+   "role": null,
+   "date": "2025-04-16",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB210",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-04-16",
+     "motion": "Read 3rd time RV#219",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB210-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "SB 503",
+   "title": "Relating to the establishment of an electronic registry of livestock marks and brands.",
+   "role": null,
+   "date": "2025-04-16",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB503",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-04-16",
+     "motion": "Read 3rd time RV#211",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-SB503-2025"
   },
   {
    "state": "TX",
@@ -1675,6 +5487,26 @@
    "source": "Open States",
    "votes": [],
    "key": "TX-HB5025-2025"
+  },
+  {
+   "state": "TX",
+   "session": "89th Legislature Regular Session",
+   "year": "2025",
+   "identifier": "HB 908",
+   "title": "Relating to the reporting by law enforcement agencies of missing children to the National Center for Missing and Exploited Children.",
+   "role": null,
+   "date": "2025-04-03",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB908",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-04-03",
+     "motion": "Read 3rd time RV#74",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB908-2025"
   },
   {
    "state": "TX",

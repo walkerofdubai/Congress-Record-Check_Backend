@@ -2,15 +2,26 @@
  "about": "What this person said that the local refresh collected (floor speeches in their own words, press releases, Bluesky and Threads posts), keeping only the sentences that name an alignment question's search phrases, for tagging to the questions (data/question-statements.json). From scripts/export-statements.mjs.",
  "person": "kaptur",
  "name": "Marcy Kaptur",
- "built": "2026-12-01",
+ "built": "2026-12-20",
  "since": 2016,
  "counts": {
-  "floor": 527,
+  "floor": 528,
   "press": 1,
   "bluesky": 0,
   "threads": 0
  },
  "statements": [
+  {
+   "date": "2026-12-02",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: Pentagon Corruption",
+   "url": "https://www.govinfo.gov/app/details/CREC-2026-12-02/CREC-2026-12-02-pt1-PgH6513-2",
+   "sentences": [
+    "Last week, it was revealed that the Pentagon is considering extending a $15-billion loan--billion--to a business start-up connected to the Trump family called Hadrian Automation.",
+    "Let's call it what it is: insider trading.",
+    "Mr. Speaker, I ask unanimous consent to include in the Record a ProPublica article titled: ``A Startup Tied to Donald Trump Jr. Cold Get a Historic $15 Billion Loan From the Pentagon.''"
+   ]
+  },
   {
    "date": "2026-11-11",
    "source": "floor",

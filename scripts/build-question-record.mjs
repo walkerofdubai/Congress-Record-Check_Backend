@@ -25,6 +25,7 @@
 //   public/question-evidence/<bioguide>.json   their items on each question, [[bill, kind, date, side]]
 //   public/question-meta.json      each coded bill's side, reason and title, by question
 //   npm run bills:record
+import {issueBills} from '../public/mainstream-issues.js';
 import fs from 'node:fs';
 import path from 'node:path';
 import readline from 'node:readline';
@@ -68,6 +69,12 @@ export function billItems(bill,side,opt={}){
   return out.map(([id,kind,date])=>({id,kind,date,side}));
 }
 
+// The Congresses whose bills are coded but which have no file in the bill index (.local/bills/<congress>-<type>.jsonl).
+export function indexGaps(ids,files){
+  const have=new Set([...files].map(f=>Number(String(f).split('-')[0])).filter(Boolean));
+  return [...new Set([...ids].map(id=>Number(String(id).split('-')[0])).filter(c=>c&&!have.has(c)))].sort((a,b)=>a-b);
+}
+
 async function main(){
   const read=f=>JSON.parse(fs.readFileSync(path.join(ROOT,f),'utf8'));
   const coded=read('data/question-bills.json'),Q=read('public/questions.json');
@@ -80,6 +87,10 @@ async function main(){
         if(!line)continue;const id=line.slice(7,line.indexOf('"',7));if(want.has(id)&&!bills.has(id))bills.set(id,JSON.parse(line));
       }}
   const missing=[...want].filter(id=>!bills.has(id));if(missing.length)console.log(`Not in the bill index: ${missing.join(', ')}`);
+  // A Congress with coded bills but no bill index files here: writing now would drop every action on its bills from the
+  // records (as on Dec. 2, 2026, when a rebuild with only part of the index cut the issue evidence by more than half).
+  const gaps=indexGaps(want,fs.existsSync(path.join(ROOT,'.local','bills'))?fs.readdirSync(path.join(ROOT,'.local','bills')):[]);
+  if(gaps.length&&!process.argv.includes('--partial')){console.error(`The bill index here has no files for the ${gaps.join(', ')} Congress${gaps.length===1?'':'es'}, where bills are coded: run npm run bills:index first (or pass --partial to write anyway). Nothing written.`);process.exitCode=1;return;}
   // Voteview: each needed Congress and chamber once.
   const need=new Set();for(const b of bills.values()){need.add(`H${b.c}`);need.add(`S${b.c}`);for(const v of b.votes||[])need.add(`${v.ch}${v.c}`);}
   for(const k of voteKeys)need.add(k);
@@ -148,6 +159,9 @@ function writePublic({built,questions,people,read}){
   fs.writeFileSync(path.join(ROOT,'public','question-stances.json'),JSON.stringify({about:'Each person\'s points on each alignment question from the bills, amendments and roll calls coded to it (data/question-bills.json), one credit per bill and repeats once (a reintroduced bill\'s (co)sponsorship, votes on one bill in one Congress): {bioguide: {question: [points for sides[0], points for sides[1], and, for the reviewed profiles, the first and latest vote toward sides[0] and toward sides[1]]}}. coded: how many bills, amendments and roll calls are coded to each question. Written by scripts/build-question-record.mjs; the stances, leans and matches are worked out in public/question-scores.js.',formula:QFORMULA,built,coded,people:stances}));
   const meta={};for(const [q,{bills}] of Object.entries(questions))meta[q]=Object.fromEntries(Object.entries(bills).map(([id,b])=>[id,[b.side,b.why,b.title]]));
   fs.writeFileSync(path.join(ROOT,'public','question-meta.json'),JSON.stringify({about:'Each coded bill, amendment or roll call on each alignment question: [side, why, title]. Written by scripts/build-question-record.mjs.',built,questions:meta}));
+  // The bills that count for each narrowed mainstream issue on the Ideology tab (public/mainstream-issues.js), so the page
+  // can count them without loading question-meta.json.
+  fs.writeFileSync(path.join(ROOT,'public','mainstream-issues.json'),JSON.stringify({about:'The coded bills that count for each narrowed mainstream issue, with their titles so a reintroduced bill counts once (public/mainstream-issues.js). Written by scripts/build-question-record.mjs.',built,bills:issueBills(meta)}));
   console.log(`Site files: stances for ${Object.keys(stances).length} people, ${files} evidence files, ${Object.keys(coded).length} coded questions.`);
 }
 if(process.argv[1]&&path.resolve(process.argv[1])===fileURLToPath(import.meta.url))main().catch(e=>{console.error(e.message);process.exit(1);});

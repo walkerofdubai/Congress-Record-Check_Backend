@@ -14,7 +14,7 @@
 import fs from 'node:fs/promises';
 import {pathToFileURL} from 'node:url';
 import config from '../data/config.json' with {type:'json'};
-import {requestSource} from '../src/sources.mjs';
+import {requestSource,withRetry,transient} from '../src/sources.mjs';
 
 const file=new URL('../public/research.json',import.meta.url);
 const n=v=>v==null||v===''?null:Number(v);
@@ -77,16 +77,21 @@ export const LITTLE_SHARE=0.02,LITTLE_DAYS=60;
 // kind 'principal' a candidate's principal campaign committees for the cycle ([{id, name}]); null when there is none.
 // progress(done, total, name) is called before each request.
 // only: a set of profile IDs and toss-up nominees' FEC IDs to update, leaving everyone else out (null: everyone).
+const UNANSWERED=Symbol('unanswered');
 export async function updateMoney(research,totals,{cycle=config.cycle,progress=()=>{},only=null}={}){
   const lines=[],updates=[];let changed=0;
   const people=[...research.members,...research.cands].filter(p=>!only||only.has(p.id));
   const nominees=(research.liteRaces||[]).flatMap(race=>(race.nominees||[]).map((nm,i)=>({race,nm,i}))).filter(x=>x.nm.fecCand&&(!only||only.has(x.nm.fecCand)));
-  const asks=people.filter(p=>p.camp?.cmteId).length+nominees.length;let asked=0;
+  const asks=people.filter(p=>p.camp?.cmteId).length+nominees.length;let asked=0,unanswered=0;
+  // One committee the FEC would not answer for after the retries (a timeout or dropped connection) is left as it was and listed
+  // as waiting, not as up to date; the rest are still read. If it was every one, the run fails so the Mac says so (Dec. 17, 2026).
+  const ask=async(...a)=>{try{return await totals(...a);}catch(e){if(!transient(e))throw e;unanswered++;return UNANSWERED;}};
   for(const p of people){
     const old=p.camp;if(!old?.cmteId){lines.push(`SKIP  ${p.name}: no campaign committee on file`);continue;}
     progress(++asked,asks,p.name);
     const all=old.totalsFrom==='candidate'&&p.fecCand;
-    const r=all?await totals('candidate',p.fecCand,cycle):await totals('committee',old.cmteId,cycle);
+    const r=all?await ask('candidate',p.fecCand,cycle):await ask('committee',old.cmteId,cycle);
+    if(r===UNANSWERED){lines.push(`WAIT  ${p.name}: the FEC did not answer (timed out); left as is, tried again next run`);continue;}
     if(!r){lines.push(`SAME  ${p.name}: no FEC totals for ${cycle} yet`);continue;}
     const u=campFromTotals(r,old);
     if(u.problem){lines.push(`CHECK ${p.name}: ${u.problem}; left as is`);continue;}
@@ -98,7 +103,7 @@ export async function updateMoney(research,totals,{cycle=config.cycle,progress=(
     const grew=old.missing?null:u.camp.receipts-(old.receipts||0),days=old.missing?0:(Date.parse(u.camp.end)-Date.parse(old.end))/864e5;
     let little='';
     if(!all&&grew!=null&&days>=LITTLE_DAYS&&grew<(old.receipts||0)*LITTLE_SHARE){
-      const newer=p.fecCand?((await totals('principal',p.fecCand,cycle))||[]).filter(c=>c.id!==old.cmteId):[];
+      const newer=p.fecCand?(await ask('principal',p.fecCand,cycle).then(x=>Array.isArray(x)?x:[])).filter(c=>c.id!==old.cmteId):[];
       if(newer.length){lines.push(`CHECK ${p.name}: ${old.cmte||old.cmteId} (${old.cmteId}) raised only ${money(grew)} from ${old.end} to ${u.camp.end}, and the FEC lists ${newer.map(c=>`${c.name} (${c.id})`).join(' and ')} as the principal campaign committee; left as is`);continue;}
       little=` (only ${money(grew)} raised since ${old.end})`;
     }
@@ -111,7 +116,8 @@ export async function updateMoney(research,totals,{cycle=config.cycle,progress=(
   }
   for(const {race,nm,i} of nominees){
     progress(++asked,asks,nm.name);
-    const r=await totals('candidate',nm.fecCand,cycle);
+    const r=await ask('candidate',nm.fecCand,cycle);
+    if(r===UNANSWERED){lines.push(`WAIT  ${nm.name} (${race.label}): the FEC did not answer (timed out); left as is, tried again next run`);continue;}
     if(!r){lines.push(`SAME  ${nm.name} (${race.label}): no FEC totals for ${cycle} yet`);continue;}
     const u=nomineeFromTotals(r,nm);
     if(u.problem){lines.push(`CHECK ${nm.name} (${race.label}): ${u.problem}; left as is`);continue;}
@@ -120,6 +126,7 @@ export async function updateMoney(research,totals,{cycle=config.cycle,progress=(
     race.nominees[i]=u.nominee;changed++;
     lines.push(`NEW   ${nm.name} (${race.label}): through ${nm.through||'—'} → ${u.nominee.through}, raised ${money(nm.receipts)} → ${money(u.nominee.receipts)}`);
   }
+  if(asks&&unanswered===asks)throw new Error(`The FEC did not answer any of the ${asks} requests (timed out); nothing was changed.`);
   const newest=updates.map(x=>x.end).sort().at(-1);
   for(const x of updates)if(Date.parse(newest)-Date.parse(x.end)>STALE_DAYS*864e5){
     x.undo();changed--;
@@ -139,7 +146,7 @@ const URLS={committee:(id,c)=>`https://api.open.fec.gov/v1/committee/${id}/total
 async function fecTotals(kind,id,cycle){
   for(let k=0;;k++){
     try{
-      const d=await requestSource(URLS[kind](id,cycle),process.env);await sleep(300);
+      const d=await withRetry(()=>requestSource(URLS[kind](id,cycle),process.env,{timeout:60000}),{onRetry:(e,n)=>process.stderr.write(`\rThe FEC did not answer (${e.name==='TimeoutError'?'timed out':e.message}); trying again (${n})…\x1b[K`)});await sleep(300);
       if(kind==='principal')return (d.results||[]).map(c=>({id:c.committee_id,name:c.name}));
       return (d.results||[]).find(r=>Number(r.cycle)===Number(cycle)&&(kind!=='committee'||r.committee_id===id))||null;
     }catch(e){

@@ -13,6 +13,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath,pathToFileURL} from 'node:url';
 import {decidesBill,plainKey} from './state-acts.mjs';
+import {profileOnly} from './state-service.mjs';
 
 const root=fileURLToPath(new URL('../',import.meta.url));
 // Worker groups: labor federations, unions and teachers' associations. Police and sheriffs' associations are left out:
@@ -71,7 +72,9 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
   }
   const scored=new Set(Object.keys(bills)),people={};
   for(const k of Object.keys(skip))if(bills[plainKey(k)]){delete bills[plainKey(k)];scored.delete(plainKey(k));count.scored--;count['left out by hand']=(count['left out by hand']||0)+1;}
-  for(const r of recs){const a=stateActions(r,scored);if(a.length)people[r.person]=a;}
+  // Members whose state record is shown on the profile only (scripts/state-service.mjs, Dec. 6, 2026) are left out.
+  const shownOnly=profileOnly(JSON.parse(fs.readFileSync(path.join(root,'data','config.json'),'utf8')));
+  for(const r of recs){if(shownOnly.has(r.person))continue;const a=stateActions(r,scored);if(a.length)people[r.person]=a;}
   fs.writeFileSync(path.join(root,'public','state-pvp.json'),JSON.stringify({about:'Working Families First for state legislators: their state bills scored from which worker groups and business groups took a side, as the state\'s own records show it (a bill is scored only when both did), and each legislator\'s actions on them. Written by npm run state:pvp (scripts/build-state-pvp.mjs) from data/state-positions/ and data/state-records/.',
     built:new Date().toISOString().slice(0,10),rule:'Both a worker group (labor federations, unions, teachers\' associations) and a broad business group (chambers, business and industry associations, NFIB, manufacturers\' and retailers\' associations) took a side; score = average of the two sides\' stances (+100 the working-people side).',bills,people}));
   console.log(`Wrote public/state-pvp.json: ${scored.size} state bills scored (${Object.entries(count).map(([k,v])=>`${v} ${k}`).join(', ')}), actions for ${Object.keys(people).length} people.`);

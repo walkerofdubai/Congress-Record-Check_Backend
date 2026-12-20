@@ -14,3 +14,5 @@ The parts inside two grades that aren't shares of anything are numbers from 0 to
 **On the home page's cards** they're in two groups: **Dark Money Affiliated Scores** (Big Money Independence, Ethics Record and Working Families First) and **Other Scores** (Ideology, Trustworthy and Effectiveness). The card's third group, **Wealth** (net worth, stocks owned and stock trades this cycle), comes from their own disclosures and isn't a score.
 
 The calculations are in `public/six-scores.js`; Lobbied Bills' name matching is in `public/lobbied.js`.
+
+**Breakdown hover cards (since Dec. 18, 2026):** hovering a breakdown row's name (or opening it on a phone) shows a card with **What it measures**, **Why it matters** and **Example**, in the same design as the PAC cards. The example is plain words with made-up cases, no calculation. The text is in `UNBOUGHT_MEANING` and `PART_MEANING` (`public/six-scores.js`). It changes no score.

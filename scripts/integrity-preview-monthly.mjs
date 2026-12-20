@@ -2,7 +2,7 @@
 import fs from 'node:fs';
 import crypto from 'node:crypto';
 import {pathToFileURL} from 'node:url';
-import {makeScorer} from '../public/scoring.js';
+import {makeScorer,withPresident} from '../public/scoring.js';
 import {tradeChecks} from '../public/grades.js';
 import {integrityOverall,honestyComponent,legalReviewComponent,showingUpComponent,getItDoneComponent,showingUpPart,conflictsComponent,previewCci,workersPreview} from '../public/integrity.js';
 
@@ -42,11 +42,12 @@ export function buildPreviewEntry(data,committees,sectors,tallies,date,attendanc
   return {date,reviewedAt:data.asof,rules,scores};
 }
 if(import.meta.url===pathToFileURL(process.argv[1]).href){
-  const dry=process.argv.includes('--dry-run'),data=JSON.parse(read('public/research.json')),
+  const dry=process.argv.includes('--dry-run'),data0=JSON.parse(read('public/research.json')),
     committees=JSON.parse(read('public/committees.json')),sectors=JSON.parse(read('public/committee-sectors.json')),
     tallies=JSON.parse(read('public/vote-party.json')).votes,
     optional=f=>fs.existsSync(new URL(f,root))?JSON.parse(read(f)):null,
     attendance=optional('public/attendance.json'),getItDone=optional('public/get-it-done.json'),conflicts=optional('public/conflicts.json');
+  const data=withPresident(data0,{execTrades:optional('public/exec-trades.json'),execActions:optional('public/exec-actions.json'),execMoney:optional('public/president-money.json'),execHoldings:optional('public/exec-holdings.json'),execGifts:optional('public/exec-gifts.json')});
   const log=fs.existsSync(new URL(LOG,root))?JSON.parse(read(LOG)):{about:'Monthly Integrity and Working Families First comparison preview only. Separate from official score history; no grade switches automatically.',entries:[]};
   const date=new Date().toISOString().slice(0,10),entry=buildPreviewEntry(data,committees,sectors.committees||{},tallies,date,attendance,getItDone,conflicts);
   const previous=log.entries.filter(x=>x.date!==date).at(-1);entry.changes=previewChanges(previous?.scores||{},entry.scores);

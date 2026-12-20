@@ -37,10 +37,12 @@ export function senatorEntry(x,id,profiled){
   const t=x.terms.at(-1),senate=x.terms.filter(s=>s.type==='sen');
   return {id,profiled,name:x.name.official_full||`${x.name.first} ${x.name.last}`,short:x.name.last,party:PARTY[t.party]||t.party?.[0]||null,
     state:t.state,stateName:STATE_NAMES[t.state]||t.state,bioguide:x.id.bioguide,lis:x.id.lis||null,class:t.class??null,
-    since:senate[0]?.start||t.start,termEnd:t.end,nextElection:nextElectionOf(t.end),site:t.url||null,fecCand:senateFecId(x)};
+    since:senate[0]?.start||t.start,termEnd:t.end,nextElection:nextElectionOf(t.end),site:t.url||null,fecCand:senateFecId(x),...(senateFecPast(x).length?{fecCandPast:senateFecPast(x)}:{})};
 }
 // A senator's FEC candidate ID: the Senate one for their state, if congress-legislators lists it.
 export const senateFecId=x=>(x.id.fec||[]).filter(f=>f.startsWith('S')&&f.slice(2,4)===x.terms.at(-1).state).at(-1)||null;
+// The senator's other Senate IDs in the same state (the same problem as scripts/build-house.mjs houseFecPast).
+export const senateFecPast=x=>{const all=(x.id.fec||[]).filter(f=>f.startsWith('S')&&f.slice(2,4)===x.terms.at(-1).state),on=senateFecId(x);return all.filter(f=>f!==on);};
 
 // Adds the senators without a profile to config.people and returns the directory. removed: Bioguide IDs taken off
 // the site (data/removed.json), left out though the roster still lists them until they leave office.

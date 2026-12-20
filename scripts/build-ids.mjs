@@ -123,7 +123,8 @@ export async function buildIds([current,historical,social,committees,membership]
     // entries and keeps what it was given (a member-elect's, from scripts/build-members-elect.mjs, once they take office).
     const leg=s.stateLeg||[];
     if(leg.length){p.stateLeg=legislatureState(leg)||p.state;p.stateLegYears=stateLegYears(leg);}
-    else{p.stateLeg=p.basic?p.stateLeg??null:null;p.stateLegYears=p.stateLeg?p.stateLegYears??null:null;}
+    // One set by scripts/state-service.mjs (Wikidata, by Bioguide ID; since Dec. 6, 2026) is kept too.
+    else{p.stateLeg=p.basic||p.stateLegFrom==='state-service'?p.stateLeg??null:null;p.stateLegYears=p.stateLeg?p.stateLegYears??null:null;}
     // A featured officeholder's site is the official one, not a campaign site to snapshot.
     p.campaignSite=s.office?null:s.cand?(s.site||null):(p.campaignSite||null);
     p.openstates=p.openstates||null;p.legiscan=p.legiscan||null;

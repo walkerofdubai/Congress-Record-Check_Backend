@@ -116,6 +116,8 @@ function main(){
   }
   const file=readIf(TAGS)||{},own=file.people||{},shared=file.bills||{},tags={};
   const ids=new Set([...Object.keys(own),...(Object.keys(shared).length&&fs.existsSync(path.join(ROOT,RECORDS))?fs.readdirSync(path.join(ROOT,RECORDS)).filter(f=>f.endsWith('.json')).map(f=>f.slice(0,-5)):[])]);
+  // Since Dec. 18, 2026 the state record of a sitting member from before Congress (scripts/state-service.mjs) counts in
+  // Ideology like anyone's once tagged. It still counts in no other score (scripts/build-state-pvp.mjs).
   for(const id of ids){const t=personTags(own[id],shared,readIf(`${RECORDS}/${id}.json`));if(Object.keys(t).length)tags[id]=t;}
   const {problems,out}=buildStateActs(tags,{questions:read('public/questions.json').questions,records:id=>readIf(`${RECORDS}/${id}.json`)});
   if(problems.length){console.error(problems.join('\n'));process.exit(1);}

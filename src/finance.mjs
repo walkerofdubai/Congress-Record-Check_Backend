@@ -88,7 +88,7 @@ export function cardWealth(own,{cycle=config.cycle,officialFrom=null}={}){
   const netWorth=annual?.unreadable?{year:annual.year??null,unreadable:true,url:annual.url||null}
     :annual&&annual.low!=null?{year:annual.year??null,low:annual.low,high:annual.high??null,url:annual.url||null,was:was?{year:was.year,low:was.low,high:was.high??null}:null}:null;
   const lead=annual?holdingsLead(annual):null,held=annual?stockHoldings(annual,lead?.status==='blind-trust'?{status:'blind-trust'}:null):null;
-  const stocks=annual?{value:held.value,count:held.count??lead?.stocks??null,year:annual.year??null,blindTrust:!!held.blindTrust,why:held.why||null}:null;
+  const stocks=annual?{value:held.value,count:held.count??lead?.stocks??null,year:annual.year??null,blindTrust:!!held.blindTrust,atLeast:!!held.atLeast,why:held.why||null}:null;
   const sources=TRADE_KINDS.map(k=>own[k]).filter(Boolean);
   let trades=null;
   if(sources.length){
@@ -108,11 +108,11 @@ export function cardBmi(own,{chamber,job=null,cycle=config.cycle,officialFrom=nu
   const snap=own['net-worth-house']||own['net-worth-senate']||null;
   const snapshot=snap?{year:snap.year??null,url:snap.url||null,unreadable:!!snap.unreadable,assets:Array.isArray(snap.assets)?snap.assets.filter(a=>assetKind(a)==='stock').map(a=>({name:a.name,type:a.type,value:a.value})):null}:null;
   const kind=chamber==='S'?'trades-senate':'trades-house',sec=own[kind]||null;
-  const official=['trades-house','trades-senate'].filter(k=>own[k]),unread=official.flatMap(k=>own[k].unread||[]).length;
-  const {why,asOf}=tradeCoverage(sec,job,unread);
+  const official=['trades-house','trades-senate'].filter(k=>own[k]),unread=official.flatMap(k=>own[k].unread||[]);
+  const {why,asOf,readable,readWhy,paperFiled}=tradeCoverage(sec,job,unread);
   const lists=TRADE_KINDS.map(k=>own[k]?.rows).filter(Boolean),since=`${Number(cycle)-1}-01-01`;
   const rows=lists.length?mergeTrades(lists,[],{},{officialFrom}).slice(0,1500).filter(t=>t.official&&String(t.traded||'')>=since).map(t=>[t.traded,t.low??null,t.high??null,t.amount??null]):[];
-  return {sizes,snapshot,trades:{rows,covered:!why,why,...(asOf?{asOf}:{})}};
+  return {sizes,snapshot,trades:{rows,covered:!why,why,...(asOf?{asOf}:{}),...(why&&readable?{readable,paperFiled}:{}),...(why&&!readable&&readWhy!==why?{readWhy}:{})}};
 }
 export async function getCardWealth(env){
   const kinds=[...ANNUAL_KINDS,...TRADE_KINDS,'donor-sizes'];

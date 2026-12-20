@@ -1,0 +1,24 @@
+{
+ "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
+ "person": "kennedy",
+ "name": "John Kennedy",
+ "built": "2026-12-20",
+ "claims": [
+  {
+   "claim": "Says the former Ukraine president \"actively worked for Secretary Clinton\" in the 2016 election.",
+   "claimant": "John Kennedy",
+   "date": "2019-12-01",
+   "publisher": "PolitiFact",
+   "rating": "Politico offers no support",
+   "url": "https://politifact.com/article/2019/dec/03/what-we-know-about-politico-story-heart-ukraine-co/"
+  },
+  {
+   "claim": "Says former Ukraine President Petro Poroshenko \"actively worked for Secretary Clinton.\"",
+   "claimant": "John Kennedy",
+   "date": "2019-12-01",
+   "publisher": "PolitiFact",
+   "rating": "False",
+   "url": "https://politifact.com/factchecks/2019/dec/04/john-kennedy2/gop-senator-falsely-says-ukraine-president-helped/"
+  }
+ ]
+}

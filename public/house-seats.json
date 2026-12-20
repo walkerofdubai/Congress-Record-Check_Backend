@@ -1,6 +1,6 @@
 {
  "about": "Who won each House seat on Nov. 3, 2026, matched to the site's people (id; via: member, elect or profile), for the home page's count of the House from Jan. 3, 2027. unconfirmed: a member counted as returning because their state's page had no result yet and no new member is listed for the seat. pending: a seat without a winner yet, and why. From scripts/build-house-seats.mjs (npm run house:seats), reading Wikipedia's 2026 House election pages and its list of new members.",
- "built": "2026-11-19",
+ "built": "2026-12-20",
  "source": {
   "pages": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections",
   "list": "https://en.wikipedia.org/wiki/List_of_new_members_of_the_120th_United_States_Congress"
@@ -166,11 +166,10 @@
    "via": "elect"
   },
   "CA-7": {
-   "name": "Doris O. Matsui",
+   "name": "Doris Matsui",
    "party": "D",
    "id": "matsui",
-   "via": "member",
-   "unconfirmed": "No result on Wikipedia's page yet, and no new member listed for the seat"
+   "via": "member"
   },
   "CA-8": {
    "name": "John Garamendi",
@@ -575,8 +574,7 @@
    "name": "Darren Soto",
    "party": "D",
    "id": "soto",
-   "via": "member",
-   "unconfirmed": "No result on Wikipedia's page yet, and no new member listed for the seat"
+   "via": "member"
   },
   "FL-10": {
    "name": "Maxwell Frost",
@@ -681,11 +679,10 @@
    "via": "member"
   },
   "FL-27": {
-   "name": "Maria Elvira Salazar",
+   "name": "María Elvira Salazar",
    "party": "R",
    "id": "salazar",
-   "via": "member",
-   "unconfirmed": "No result on Wikipedia's page yet, and no new member listed for the seat"
+   "via": "member"
   },
   "FL-28": {
    "name": "Carlos Giménez",
@@ -781,15 +778,13 @@
    "name": "Ed Case",
    "party": "D",
    "id": "case",
-   "via": "member",
-   "unconfirmed": "No result on Wikipedia's page yet, and no new member listed for the seat"
+   "via": "member"
   },
   "HI-2": {
-   "name": "Jill N. Tokuda",
+   "name": "Jill Tokuda",
    "party": "D",
    "id": "tokuda",
-   "via": "member",
-   "unconfirmed": "No result on Wikipedia's page yet, and no new member listed for the seat"
+   "via": "member"
   },
   "IA-1": {
    "name": "Christina Bohannan",
@@ -828,11 +823,10 @@
    "via": "member"
   },
   "IL-1": {
-   "name": "Jonathan L. Jackson",
+   "name": "Jonathan Jackson",
    "party": "D",
    "id": "jjackson",
-   "via": "member",
-   "unconfirmed": "No result on Wikipedia's page yet, and no new member listed for the seat"
+   "via": "member"
   },
   "IL-2": {
    "name": "Donna Miller",
@@ -841,11 +835,10 @@
    "via": "elect"
   },
   "IL-3": {
-   "name": "Delia C. Ramirez",
+   "name": "Delia Ramirez",
    "party": "D",
    "id": "ramirez",
-   "via": "member",
-   "unconfirmed": "No result on Wikipedia's page yet, and no new member listed for the seat"
+   "via": "member"
   },
   "IL-4": {
    "name": "Patty Garcia",
@@ -857,15 +850,13 @@
    "name": "Mike Quigley",
    "party": "D",
    "id": "quigley",
-   "via": "member",
-   "unconfirmed": "No result on Wikipedia's page yet, and no new member listed for the seat"
+   "via": "member"
   },
   "IL-6": {
    "name": "Sean Casten",
    "party": "D",
    "id": "casten",
-   "via": "member",
-   "unconfirmed": "No result on Wikipedia's page yet, and no new member listed for the seat"
+   "via": "member"
   },
   "IL-7": {
    "name": "La Shawn Ford",
@@ -886,60 +877,52 @@
    "via": "elect"
   },
   "IL-10": {
-   "name": "Bradley Scott Schneider",
+   "name": "Brad Schneider",
    "party": "D",
    "id": "schneider",
-   "via": "member",
-   "unconfirmed": "No result on Wikipedia's page yet, and no new member listed for the seat"
+   "via": "member"
   },
   "IL-11": {
    "name": "Bill Foster",
    "party": "D",
    "id": "foster",
-   "via": "member",
-   "unconfirmed": "No result on Wikipedia's page yet, and no new member listed for the seat"
+   "via": "member"
   },
   "IL-12": {
    "name": "Mike Bost",
    "party": "R",
    "id": "bost",
-   "via": "member",
-   "unconfirmed": "No result on Wikipedia's page yet, and no new member listed for the seat"
+   "via": "member"
   },
   "IL-13": {
    "name": "Nikki Budzinski",
    "party": "D",
    "id": "budzinski",
-   "via": "member",
-   "unconfirmed": "No result on Wikipedia's page yet, and no new member listed for the seat"
+   "via": "member"
   },
   "IL-14": {
    "name": "Lauren Underwood",
    "party": "D",
    "id": "underwood",
-   "via": "member",
-   "unconfirmed": "No result on Wikipedia's page yet, and no new member listed for the seat"
+   "via": "member"
   },
   "IL-15": {
-   "name": "Mary E. Miller",
+   "name": "Mary Miller",
    "party": "R",
    "id": "mmiller",
-   "via": "member",
-   "unconfirmed": "No result on Wikipedia's page yet, and no new member listed for the seat"
+   "via": "member"
   },
   "IL-16": {
    "name": "Darin LaHood",
    "party": "R",
    "id": "lahood",
-   "via": "member",
-   "unconfirmed": "No result on Wikipedia's page yet, and no new member listed for the seat"
+   "via": "member"
   },
   "IL-17": {
    "name": "Eric Sorensen",
    "party": "D",
    "id": "sorensen",
-   "via": "member",
-   "unconfirmed": "No result on Wikipedia's page yet, and no new member listed for the seat"
+   "via": "member"
   },
   "IN-1": {
    "name": "Frank Mrvan",
@@ -999,65 +982,25 @@
    "name": "Tracey Mann",
    "party": "R",
    "id": "mann",
-   "via": "member",
-   "unconfirmed": "No result on Wikipedia's page yet, and no new member listed for the seat"
+   "via": "member"
   },
   "KS-2": {
    "name": "Derek Schmidt",
    "party": "R",
    "id": "schmidt",
-   "via": "member",
-   "unconfirmed": "No result on Wikipedia's page yet, and no new member listed for the seat"
+   "via": "member"
   },
   "KS-3": {
    "name": "Sharice Davids",
    "party": "D",
    "id": "davids",
-   "via": "member",
-   "unconfirmed": "No result on Wikipedia's page yet, and no new member listed for the seat"
+   "via": "member"
   },
   "KS-4": {
    "name": "Ron Estes",
    "party": "R",
    "id": "estes",
-   "via": "member",
-   "unconfirmed": "No result on Wikipedia's page yet, and no new member listed for the seat"
-  },
-  "KY-1": {
-   "name": "James Comer",
-   "party": "R",
-   "id": "comer",
    "via": "member"
-  },
-  "KY-2": {
-   "name": "Brett Guthrie",
-   "party": "R",
-   "id": "guthrie",
-   "via": "member"
-  },
-  "KY-3": {
-   "name": "Morgan McGarvey",
-   "party": "D",
-   "id": "mcgarvey",
-   "via": "member"
-  },
-  "KY-4": {
-   "name": "Ed Gallrein",
-   "party": "R",
-   "id": "gallrein",
-   "via": "elect"
-  },
-  "KY-5": {
-   "name": "Hal Rogers",
-   "party": "R",
-   "id": "hrogers",
-   "via": "member"
-  },
-  "KY-6": {
-   "name": "Zach Dembo",
-   "party": "D",
-   "id": "dembo",
-   "via": "elect"
   },
   "LA-1": {
    "name": "Steve Scalise",
@@ -1090,11 +1033,10 @@
    "pending": "Runoff Dec. 12, 2026"
   },
   "MA-1": {
-   "name": "Richard E. Neal",
+   "name": "Richard Neal",
    "party": "D",
    "id": "neal",
-   "via": "member",
-   "unconfirmed": "No result on Wikipedia's page yet, and no new member listed for the seat"
+   "via": "member"
   },
   "MA-2": {
    "name": "Jim McGovern",
@@ -1106,15 +1048,13 @@
    "name": "Lori Trahan",
    "party": "D",
    "id": "trahan",
-   "via": "member",
-   "unconfirmed": "No result on Wikipedia's page yet, and no new member listed for the seat"
+   "via": "member"
   },
   "MA-4": {
    "name": "Jake Auchincloss",
    "party": "D",
    "id": "auchincloss",
-   "via": "member",
-   "unconfirmed": "No result on Wikipedia's page yet, and no new member listed for the seat"
+   "via": "member"
   },
   "MA-5": {
    "name": "Katherine Clark",
@@ -1135,18 +1075,16 @@
    "via": "member"
   },
   "MA-8": {
-   "name": "Stephen F. Lynch",
+   "name": "Stephen Lynch",
    "party": "D",
    "id": "lynch",
-   "via": "member",
-   "unconfirmed": "No result on Wikipedia's page yet, and no new member listed for the seat"
+   "via": "member"
   },
   "MA-9": {
-   "name": "William R. Keating",
+   "name": "Bill Keating",
    "party": "D",
    "id": "keating",
-   "via": "member",
-   "unconfirmed": "No result on Wikipedia's page yet, and no new member listed for the seat"
+   "via": "member"
   },
   "MD-1": {
    "name": "Andy Harris",
@@ -1331,81 +1269,29 @@
    "id": "stauber",
    "via": "member"
   },
-  "MO-1": {
-   "name": "Wesley Bell",
-   "party": "D",
-   "id": "bell",
-   "via": "member"
-  },
-  "MO-2": {
-   "name": "Fred Wellman",
-   "party": "D",
-   "id": "wellman",
-   "via": "elect"
-  },
-  "MO-3": {
-   "name": "Bob Onder",
-   "party": "R",
-   "id": "onder",
-   "via": "member"
-  },
-  "MO-4": {
-   "name": "Mark Alford",
-   "party": "R",
-   "id": "alford",
-   "via": "member"
-  },
-  "MO-5": {
-   "name": "Emanuel Cleaver",
-   "party": "D",
-   "id": "cleaver",
-   "via": "member"
-  },
-  "MO-6": {
-   "name": "Chris Stigall",
-   "party": "R",
-   "id": "stigall",
-   "via": "elect"
-  },
-  "MO-7": {
-   "name": "Eric Burlison",
-   "party": "R",
-   "id": "burlison",
-   "via": "member"
-  },
-  "MO-8": {
-   "name": "Jason Smith",
-   "party": "R",
-   "id": "jsmith",
-   "via": "member"
-  },
   "MS-1": {
    "name": "Trent Kelly",
    "party": "R",
    "id": "tkelly",
-   "via": "member",
-   "unconfirmed": "No result on Wikipedia's page yet, and no new member listed for the seat"
+   "via": "member"
   },
   "MS-2": {
-   "name": "Bennie G. Thompson",
+   "name": "Bennie Thompson",
    "party": "D",
    "id": "bthompson",
-   "via": "member",
-   "unconfirmed": "No result on Wikipedia's page yet, and no new member listed for the seat"
+   "via": "member"
   },
   "MS-3": {
    "name": "Michael Guest",
    "party": "R",
    "id": "guest",
-   "via": "member",
-   "unconfirmed": "No result on Wikipedia's page yet, and no new member listed for the seat"
+   "via": "member"
   },
   "MS-4": {
    "name": "Mike Ezell",
    "party": "R",
    "id": "ezell",
-   "via": "member",
-   "unconfirmed": "No result on Wikipedia's page yet, and no new member listed for the seat"
+   "via": "member"
   },
   "MT-1": {
    "name": "Sam Forstag",
@@ -1531,8 +1417,7 @@
    "name": "Maggie Goodlander",
    "party": "D",
    "id": "goodlander",
-   "via": "member",
-   "unconfirmed": "No result on Wikipedia's page yet, and no new member listed for the seat"
+   "via": "member"
   },
   "NJ-1": {
    "name": "Donald Norcross",
@@ -1607,25 +1492,22 @@
    "via": "elect"
   },
   "NM-1": {
-   "name": "Melanie A. Stansbury",
+   "name": "Melanie Stansbury",
    "party": "D",
    "id": "stansbury",
-   "via": "member",
-   "unconfirmed": "No result on Wikipedia's page yet, and no new member listed for the seat"
+   "via": "member"
   },
   "NM-2": {
    "name": "Gabe Vasquez",
    "party": "D",
    "id": "vasquez",
-   "via": "member",
-   "unconfirmed": "No result on Wikipedia's page yet, and no new member listed for the seat"
+   "via": "member"
   },
   "NM-3": {
-   "name": "Teresa Leger Fernandez",
+   "name": "Teresa Leger Fernández",
    "party": "D",
    "id": "legerfernandez",
-   "via": "member",
-   "unconfirmed": "No result on Wikipedia's page yet, and no new member listed for the seat"
+   "via": "member"
   },
   "NV-1": {
    "name": "Dina Titus",
@@ -1931,22 +1813,19 @@
    "name": "Suzanne Bonamici",
    "party": "D",
    "id": "bonamici",
-   "via": "member",
-   "unconfirmed": "No result on Wikipedia's page yet, and no new member listed for the seat"
+   "via": "member"
   },
   "OR-2": {
    "name": "Cliff Bentz",
    "party": "R",
    "id": "bentz",
-   "via": "member",
-   "unconfirmed": "No result on Wikipedia's page yet, and no new member listed for the seat"
+   "via": "member"
   },
   "OR-3": {
    "name": "Maxine Dexter",
    "party": "D",
    "id": "dexter",
-   "via": "member",
-   "unconfirmed": "No result on Wikipedia's page yet, and no new member listed for the seat"
+   "via": "member"
   },
   "OR-4": {
    "name": "Val Hoyle",
@@ -1964,8 +1843,7 @@
    "name": "Andrea Salinas",
    "party": "D",
    "id": "salinas",
-   "via": "member",
-   "unconfirmed": "No result on Wikipedia's page yet, and no new member listed for the seat"
+   "via": "member"
   },
   "PA-1": {
    "name": "Bob Harvie",
@@ -1974,11 +1852,10 @@
    "via": "elect"
   },
   "PA-2": {
-   "name": "Brendan F. Boyle",
+   "name": "Brendan Boyle",
    "party": "D",
    "id": "boyle",
-   "via": "member",
-   "unconfirmed": "No result on Wikipedia's page yet, and no new member listed for the seat"
+   "via": "member"
   },
   "PA-3": {
    "name": "Chris Rabb",
@@ -1990,22 +1867,19 @@
    "name": "Madeleine Dean",
    "party": "D",
    "id": "dean",
-   "via": "member",
-   "unconfirmed": "No result on Wikipedia's page yet, and no new member listed for the seat"
+   "via": "member"
   },
   "PA-5": {
    "name": "Mary Gay Scanlon",
    "party": "D",
    "id": "scanlon",
-   "via": "member",
-   "unconfirmed": "No result on Wikipedia's page yet, and no new member listed for the seat"
+   "via": "member"
   },
   "PA-6": {
    "name": "Chrissy Houlahan",
    "party": "D",
    "id": "houlahan",
-   "via": "member",
-   "unconfirmed": "No result on Wikipedia's page yet, and no new member listed for the seat"
+   "via": "member"
   },
   "PA-7": {
    "name": "Bob Brooks",
@@ -2020,11 +1894,10 @@
    "via": "profile"
   },
   "PA-9": {
-   "name": "Daniel Meuser",
+   "name": "Dan Meuser",
    "party": "R",
    "id": "meuser",
-   "via": "member",
-   "unconfirmed": "No result on Wikipedia's page yet, and no new member listed for the seat"
+   "via": "member"
   },
   "PA-10": {
    "name": "Janelle Stelson",
@@ -2036,15 +1909,13 @@
    "name": "Lloyd Smucker",
    "party": "R",
    "id": "smucker",
-   "via": "member",
-   "unconfirmed": "No result on Wikipedia's page yet, and no new member listed for the seat"
+   "via": "member"
   },
   "PA-12": {
-   "name": "Summer L. Lee",
+   "name": "Summer Lee",
    "party": "D",
    "id": "leepa",
-   "via": "member",
-   "unconfirmed": "No result on Wikipedia's page yet, and no new member listed for the seat"
+   "via": "member"
   },
   "PA-13": {
    "name": "John Joyce",
@@ -2068,15 +1939,13 @@
    "name": "Mike Kelly",
    "party": "R",
    "id": "mkelly",
-   "via": "member",
-   "unconfirmed": "No result on Wikipedia's page yet, and no new member listed for the seat"
+   "via": "member"
   },
   "PA-17": {
-   "name": "Christopher R. Deluzio",
+   "name": "Chris Deluzio",
    "party": "D",
    "id": "deluzio",
-   "via": "member",
-   "unconfirmed": "No result on Wikipedia's page yet, and no new member listed for the seat"
+   "via": "member"
   },
   "RI-1": {
    "name": "Gabe Amo",
@@ -2142,8 +2011,7 @@
    "name": "Diana Harshbarger",
    "party": "R",
    "id": "harshbarger",
-   "via": "member",
-   "unconfirmed": "No result on Wikipedia's page yet, and no new member listed for the seat"
+   "via": "member"
   },
   "TN-2": {
    "name": "Tim Burchett",
@@ -2508,25 +2376,17 @@
    "id": "walkinshaw",
    "via": "member"
   },
-  "VT-0": {
-   "name": "Becca Balint",
-   "party": "D",
-   "id": "balint",
-   "via": "member"
-  },
   "WA-1": {
-   "name": "Suzan K. DelBene",
+   "name": "Suzan DelBene",
    "party": "D",
    "id": "delbene",
-   "via": "member",
-   "unconfirmed": "No result on Wikipedia's page yet, and no new member listed for the seat"
+   "via": "member"
   },
   "WA-2": {
    "name": "Rick Larsen",
    "party": "D",
    "id": "larsen",
-   "via": "member",
-   "unconfirmed": "No result on Wikipedia's page yet, and no new member listed for the seat"
+   "via": "member"
   },
   "WA-3": {
    "name": "Marie Gluesenkamp Perez",
@@ -2550,36 +2410,31 @@
    "name": "Emily Randall",
    "party": "D",
    "id": "randall",
-   "via": "member",
-   "unconfirmed": "No result on Wikipedia's page yet, and no new member listed for the seat"
+   "via": "member"
   },
   "WA-7": {
    "name": "Pramila Jayapal",
    "party": "D",
    "id": "jayapal",
-   "via": "member",
-   "unconfirmed": "No result on Wikipedia's page yet, and no new member listed for the seat"
+   "via": "member"
   },
   "WA-8": {
    "name": "Kim Schrier",
    "party": "D",
    "id": "schrier",
-   "via": "member",
-   "unconfirmed": "No result on Wikipedia's page yet, and no new member listed for the seat"
+   "via": "member"
   },
   "WA-9": {
    "name": "Adam Smith",
    "party": "D",
    "id": "smithwa",
-   "via": "member",
-   "unconfirmed": "No result on Wikipedia's page yet, and no new member listed for the seat"
+   "via": "member"
   },
   "WA-10": {
    "name": "Marilyn Strickland",
    "party": "D",
    "id": "strickland",
-   "via": "member",
-   "unconfirmed": "No result on Wikipedia's page yet, and no new member listed for the seat"
+   "via": "member"
   },
   "WI-1": {
    "name": "Mitchell Berman",

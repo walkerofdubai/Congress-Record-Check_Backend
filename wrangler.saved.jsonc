@@ -1,0 +1,14 @@
+{
+  // Hosting from saved answers (no database): npm run deploy:saved. The workers.dev address is on so the site can be looked
+  // at, but it is only private once Cloudflare Access is turned on for it (Workers & Pages > civictrace > Settings >
+  // Domains & Routes > workers.dev > Enable Cloudflare Access, allowing only the owner's email). No preview links.
+  // Add a custom domain in Cloudflare when the site should go public.
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "civictrace",
+  "main": "src/saved-worker.mjs",
+  "compatibility_date": "2026-10-03",
+  "workers_dev": true,
+  "preview_urls": false,
+  "assets": { "directory": ".build/saved-site", "binding": "ASSETS", "run_worker_first": ["/api/*"], "not_found_handling": "404-page" },
+  "observability": { "enabled": true }
+}

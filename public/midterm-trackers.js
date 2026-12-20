@@ -58,4 +58,5 @@ export function orderTrackers(trackers,Y,P,how='az'){
 // Names the FEC files under initials, as people know them.
 export const SUPER_PAC_NAMES={C00571703:'Senate Leadership Fund',C00504530:'Congressional Leadership Fund',C00495028:'House Majority PAC',
   C00484642:'Senate Majority PAC',C00865444:'WinSenate',C00892471:'MAGA Inc.',C00825851:'Make America Great Again Inc.',
-  C00687103:'Americans for Prosperity Action',C00799031:'United Democracy Project',C00669259:'Future Forward PAC',C00492140:'American Bridge 21st Century'};
+  C00687103:'Americans for Prosperity Action',C00799031:'United Democracy Project',C00669259:'Future Forward PAC',C00492140:'American Bridge 21st Century',
+  C00710848:'DMFI PAC',C00528554:'RJC Victory Fund',C00936724:'Elect Chicago Women',C00935049:'Affordable Chicago Now'};

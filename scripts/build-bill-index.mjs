@@ -11,7 +11,8 @@
 //   {id: "119-hr-1", c: 119, t: "hr", n: 1, title, short: [short titles], intro: "2025-05-20", area: policy area,
 //    subjects: [...], summary: plain text (at most SUMMARY_MAX characters), sponsor: {id: bioguide, party, state},
 //    cosponsors: [{id, date, orig: true when an original cosponsor, out: withdrawal date}], votes: [{ch: "H"|"S",
-//    roll, date, session}], law: true when enacted, latest: {date, text}}
+//    roll, date, session}], law: true when enacted, latest: {date, text}, names: [{type, title}] every title with its
+//    kind, steps: [{date, ch, what, roll, law, text}] passing, failing, agreeing, vetoed, became law (floorSteps)}
 // and .local/amendments/<congress>-<type>.jsonl, the amendments to those bills, one a line:
 //   {id: "113-hamdt-748", c, t: "hamdt"|"samdt", n, bill: the bill it amends, of: the amendment it amends (if any),
 //    purpose, sponsor: {id, party, state}, cosponsors, intro: the date it was submitted, votes: [{ch, roll, date,
@@ -23,6 +24,7 @@
 //   npm run bills:index -- --from 118 --to 119   just these Congresses
 //   npm run bills:index -- --types hr,s          just these kinds (default: hr, s, hjres, sjres, hconres, sconres, hres, sres)
 //   npm run bills:index -- --refresh             download every zip again
+//   npm run bills:index -- --reparse             read the saved zips again (no download), e.g. after the file layout gained a field
 import fs from 'node:fs';
 import path from 'node:path';
 import {spawnSync} from 'node:child_process';
@@ -66,11 +68,40 @@ function billFromParsed(b){
   }
   votes.sort((x,y)=>String(x.date).localeCompare(String(y.date))||x.roll-y.roll);
   const latest=b.latestAction?{date:day(b.latestAction.actionDate),text:String(b.latestAction.text||'').slice(0,300)}:null;
-  return {id:`${c}-${t}-${n}`,c,t,n,title:String(b.title||'').trim(),short,intro:day(b.introducedDate),area:b.policyArea?.name||null,
+  // Every title with its kind (since Dec. 9, 2026), so a bill whose text was replaced keeps both names: H.R. 2347 was
+  // introduced as the Survivor Justice Tax Prevention Act and enacted as the Bipartisan American Affordability and Jobs Act.
+  const nameSeen=new Set(),names=[];
+  for(const x of titles){const title=String(x.title||'').replace(/\s+/g,' ').trim(),type=String(x.titleType||'').trim(),k=`${type}|${title}`;if(!title||nameSeen.has(k))continue;nameSeen.add(k);names.push({type,title});}
+  return {id:`${c}-${t}-${n}`,c,t,n,title:String(b.title||'').trim(),short,names,steps:floorSteps(items(b.actions)),intro:day(b.introducedDate),area:b.policyArea?.name||null,
     subjects:items(b.subjects?.legislativeSubjects).map(x=>String(x.name||'').trim()).filter(Boolean),
     summary:summary&&summary.length>SUMMARY_MAX?summary.slice(0,SUMMARY_MAX).replace(/\s+\S*$/,'')+' …':summary,
     sponsor:sp?.bioguideId?{id:String(sp.bioguideId),party:sp.party||null,state:sp.state||null}:null,
     cosponsors,votes,...(items(b.laws).length?{law:true}:{}),latest};
+}
+
+// The steps that move a bill (since Dec. 9, 2026): passing or failing in a chamber, the House or Senate agreeing to the
+// other's version, a veto, becoming law. Each {date, ch: "H"|"S"|null, what: "passed"|"failed"|"agreed"|"vetoed"|"law",
+// roll: the roll call number, or null for a voice vote or unanimous consent, law: "119-155" on a law, text}. Read from the
+// Library of Congress's own action lines ("Passed/agreed to in House: …", "Resolving differences -- House actions: …",
+// "Became Public Law No: …"), once each.
+export function floorSteps(actions){
+  const out=[],seen=new Set();
+  for(const a of actions){
+    const text=String(a.text||'').replace(/\s+/g,' ').trim(),date=day(a.actionDate);if(!text||!date)continue;
+    let m,step=null;
+    const roll=Number((/Roll no\. (\d+)/i.exec(text)||/Record Vote Number:? (\d+)/i.exec(text)||[])[1])||null;
+    if((m=/^Passed\/agreed to in (House|Senate)/i.exec(text)))step={ch:m[1][0].toUpperCase(),what:'passed'};
+    else if((m=/^Failed of passage\/not agreed to in (House|Senate)/i.exec(text)))step={ch:m[1][0].toUpperCase(),what:'failed'};
+    // agreeing to the other chamber's version as it stands (not disagreeing, asking for a conference, or adding an amendment)
+    else if((m=/^Resolving differences -- (House|Senate) actions:/i.exec(text))&&/\b(agree|concur)/i.test(text)&&/\bagreed to\b/i.test(text)
+      &&!/disagree|insist|conference|with an amendment|not agreed|\bfailed\b/i.test(text))step={ch:m[1][0].toUpperCase(),what:'agreed'};
+    else if(/^Vetoed by President/i.test(text))step={ch:null,what:'vetoed'};
+    else if((m=/^Became Public Law No:? ?(\d+-\d+)/i.exec(text)))step={ch:null,what:'law',law:m[1]};
+    if(!step)continue;
+    const k=`${date}|${step.ch}|${step.what}`;if(seen.has(k))continue;seen.add(k);
+    out.push({date,ch:step.ch,what:step.what,roll:step.what==='law'||step.what==='vetoed'?null:roll,...(step.law?{law:step.law}:{}),text:text.slice(0,240)});
+  }
+  return out.sort((x,y)=>x.date.localeCompare(y.date));
 }
 
 // Which way a Yea points on a recorded vote about an amendment, from the action's text: true when a Yea is for the
@@ -124,7 +155,7 @@ async function download(url,file,{maxAge,refresh}){
 
 async function main(argv){
   const arg=k=>{const i=argv.indexOf(k);return i>=0?argv[i+1]:null;};
-  const now=congressOf(),from=Number(arg('--from'))||113,to=Number(arg('--to'))||now,types=(arg('--types')||TYPES.join(',')).split(',').filter(t=>TYPES.includes(t)),refresh=argv.includes('--refresh');
+  const now=congressOf(),from=Number(arg('--from'))||113,to=Number(arg('--to'))||now,types=(arg('--types')||TYPES.join(',')).split(',').filter(t=>TYPES.includes(t)),refresh=argv.includes('--refresh'),reparse=argv.includes('--reparse');
   const zips=path.join(ROOT,'.local','billstatus'),out=path.join(ROOT,'.local','bills'),amdts=path.join(ROOT,'.local','amendments');
   for(const d of [zips,out,amdts])fs.mkdirSync(d,{recursive:true});
   for(let c=from;c<=to;c++)for(const t of types){
@@ -133,7 +164,9 @@ async function main(argv){
     if(got===null){console.log(`${c} ${t}: no file`);continue;}
     const dest=path.join(out,`${c}-${t}.jsonl`),adest=path.join(amdts,`${c}-${t}.jsonl`);
     const fresh=f=>fs.existsSync(f)&&fs.statSync(f).mtimeMs>=fs.statSync(zip).mtimeMs;
-    if(got===false&&fresh(dest)&&fresh(adest)){console.log(`${c} ${t}: up to date`);continue;}
+    // A file built before the bills' floor steps (and the became-law step) existed has no "steps": it is read again from its zip.
+    const hasSteps=f=>{try{const t=fs.readFileSync(f,'utf8');return t.trim()===''||t.includes('"steps"');}catch{return false;}};
+    if(got===false&&!reparse&&fresh(dest)&&fresh(adest)&&hasSteps(dest)){console.log(`${c} ${t}: up to date`);continue;}
     const dir=fs.mkdtempSync(path.join(zips,'x-'));
     try{
       const u=spawnSync('unzip',['-q','-o',zip,'-d',dir]);if(u.status)throw new Error(`unzip failed for ${name}: ${u.stderr}`);

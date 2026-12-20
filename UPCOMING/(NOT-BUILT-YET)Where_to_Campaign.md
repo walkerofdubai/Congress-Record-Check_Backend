@@ -136,7 +136,7 @@ Decide where it lives (below). Then a small test: one state, Reddit plus local n
 
 ## Still to decide
 
-1. **Where it lives:** on Public Ledger, or as its own site growing out of the Voter Sentiment NLP project. Public Ledger grades politicians, and a "where to campaign" tool serves candidates, so mixing them could make the site look like it's helping campaigns. One way to keep it on Public Ledger: lead with the voter view ("what your county cares about," and the gap), with the candidate view open to everyone equally.
+1. **Where it lives:** on CivicTrace, or as its own site growing out of the Voter Sentiment NLP project. CivicTrace grades politicians, and a "where to campaign" tool serves candidates, so mixing them could make the site look like it's helping campaigns. One way to keep it on CivicTrace: lead with the voter view ("what your county cares about," and the gap), with the candidate view open to everyone equally.
 2. **The name.**
 3. **How often it refreshes** (weekly suggested).
 

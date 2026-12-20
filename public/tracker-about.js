@@ -297,11 +297,11 @@ export function trackerAboutHTML(trackers,counts={},sel=null,meta={}){
       <td>${x.donors?.length?mk(`${x.donors.length} donors`,'yes'):ex?mk(`${ex} executives`,'shown'):mk('')}</td>
       <td>${mk(x.industries?.length?'Read':'','shown')}</td><td>${mk(x.superPacs?.length?String(x.superPacs.length):'','shown')}</td>
       <td class="r num">${c.took==null?'Waits':`${c.took} of ${c.read}`}</td><td class="r num">${countText(c.career)}</td></tr>`;};
-  const lob=trackers.filter(x=>!x.cause),cg=trackers.filter(x=>x.cause),cause=cg.length?` and ${cg.length} cause group${cg.length===1?'':'s'} (${list(cg.map(x=>x.name))}, shown in their own section with a gray ● and not part of the No lobby money bonus)`:'';
+  const lob=trackers.filter(x=>!x.cause),cg=trackers.filter(x=>x.cause);
   const tab=x=>`<button type="button" class="ta-tab" data-ab="${esc(x.key)}" aria-pressed="${x.key===t.key}"><span aria-hidden="true">${esc(x.emoji||'')}</span> ${esc(x.name)}</button>`;
-  return `<p class="intro">The ${lob.length} lobbies${cause} whose money to each campaign the site follows: on every profile's Big Money Independence tab, the Trackers page, Career Totals and the seating charts. They're shown only; no grade uses them. These are the exact lists the site counts with (public/trackers.js and public/industries.js), so this page changes when they do.</p>
-    <section class="ta-sec" aria-labelledby="ta-kinds"><h2 id="ta-kinds">The five kinds of data</h2>
-      <p class="small muted">A tracker's ✕ ("took some") comes only from money the campaign itself took. The rest is shown beside it.</p>
+  return `<p class="intro">${lob.length} lobbies${cg.length?` and ${cg.length} cause group${cg.length===1?'':'s'}`:''}, followed dollar by dollar into every campaign. They show up on each profile's Big Money Independence tab, on Money Taken, on Career Totals and on the seating charts. Shown, never graded.${cg.length?' Cause groups (gray ●) don\'t affect the No lobby money bonus.':''}</p>
+    <section class="ta-sec" aria-labelledby="ta-kinds"><h2 id="ta-kinds">What we count</h2>
+      <p class="small muted">Only money the campaign took earns an ✕. Everything else sits beside it.</p>
       <div class="ta-kinds">${K.map(k=>`<div class="ta-kind">${pill(k.tag)}<b>${esc(k.name)}</b><p>${esc(k.what)}</p><p><strong>${esc(k.who||'None yet')}</strong></p><p class="ta-src">${esc(k.src)}</p></div>`).join('')}</div></section>
     <section class="ta-sec" aria-labelledby="ta-all"><h2 id="ta-all">All ${trackers.length} at a glance</h2>
       <div class="tablewrap"><table class="ta-table ta-matrix"><thead><tr><th>Tracker</th><th class="r">PACs by ID</th><th class="r">Name patterns</th><th class="r">Companies</th><th class="r">Groups</th><th>Gifts passed on</th><th>Named people</th><th>Employees' gifts</th><th>Own super PACs</th><th class="r">Took some this cycle</th><th class="r">Career</th></tr></thead>

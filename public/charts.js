@@ -11,15 +11,65 @@ const when=d=>{const m=/^(\d{4})-(\d{2})(?:-(\d{2}))?/.exec(d||'');return m?`${m
 export const ALIGN_COLOR={people:'var(--s1)',profit:'var(--s5)',other:'var(--cx-other)'};
 
 // The shared hover tip: a mark's data-tip shows on hover and on keyboard focus.
+// Sets the pop-up text; an element with data-tip-name gets that name in bold at the start of its tip.
+// The lean line "(Mainly gives to Democrats: 80.4% of $5.0M, 2022–2026)" as a bar: {r, d, total, span} or null when there is no split to draw.
+export function leanBar(line){
+  const t=String(line||'').replace(/^\(|\)$/g,'');
+  let m=/^Mainly (?:backs|gives to) (Republicans|Democrats): ([\d.]+)% of (\$[\d.,]+[KM]?)(?:, (.+))?$/.exec(t);
+  if(m){const x=Number(m[2]),rep=m[1]==='Republicans';return {r:rep?x:Math.round((100-x)*10)/10,d:rep?Math.round((100-x)*10)/10:x,total:m[3],span:m[4]||''};}
+  m=/^Both parties: ([\d.]+)% Republican, ([\d.]+)% Democratic, of (\$[\d.,]+[KM]?)(?:, (.+))?$/.exec(t);
+  if(m)return {r:Number(m[1]),d:Number(m[2]),total:m[3],span:m[4]||''};
+  return null;
+}
+// Sets the pop-up text. A card text (public/orgs.js) is drawn as a card: name, kind, a party bar, then titled rows.
+// Anything else is plain text, with the name in bold when it has data-tip-name.
+export function fillTip(tip,el){
+  const t=el.dataset.tip,n=el.dataset.tipName,rest=n&&t.startsWith(n)?t.slice(n.length):null,body=rest??t;
+  const isCard=rest!==null&&/\n• Who: /.test(body);
+  if(el.dataset.tipFact!==undefined){
+    // A plain definition (the profile's money boxes) in the same card: bold name, the note under it, then a labeled row.
+    const mk=(tag,cls,x)=>{const e=document.createElement(tag);e.className=cls;e.textContent=x;return e;};
+    const head=mk('div','tc-hd',''),rows=mk('div','tc-rows',''),row=mk('div','tc-row',''),v=mk('div','tc-v',body.replace(/^:\s*/,''));
+    head.append(mk('div','tc-nm',n));if(el.dataset.tipNote)head.append(mk('div','tc-kind',`(${el.dataset.tipNote})`));
+    row.append(mk('div','tc-k','What it means'),v);rows.append(row);
+    tip.classList.add('tip-card');tip.replaceChildren(head,rows);return;
+  }
+  tip.classList.toggle('tip-card',isCard);
+  if(!isCard){
+    if(rest!==null){const b=document.createElement('b');b.textContent=n;tip.replaceChildren(b,rest);}else tip.textContent=t;
+    return;
+  }
+  const h=(tag,cls,text)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e;};
+  const lines=body.replace(/^:\s*/,'').split('\n').filter(l=>l!=='');
+  const kind=lines.find(l=>/^\[.*\]$/.test(l)),lean=lines.find(l=>/^\(.*\)$/.test(l));
+  const head=h('div','tc-hd');head.append(h('div','tc-nm',n));
+  if(kind)head.append(h('div','tc-kind',kind.slice(1,-1)));
+  if(lean){
+    const b=leanBar(lean),box=h('div','tc-lean');
+    if(b){
+      const bar=h('div','tc-bar');const r=h('i','r'),d=h('i','d');r.style.width=b.r+'%';d.style.width=b.d+'%';bar.append(r,d);
+      const lab=h('div','tc-lt'),big=b.r>=b.d?[b.r,'Republican','r',b.d,'Democratic']:[b.d,'Democratic','d',b.r,'Republican'];
+      const L=h('span');const strong=h('b',big[2],`${big[0]}% ${big[1]}`);L.append(strong,h('span','m',` · ${big[3]}% ${big[4]}`));
+      lab.append(L);box.append(bar,lab,h('div','tc-lt m2',`of ${b.total}${b.span?` · ${b.span}`:''}`));
+    }else{box.classList.add('none');box.append(h('div','tc-bar none'),h('div','tc-lt',null));box.lastChild.append(h('span','m',lean.replace(/^\(|\)$/g,'')));}
+    head.append(box);
+  }
+  const rows=h('div','tc-rows');
+  for(const l of lines){const m=/^• ([^:]+): (.*)$/.exec(l);if(!m)continue;
+    const row=h('div','tc-row'),v=h('div','tc-v');row.append(h('div','tc-k',m[1]),v);
+    if(m[1]==='Type'&&m[2]!=='Not read yet')for(const x of m[2].split(' · '))v.append(h('span','tc-pill',x[0].toUpperCase()+x.slice(1)));else v.textContent=m[2];
+    rows.append(row);}
+  tip.replaceChildren(head,rows);
+}
 export function hoverTips(root){
   const tip=document.querySelector('#tip');if(!tip||!root)return;
   root.querySelectorAll('[data-tip]').forEach(el=>{
     if(el.dataset.tipBound)return;el.dataset.tipBound='1';
-    el.addEventListener('mouseenter',()=>{tip.textContent=el.dataset.tip;tip.classList.add('show');});
-    el.addEventListener('mousemove',e=>{tip.style.left=Math.max(10,Math.min(e.clientX+12,window.innerWidth-310))+'px';tip.style.top=(e.clientY+14)+'px';});
+    el.addEventListener('mouseenter',()=>{fillTip(tip,el);tip.classList.add('show');});
+    el.addEventListener('mousemove',e=>{tip.style.left=Math.max(10,Math.min(e.clientX+12,window.innerWidth-370))+'px';tip.style.top=(e.clientY+14)+'px';});
     el.addEventListener('mouseleave',()=>tip.classList.remove('show'));
     el.setAttribute('tabindex','0');el.setAttribute('aria-label',el.dataset.tip);
-    el.addEventListener('focus',()=>{const r=el.getBoundingClientRect();tip.textContent=el.dataset.tip;tip.style.left=Math.max(10,Math.min(r.left,window.innerWidth-310))+'px';tip.style.top=(r.bottom+6)+'px';tip.classList.add('show');});
+    el.addEventListener('focus',()=>{const r=el.getBoundingClientRect();fillTip(tip,el);tip.style.left=Math.max(10,Math.min(r.left,window.innerWidth-370))+'px';tip.style.top=(r.bottom+6)+'px';tip.classList.add('show');});
     el.addEventListener('blur',()=>tip.classList.remove('show'));
   });
 }

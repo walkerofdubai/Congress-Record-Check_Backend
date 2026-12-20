@@ -14,7 +14,8 @@ test('every part has a meaning and a why, in plain words',()=>{
   assert.deepEqual(Object.keys(PART_MEANING),['trust','word','showsup','aboveboard','peoplefirst'],'Ideology has none yet; Trustworthy\'s two parts, then its promise verdicts');
   for(const [score,list] of Object.entries(keys)){
     assert.deepEqual(Object.keys(PART_MEANING[score]),list,`${score}: none missing, none extra`);
-    for(const [k,[what,why]] of Object.entries(PART_MEANING[score])){
+    for(const [k,[what,why,example]] of Object.entries(PART_MEANING[score])){
+      assert.match(example,/^[A-Z].+[."]$/,`${score}.${k} has an example`);assert.ok(example.length<=200,`${score}.${k} example stays short`);
       assert.match(what,/^[A-Z].+\.$/,`${score}.${k}`);assert.match(why,/^[A-Z].+\.$/,`${score}.${k}`);
       assert.ok(what.length<=130&&why.length<=100,`${score}.${k} stays short`);
     }
@@ -24,14 +25,14 @@ test('every part has a meaning and a why, in plain words',()=>{
 
 test('one row builder: the name with its meaning on hover, the value, and the details',()=>{
   assert.ok(app.includes('function partRows(rows){'));
-  assert.ok(app.includes('<span class="st2-part-n">${esc(r.label)}${r.tip?`<span class="st2-tip" aria-hidden="true">${tipOf(r.tip)}</span>`:\'\'}</span>'));
+  assert.ok(app.includes('<span class="st2-part-n">${esc(r.label)}${r.tip?`<span class="st2-tip" aria-hidden="true">${tipOf(r.tip,r.label)}</span>`:\'\'}</span>'));
   assert.ok(app.includes('${r.tip?`<p class="st2-def-touch" aria-hidden="true">${tipOf(r.tip)}</p>`:\'\'}${r.body||\'\'}'),'on a phone, at the top of the opened row');
   assert.ok(app.includes("const gradeCls=v=>v==null?'muted':`gr-${gradeKey(v)}`;"),'values in their grade step\'s color');
 });
 
 test('Keeps Their Word, Effectiveness, Ethics Record and Working Families First use the rows; Ideology keeps its table',()=>{
   assert.ok(app.includes("const kwGrid=partRows([vRow('kept','Kept','pos'),vRow('partly','Partially kept','warnc'),vRow('broken','Broken','neg'),vRow('alleged','Allegedly broken','neg'),"));
-  assert.ok(app.includes('<div class="kw-bar" aria-hidden="true">${bar}</div>${kwGrid}`'),'the promise bar stays above the rows');
+  assert.match(app,/<div class="kw-bar" aria-hidden="true">\$\{bar\}<\/div><p class="small muted tw-evkey">[^`]*<\/p>\$\{kwGrid\}`/,'the promise bar stays above the rows, with the evidence key between them');
   assert.ok(app.includes('    breakdown:effGrid+'));
   assert.ok(app.includes("  return partRows(x.parts.map(p=>({label:p.label,tip:M[p.key],value:p.points==null?'waiting':ptsText(p.points),"),'points taken off, as on Big Money Independence');
   assert.ok(app.includes('    breakdown:pfGrid+'));

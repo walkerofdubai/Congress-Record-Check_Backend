@@ -1,7 +1,7 @@
 {
  "about": "How each party voted on the saved roll calls, for the Donor Loyalty Index. See scripts/build-vote-party.mjs.",
  "source": "Senate.gov roll call votes and the House Clerk; Voteview for the Senate votes listed under \"voteview\"",
- "built": "2026-10-31",
+ "built": "2026-12-20",
  "votes": {
   "h-119-1-023": {
    "D": {
@@ -735,6 +735,168 @@
    },
    "I": {
     "Nay": 2
+   }
+  },
+  "119-1-106": {
+   "D": {
+    "Nay": 44,
+    "Not Voting": 1
+   },
+   "R": {
+    "Yea": 51,
+    "Nay": 1,
+    "Not Voting": 1
+   },
+   "I": {
+    "Nay": 2
+   }
+  },
+  "119-1-153": {
+   "D": {
+    "Nay": 45
+   },
+   "R": {
+    "Yea": 52,
+    "Nay": 1
+   },
+   "I": {
+    "Nay": 2
+   }
+  },
+  "119-1-191": {
+   "D": {
+    "Nay": 44,
+    "Not Voting": 1
+   },
+   "R": {
+    "Yea": 51,
+    "Nay": 2
+   },
+   "I": {
+    "Nay": 2
+   }
+  },
+  "119-1-644": {
+   "D": {
+    "Yea": 45
+   },
+   "R": {
+    "Nay": 48,
+    "Yea": 4,
+    "Not Voting": 1
+   },
+   "I": {
+    "Yea": 2
+   }
+  },
+  "119-2-234": {
+   "D": {
+    "Nay": 44,
+    "Not Voting": 1
+   },
+   "R": {
+    "Yea": 49,
+    "Nay": 4
+   },
+   "I": {
+    "Nay": 2
+   }
+  },
+  "119-2-270": {
+   "D": {
+    "Nay": 30,
+    "Yea": 14,
+    "Not Voting": 1
+   },
+   "R": {
+    "Yea": 47,
+    "Not Voting": 4,
+    "Nay": 2
+   },
+   "I": {
+    "Yea": 1,
+    "Nay": 1
+   }
+  },
+  "h-119-1-050": {
+   "D": {
+    "Nay": 214,
+    "Not Voting": 1
+   },
+   "R": {
+    "Yea": 217,
+    "Nay": 1
+   }
+  },
+  "h-119-1-095": {
+   "D": {
+    "Nay": 211,
+    "Not Voting": 2
+   },
+   "R": {
+    "Yea": 219,
+    "Not Voting": 1
+   }
+  },
+  "h-119-1-096": {
+   "D": {
+    "Nay": 210,
+    "Not Voting": 3
+   },
+   "R": {
+    "Yea": 217,
+    "Nay": 1,
+    "Not Voting": 2
+   }
+  },
+  "h-119-1-100": {
+   "D": {
+    "Nay": 212,
+    "Not Voting": 1
+   },
+   "R": {
+    "Yea": 216,
+    "Nay": 2,
+    "Not Voting": 2
+   }
+  },
+  "h-119-1-199": {
+   "D": {
+    "Nay": 134,
+    "Yea": 78
+   },
+   "R": {
+    "Yea": 216,
+    "Not Voting": 4
+   }
+  },
+  "h-119-2-216": {
+   "D": {
+    "Yea": 210,
+    "Not Voting": 2
+   },
+   "R": {
+    "Nay": 192,
+    "Yea": 20,
+    "Not Voting": 5
+   },
+   "I": {
+    "Nay": 1
+   }
+  },
+  "h-119-2-332": {
+   "D": {
+    "Nay": 165,
+    "Yea": 46,
+    "Not Voting": 3
+   },
+   "R": {
+    "Yea": 202,
+    "Not Voting": 5,
+    "Nay": 11
+   },
+   "I": {
+    "Yea": 1
    }
   }
  },

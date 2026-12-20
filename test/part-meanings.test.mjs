@@ -12,7 +12,8 @@ test('every part of the score has a meaning and a why, each one short sentence o
   const keys=unbought({chamber:'S',camp:{receipts:1e6,indiv:9e5,itemized:5e5,unitemized:4e5,pac:0}},{pacRows:[]}).parts.map(p=>p.key);
   assert.deepEqual(keys,['donor','pac','reliance','earmarks','stocks','trades','bonuses','pledges']);
   assert.deepEqual(Object.keys(UNBOUGHT_MEANING),keys,'none missing, none extra');
-  for(const [k,[what,why]] of Object.entries(UNBOUGHT_MEANING)){
+  for(const [k,[what,why,example]] of Object.entries(UNBOUGHT_MEANING)){
+    assert.match(example,/^[A-Z].+[."]$/,`${k} has an example`);assert.ok(example.length<=200,`${k} example stays short`);
     assert.match(what,/^(Points for|Points off for|Extra points for|One extra point for) .+\.$/,k);
     assert.match(why,/^[A-Z].+\.$/,k);
     assert.ok(what.length<=260&&why.length<=200,`${k} stays short enough for the box`);
@@ -24,9 +25,9 @@ test('every part of the score has a meaning and a why, each one short sentence o
 });
 
 test('in a box inside the part\'s name, hidden until it\'s hovered; read out to screen readers either way',()=>{
-  assert.ok(app.includes('<span class="st2-part-n">${esc(p.label)}${UNBOUGHT_MEANING[p.key]?`<span class="st2-tip" aria-hidden="true">${partDef(p.key)}</span>`:\'\'}</span>'));
+  assert.ok(app.includes('<span class="st2-part-n">${esc(p.label)}${UNBOUGHT_MEANING[p.key]?`<span class="st2-tip" aria-hidden="true">${partDef(p.key,p.label)}</span>`:\'\'}</span>'));
   assert.ok(app.includes('<span class="sr-only">: ${esc(UNBOUGHT_MEANING[p.key].join(\' \'))}</span>'));
-  assert.ok(app.includes('<b>Why:</b> ${esc(d[1])}'));
+  assert.ok(app.includes("['Why it matters',d[1]],['Example',d[2]]"),'the card: what it measures, why it matters, an example');
   assert.match(css,/\.st2-tip \{[^}]*opacity: 0; visibility: hidden;/);
   assert.match(css,/@media \(hover: hover\) \{\n  \.st2-part-n \{ text-decoration: underline dotted var\(--line-2\);[^\n]*\n  \.st2-part-n:hover \{[^\n]*\n  \.st2-part-n:hover \.st2-tip, \.st2-part > summary:focus-visible \.st2-tip \{ opacity: 1; visibility: visible;/);
 });

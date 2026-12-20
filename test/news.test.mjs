@@ -35,6 +35,10 @@ test('the trackers\' PAC checks: one item per PAC, date and amount, with every m
   const l=lobbyNews([c('clyburn',5000),c('meng',5000),c('meng',5000),c('tonko',1000,'2026-10-12'),c('x',-500),{...c('y',1000),keys:[]}]);
   assert.deepEqual(l.map(x=>[x.date,x.amount,x.ids]),[['2026-10-12',1000,['tonko']],['2026-10-07',5000,['clyburn','meng']]],'newest first; a refund and an unmatched PAC left out');
   assert.deepEqual([l[1].tracker,l[1].pac,l[1].key],['defense','THE BOEING COMPANY PAC','lobby:C00142711:2026-10-07:5000']);
+  // (since Dec. 3, 2026) a check to one member carries their total from the tracker this cycle, through its day and before
+  const t=lobbyNews([c('tonko',2000,'2026-09-01'),c('tonko',1500,'2026-09-20','C2'),c('tonko',1000,'2026-10-12'),c('meng',5000),c('clyburn',5000)]);
+  assert.deepEqual([t[0].total,t[0].was],[4500,3500],'Tonko: $1,000 on Oct. 12 makes $4,500, up from $3,500');
+  assert.equal(t.find(x=>x.ids.length===2).total,undefined,'a check to several members: no single total');
 });
 
 test('the trackers\' super PACs: a day\'s spending for or against a candidate, at its latest amendment, $10,000 or more',()=>{
@@ -43,6 +47,9 @@ test('the trackers\' super PACs: a day\'s spending for or against a candidate, a
     r({file_num:'3',tran_id:'t4',spe_id:'C9',spe_nam:'SOME OTHER PAC',exp_amo:'9000000'})]);
   assert.deepEqual(s.map(x=>[x.tracker,x.cand,x.so,x.seat,x.party,x.ele,x.amount,x.date]),[['crypto','S4NE00207','O','S-NE','I','G',2650335.68,'2026-10-27']],
     'the amendment replaces the original and the day adds up; under $10,000 and another spender left out');
+  // its running total against the candidate: the day before counts, a small day after doesn't change this one
+  const run=superPacNews([r({exp_date:'20-OCT-26',exp_amo:'40000'}),r({tran_id:'t2'}),r({tran_id:'t3',exp_amo:'5000',exp_date:'28-OCT-26'})]);
+  assert.deepEqual(run.map(x=>[x.date,x.amount,x.total,x.was]),[['2026-10-27',1000000,1040000,40000],['2026-10-20',40000,40000,0]]);
 });
 
 test('merging with the last file: first-file items go by their own date, later ones are stamped, nothing past 45 days',()=>{

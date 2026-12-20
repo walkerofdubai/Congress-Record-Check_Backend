@@ -1,0 +1,5459 @@
+{
+ "about": "The state legislature bills this person sponsored or cosponsored, with their votes on them, from Open States and LegiScan as the local refresh collected them, and (with --legiscan, since Dec. 2, 2026) the other bills on the issue questions they voted on (role null), with the votes that decided them. Written by npm run state:export (scripts/export-state-records.mjs); matched to the alignment questions with npm run state:acts.",
+ "person": "haridopolos",
+ "name": "Mike Haridopolos",
+ "built": "2026-12-17",
+ "counts": {
+  "bills": 273,
+  "votes": 277
+ },
+ "bills": [
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "H 1037",
+   "title": "Eminent Domain",
+   "role": null,
+   "date": "2012-03-09",
+   "url": "http://www.flsenate.gov/Session/Bill/2012/1037",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-03-09",
+     "motion": "Senate: Third Reading RCS#110",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H1037-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "H 1097",
+   "title": "Sexually Violent Predators",
+   "role": null,
+   "date": "2012-03-09",
+   "url": "http://www.flsenate.gov/Session/Bill/2012/1097",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-03-09",
+     "motion": "Senate: Third Reading RCS#128",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H1097-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "H 1127",
+   "title": "Citizens Property Insurance Corporation",
+   "role": null,
+   "date": "2012-03-09",
+   "url": "http://www.flsenate.gov/Session/Bill/2012/1127",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-03-09",
+     "motion": "Senate: Third Reading RCS#126",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H1127-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "H 1205",
+   "title": "Drug-free Workplaces",
+   "role": null,
+   "date": "2012-03-09",
+   "url": "http://www.flsenate.gov/Session/Bill/2012/1205",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-03-09",
+     "motion": "Senate: Third Reading RCS#2",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H1205-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "H 1229",
+   "title": "Reorganization of the Department of Children and Family Services",
+   "role": null,
+   "date": "2012-03-09",
+   "url": "http://www.flsenate.gov/Session/Bill/2012/1229",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-03-09",
+     "motion": "Senate: Third Reading RCS#127",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H1229-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "H 1237",
+   "title": "Department of Citrus",
+   "role": null,
+   "date": "2012-03-09",
+   "url": "http://www.flsenate.gov/Session/Bill/2012/1237",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-03-09",
+     "motion": "Senate: Third Reading RCS#64",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H1237-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "H 1261",
+   "title": "State Employment",
+   "role": null,
+   "date": "2012-03-09",
+   "url": "http://www.flsenate.gov/Session/Bill/2012/1261",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-03-09",
+     "motion": "Senate: Third Reading RCS#10",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H1261-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "H 1299",
+   "title": "North Lake County Hospital District, Lake County",
+   "role": null,
+   "date": "2012-03-09",
+   "url": "http://www.flsenate.gov/Session/Bill/2012/1299",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-03-09",
+     "motion": "Senate: Third Reading RCS#63",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-03-09",
+     "motion": "Senate: Third Reading RCS#56",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H1299-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "H 177",
+   "title": "Inmate Reentry",
+   "role": null,
+   "date": "2012-03-09",
+   "url": "http://www.flsenate.gov/Session/Bill/2012/177",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-03-09",
+     "motion": "Senate: Third Reading RCS#47",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H177-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "H 357",
+   "title": "Homestead Exemptions for Seniors",
+   "role": null,
+   "date": "2012-03-09",
+   "url": "http://www.flsenate.gov/Session/Bill/2012/357",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-03-09",
+     "motion": "Senate: Third Reading RCS#100",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H357-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "H 4061",
+   "title": "Uniform Home Grading Scale",
+   "role": null,
+   "date": "2012-03-09",
+   "url": "http://www.flsenate.gov/Session/Bill/2012/4061",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-03-09",
+     "motion": "Senate: Third Reading RCS#68",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H4061-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "H 5003",
+   "title": "Implementing the 2012-2013 General Appropriations Act",
+   "role": null,
+   "date": "2012-03-09",
+   "url": "http://www.flsenate.gov/Session/Bill/2012/5003",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-03-09",
+     "motion": "Senate: Third Reading RCS#117",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-02-23",
+     "motion": "Senate: Third Reading RCS#5",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H5003-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "H 5007",
+   "title": "State Employees",
+   "role": null,
+   "date": "2012-03-09",
+   "url": "http://www.flsenate.gov/Session/Bill/2012/5007",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-03-09",
+     "motion": "Senate: Third Reading RCS#82",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-02-23",
+     "motion": "Senate: Third Reading RCS#6",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H5007-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "H 5009",
+   "title": "Health Insurance Benefits for State Employees",
+   "role": null,
+   "date": "2012-03-09",
+   "url": "http://www.flsenate.gov/Session/Bill/2012/5009",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-03-09",
+     "motion": "Senate: Third Reading RCS#109",
+     "option": "yes",
+     "result": "fail"
+    },
+    {
+     "date": "2012-03-09",
+     "motion": "Senate: Third Reading RCS#112",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-02-23",
+     "motion": "Senate: Third Reading RCS#30",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-03-09",
+     "motion": "Senate: Third Reading RCS#113",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H5009-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "H 5011",
+   "title": "State Information Technology",
+   "role": null,
+   "date": "2012-03-09",
+   "url": "http://www.flsenate.gov/Session/Bill/2012/5011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-02-23",
+     "motion": "Senate: Third Reading RCS#31",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-03-09",
+     "motion": "Senate: Third Reading RCS#83",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H5011-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "H 5101",
+   "title": "Prekindergarten through Grade 12 Education Funding",
+   "role": null,
+   "date": "2012-03-09",
+   "url": "http://www.flsenate.gov/Session/Bill/2012/5101",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-03-09",
+     "motion": "Senate: Third Reading RCS#84",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-02-23",
+     "motion": "Senate: Third Reading RCS#8",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H5101-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "H 5103",
+   "title": "School Readiness Programs",
+   "role": null,
+   "date": "2012-03-09",
+   "url": "http://www.flsenate.gov/Session/Bill/2012/5103",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-02-23",
+     "motion": "Senate: Third Reading RCS#9",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-03-09",
+     "motion": "Senate: Third Reading RCS#108",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H5103-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "H 5301",
+   "title": "Health Care Services",
+   "role": null,
+   "date": "2012-03-09",
+   "url": "http://www.flsenate.gov/Session/Bill/2012/5301",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-03-09",
+     "motion": "Senate: Third Reading RCS#118",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-02-23",
+     "motion": "Senate: Third Reading RCS#17",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H5301-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "H 5303",
+   "title": "Department of Children and Family Services",
+   "role": null,
+   "date": "2012-03-09",
+   "url": "http://www.flsenate.gov/Session/Bill/2012/5303",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-02-23",
+     "motion": "Senate: Third Reading RCS#33",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-03-09",
+     "motion": "Senate: Third Reading RCS#86",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H5303-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "H 5403",
+   "title": "State Court Revenues",
+   "role": null,
+   "date": "2012-03-09",
+   "url": "http://www.flsenate.gov/Session/Bill/2012/5403",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-02-23",
+     "motion": "Senate: Third Reading RCS#34",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-03-09",
+     "motion": "Senate: Third Reading RCS#88",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H5403-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "H 5507",
+   "title": "Department of Management Services",
+   "role": null,
+   "date": "2012-03-09",
+   "url": "http://www.flsenate.gov/Session/Bill/2012/5507",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-03-09",
+     "motion": "Senate: Third Reading RCS#91",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-02-23",
+     "motion": "Senate: Third Reading RCS#23",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H5507-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "H 5509",
+   "title": "State Data Center System",
+   "role": null,
+   "date": "2012-03-09",
+   "url": "http://www.flsenate.gov/Session/Bill/2012/5509",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-02-23",
+     "motion": "Senate: Third Reading RCS#24",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-03-09",
+     "motion": "Senate: Third Reading RCS#92",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H5509-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "H 7055",
+   "title": "Administrative Authority",
+   "role": null,
+   "date": "2012-03-09",
+   "url": "http://www.flsenate.gov/Session/Bill/2012/7055",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-03-09",
+     "motion": "Senate: Third Reading RCS#3",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H7055-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "H 7099",
+   "title": "Tax Administration",
+   "role": null,
+   "date": "2012-03-09",
+   "url": "http://www.flsenate.gov/Session/Bill/2012/7099",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-03-09",
+     "motion": "Senate: Third Reading RCS#111",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-03-09",
+     "motion": "Senate: Third Reading RCS#98",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H7099-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "H 7131",
+   "title": "Relief/Irving Hoffman and Marjorie Weiss/City of Tallahassee",
+   "role": null,
+   "date": "2012-03-09",
+   "url": "http://www.flsenate.gov/Session/Bill/2012/7131",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-03-07",
+     "motion": "Senate: Third Reading RCS#38",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-03-09",
+     "motion": "Senate: Third Reading RCS#34",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H7131-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "H 749",
+   "title": "Consumer Services",
+   "role": null,
+   "date": "2012-03-09",
+   "url": "http://www.flsenate.gov/Session/Bill/2012/749",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-03-09",
+     "motion": "Senate: Third Reading RCS#5",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H749-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "H 787",
+   "title": "Health Care Facilities",
+   "role": null,
+   "date": "2012-03-09",
+   "url": "http://www.flsenate.gov/Session/Bill/2012/787",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-03-09",
+     "motion": "Senate: Third Reading RCS#120",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H787-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "H 809",
+   "title": "Communications Services Taxes",
+   "role": null,
+   "date": "2012-03-09",
+   "url": "http://www.flsenate.gov/Session/Bill/2012/809",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-03-09",
+     "motion": "Senate: Third Reading RCS#48",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H809-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "H 865",
+   "title": "Pinellas Suncoast Transit Authority, Pinellas County",
+   "role": null,
+   "date": "2012-03-09",
+   "url": "http://www.flsenate.gov/Session/Bill/2012/865",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-03-09",
+     "motion": "Senate: Third Reading RCS#51",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H865-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "H 885",
+   "title": "Transactions by Secondhand Dealers and Secondary Metals Recyclers",
+   "role": null,
+   "date": "2012-03-09",
+   "url": "http://www.flsenate.gov/Session/Bill/2012/885",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-03-09",
+     "motion": "Senate: Third Reading RCS#59",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H885-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "H 891",
+   "title": "Hillsborough County",
+   "role": null,
+   "date": "2012-03-09",
+   "url": "http://www.flsenate.gov/Session/Bill/2012/891",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-03-09",
+     "motion": "Senate: Third Reading RCS#52",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H891-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "H 897",
+   "title": "Construction Contracting",
+   "role": null,
+   "date": "2012-03-09",
+   "url": "http://www.flsenate.gov/Session/Bill/2012/897",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-03-09",
+     "motion": "Senate: Third Reading RCS#75",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H897-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "H 945",
+   "title": "Broadband Internet Service",
+   "role": null,
+   "date": "2012-03-09",
+   "url": "http://www.flsenate.gov/Session/Bill/2012/945",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-03-09",
+     "motion": "Senate: Third Reading RCS#29",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H945-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "S 1346",
+   "title": "Property Insurance",
+   "role": null,
+   "date": "2012-03-09",
+   "url": "http://www.flsenate.gov/Session/Bill/2012/1346",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-03-09",
+     "motion": "Senate: Third Reading RCS#15",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S1346-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "S 1718",
+   "title": "Parent Empowerment in Education",
+   "role": null,
+   "date": "2012-03-09",
+   "url": "http://www.flsenate.gov/Session/Bill/2012/1718",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-03-08",
+     "motion": "Senate: Third Reading RCS#71",
+     "option": "no",
+     "result": "fail"
+    },
+    {
+     "date": "2012-03-08",
+     "motion": "Senate: Third Reading RCS#69",
+     "option": "no",
+     "result": "fail"
+    },
+    {
+     "date": "2012-03-08",
+     "motion": "Senate: Third Reading RCS#73",
+     "option": "no",
+     "result": "pass"
+    },
+    {
+     "date": "2012-03-08",
+     "motion": "Senate: Third Reading RCS#75",
+     "option": "no",
+     "result": "fail"
+    },
+    {
+     "date": "2012-03-08",
+     "motion": "Senate: Third Reading RCS#77",
+     "option": "no",
+     "result": "pass"
+    },
+    {
+     "date": "2012-03-09",
+     "motion": "Senate: Third Reading RCS#33",
+     "option": "yes",
+     "result": "fail"
+    },
+    {
+     "date": "2012-03-08",
+     "motion": "Senate: Third Reading RCS#67",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S1718-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "S 1960",
+   "title": "State Judicial System",
+   "role": null,
+   "date": "2012-03-09",
+   "url": "http://www.flsenate.gov/Session/Bill/2012/1960",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-02-23",
+     "motion": "Senate: Third Reading RCS#14",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-03-09",
+     "motion": "Senate: Third Reading RCS#40",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S1960-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "S 1968",
+   "title": "Criminal Justice",
+   "role": null,
+   "date": "2012-03-09",
+   "url": "http://www.flsenate.gov/Session/Bill/2012/1968",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-03-09",
+     "motion": "Senate: Third Reading RCS#42",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-02-23",
+     "motion": "Senate: Third Reading RCS#16",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S1968-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "H 1163",
+   "title": "Adoption",
+   "role": null,
+   "date": "2012-03-08",
+   "url": "http://www.flsenate.gov/Session/Bill/2012/1163",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-03-08",
+     "motion": "Senate: Third Reading RCS#62",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H1163-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "H 1355",
+   "title": "Protection of Vulnerable Persons",
+   "role": null,
+   "date": "2012-03-08",
+   "url": "http://www.flsenate.gov/Session/Bill/2012/1355",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-03-08",
+     "motion": "Senate: Third Reading RCS#5",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H1355-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "H 1383",
+   "title": "Fish and Wildlife Conservation Commission",
+   "role": null,
+   "date": "2012-03-08",
+   "url": "http://www.flsenate.gov/Session/Bill/2012/1383",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-03-08",
+     "motion": "Senate: Third Reading RCS#14",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H1383-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "H 1403",
+   "title": "High School Athletics",
+   "role": null,
+   "date": "2012-03-08",
+   "url": "http://www.flsenate.gov/Session/Bill/2012/1403",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-03-08",
+     "motion": "Senate: Third Reading RCS#4",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H1403-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "H 1461",
+   "title": "Voter Identification",
+   "role": null,
+   "date": "2012-03-08",
+   "url": "http://www.flsenate.gov/Session/Bill/2012/1461",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-03-08",
+     "motion": "Senate: Third Reading RCS#3",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H1461-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "H 227",
+   "title": "Prescription Drug Abuse",
+   "role": null,
+   "date": "2012-03-08",
+   "url": "http://www.flsenate.gov/Session/Bill/2012/227",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-03-08",
+     "motion": "Senate: Third Reading RCS#20",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H227-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "H 243",
+   "title": "Expert Testimony",
+   "role": null,
+   "date": "2012-03-08",
+   "url": "http://www.flsenate.gov/Session/Bill/2012/243",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-03-08",
+     "motion": "Senate: Third Reading RCS#61",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H243-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "H 291",
+   "title": "Youth Athletes",
+   "role": null,
+   "date": "2012-03-08",
+   "url": "http://www.flsenate.gov/Session/Bill/2012/291",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-03-08",
+     "motion": "Senate: Third Reading RCS#13",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H291-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "H 37",
+   "title": "Knowingly and Willfully Giving False Information to a Law Enforcement Officer",
+   "role": null,
+   "date": "2012-03-08",
+   "url": "http://www.flsenate.gov/Session/Bill/2012/37",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-03-08",
+     "motion": "Senate: Third Reading RCS#27",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H37-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "H 4001",
+   "title": "Florida Climate Protection Act",
+   "role": null,
+   "date": "2012-03-08",
+   "url": "http://www.flsenate.gov/Session/Bill/2012/4001",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-03-08",
+     "motion": "Senate: Third Reading RCS#19",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H4001-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "H 7043",
+   "title": "Obsolete or Outdated Programs and Requirements",
+   "role": null,
+   "date": "2012-03-08",
+   "url": "http://www.flsenate.gov/Session/Bill/2012/7043",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-03-08",
+     "motion": "Senate: Third Reading RCS#39",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H7043-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "H 7111",
+   "title": "OGSR/Unclaimed Property",
+   "role": null,
+   "date": "2012-03-08",
+   "url": "http://www.flsenate.gov/Session/Bill/2012/7111",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-03-08",
+     "motion": "Senate: Third Reading RCS#26",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H7111-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "H 7117",
+   "title": "Energy",
+   "role": null,
+   "date": "2012-03-08",
+   "url": "http://www.flsenate.gov/Session/Bill/2012/7117",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-03-08",
+     "motion": "Senate: Third Reading RCS#60",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H7117-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "H 7129",
+   "title": "State Universities of Academic and Research Excellence and National Preeminence",
+   "role": null,
+   "date": "2012-03-08",
+   "url": "http://www.flsenate.gov/Session/Bill/2012/7129",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-03-08",
+     "motion": "Senate: Third Reading RCS#7",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H7129-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "H 769",
+   "title": "Public Accountancy",
+   "role": null,
+   "date": "2012-03-08",
+   "url": "http://www.flsenate.gov/Session/Bill/2012/769",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-03-08",
+     "motion": "Senate: Third Reading RCS#46",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H769-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "H 99",
+   "title": "Sexual Exploitation",
+   "role": null,
+   "date": "2012-03-08",
+   "url": "http://www.flsenate.gov/Session/Bill/2012/99",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-03-08",
+     "motion": "Senate: Third Reading RCS#12",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H99-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "S0694",
+   "title": "Adult Day Care Centers",
+   "role": "sponsor",
+   "date": "2012-03-08",
+   "url": "https://legiscan.com/FL/bill/S0694/2012",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-03-08",
+     "motion": "Senate: Third Reading RCS#56",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-02-29",
+     "motion": "Senate: Third Reading RCS#13",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S0694-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "S0922",
+   "title": "Military Support",
+   "role": "sponsor",
+   "date": "2012-03-08",
+   "url": "https://legiscan.com/FL/bill/S0922/2012",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-01-24",
+     "motion": "Senate: Third Reading RCS#3",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-03-08",
+     "motion": "Senate: Third Reading RCS#55",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-01-24",
+     "motion": "Senate: Third Reading RCS#4",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S0922-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "S 1286",
+   "title": "Treatment Programs for Impaired Professionals",
+   "role": null,
+   "date": "2012-03-08",
+   "url": "http://www.flsenate.gov/Session/Bill/2012/1286",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-03-08",
+     "motion": "Senate: Third Reading RCS#31",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S1286-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "S 1516",
+   "title": "Agency for Persons with Disabilities",
+   "role": null,
+   "date": "2012-03-08",
+   "url": "http://www.flsenate.gov/Session/Bill/2012/1516",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-03-08",
+     "motion": "Senate: Third Reading RCS#44",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S1516-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "S 364",
+   "title": "Blood Establishments",
+   "role": null,
+   "date": "2012-03-08",
+   "url": "http://www.flsenate.gov/Session/Bill/2012/364",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-01-10",
+     "motion": "Senate: Third Reading RCS#11",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-03-08",
+     "motion": "Senate: Third Reading RCS#54",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S364-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "S 730",
+   "title": "Medicaid Managed Care",
+   "role": null,
+   "date": "2012-03-08",
+   "url": "http://www.flsenate.gov/Session/Bill/2012/730",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-02-29",
+     "motion": "Senate: Third Reading RCS#14",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-03-08",
+     "motion": "Senate: Third Reading RCS#63",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S730-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "S 80",
+   "title": "Human Trafficking",
+   "role": null,
+   "date": "2012-03-08",
+   "url": "http://www.flsenate.gov/Session/Bill/2012/80",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-03-08",
+     "motion": "Senate: Third Reading RCS#8",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S80-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "H 103",
+   "title": "Transfer of Tax Liability",
+   "role": null,
+   "date": "2012-03-07",
+   "url": "http://www.flsenate.gov/Session/Bill/2012/103",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-03-07",
+     "motion": "Senate: Third Reading RCS#2",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H103-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "H 1485",
+   "title": "Relief/Monica Cantillo Acosta and Luis Alberto Cantilla Acosta/Miami-Dade County",
+   "role": null,
+   "date": "2012-03-07",
+   "url": "http://www.flsenate.gov/Session/Bill/2012/1485",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-03-07",
+     "motion": "Senate: Third Reading RCS#45",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H1485-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "H 479",
+   "title": "Animal Control",
+   "role": null,
+   "date": "2012-03-07",
+   "url": "http://www.flsenate.gov/Session/Bill/2012/479",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-03-07",
+     "motion": "Senate: Third Reading RCS#27",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H479-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "H 629",
+   "title": "Pub. Rec./Personal Indentifying Information/Certain Current and Former Public Employees, Spouses, and Children",
+   "role": null,
+   "date": "2012-03-07",
+   "url": "http://www.flsenate.gov/Session/Bill/2012/629",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-03-07",
+     "motion": "Senate: Third Reading RCS#20",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H629-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "H 7015",
+   "title": "OGSR/Donor Information/Publicly Owned House Museums",
+   "role": null,
+   "date": "2012-03-07",
+   "url": "http://www.flsenate.gov/Session/Bill/2012/7015",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-03-07",
+     "motion": "Senate: Third Reading RCS#18",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H7015-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "H 7059",
+   "title": "Acceleration Options in Public Education",
+   "role": null,
+   "date": "2012-03-07",
+   "url": "http://www.flsenate.gov/Session/Bill/2012/7059",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-03-07",
+     "motion": "Senate: Third Reading RCS#24",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H7059-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "H 943",
+   "title": "Background Screening",
+   "role": null,
+   "date": "2012-03-07",
+   "url": "http://www.flsenate.gov/Session/Bill/2012/943",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-03-07",
+     "motion": "Senate: Third Reading RCS#8",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H943-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "H 1193",
+   "title": "Pub. Rec./Victims of Violence",
+   "role": null,
+   "date": "2012-03-06",
+   "url": "http://www.flsenate.gov/Session/Bill/2012/1193",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-03-06",
+     "motion": "Senate: Third Reading RCS#16",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H1193-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "H 4039",
+   "title": "Recreation and Parks",
+   "role": null,
+   "date": "2012-03-06",
+   "url": "http://www.flsenate.gov/Session/Bill/2012/4039",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-03-06",
+     "motion": "Senate: Third Reading RCS#9",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H4039-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "H 7003",
+   "title": "Environmental Resource Permitting",
+   "role": null,
+   "date": "2012-03-06",
+   "url": "http://www.flsenate.gov/Session/Bill/2012/7003",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-03-06",
+     "motion": "Senate: Third Reading RCS#15",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H7003-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "H 7041",
+   "title": "Governmental Reorganization",
+   "role": null,
+   "date": "2012-03-06",
+   "url": "http://www.flsenate.gov/Session/Bill/2012/7041",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-03-06",
+     "motion": "Senate: Third Reading RCS#11",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H7041-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "S 1860",
+   "title": "Motor Vehicle Personal Injury Protection Insurance",
+   "role": null,
+   "date": "2012-03-06",
+   "url": "http://www.flsenate.gov/Session/Bill/2012/1860",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-03-06",
+     "motion": "Senate: Third Reading RCS#27",
+     "option": "no",
+     "result": "pass"
+    },
+    {
+     "date": "2012-03-06",
+     "motion": "Senate: Third Reading RCS#24",
+     "option": "no",
+     "result": "pass"
+    },
+    {
+     "date": "2012-03-06",
+     "motion": "Senate: Third Reading RCS#25",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S1860-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "S 1886",
+   "title": "Zero Tolerance for Crime and Victimization in Schools",
+   "role": null,
+   "date": "2012-03-06",
+   "url": "http://www.flsenate.gov/Session/Bill/2012/1886",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-03-06",
+     "motion": "Senate: Third Reading RCS#18",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S1886-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "H 1495",
+   "title": "Spring Lake Improvement District, Highlands County",
+   "role": null,
+   "date": "2012-03-05",
+   "url": "http://www.flsenate.gov/Session/Bill/2012/1495",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-03-05",
+     "motion": "Senate: Third Reading RCS#32",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H1495-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "H 577",
+   "title": "City Pension Fund for Firefighters and Police Officers in the City of Tampa, Hillsborough County",
+   "role": null,
+   "date": "2012-03-05",
+   "url": "http://www.flsenate.gov/Session/Bill/2012/577",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-03-05",
+     "motion": "Senate: Third Reading RCS#14",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H577-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "H 601",
+   "title": "Sebastian Inlet Tax District, Brevard and Indian River Counties",
+   "role": null,
+   "date": "2012-03-05",
+   "url": "http://www.flsenate.gov/Session/Bill/2012/601",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-03-05",
+     "motion": "Senate: Third Reading RCS#16",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H601-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "H 869",
+   "title": "Pinellas Planning Council, Pinellas County",
+   "role": null,
+   "date": "2012-03-05",
+   "url": "http://www.flsenate.gov/Session/Bill/2012/869",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-03-05",
+     "motion": "Senate: Third Reading RCS#23",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H869-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "H 1227",
+   "title": "Certification of 911 Public Safety Telecommunicators",
+   "role": null,
+   "date": "2012-03-02",
+   "url": "http://www.flsenate.gov/Session/Bill/2012/1227",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-03-02",
+     "motion": "Senate: Third Reading RCS#3",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H1227-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "H 463",
+   "title": "Weapons or Firearms",
+   "role": null,
+   "date": "2012-03-02",
+   "url": "http://www.flsenate.gov/Session/Bill/2012/463",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-03-02",
+     "motion": "Senate: Third Reading RCS#20",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H463-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "H 733",
+   "title": "Probate",
+   "role": null,
+   "date": "2012-03-02",
+   "url": "http://www.flsenate.gov/Session/Bill/2012/733",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-03-02",
+     "motion": "Senate: Third Reading RCS#19",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H733-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "S 1040",
+   "title": "Practice of Dentistry",
+   "role": null,
+   "date": "2012-03-02",
+   "url": "http://www.flsenate.gov/Session/Bill/2012/1040",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-03-02",
+     "motion": "Senate: Third Reading RCS#21",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S1040-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "S0002",
+   "title": "Relief of William Dillon by State of Florida",
+   "role": "sponsor",
+   "date": "2012-03-01",
+   "url": "https://legiscan.com/FL/bill/S0002/2012",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-01-10",
+     "motion": "Senate: Third Reading RCS#4",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-03-01",
+     "motion": "Senate: Third Reading RCS#2",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S0002-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "H 107",
+   "title": "Special Districts",
+   "role": null,
+   "date": "2012-02-29",
+   "url": "http://www.flsenate.gov/Session/Bill/2012/107",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-02-29",
+     "motion": "Senate: Third Reading RCS#2",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H107-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "H 1351",
+   "title": "Homeless Youth",
+   "role": null,
+   "date": "2012-02-29",
+   "url": "http://www.flsenate.gov/Session/Bill/2012/1351",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-02-29",
+     "motion": "Senate: Third Reading RCS#23",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H1351-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "H 285",
+   "title": "Sick Leave for School District Employees",
+   "role": null,
+   "date": "2012-02-29",
+   "url": "http://www.flsenate.gov/Session/Bill/2012/285",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-02-29",
+     "motion": "Senate: Third Reading RCS#18",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H285-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "S 366",
+   "title": "Group Insurance for Public Employees",
+   "role": null,
+   "date": "2012-02-29",
+   "url": "http://www.flsenate.gov/Session/Bill/2012/366",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-02-29",
+     "motion": "Senate: Third Reading RCS#6",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S366-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "S 408",
+   "title": "Revising Age Limits for Judges and Justices",
+   "role": null,
+   "date": "2012-02-29",
+   "url": "http://www.flsenate.gov/Session/Bill/2012/408",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-02-29",
+     "motion": "Senate: Third Reading RCS#8",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S408-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "S 186",
+   "title": "Misdemeanor Pretrial Substance Abuse Programs",
+   "role": null,
+   "date": "2012-02-14",
+   "url": "http://www.flsenate.gov/Session/Bill/2012/186",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-02-14",
+     "motion": "Senate: Third Reading RCS#2",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S186-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "S 2038",
+   "title": "Privatization of Correctional Facilities",
+   "role": null,
+   "date": "2012-02-14",
+   "url": "http://www.flsenate.gov/Session/Bill/2012/2038",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-02-13",
+     "motion": "Senate: Third Reading RCS#7",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-02-14",
+     "motion": "Senate: Third Reading RCS#13",
+     "option": "yes",
+     "result": "fail"
+    },
+    {
+     "date": "2012-02-13",
+     "motion": "Senate: Third Reading RCS#8",
+     "option": "no",
+     "result": "fail"
+    },
+    {
+     "date": "2012-02-13",
+     "motion": "Senate: Third Reading RCS#9",
+     "option": "yes",
+     "result": "fail"
+    }
+   ],
+   "key": "FL-S2038-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "S 780",
+   "title": "Airport Parking Fees",
+   "role": null,
+   "date": "2012-02-14",
+   "url": "http://www.flsenate.gov/Session/Bill/2012/780",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-02-14",
+     "motion": "Senate: Third Reading RCS#8",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S780-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "H 7005",
+   "title": "Official Florida Statutes",
+   "role": null,
+   "date": "2012-02-13",
+   "url": "http://www.flsenate.gov/Session/Bill/2012/7005",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-02-13",
+     "motion": "Senate: Third Reading RCS#3",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H7005-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "S0792",
+   "title": "Financial Institutions",
+   "role": "sponsor",
+   "date": "2012-02-10",
+   "url": "https://legiscan.com/FL/bill/S0792/2012",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-02-08",
+     "motion": "Senate: Third Reading RCS#12",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-02-07",
+     "motion": "Senate: Third Reading RCS#3",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S0792-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "H 7051",
+   "title": "Rules Establishing Numeric Nutrient Criteria",
+   "role": null,
+   "date": "2012-02-09",
+   "url": "http://www.flsenate.gov/Session/Bill/2012/7051",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-02-09",
+     "motion": "Senate: Third Reading RCS#4",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H7051-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "S 1724",
+   "title": "Mosquito Control Districts",
+   "role": null,
+   "date": "2012-02-08",
+   "url": "http://www.flsenate.gov/Session/Bill/2012/1724",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-02-08",
+     "motion": "Senate: Third Reading RCS#14",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S1724-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "S 326",
+   "title": "State Symbols/State Flagship",
+   "role": null,
+   "date": "2012-02-08",
+   "url": "http://www.flsenate.gov/Session/Bill/2012/326",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-02-08",
+     "motion": "Senate: Third Reading RCS#4",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S326-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "S 452",
+   "title": "Financial Responsibility for Medical Expenses of Pretrial Detainees and Sentenced Inmates",
+   "role": null,
+   "date": "2012-02-08",
+   "url": "http://www.flsenate.gov/Session/Bill/2012/452",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-02-08",
+     "motion": "Senate: Third Reading RCS#2",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S452-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "S 570",
+   "title": "Public Records/Donor Identity/Publicly Owned Performing Arts Center",
+   "role": null,
+   "date": "2012-02-01",
+   "url": "http://www.flsenate.gov/Session/Bill/2012/570",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-02-01",
+     "motion": "Senate: Third Reading RCS#4",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S570-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "S2030",
+   "title": "United States Army Staff Sergeant Robert J. Miller",
+   "role": "sponsor",
+   "date": "2012-01-18",
+   "url": "https://legiscan.com/FL/bill/S2030/2012",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "FL-S2030-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "S2032",
+   "title": "United States Army Sergeant First Class Paul Ray Smith",
+   "role": "sponsor",
+   "date": "2012-01-18",
+   "url": "https://legiscan.com/FL/bill/S2032/2012",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "FL-S2032-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "S 368",
+   "title": "Financial Emergencies",
+   "role": null,
+   "date": "2012-01-10",
+   "url": "http://www.flsenate.gov/Session/Bill/2012/368",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-01-10",
+     "motion": "Senate: Third Reading RCS#12",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S368-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "S 434",
+   "title": "Independent Living",
+   "role": null,
+   "date": "2012-01-10",
+   "url": "http://www.flsenate.gov/Session/Bill/2012/434",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-01-10",
+     "motion": "Senate: Third Reading RCS#7",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S434-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "S1396",
+   "title": "Nation of Israel",
+   "role": "sponsor",
+   "date": "2012-01-03",
+   "url": "https://legiscan.com/FL/bill/S1396/2012",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-02-01",
+     "motion": "Senate: Third Reading RCS#6",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S1396-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "S1210",
+   "title": "Dave Bitner Day/Amyotrophic Lateral Sclerosis Awareness Month",
+   "role": "sponsor",
+   "date": "2011-12-08",
+   "url": "https://legiscan.com/FL/bill/S1210/2012",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2012-02-29",
+     "motion": "Senate: Third Reading RCS#25",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S1210-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "S0962",
+   "title": "Florida Tax Credit Scholarship Program",
+   "role": "sponsor",
+   "date": "2011-11-15",
+   "url": "https://legiscan.com/FL/bill/S0962/2012",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "FL-S0962-2012"
+  },
+  {
+   "state": "FL",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "S0046",
+   "title": "Relief/William Dillon/State of Florida",
+   "role": "sponsor",
+   "date": "2011-05-04",
+   "url": "https://legiscan.com/FL/bill/S0046/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "FL-S0046-2011"
+  },
+  {
+   "state": "FL",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "H 1195",
+   "title": "Condominium/Cooperative/Homeowners' Associations",
+   "role": null,
+   "date": "2011-05-03",
+   "url": "http://www.flsenate.gov/Session/Bill/2011/1195",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-05-03",
+     "motion": "Senate: Third Reading RCS#59",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H1195-2011"
+  },
+  {
+   "state": "FL",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "H 139",
+   "title": "Child Care Facilities",
+   "role": null,
+   "date": "2011-05-03",
+   "url": "http://www.flsenate.gov/Session/Bill/2011/139",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-05-03",
+     "motion": "Senate: Third Reading RCS#34",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H139-2011"
+  },
+  {
+   "state": "FL",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "H 4027",
+   "title": "Obsolete Health Care Provisions",
+   "role": null,
+   "date": "2011-05-03",
+   "url": "http://www.flsenate.gov/Session/Bill/2011/4027",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-05-03",
+     "motion": "Senate: Third Reading RCS#11",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H4027-2011"
+  },
+  {
+   "state": "FL",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "H 639",
+   "title": "Affordable Housing",
+   "role": null,
+   "date": "2011-05-03",
+   "url": "http://www.flsenate.gov/Session/Bill/2011/639",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-05-03",
+     "motion": "Senate: Third Reading RCS#65",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H639-2011"
+  },
+  {
+   "state": "FL",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "H 689",
+   "title": "Driver Education and Testing",
+   "role": null,
+   "date": "2011-05-03",
+   "url": "http://www.flsenate.gov/Session/Bill/2011/689",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-05-03",
+     "motion": "Senate: Third Reading RCS#28",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H689-2011"
+  },
+  {
+   "state": "FL",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "H 7155",
+   "title": "State Financial Matters",
+   "role": null,
+   "date": "2011-05-03",
+   "url": "http://www.flsenate.gov/Session/Bill/2011/7155",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-05-03",
+     "motion": "Senate: Third Reading RCS#60",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H7155-2011"
+  },
+  {
+   "state": "FL",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "H 7185",
+   "title": "Corporate Income Tax",
+   "role": null,
+   "date": "2011-05-03",
+   "url": "http://www.flsenate.gov/Session/Bill/2011/7185",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-05-03",
+     "motion": "Senate: Third Reading RCS#66",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H7185-2011"
+  },
+  {
+   "state": "FL",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "H 723",
+   "title": "Reciprocity in Workers' Compensation Claims",
+   "role": null,
+   "date": "2011-05-03",
+   "url": "http://www.flsenate.gov/Session/Bill/2011/723",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-05-03",
+     "motion": "Senate: Third Reading RCS#47",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H723-2011"
+  },
+  {
+   "state": "FL",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "S 1226",
+   "title": "Health Care Fraud",
+   "role": null,
+   "date": "2011-05-03",
+   "url": "http://www.flsenate.gov/Session/Bill/2011/1226",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-05-03",
+     "motion": "Senate: Third Reading RCS#18",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S1226-2011"
+  },
+  {
+   "state": "FL",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "S 1676",
+   "title": "Sovereign Immunity",
+   "role": null,
+   "date": "2011-05-03",
+   "url": "http://www.flsenate.gov/Session/Bill/2011/1676",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-05-03",
+     "motion": "Senate: Third Reading RCS#25",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S1676-2011"
+  },
+  {
+   "state": "FL",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "S 2064",
+   "title": "Mental Health and Substance Abuse Treatment",
+   "role": null,
+   "date": "2011-05-03",
+   "url": "http://www.flsenate.gov/Session/Bill/2011/2064",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-05-03",
+     "motion": "Senate: Third Reading RCS#61",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S2064-2011"
+  },
+  {
+   "state": "FL",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "S2220",
+   "title": "Brain Tumor Awareness Month",
+   "role": "sponsor",
+   "date": "2011-05-03",
+   "url": "https://legiscan.com/FL/bill/S2220/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "FL-S2220-2011"
+  },
+  {
+   "state": "FL",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "S 450",
+   "title": "Emergency Management",
+   "role": null,
+   "date": "2011-05-03",
+   "url": "http://www.flsenate.gov/Session/Bill/2011/450",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-05-03",
+     "motion": "Senate: Third Reading RCS#9",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S450-2011"
+  },
+  {
+   "state": "FL",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "S 762",
+   "title": "Florida Climate Protection Act",
+   "role": null,
+   "date": "2011-05-03",
+   "url": "http://www.flsenate.gov/Session/Bill/2011/762",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-05-03",
+     "motion": "Senate: Third Reading RCS#2",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S762-2011"
+  },
+  {
+   "state": "FL",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "S 890",
+   "title": "Public Safety Telecommunicators",
+   "role": null,
+   "date": "2011-05-03",
+   "url": "http://www.flsenate.gov/Session/Bill/2011/890",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-05-03",
+     "motion": "Senate: Third Reading RCS#40",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S890-2011"
+  },
+  {
+   "state": "FL",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "S 90",
+   "title": "Local Government",
+   "role": null,
+   "date": "2011-05-03",
+   "url": "http://www.flsenate.gov/Session/Bill/2011/90",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-05-03",
+     "motion": "Senate: Third Reading RCS#6",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S90-2011"
+  },
+  {
+   "state": "FL",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "H 1125",
+   "title": "Health and Human Services",
+   "role": null,
+   "date": "2011-05-02",
+   "url": "http://www.flsenate.gov/Session/Bill/2011/1125",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-05-02",
+     "motion": "Senate: Third Reading RCS#45",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H1125-2011"
+  },
+  {
+   "state": "FL",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "H 1317",
+   "title": "Nassau County",
+   "role": null,
+   "date": "2011-05-02",
+   "url": "http://www.flsenate.gov/Session/Bill/2011/1317",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-05-02",
+     "motion": "Senate: Third Reading RCS#76",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H1317-2011"
+  },
+  {
+   "state": "FL",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "H 231",
+   "title": "City Pension Fund/City of Tampa/Hillsborough Co.",
+   "role": null,
+   "date": "2011-05-02",
+   "url": "http://www.flsenate.gov/Session/Bill/2011/231",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-05-02",
+     "motion": "Senate: Third Reading RCS#57",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H231-2011"
+  },
+  {
+   "state": "FL",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "H 555",
+   "title": "Indian River Mosquito Control District",
+   "role": null,
+   "date": "2011-05-02",
+   "url": "http://www.flsenate.gov/Session/Bill/2011/555",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-05-02",
+     "motion": "Senate: Third Reading RCS#60",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H555-2011"
+  },
+  {
+   "state": "FL",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "H 887",
+   "title": "Communications Services Tax",
+   "role": null,
+   "date": "2011-05-02",
+   "url": "http://www.flsenate.gov/Session/Bill/2011/887",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-05-02",
+     "motion": "Senate: Third Reading RCS#21",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H887-2011"
+  },
+  {
+   "state": "FL",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "H 95",
+   "title": "State Parks",
+   "role": null,
+   "date": "2011-05-02",
+   "url": "http://www.flsenate.gov/Session/Bill/2011/95",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-05-02",
+     "motion": "Senate: Third Reading RCS#35",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H95-2011"
+  },
+  {
+   "state": "FL",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "S0726",
+   "title": "State Symbols/Official State Flagship",
+   "role": "sponsor",
+   "date": "2011-05-02",
+   "url": "https://legiscan.com/FL/bill/S0726/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-04-29",
+     "motion": "Senate: Third Reading RCS#25",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-04-29",
+     "motion": "Senate: Third Reading RCS#26",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S0726-2011"
+  },
+  {
+   "state": "FL",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "S 106",
+   "title": "Public Records",
+   "role": null,
+   "date": "2011-05-02",
+   "url": "http://www.flsenate.gov/Session/Bill/2011/106",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-05-02",
+     "motion": "Senate: Third Reading RCS#15",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S106-2011"
+  },
+  {
+   "state": "FL",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "S 1254",
+   "title": "Auditory-oral Education Programs",
+   "role": null,
+   "date": "2011-05-02",
+   "url": "http://www.flsenate.gov/Session/Bill/2011/1254",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-05-02",
+     "motion": "Senate: Third Reading RCS#22",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S1254-2011"
+  },
+  {
+   "state": "FL",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "S 1366",
+   "title": "Child Welfare/Mental Health/Substance Abuse",
+   "role": null,
+   "date": "2011-05-02",
+   "url": "http://www.flsenate.gov/Session/Bill/2011/1366",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-05-02",
+     "motion": "Senate: Third Reading RCS#23",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S1366-2011"
+  },
+  {
+   "state": "FL",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "S 1850",
+   "title": "Juvenile Justice",
+   "role": null,
+   "date": "2011-05-02",
+   "url": "http://www.flsenate.gov/Session/Bill/2011/1850",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-05-02",
+     "motion": "Senate: Third Reading RCS#30",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S1850-2011"
+  },
+  {
+   "state": "FL",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "S2216",
+   "title": "Education Commissioner Eric Smith",
+   "role": "sponsor",
+   "date": "2011-05-02",
+   "url": "https://legiscan.com/FL/bill/S2216/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "FL-S2216-2011"
+  },
+  {
+   "state": "FL",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "S 786",
+   "title": "Landlord and Tenant",
+   "role": null,
+   "date": "2011-05-02",
+   "url": "http://www.flsenate.gov/Session/Bill/2011/786",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-05-02",
+     "motion": "Senate: Third Reading RCS#13",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S786-2011"
+  },
+  {
+   "state": "FL",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "H 7079",
+   "title": "OGSR/Florida Center for Brain Tumor Research",
+   "role": null,
+   "date": "2011-04-29",
+   "url": "http://www.flsenate.gov/Session/Bill/2011/7079",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-04-29",
+     "motion": "Senate: Third Reading RCS#9",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H7079-2011"
+  },
+  {
+   "state": "FL",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "S0004",
+   "title": "Balanced Federal Budget",
+   "role": "sponsor",
+   "date": "2011-04-29",
+   "url": "https://legiscan.com/FL/bill/S0004/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-04-28",
+     "motion": "Senate: Third Reading RCS#22",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-04-28",
+     "motion": "Senate: Third Reading RCS#23",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S0004-2011"
+  },
+  {
+   "state": "FL",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "S0704",
+   "title": "Special Observances/Purple Heart Day",
+   "role": "sponsor",
+   "date": "2011-04-29",
+   "url": "https://legiscan.com/FL/bill/S0704/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-04-28",
+     "motion": "Senate: Third Reading RCS#18",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-04-28",
+     "motion": "Senate: Third Reading RCS#19",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S0704-2011"
+  },
+  {
+   "state": "FL",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "S 1140",
+   "title": "Child Care Facilities",
+   "role": null,
+   "date": "2011-04-29",
+   "url": "http://www.flsenate.gov/Session/Bill/2011/1140",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-04-29",
+     "motion": "Senate: Third Reading RCS#33",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S1140-2011"
+  },
+  {
+   "state": "FL",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "S 1196",
+   "title": "Construction Liens",
+   "role": null,
+   "date": "2011-04-29",
+   "url": "http://www.flsenate.gov/Session/Bill/2011/1196",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-04-29",
+     "motion": "Senate: Third Reading RCS#4",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S1196-2011"
+  },
+  {
+   "state": "FL",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "S 1206",
+   "title": "Eyewitness Identification",
+   "role": null,
+   "date": "2011-04-29",
+   "url": "http://www.flsenate.gov/Session/Bill/2011/1206",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-04-29",
+     "motion": "Senate: Third Reading RCS#47",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S1206-2011"
+  },
+  {
+   "state": "FL",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "S 1884",
+   "title": "Consumer Protection",
+   "role": null,
+   "date": "2011-04-29",
+   "url": "http://www.flsenate.gov/Session/Bill/2011/1884",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-04-29",
+     "motion": "Senate: Third Reading RCS#37",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S1884-2011"
+  },
+  {
+   "state": "FL",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "S2214",
+   "title": "Florida State Lodge, Fraternal Order of Police",
+   "role": "sponsor",
+   "date": "2011-04-29",
+   "url": "https://legiscan.com/FL/bill/S2214/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-05-02",
+     "motion": "Senate: Third Reading RCS#36",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S2214-2011"
+  },
+  {
+   "state": "FL",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "H 1179",
+   "title": "Abortion/Public Funding/Construction of Rights",
+   "role": null,
+   "date": "2011-04-28",
+   "url": "http://www.flsenate.gov/Session/Bill/2011/1179",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-04-28",
+     "motion": "Senate: Third Reading RCS#11",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H1179-2011"
+  },
+  {
+   "state": "FL",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "H 45",
+   "title": "Regulation of Firearms and Ammunition",
+   "role": null,
+   "date": "2011-04-28",
+   "url": "http://www.flsenate.gov/Session/Bill/2011/45",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-04-28",
+     "motion": "Senate: Third Reading RCS#3",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H45-2011"
+  },
+  {
+   "state": "FL",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "H 97",
+   "title": "Health Insurance",
+   "role": null,
+   "date": "2011-04-28",
+   "url": "http://www.flsenate.gov/Session/Bill/2011/97",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-04-28",
+     "motion": "Senate: Third Reading RCS#10",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H97-2011"
+  },
+  {
+   "state": "FL",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "S 1546",
+   "title": "School Choice",
+   "role": null,
+   "date": "2011-04-28",
+   "url": "http://www.flsenate.gov/Session/Bill/2011/1546",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-04-28",
+     "motion": "Senate: Third Reading RCS#7",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S1546-2011"
+  },
+  {
+   "state": "FL",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "S 1992",
+   "title": "Background Screening",
+   "role": null,
+   "date": "2011-04-28",
+   "url": "http://www.flsenate.gov/Session/Bill/2011/1992",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-04-28",
+     "motion": "Senate: Third Reading RCS#13",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S1992-2011"
+  },
+  {
+   "state": "FL",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "S 234",
+   "title": "Firearms",
+   "role": null,
+   "date": "2011-04-28",
+   "url": "http://www.flsenate.gov/Session/Bill/2011/234",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-04-28",
+     "motion": "Senate: Third Reading RCS#2",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S234-2011"
+  },
+  {
+   "state": "FL",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "S 652",
+   "title": "Liability of Spaceflight Entities",
+   "role": null,
+   "date": "2011-04-28",
+   "url": "http://www.flsenate.gov/Session/Bill/2011/652",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-04-28",
+     "motion": "Senate: Third Reading RCS#17",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S652-2011"
+  },
+  {
+   "state": "FL",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "S 954",
+   "title": "Parental Rights Amendment",
+   "role": null,
+   "date": "2011-04-28",
+   "url": "http://www.flsenate.gov/Session/Bill/2011/954",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-04-28",
+     "motion": "Senate: Third Reading RCS#21",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S954-2011"
+  },
+  {
+   "state": "FL",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "S2190",
+   "title": "Breast Cancer Awareness Month",
+   "role": "sponsor",
+   "date": "2011-04-13",
+   "url": "https://legiscan.com/FL/bill/S2190/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "FL-S2190-2011"
+  },
+  {
+   "state": "FL",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "H 143",
+   "title": "Economic Development",
+   "role": null,
+   "date": "2011-04-07",
+   "url": "http://www.flsenate.gov/Session/Bill/2011/143",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-04-07",
+     "motion": "Senate: Third Reading RCS#40",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H143-2011"
+  },
+  {
+   "state": "FL",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "H 5005",
+   "title": "Deregulation of Professions and Occupations",
+   "role": null,
+   "date": "2011-04-07",
+   "url": "http://www.flsenate.gov/Session/Bill/2011/5005",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-04-07",
+     "motion": "Senate: Third Reading RCS#52",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H5005-2011"
+  },
+  {
+   "state": "FL",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "H 873",
+   "title": "Corporate Tax Credits and Refunds",
+   "role": null,
+   "date": "2011-04-07",
+   "url": "http://www.flsenate.gov/Session/Bill/2011/873",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-04-07",
+     "motion": "Senate: Third Reading RCS#43",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H873-2011"
+  },
+  {
+   "state": "FL",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "S 2002",
+   "title": "Implementing 2011-2012 General Appropriations Act",
+   "role": null,
+   "date": "2011-04-07",
+   "url": "http://www.flsenate.gov/Session/Bill/2011/2002",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-04-07",
+     "motion": "Senate: Third Reading RCS#3",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S2002-2011"
+  },
+  {
+   "state": "FL",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "S 2094",
+   "title": "State Employees",
+   "role": null,
+   "date": "2011-04-07",
+   "url": "http://www.flsenate.gov/Session/Bill/2011/2094",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-04-07",
+     "motion": "Senate: Third Reading RCS#27",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S2094-2011"
+  },
+  {
+   "state": "FL",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "S 2098",
+   "title": "Consolidation/State Information Technology Service",
+   "role": null,
+   "date": "2011-04-07",
+   "url": "http://www.flsenate.gov/Session/Bill/2011/2098",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-04-07",
+     "motion": "Senate: Third Reading RCS#30",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S2098-2011"
+  },
+  {
+   "state": "FL",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "S 2100",
+   "title": "Retirement",
+   "role": null,
+   "date": "2011-04-07",
+   "url": "http://www.flsenate.gov/Session/Bill/2011/2100",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-04-07",
+     "motion": "Senate: Third Reading RCS#31",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S2100-2011"
+  },
+  {
+   "state": "FL",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "S 2104",
+   "title": "Office of Drug Control",
+   "role": null,
+   "date": "2011-04-07",
+   "url": "http://www.flsenate.gov/Session/Bill/2011/2104",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-04-07",
+     "motion": "Senate: Third Reading RCS#36",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S2104-2011"
+  },
+  {
+   "state": "FL",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "S 2106",
+   "title": "Florida Energy and Climate Commission",
+   "role": null,
+   "date": "2011-04-07",
+   "url": "http://www.flsenate.gov/Session/Bill/2011/2106",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-04-07",
+     "motion": "Senate: Third Reading RCS#33",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S2106-2011"
+  },
+  {
+   "state": "FL",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "S 2118",
+   "title": "Criminal Justice",
+   "role": null,
+   "date": "2011-04-07",
+   "url": "http://www.flsenate.gov/Session/Bill/2011/2118",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-04-07",
+     "motion": "Senate: Third Reading RCS#9",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S2118-2011"
+  },
+  {
+   "state": "FL",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "S 2122",
+   "title": "State Government Operations",
+   "role": null,
+   "date": "2011-04-07",
+   "url": "http://www.flsenate.gov/Session/Bill/2011/2122",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-04-07",
+     "motion": "Senate: Third Reading RCS#14",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S2122-2011"
+  },
+  {
+   "state": "FL",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "S 2144",
+   "title": "Medicaid",
+   "role": null,
+   "date": "2011-04-07",
+   "url": "http://www.flsenate.gov/Session/Bill/2011/2144",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-04-07",
+     "motion": "Senate: Third Reading RCS#11",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S2144-2011"
+  },
+  {
+   "state": "FL",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "S 2156",
+   "title": "Governmental Reorganization",
+   "role": null,
+   "date": "2011-04-07",
+   "url": "http://www.flsenate.gov/Session/Bill/2011/2156",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-04-06",
+     "motion": "Senate: Third Reading RCS#22",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-04-07",
+     "motion": "Senate: Third Reading RCS#38",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S2156-2011"
+  },
+  {
+   "state": "FL",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "S 246",
+   "title": "Human Trafficking",
+   "role": null,
+   "date": "2011-04-06",
+   "url": "http://www.flsenate.gov/Session/Bill/2011/246",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-04-06",
+     "motion": "Senate: Third Reading RCS#17",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S246-2011"
+  },
+  {
+   "state": "FL",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "S 312",
+   "title": "Practice of Dentistry",
+   "role": null,
+   "date": "2011-04-06",
+   "url": "http://www.flsenate.gov/Session/Bill/2011/312",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-04-06",
+     "motion": "Senate: Third Reading RCS#12",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S312-2011"
+  },
+  {
+   "state": "FL",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "S 960",
+   "title": "Liquefied Petroleum Gas",
+   "role": null,
+   "date": "2011-04-06",
+   "url": "http://www.flsenate.gov/Session/Bill/2011/960",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-04-06",
+     "motion": "Senate: Third Reading RCS#14",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S960-2011"
+  },
+  {
+   "state": "FL",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "S 618",
+   "title": "Juvenile Justice",
+   "role": null,
+   "date": "2011-03-30",
+   "url": "http://www.flsenate.gov/Session/Bill/2011/618",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-03-30",
+     "motion": "Senate: Third Reading RCS#7",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S618-2011"
+  },
+  {
+   "state": "FL",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "S 146",
+   "title": "Criminal Justice",
+   "role": null,
+   "date": "2011-03-24",
+   "url": "http://www.flsenate.gov/Session/Bill/2011/146",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-03-24",
+     "motion": "Senate: Third Reading RCS#12",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S146-2011"
+  },
+  {
+   "state": "FL",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "S 444",
+   "title": "Scrutinized Companies",
+   "role": null,
+   "date": "2011-03-24",
+   "url": "http://www.flsenate.gov/Session/Bill/2011/444",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-03-24",
+     "motion": "Senate: Third Reading RCS#9",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S444-2011"
+  },
+  {
+   "state": "FL",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "S 84",
+   "title": "Community Colleges",
+   "role": null,
+   "date": "2011-03-24",
+   "url": "http://www.flsenate.gov/Session/Bill/2011/84",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-03-24",
+     "motion": "Senate: Third Reading RCS#7",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S84-2011"
+  },
+  {
+   "state": "FL",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "S0002",
+   "title": "Health Care Services",
+   "role": "sponsor",
+   "date": "2011-03-10",
+   "url": "https://legiscan.com/FL/bill/S0002/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-03-09",
+     "motion": "Senate: Third Reading RCS#2",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S0002-2011"
+  },
+  {
+   "state": "FL",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "S 916",
+   "title": "Official Florida Statutes",
+   "role": null,
+   "date": "2011-03-09",
+   "url": "http://www.flsenate.gov/Session/Bill/2011/916",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-03-09",
+     "motion": "Senate: Third Reading RCS#3",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S916-2011"
+  },
+  {
+   "state": "FL",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "S1538",
+   "title": "Abortion/Public Funding/Construction of Rights",
+   "role": "sponsor",
+   "date": "2011-03-02",
+   "url": "https://legiscan.com/FL/bill/S1538/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "FL-S1538-2011"
+  },
+  {
+   "state": "FL",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "S0998",
+   "title": "Property Rights",
+   "role": "sponsor",
+   "date": "2011-02-10",
+   "url": "https://legiscan.com/FL/bill/S0998/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "FL-S0998-2011"
+  },
+  {
+   "state": "FL",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "S0012",
+   "title": "Relief/Stephen Hall/DOT [WPSC]",
+   "role": "sponsor",
+   "date": "2010-06-11",
+   "url": "https://legiscan.com/FL/bill/S0012/2010",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "FL-S0012-2010"
+  },
+  {
+   "state": "FL",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "S1752",
+   "title": "Economic Development [WPSC]",
+   "role": "sponsor",
+   "date": "2010-05-28",
+   "url": "https://legiscan.com/FL/bill/S1752/2010",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2010-03-25",
+     "motion": "Senate Roll Call No. 0009 - Passage",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2010-04-29",
+     "motion": "Senate Roll Call No. 0071 - Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S1752-2010"
+  },
+  {
+   "state": "FL",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "S1178",
+   "title": "Cost-benefit/Return-on-investment/Dynamic Scoring [WPSC]",
+   "role": "sponsor",
+   "date": "2010-05-27",
+   "url": "https://legiscan.com/FL/bill/S1178/2010",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "FL-S1178-2010"
+  },
+  {
+   "state": "FL",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "S1412",
+   "title": "Obsolete or Outdated Agency Plans/Reports/Programs [GPSC]",
+   "role": "sponsor",
+   "date": "2010-05-27",
+   "url": "https://legiscan.com/FL/bill/S1412/2010",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "FL-S1412-2010"
+  },
+  {
+   "state": "FL",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "H 119",
+   "title": "Sexual Offenders and Predators [SPSC]",
+   "role": null,
+   "date": "2010-04-30",
+   "url": "http://www.flsenate.gov/Session/index.cfm?Mode=Bills&SubMenu=1&Tab=session&BI_Mode=ViewBillInfo&BillNum=0119&Chamber=House&Year=2010",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2010-04-30",
+     "motion": "Senate Roll Call No. 0021 - Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H119-2010"
+  },
+  {
+   "state": "FL",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "H 631",
+   "title": "Motor Vehicles [CPSC]",
+   "role": null,
+   "date": "2010-04-30",
+   "url": "http://www.flsenate.gov/Session/index.cfm?Mode=Bills&SubMenu=1&Tab=session&BI_Mode=ViewBillInfo&BillNum=0631&Chamber=House&Year=2010",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2010-04-30",
+     "motion": "Senate Roll Call No. 0006 - Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H631-2010"
+  },
+  {
+   "state": "FL",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "S0008",
+   "title": "Medicaid and Public Assistance Fraud [CPSC]",
+   "role": "sponsor",
+   "date": "2010-04-30",
+   "url": "https://legiscan.com/FL/bill/S0008/2010",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2010-04-26",
+     "motion": "Senate Roll Call No. 0002 - Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S0008-2010"
+  },
+  {
+   "state": "FL",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "S0022",
+   "title": "Relief/William Dillon/State of Florida",
+   "role": "sponsor",
+   "date": "2010-04-30",
+   "url": "https://legiscan.com/FL/bill/S0022/2010",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "FL-S0022-2010"
+  },
+  {
+   "state": "FL",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "S0052",
+   "title": "Relief/Angela Sozzani/DCFS",
+   "role": "sponsor",
+   "date": "2010-04-30",
+   "url": "https://legiscan.com/FL/bill/S0052/2010",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "FL-S0052-2010"
+  },
+  {
+   "state": "FL",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "S0098",
+   "title": "Regulation of Firearms [SPSC]",
+   "role": "sponsor",
+   "date": "2010-04-30",
+   "url": "https://legiscan.com/FL/bill/S0098/2010",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "FL-S0098-2010"
+  },
+  {
+   "state": "FL",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "S0438",
+   "title": "Voting Conflicts [GPSC]",
+   "role": "sponsor",
+   "date": "2010-04-30",
+   "url": "https://legiscan.com/FL/bill/S0438/2010",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "FL-S0438-2010"
+  },
+  {
+   "state": "FL",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "S1216",
+   "title": "Children's Services [SPSC]",
+   "role": "sponsor",
+   "date": "2010-04-30",
+   "url": "https://legiscan.com/FL/bill/S1216/2010",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2010-04-26",
+     "motion": "Senate Roll Call No. 0007 - Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S1216-2010"
+  },
+  {
+   "state": "FL",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "S1388",
+   "title": "Intellectual Disabilities [SPSC]",
+   "role": "sponsor",
+   "date": "2010-04-30",
+   "url": "https://legiscan.com/FL/bill/S1388/2010",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "FL-S1388-2010"
+  },
+  {
+   "state": "FL",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "S1430",
+   "title": "Entertainment Industry Economic Development [WPSC]",
+   "role": "sponsor",
+   "date": "2010-04-30",
+   "url": "https://legiscan.com/FL/bill/S1430/2010",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "FL-S1430-2010"
+  },
+  {
+   "state": "FL",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "S1474",
+   "title": "Emergency Health Care Providers [SPSC]",
+   "role": "sponsor",
+   "date": "2010-04-30",
+   "url": "https://legiscan.com/FL/bill/S1474/2010",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "FL-S1474-2010"
+  },
+  {
+   "state": "FL",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "S 198",
+   "title": "Retirement/Special Risk Class [WPSC]",
+   "role": null,
+   "date": "2010-04-30",
+   "url": "http://www.flsenate.gov/Session/index.cfm?Mode=Bills&SubMenu=1&Tab=session&BI_Mode=ViewBillInfo&BillNum=0198&Chamber=Senate&Year=2010",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2010-04-30",
+     "motion": "Senate Roll Call No. 0019 - Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S198-2010"
+  },
+  {
+   "state": "FL",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "S2202",
+   "title": "Water Supply [EPSC]",
+   "role": "sponsor",
+   "date": "2010-04-30",
+   "url": "https://legiscan.com/FL/bill/S2202/2010",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "FL-S2202-2010"
+  },
+  {
+   "state": "FL",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "S2228",
+   "title": "Child Welfare Contracts [SPSC]",
+   "role": "sponsor",
+   "date": "2010-04-30",
+   "url": "https://legiscan.com/FL/bill/S2228/2010",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "FL-S2228-2010"
+  },
+  {
+   "state": "FL",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "S2252",
+   "title": "Truth in Government Act/Legislature [SPSC]",
+   "role": "sponsor",
+   "date": "2010-04-30",
+   "url": "https://legiscan.com/FL/bill/S2252/2010",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2010-04-30",
+     "motion": "Senate Roll Call No. 0007 - Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S2252-2010"
+  },
+  {
+   "state": "FL",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "S2286",
+   "title": "SSB/Congressional Redistricting [GPSC]",
+   "role": "sponsor",
+   "date": "2010-04-30",
+   "url": "https://legiscan.com/FL/bill/S2286/2010",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "FL-S2286-2010"
+  },
+  {
+   "state": "FL",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "S2290",
+   "title": "SSB/Apportionment and Redistricting [GPSC]",
+   "role": "sponsor",
+   "date": "2010-04-30",
+   "url": "https://legiscan.com/FL/bill/S2290/2010",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "FL-S2290-2010"
+  },
+  {
+   "state": "FL",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "S2292",
+   "title": "SSB/Congressional Redistricting [GPSC]",
+   "role": "sponsor",
+   "date": "2010-04-30",
+   "url": "https://legiscan.com/FL/bill/S2292/2010",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "FL-S2292-2010"
+  },
+  {
+   "state": "FL",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "S2408",
+   "title": "State Financial Information [WPSC]",
+   "role": "sponsor",
+   "date": "2010-04-30",
+   "url": "https://legiscan.com/FL/bill/S2408/2010",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2010-04-26",
+     "motion": "Senate Roll Call No. 0037 - Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S2408-2010"
+  },
+  {
+   "state": "FL",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "S2420",
+   "title": "State Revenues/Voter Approval New Taxes and Fees [WPSC]",
+   "role": "sponsor",
+   "date": "2010-04-30",
+   "url": "https://legiscan.com/FL/bill/S2420/2010",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "FL-S2420-2010"
+  },
+  {
+   "state": "FL",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "S2622",
+   "title": "Regulation of State Lands & Oil and Gas Resources [EPSC]",
+   "role": "sponsor",
+   "date": "2010-04-30",
+   "url": "https://legiscan.com/FL/bill/S2622/2010",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "FL-S2622-2010"
+  },
+  {
+   "state": "FL",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "S 296",
+   "title": "State Attorneys [SPSC]",
+   "role": null,
+   "date": "2010-04-30",
+   "url": "http://www.flsenate.gov/Session/index.cfm?Mode=Bills&SubMenu=1&Tab=session&BI_Mode=ViewBillInfo&BillNum=0296&Chamber=Senate&Year=2010",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2010-04-30",
+     "motion": "Senate Roll Call No. 0029 - Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S296-2010"
+  },
+  {
+   "state": "FL",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "H 393",
+   "title": "Pub. Rec./Public Transit Provider [EPSC]",
+   "role": null,
+   "date": "2010-04-29",
+   "url": "http://www.flsenate.gov/Session/index.cfm?Mode=Bills&SubMenu=1&Tab=session&BI_Mode=ViewBillInfo&BillNum=0393&Chamber=House&Year=2010",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2010-04-29",
+     "motion": "Senate Roll Call No. 0046 - Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H393-2010"
+  },
+  {
+   "state": "FL",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "H 665",
+   "title": "Affordable Housing [EPSC]",
+   "role": null,
+   "date": "2010-04-29",
+   "url": "http://www.flsenate.gov/Session/index.cfm?Mode=Bills&SubMenu=1&Tab=session&BI_Mode=ViewBillInfo&BillNum=0665&Chamber=House&Year=2010",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2010-04-29",
+     "motion": "Senate Roll Call No. 0022 - Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H665-2010"
+  },
+  {
+   "state": "FL",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "S 1234",
+   "title": "Child Care Facilities/Licensing Standards [SPSC]",
+   "role": null,
+   "date": "2010-04-29",
+   "url": "http://www.flsenate.gov/Session/index.cfm?Mode=Bills&SubMenu=1&Tab=session&BI_Mode=ViewBillInfo&BillNum=1234&Chamber=Senate&Year=2010",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2010-04-29",
+     "motion": "Senate Roll Call No. 0006 - Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S1234-2010"
+  },
+  {
+   "state": "FL",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "S 1382",
+   "title": "Child Care Facilities [SPSC]",
+   "role": null,
+   "date": "2010-04-29",
+   "url": "http://www.flsenate.gov/Session/index.cfm?Mode=Bills&SubMenu=1&Tab=session&BI_Mode=ViewBillInfo&BillNum=1382&Chamber=Senate&Year=2010",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2010-04-29",
+     "motion": "Senate Roll Call No. 0055 - Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S1382-2010"
+  },
+  {
+   "state": "FL",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "S 290",
+   "title": "Florida Unborn Victims of Violence Act [SPSC]",
+   "role": null,
+   "date": "2010-04-29",
+   "url": "http://www.flsenate.gov/Session/index.cfm?Mode=Bills&SubMenu=1&Tab=session&BI_Mode=ViewBillInfo&BillNum=0290&Chamber=Senate&Year=2010",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2010-04-29",
+     "motion": "Senate Roll Call No. 0067 - Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S290-2010"
+  },
+  {
+   "state": "FL",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "S 354",
+   "title": "Mobile Home and Recreational Vehicle Parks [SPSC]",
+   "role": null,
+   "date": "2010-04-29",
+   "url": "http://www.flsenate.gov/Session/index.cfm?Mode=Bills&SubMenu=1&Tab=session&BI_Mode=ViewBillInfo&BillNum=0354&Chamber=Senate&Year=2010",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2010-04-29",
+     "motion": "Senate Roll Call No. 0013 - Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S354-2010"
+  },
+  {
+   "state": "FL",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "S 674",
+   "title": "State Lottery [CPSC]",
+   "role": null,
+   "date": "2010-04-29",
+   "url": "http://www.flsenate.gov/Session/index.cfm?Mode=Bills&SubMenu=1&Tab=session&BI_Mode=ViewBillInfo&BillNum=0674&Chamber=Senate&Year=2010",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2010-04-29",
+     "motion": "Senate Roll Call No. 0066 - Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S674-2010"
+  },
+  {
+   "state": "FL",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "S 834",
+   "title": "Child Care Facilities [SPSC]",
+   "role": null,
+   "date": "2010-04-29",
+   "url": "http://www.flsenate.gov/Session/index.cfm?Mode=Bills&SubMenu=1&Tab=session&BI_Mode=ViewBillInfo&BillNum=0834&Chamber=Senate&Year=2010",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2010-04-29",
+     "motion": "Senate Roll Call No. 0049 - Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S834-2010"
+  },
+  {
+   "state": "FL",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "H 11",
+   "title": "Crimes Against Homeless Persons [SPSC]",
+   "role": null,
+   "date": "2010-04-27",
+   "url": "http://www.flsenate.gov/Session/index.cfm?Mode=Bills&SubMenu=1&Tab=session&BI_Mode=ViewBillInfo&BillNum=0011&Chamber=House&Year=2010",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2010-04-27",
+     "motion": "Senate Roll Call No. 0010 - Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H11-2010"
+  },
+  {
+   "state": "FL",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "H 325",
+   "title": "Uniform Traffic Control [WPSC]",
+   "role": null,
+   "date": "2010-04-27",
+   "url": "http://www.flsenate.gov/Session/index.cfm?Mode=Bills&SubMenu=1&Tab=session&BI_Mode=ViewBillInfo&BillNum=0325&Chamber=House&Year=2010",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2010-04-27",
+     "motion": "Senate Roll Call No. 0014 - Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H325-2010"
+  },
+  {
+   "state": "FL",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "H 7103",
+   "title": "Agriculture [EPSC]",
+   "role": null,
+   "date": "2010-04-27",
+   "url": "http://www.flsenate.gov/Session/index.cfm?Mode=Bills&SubMenu=1&Tab=session&BI_Mode=ViewBillInfo&BillNum=7103&Chamber=House&Year=2010",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2010-04-27",
+     "motion": "Senate Roll Call No. 0006 - Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H7103-2010"
+  },
+  {
+   "state": "FL",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "S 212",
+   "title": "Claims/Law Enforcement and Correctional Officers [WPSC]",
+   "role": null,
+   "date": "2010-04-27",
+   "url": "http://www.flsenate.gov/Session/index.cfm?Mode=Bills&SubMenu=1&Tab=session&BI_Mode=ViewBillInfo&BillNum=0212&Chamber=Senate&Year=2010",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2010-04-27",
+     "motion": "Senate Roll Call No. 0007 - Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S212-2010"
+  },
+  {
+   "state": "FL",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "S 448",
+   "title": "Wireless Communications Device/Driving [CPSC]",
+   "role": null,
+   "date": "2010-04-27",
+   "url": "http://www.flsenate.gov/Session/index.cfm?Mode=Bills&SubMenu=1&Tab=session&BI_Mode=ViewBillInfo&BillNum=0448&Chamber=Senate&Year=2010",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2010-04-27",
+     "motion": "Senate Roll Call No. 0008 - Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S448-2010"
+  },
+  {
+   "state": "FL",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "H 1363",
+   "title": "Postsecondary Student Fees [SPSC]",
+   "role": null,
+   "date": "2010-04-26",
+   "url": "http://www.flsenate.gov/Session/index.cfm?Mode=Bills&SubMenu=1&Tab=session&BI_Mode=ViewBillInfo&BillNum=1363&Chamber=House&Year=2010",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2010-04-26",
+     "motion": "Senate Roll Call No. 0028 - Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H1363-2010"
+  },
+  {
+   "state": "FL",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "H 1493",
+   "title": "Career Offenders [SPSC]",
+   "role": null,
+   "date": "2010-04-26",
+   "url": "http://www.flsenate.gov/Session/index.cfm?Mode=Bills&SubMenu=1&Tab=session&BI_Mode=ViewBillInfo&BillNum=1493&Chamber=House&Year=2010",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2010-04-26",
+     "motion": "Senate Roll Call No. 0014 - Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H1493-2010"
+  },
+  {
+   "state": "FL",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "H 281",
+   "title": "Communications Services Taxes [WPSC]",
+   "role": null,
+   "date": "2010-04-26",
+   "url": "http://www.flsenate.gov/Session/index.cfm?Mode=Bills&SubMenu=1&Tab=session&BI_Mode=ViewBillInfo&BillNum=0281&Chamber=House&Year=2010",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2010-04-26",
+     "motion": "Senate Roll Call No. 0041 - Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H281-2010"
+  },
+  {
+   "state": "FL",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "H 33",
+   "title": "Alcoholic Beverages/Persons Under 21 Years of Age [CPSC]",
+   "role": null,
+   "date": "2010-04-26",
+   "url": "http://www.flsenate.gov/Session/index.cfm?Mode=Bills&SubMenu=1&Tab=session&BI_Mode=ViewBillInfo&BillNum=0033&Chamber=House&Year=2010",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2010-04-26",
+     "motion": "Senate Roll Call No. 0043 - Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H33-2010"
+  },
+  {
+   "state": "FL",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "H 525",
+   "title": "Statutes of Limitation for Sexual Battery [SPSC]",
+   "role": null,
+   "date": "2010-04-26",
+   "url": "http://www.flsenate.gov/Session/index.cfm?Mode=Bills&SubMenu=1&Tab=session&BI_Mode=ViewBillInfo&BillNum=0525&Chamber=House&Year=2010",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2010-04-26",
+     "motion": "Senate Roll Call No. 0040 - Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H525-2010"
+  },
+  {
+   "state": "FL",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "S0902",
+   "title": "Public Trust [GPSC]",
+   "role": "sponsor",
+   "date": "2010-04-26",
+   "url": "https://legiscan.com/FL/bill/S0902/2010",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2010-04-26",
+     "motion": "Senate Roll Call No. 0034 - Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S0902-2010"
+  },
+  {
+   "state": "FL",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "S 1072",
+   "title": "Juvenile Justice [SPSC]",
+   "role": null,
+   "date": "2010-04-26",
+   "url": "http://www.flsenate.gov/Session/index.cfm?Mode=Bills&SubMenu=1&Tab=session&BI_Mode=ViewBillInfo&BillNum=1072&Chamber=Senate&Year=2010",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2010-04-26",
+     "motion": "Senate Roll Call No. 0026 - Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S1072-2010"
+  },
+  {
+   "state": "FL",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "S 1296",
+   "title": "Pub. Rec./Medicaid and Public Assistance Fraud [GPSC]",
+   "role": null,
+   "date": "2010-04-26",
+   "url": "http://www.flsenate.gov/Session/index.cfm?Mode=Bills&SubMenu=1&Tab=session&BI_Mode=ViewBillInfo&BillNum=1296&Chamber=Senate&Year=2010",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2010-04-26",
+     "motion": "Senate Roll Call No. 0005 - Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S1296-2010"
+  },
+  {
+   "state": "FL",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "S 1340",
+   "title": "Pub. Rec./Arts Center/Capitol & Research Center [EPSC]",
+   "role": null,
+   "date": "2010-04-26",
+   "url": "http://www.flsenate.gov/Session/index.cfm?Mode=Bills&SubMenu=1&Tab=session&BI_Mode=ViewBillInfo&BillNum=1340&Chamber=Senate&Year=2010",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2010-04-26",
+     "motion": "Senate Roll Call No. 0022 - Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S1340-2010"
+  },
+  {
+   "state": "FL",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "S 1920",
+   "title": "Florida Endowment for Vocational Rehabilitation [EPSC]",
+   "role": null,
+   "date": "2010-04-26",
+   "url": "http://www.flsenate.gov/Session/index.cfm?Mode=Bills&SubMenu=1&Tab=session&BI_Mode=ViewBillInfo&BillNum=1920&Chamber=Senate&Year=2010",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2010-04-26",
+     "motion": "Senate Roll Call No. 0016 - Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S1920-2010"
+  },
+  {
+   "state": "FL",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "S 2544",
+   "title": "Civil Citations/Minor's Nonjudicial Arrest Record [SPSC]",
+   "role": null,
+   "date": "2010-04-26",
+   "url": "http://www.flsenate.gov/Session/index.cfm?Mode=Bills&SubMenu=1&Tab=session&BI_Mode=ViewBillInfo&BillNum=2544&Chamber=Senate&Year=2010",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2010-04-26",
+     "motion": "Senate Roll Call No. 0039 - Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S2544-2010"
+  },
+  {
+   "state": "FL",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "S 606",
+   "title": "Termination of Rental Agreement [SPSC]",
+   "role": null,
+   "date": "2010-04-26",
+   "url": "http://www.flsenate.gov/Session/index.cfm?Mode=Bills&SubMenu=1&Tab=session&BI_Mode=ViewBillInfo&BillNum=0606&Chamber=Senate&Year=2010",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2010-04-26",
+     "motion": "Senate Roll Call No. 0045 - Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S606-2010"
+  },
+  {
+   "state": "FL",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "S 2086",
+   "title": "Consumer Debt Collection [CPSC]",
+   "role": null,
+   "date": "2010-04-23",
+   "url": "http://www.flsenate.gov/Session/index.cfm?Mode=Bills&SubMenu=1&Tab=session&BI_Mode=ViewBillInfo&BillNum=2086&Chamber=Senate&Year=2010",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2010-04-23",
+     "motion": "Senate Roll Call No. 0020 - Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S2086-2010"
+  },
+  {
+   "state": "FL",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "S 1082",
+   "title": "Driver's License Restrictions [CPSC]",
+   "role": null,
+   "date": "2010-04-22",
+   "url": "http://www.flsenate.gov/Session/index.cfm?Mode=Bills&SubMenu=1&Tab=session&BI_Mode=ViewBillInfo&BillNum=1082&Chamber=Senate&Year=2010",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2010-04-22",
+     "motion": "Senate Roll Call No. 0019 - Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S1082-2010"
+  },
+  {
+   "state": "FL",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "S 1298",
+   "title": "Supervised Visitation & Exchange Monitoring Prog. [SPSC]",
+   "role": null,
+   "date": "2010-04-22",
+   "url": "http://www.flsenate.gov/Session/index.cfm?Mode=Bills&SubMenu=1&Tab=session&BI_Mode=ViewBillInfo&BillNum=1298&Chamber=Senate&Year=2010",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2010-04-22",
+     "motion": "Senate Roll Call No. 0039 - Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S1298-2010"
+  },
+  {
+   "state": "FL",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "S 2046",
+   "title": "Employee Leasing Companies [CPSC]",
+   "role": null,
+   "date": "2010-04-22",
+   "url": "http://www.flsenate.gov/Session/index.cfm?Mode=Bills&SubMenu=1&Tab=session&BI_Mode=ViewBillInfo&BillNum=2046&Chamber=Senate&Year=2010",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2010-04-22",
+     "motion": "Senate Roll Call No. 0006 - Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S2046-2010"
+  },
+  {
+   "state": "FL",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "S2126",
+   "title": "Florida Tax Credit Scholarship Program [WPSC]",
+   "role": "sponsor",
+   "date": "2010-04-22",
+   "url": "https://legiscan.com/FL/bill/S2126/2010",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2010-03-24",
+     "motion": "Senate Roll Call No. 0002 - Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S2126-2010"
+  },
+  {
+   "state": "FL",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "S 320",
+   "title": "Household Moving Services [CPSC]",
+   "role": null,
+   "date": "2010-04-22",
+   "url": "http://www.flsenate.gov/Session/index.cfm?Mode=Bills&SubMenu=1&Tab=session&BI_Mode=ViewBillInfo&BillNum=0320&Chamber=Senate&Year=2010",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2010-04-22",
+     "motion": "Senate Roll Call No. 0020 - Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S320-2010"
+  },
+  {
+   "state": "FL",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "S 970",
+   "title": "Dentists/Dental Hygienists [SPSC]",
+   "role": null,
+   "date": "2010-04-22",
+   "url": "http://www.flsenate.gov/Session/index.cfm?Mode=Bills&SubMenu=1&Tab=session&BI_Mode=ViewBillInfo&BillNum=0970&Chamber=Senate&Year=2010",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2010-04-22",
+     "motion": "Senate Roll Call No. 0037 - Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S970-2010"
+  },
+  {
+   "state": "FL",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "H 7123",
+   "title": "OGSR/Address Confidentiality/Domestic Violence [SPSC]",
+   "role": null,
+   "date": "2010-04-21",
+   "url": "http://www.flsenate.gov/Session/index.cfm?Mode=Bills&SubMenu=1&Tab=session&BI_Mode=ViewBillInfo&BillNum=7123&Chamber=House&Year=2010",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2010-04-21",
+     "motion": "Senate Roll Call No. 0005 - Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H7123-2010"
+  },
+  {
+   "state": "FL",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "S 602",
+   "title": "Contamination Notification/Site Rehabilitation [EPSC]",
+   "role": null,
+   "date": "2010-04-21",
+   "url": "http://www.flsenate.gov/Session/index.cfm?Mode=Bills&SubMenu=1&Tab=session&BI_Mode=ViewBillInfo&BillNum=0602&Chamber=Senate&Year=2010",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2010-04-21",
+     "motion": "Senate Roll Call No. 0018 - Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S602-2010"
+  },
+  {
+   "state": "FL",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "S 742",
+   "title": "Public Safety Telecommunicators/E911 [SPSC]",
+   "role": null,
+   "date": "2010-04-21",
+   "url": "http://www.flsenate.gov/Session/index.cfm?Mode=Bills&SubMenu=1&Tab=session&BI_Mode=ViewBillInfo&BillNum=0742&Chamber=Senate&Year=2010",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2010-04-21",
+     "motion": "Senate Roll Call No. 0015 - Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S742-2010"
+  },
+  {
+   "state": "FL",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "S0944",
+   "title": "Space Shuttle Orbiter Retirement [CPSC]",
+   "role": "sponsor",
+   "date": "2010-04-16",
+   "url": "https://legiscan.com/FL/bill/S0944/2010",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2010-04-15",
+     "motion": "Senate Roll Call No. 0003 - Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S0944-2010"
+  },
+  {
+   "state": "FL",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "S 1282",
+   "title": "Public Records [GPSC]",
+   "role": null,
+   "date": "2010-04-16",
+   "url": "http://www.flsenate.gov/Session/index.cfm?Mode=Bills&SubMenu=1&Tab=session&BI_Mode=ViewBillInfo&BillNum=1282&Chamber=Senate&Year=2010",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2010-04-16",
+     "motion": "Senate Roll Call No. 0017 - Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S1282-2010"
+  },
+  {
+   "state": "FL",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "S 1404",
+   "title": "Veterans' Suicide Prevention [GPSC]",
+   "role": null,
+   "date": "2010-04-16",
+   "url": "http://www.flsenate.gov/Session/index.cfm?Mode=Bills&SubMenu=1&Tab=session&BI_Mode=ViewBillInfo&BillNum=1404&Chamber=Senate&Year=2010",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2010-04-16",
+     "motion": "Senate Roll Call No. 0015 - Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S1404-2010"
+  },
+  {
+   "state": "FL",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "S 1964",
+   "title": "Design Professionals [CPSC]",
+   "role": null,
+   "date": "2010-04-16",
+   "url": "http://www.flsenate.gov/Session/index.cfm?Mode=Bills&SubMenu=1&Tab=session&BI_Mode=ViewBillInfo&BillNum=1964&Chamber=Senate&Year=2010",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2010-04-16",
+     "motion": "Senate Roll Call No. 0004 - Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S1964-2010"
+  },
+  {
+   "state": "FL",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "S 610",
+   "title": "Collective Bargaining for Certain Public Employees [EPSC]",
+   "role": null,
+   "date": "2010-04-08",
+   "url": "http://www.flsenate.gov/Session/index.cfm?Mode=Bills&SubMenu=1&Tab=session&BI_Mode=ViewBillInfo&BillNum=0610&Chamber=Senate&Year=2010",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2010-04-08",
+     "motion": "Senate Roll Call No. 0007 - Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S610-2010"
+  },
+  {
+   "state": "FL",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "H 5101",
+   "title": "Prekindergarten through Grade 12 Education Funding [WPSC]",
+   "role": null,
+   "date": "2010-04-06",
+   "url": "http://www.flsenate.gov/Session/index.cfm?Mode=Bills&SubMenu=1&Tab=session&BI_Mode=ViewBillInfo&BillNum=5101&Chamber=House&Year=2010",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2010-04-06",
+     "motion": "Senate Roll Call No. 0006 - Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H5101-2010"
+  },
+  {
+   "state": "FL",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "H 5301",
+   "title": "Medicaid Services [WPSC]",
+   "role": null,
+   "date": "2010-04-06",
+   "url": "http://www.flsenate.gov/Session/index.cfm?Mode=Bills&SubMenu=1&Tab=session&BI_Mode=ViewBillInfo&BillNum=5301&Chamber=House&Year=2010",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2010-04-06",
+     "motion": "Senate Roll Call No. 0010 - Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H5301-2010"
+  },
+  {
+   "state": "FL",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "H 5303",
+   "title": "Agency for Persons with Disabilities [WPSC]",
+   "role": null,
+   "date": "2010-04-06",
+   "url": "http://www.flsenate.gov/Session/index.cfm?Mode=Bills&SubMenu=1&Tab=session&BI_Mode=ViewBillInfo&BillNum=5303&Chamber=House&Year=2010",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2010-04-06",
+     "motion": "Senate Roll Call No. 0009 - Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H5303-2010"
+  },
+  {
+   "state": "FL",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "H 5307",
+   "title": "Mental Health and Substance Abuse [WPSC]",
+   "role": null,
+   "date": "2010-04-06",
+   "url": "http://www.flsenate.gov/Session/index.cfm?Mode=Bills&SubMenu=1&Tab=session&BI_Mode=ViewBillInfo&BillNum=5307&Chamber=House&Year=2010",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2010-04-06",
+     "motion": "Senate Roll Call No. 0019 - Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H5307-2010"
+  },
+  {
+   "state": "FL",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "H 5401",
+   "title": "State Judicial System [WPSC]",
+   "role": null,
+   "date": "2010-04-06",
+   "url": "http://www.flsenate.gov/Session/index.cfm?Mode=Bills&SubMenu=1&Tab=session&BI_Mode=ViewBillInfo&BillNum=5401&Chamber=House&Year=2010",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2010-04-06",
+     "motion": "Senate Roll Call No. 0008 - Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H5401-2010"
+  },
+  {
+   "state": "FL",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "H 5403",
+   "title": "Trust Funds [WPSC]",
+   "role": null,
+   "date": "2010-04-06",
+   "url": "http://www.flsenate.gov/Session/index.cfm?Mode=Bills&SubMenu=1&Tab=session&BI_Mode=ViewBillInfo&BillNum=5403&Chamber=House&Year=2010",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2010-04-06",
+     "motion": "Senate Roll Call No. 0022 - Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H5403-2010"
+  },
+  {
+   "state": "FL",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "H 5703",
+   "title": "Retirement [WPSC]",
+   "role": null,
+   "date": "2010-04-06",
+   "url": "http://www.flsenate.gov/Session/index.cfm?Mode=Bills&SubMenu=1&Tab=session&BI_Mode=ViewBillInfo&BillNum=5703&Chamber=House&Year=2010",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2010-04-06",
+     "motion": "Senate Roll Call No. 0025 - Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H5703-2010"
+  },
+  {
+   "state": "FL",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "H 5705",
+   "title": "State Employees [WPSC]",
+   "role": null,
+   "date": "2010-04-06",
+   "url": "http://www.flsenate.gov/Session/index.cfm?Mode=Bills&SubMenu=1&Tab=session&BI_Mode=ViewBillInfo&BillNum=5705&Chamber=House&Year=2010",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2010-04-06",
+     "motion": "Senate Roll Call No. 0005 - Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H5705-2010"
+  },
+  {
+   "state": "FL",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "H 5711",
+   "title": "Joint Legislative Organizations [WPSC]",
+   "role": null,
+   "date": "2010-04-06",
+   "url": "http://www.flsenate.gov/Session/index.cfm?Mode=Bills&SubMenu=1&Tab=session&BI_Mode=ViewBillInfo&BillNum=5711&Chamber=House&Year=2010",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2010-04-06",
+     "motion": "Senate Roll Call No. 0028 - Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H5711-2010"
+  },
+  {
+   "state": "FL",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "H 5801",
+   "title": "Taxation [WPSC]",
+   "role": null,
+   "date": "2010-04-06",
+   "url": "http://www.flsenate.gov/Session/index.cfm?Mode=Bills&SubMenu=1&Tab=session&BI_Mode=ViewBillInfo&BillNum=5801&Chamber=House&Year=2010",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2010-04-06",
+     "motion": "Senate Roll Call No. 0023 - Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H5801-2010"
+  },
+  {
+   "state": "FL",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "S 1368",
+   "title": "Public School Funding [WPSC]",
+   "role": null,
+   "date": "2010-03-31",
+   "url": "http://www.flsenate.gov/Session/index.cfm?Mode=Bills&SubMenu=1&Tab=session&BI_Mode=ViewBillInfo&BillNum=1368&Chamber=Senate&Year=2010",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2010-03-31",
+     "motion": "Senate Roll Call No. 0031 - Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S1368-2010"
+  },
+  {
+   "state": "FL",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "S 1400",
+   "title": "State Judicial System [WPSC]",
+   "role": null,
+   "date": "2010-03-31",
+   "url": "http://www.flsenate.gov/Session/index.cfm?Mode=Bills&SubMenu=1&Tab=session&BI_Mode=ViewBillInfo&BillNum=1400&Chamber=Senate&Year=2010",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2010-03-31",
+     "motion": "Senate Roll Call No. 0016 - Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S1400-2010"
+  },
+  {
+   "state": "FL",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "S 1466",
+   "title": "Child Welfare/Mental Health and Substance Abuse [WPSC]",
+   "role": null,
+   "date": "2010-03-31",
+   "url": "http://www.flsenate.gov/Session/index.cfm?Mode=Bills&SubMenu=1&Tab=session&BI_Mode=ViewBillInfo&BillNum=1466&Chamber=Senate&Year=2010",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2010-03-31",
+     "motion": "Senate Roll Call No. 0011 - Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S1466-2010"
+  },
+  {
+   "state": "FL",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "S 1484",
+   "title": "Medicaid [WPSC]",
+   "role": null,
+   "date": "2010-03-31",
+   "url": "http://www.flsenate.gov/Session/index.cfm?Mode=Bills&SubMenu=1&Tab=session&BI_Mode=ViewBillInfo&BillNum=1484&Chamber=Senate&Year=2010",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2010-03-31",
+     "motion": "Senate Roll Call No. 0013 - Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S1484-2010"
+  },
+  {
+   "state": "FL",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "S 2020",
+   "title": "Information Technology [WPSC]",
+   "role": null,
+   "date": "2010-03-31",
+   "url": "http://www.flsenate.gov/Session/index.cfm?Mode=Bills&SubMenu=1&Tab=session&BI_Mode=ViewBillInfo&BillNum=2020&Chamber=Senate&Year=2010",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2010-03-31",
+     "motion": "Senate Roll Call No. 0029 - Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S2020-2010"
+  },
+  {
+   "state": "FL",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "S 2024",
+   "title": "Tax on Communications and Utility Services [WPSC]",
+   "role": null,
+   "date": "2010-03-31",
+   "url": "http://www.flsenate.gov/Session/index.cfm?Mode=Bills&SubMenu=1&Tab=session&BI_Mode=ViewBillInfo&BillNum=2024&Chamber=Senate&Year=2010",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2010-03-31",
+     "motion": "Senate Roll Call No. 0028 - Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S2024-2010"
+  },
+  {
+   "state": "FL",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "S 2384",
+   "title": "State Employees/Collective Bargaining [WPSC]",
+   "role": null,
+   "date": "2010-03-31",
+   "url": "http://www.flsenate.gov/Session/index.cfm?Mode=Bills&SubMenu=1&Tab=session&BI_Mode=ViewBillInfo&BillNum=2384&Chamber=Senate&Year=2010",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2010-03-31",
+     "motion": "Senate Roll Call No. 0025 - Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S2384-2010"
+  },
+  {
+   "state": "FL",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "S 2060",
+   "title": "Sovereign Immunity [SPSC]",
+   "role": null,
+   "date": "2010-03-25",
+   "url": "http://www.flsenate.gov/Session/index.cfm?Mode=Bills&SubMenu=1&Tab=session&BI_Mode=ViewBillInfo&BillNum=2060&Chamber=Senate&Year=2010",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2010-03-25",
+     "motion": "Senate Roll Call No. 0007 - Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S2060-2010"
+  },
+  {
+   "state": "FL",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "S0880",
+   "title": "Campaign Financing [GPSC]",
+   "role": "sponsor",
+   "date": "2010-03-24",
+   "url": "https://legiscan.com/FL/bill/S0880/2010",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "FL-S0880-2010"
+  },
+  {
+   "state": "FL",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "H 315",
+   "title": "Adoption [SPSC]",
+   "role": null,
+   "date": "2010-03-18",
+   "url": "http://www.flsenate.gov/Session/index.cfm?Mode=Bills&SubMenu=1&Tab=session&BI_Mode=ViewBillInfo&BillNum=0315&Chamber=House&Year=2010",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2010-03-18",
+     "motion": "Senate Roll Call No. 0006 - Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-H315-2010"
+  },
+  {
+   "state": "FL",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "S0010",
+   "title": "Balanced Federal Budget [SPSC]",
+   "role": "sponsor",
+   "date": "2010-03-18",
+   "url": "https://legiscan.com/FL/bill/S0010/2010",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2010-03-16",
+     "motion": "Senate Roll Call No. 0003 - Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-S0010-2010"
+  },
+  {
+   "state": "FL",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "S2780",
+   "title": "Major General Douglas Burnett/Adjutant General",
+   "role": "sponsor",
+   "date": "2010-03-11",
+   "url": "https://legiscan.com/FL/bill/S2780/2010",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "FL-S2780-2010"
+  },
+  {
+   "state": "FL",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "S2748",
+   "title": "Senator James E. \"Jim\" King, Jr., Committee Room",
+   "role": "sponsor",
+   "date": "2010-03-01",
+   "url": "https://legiscan.com/FL/bill/S2748/2010",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "FL-S2748-2010"
+  },
+  {
+   "state": "FL",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "S2680",
+   "title": "Recreational Vehicle and Camping Month/June 2010",
+   "role": "sponsor",
+   "date": "2010-02-26",
+   "url": "https://legiscan.com/FL/bill/S2680/2010",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "FL-S2680-2010"
+  },
+  {
+   "state": "FL",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "S2288",
+   "title": "Legislative and Congressional District Boundaries [GPSC]",
+   "role": "sponsor",
+   "date": "2010-02-23",
+   "url": "https://legiscan.com/FL/bill/S2288/2010",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "FL-S2288-2010"
+  },
+  {
+   "state": "FL",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "S1666",
+   "title": "Unemployment Compensation [WPSC]",
+   "role": "sponsor",
+   "date": "2010-02-04",
+   "url": "https://legiscan.com/FL/bill/S1666/2010",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "FL-S1666-2010"
+  },
+  {
+   "state": "FL",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "S1672",
+   "title": "Political Advertisements [GPSC]",
+   "role": "sponsor",
+   "date": "2010-02-04",
+   "url": "https://legiscan.com/FL/bill/S1672/2010",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "FL-S1672-2010"
+  },
+  {
+   "state": "FL",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "S1116",
+   "title": "Chronic Kidney Disease Awareness Day",
+   "role": "sponsor",
+   "date": "2010-01-11",
+   "url": "https://legiscan.com/FL/bill/S1116/2010",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "FL-S1116-2010"
+  },
+  {
+   "state": "FL",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "S0712",
+   "title": "Contingency Fee Agreements/DLA & Private Attorneys [SPSC]",
+   "role": "sponsor",
+   "date": "2009-11-12",
+   "url": "https://legiscan.com/FL/bill/S0712/2010",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2010-03-25",
+     "motion": "Senate Roll Call No. 0004 - Amendment",
+     "option": "no",
+     "result": "fail"
+    }
+   ],
+   "key": "FL-S0712-2010"
+  },
+  {
+   "state": "FL",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "S0072",
+   "title": "Health Care Services [SPSC]",
+   "role": "sponsor",
+   "date": "2009-10-05",
+   "url": "https://legiscan.com/FL/bill/S0072/2010",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "FL-S0072-2010"
+  },
+  {
+   "state": "FL",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "S0096",
+   "title": "Exercise of Federal Power [SPSC]",
+   "role": "sponsor",
+   "date": "2009-10-05",
+   "url": "https://legiscan.com/FL/bill/S0096/2010",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "FL-S0096-2010"
+  },
+  {
+   "state": "FL",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "S0314",
+   "title": "Ecumenical Patriarchate/Government of Turkey [SPSC]",
+   "role": "sponsor",
+   "date": "2009-10-05",
+   "url": "https://legiscan.com/FL/bill/S0314/2010",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "FL-S0314-2010"
+  }
+ ]
+}

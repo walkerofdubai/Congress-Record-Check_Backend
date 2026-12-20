@@ -1,0 +1,43 @@
+{
+  "name": "public-ledger",
+  "owner": {
+    "name": "CivicTrace"
+  },
+  "plugins": [
+    {
+      "name": "morning-update",
+      "source": "./plugins/morning-update",
+      "description": "Each morning: refresh the CivicTrace data that is due, check it (tests and a rebuild comparison), and report in plain English."
+    },
+    {
+      "name": "stock-trade-watch",
+      "source": "./plugins/stock-trade-watch",
+      "description": "Each morning: find new congressional stock trades through the Disclosed connector, match them to members, and queue them for review with the official filing link."
+    },
+    {
+      "name": "promise-finder",
+      "source": "./plugins/promise-finder",
+      "description": "Read a person's saved campaign sites, posts, press releases and speeches, pull out checkable pledges with their exact quote, link and date, and queue them for review (Trustworthy)."
+    },
+    {
+      "name": "claim-checker",
+      "source": "./plugins/claim-checker",
+      "description": "Link each sentence where someone says how they voted to one federal bill; the roll calls decide whether it matches, queued for review (Trustworthy's Truthful Statements)."
+    },
+    {
+      "name": "review-desk",
+      "source": "./plugins/review-desk",
+      "description": "Everything that waits for a person, a few at a time with links, decided with one-letter answers."
+    },
+    {
+      "name": "bill-influence",
+      "source": "./plugins/bill-influence",
+      "description": "Pull who lobbied on each bill (Gov Relations) and how its sponsor was funded (Poliscope), check them, and save them for the bill pages."
+    },
+    {
+      "name": "research-scan",
+      "source": "./plugins/research-scan",
+      "description": "Each week, search the news and public records for ethics probes, FEC cases, fact-checks, scorecard releases, kept or broken promises and major votes that bear on the six scores, and log them as leads (never evidence) for the review queues."
+    }
+  ]
+}

@@ -4,7 +4,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
 import {PAC_KINDS,pacKind,pacTypeOf,pacKindTotals} from '../public/pac-types.js';
-import {cyclesOf,matchIds,pickByName,lookupCommittees,settle} from '../scripts/build-pac-types.mjs';
+import {cyclesOf,matchIds,pickByName,lookupCommittees,settle,nameSearchList} from '../scripts/build-pac-types.mjs';
 const D=JSON.parse(await fs.readFile(new URL('../public/research.json',import.meta.url),'utf8'));
 
 test('the kind comes from the sponsor first, then the designation, then the committee type',()=>{
@@ -56,4 +56,11 @@ test('saved PAC types, when present, line up with the PAC names',()=>{
   assert.equal(D.pacIds.length,D.pacNames.length);
   for(const id of D.pacIds)if(id){assert.match(id,/^C\d{8}$/);assert.ok(D.pacCommittees[id],id);}
   assert.match(D.pacTypesAsOf,/^\d{4}-\d{2}-\d{2}$/);
+});
+
+test('the name search skips a name with an earlier ID, so an old namesake can\'t replace it (Marlin PAC, Dec. 10, 2026)',()=>{
+  // 0: matched in a filing this run; 1: Marlin PAC, its filings not read this run, with its earlier ID; 2 and 3: never matched.
+  const amount=new Map([[0,5000],[1,1000],[2,300],[3,9000]]),votes=new Map([[0,['C00000001']]]);
+  assert.deepEqual(nameSearchList(amount,votes,[null,'C00838128',null,null]),[3,2],'largest first, and only names with no ID yet');
+  assert.deepEqual(settle(new Map(),[null,'C00838128'],2),[null,'C00838128'],'the earlier ID stays');
 });

@@ -222,6 +222,20 @@ export function buildMembersElect({rows,pages,T,taken,profiled,house,skip,listUr
   return {members,races,left};
 }
 
+// A member-elect from the last run whose district has dropped off Wikipedia's list is kept as the last run had them,
+// with their race, unless the district is now skipped or profiled: a row leaving the list is not news that they lost.
+// (On Dec. 10, 2026 the list lost its Oklahoma row, and Mark Tedford, the OK-1 winner on the state's page, dropped
+// off the site, leaving the seat empty in the House count.) Returns the members and races kept.
+export function keepUnlisted({previous=[],previousRaces=[],rows,skip={},profiled=new Map()}){
+  const listed=new Set(rows.map(r=>r.district)),members=[],races=[];
+  for(const m of previous){
+    const race=previousRaces.find(r=>r.id===m.race),district=race?.district;
+    if(!district||listed.has(district)||skip[district]||profiled.get(district)?.covered)continue;
+    members.push(m);races.push(race);
+  }
+  return {members,races};
+}
+
 // ---------- state legislative service ----------
 const BODY='(?:State\\s+)?(?:Senate|House of Representatives|House of Delegates|General Assembly|Assembly|Legislature)';
 const named=name=>new RegExp(`(?<!West )\\b${name}\\b`);
@@ -356,8 +370,10 @@ async function main(){
     (pages[st]||={})[d]=section?{title:t,url:`https://en.wikipedia.org/wiki/${t}#${d==='AL'?'':`District_${Number(d)}`}`.replace(/#$/,''),section}:null;}
   const T=fecTables({weball:await bulk('weball26.zip',cached),ccl:await bulk('ccl26.zip',cached),cm:await bulk('cm26.zip',cached),summary:await bulk('committee_summary_2026.csv',cached),ie:await bulk('independent_expenditure_2026.csv',cached)});
   const taken=[...D.members,...D.cands,...(D.featured||[]),...house,...senate].map(x=>x.id);
-  let previous=[];try{previous=read('public/members-elect.json').members||[];}catch{}
+  let previous=[],previousRaces=[];try{const p=read('public/members-elect.json');previous=p.members||[];previousRaces=p.races||[];}catch{}
   const {members,races,left}=buildMembersElect({rows:wanted,pages,T,taken,profiled,house,skip,listUrl,previous});
+  const unlisted=keepUnlisted({previous,previousRaces,rows,skip,profiled});members.push(...unlisted.members);races.push(...unlisted.races);
+  if(unlisted.members.length)console.log(`Kept from the last run, no longer on Wikipedia's list (check the list and the state page): ${unlisted.members.map(m=>`${m.seat} ${m.name}`).join(', ')}`);
   await stateStep(members,wanted,cached);
   const out={about:'The House members-elect of the November 3, 2026 election with no profile on the site yet, each with a basic profile and the race they won, and the races of winners profiled after the election. From scripts/build-members-elect.mjs (npm run house:elect): who won from Wikipedia\'s list of new members of the 120th Congress and the news report of each win it cites, the count from Wikipedia\'s state pages, and the money from the FEC\'s bulk files. Unofficial until each state certifies.',
     built:new Date().toISOString().slice(0,10),source:{list:listUrl,fec:'https://www.fec.gov/data/browse-data/?tab=bulk-data'},members,races};

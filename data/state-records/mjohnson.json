@@ -1,0 +1,5321 @@
+{
+ "about": "The state legislature bills this person sponsored or cosponsored, with their votes on them, from Open States and LegiScan as the local refresh collected them, and (with --legiscan, since Dec. 2, 2026) the other bills on the issue questions they voted on (role null), with the votes that decided them. Written by npm run state:export (scripts/export-state-records.mjs); matched to the alignment questions with npm run state:acts.",
+ "person": "mjohnson",
+ "name": "Mike Johnson",
+ "built": "2026-12-16",
+ "counts": {
+  "bills": 274,
+  "votes": 259
+ },
+ "bills": [
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB11",
+   "title": "Prohibits the open burning of munitions and waste explosives",
+   "role": "cosponsor",
+   "date": "2016-12-22",
+   "url": "https://legiscan.com/LA/bill/HB11/2016",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "LA-HB11-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Second Extraordinary Session",
+   "year": "2016",
+   "identifier": "HB51",
+   "title": "Provides with respect to the effectiveness of certain exclusions and exemptions from state sales and use taxes (Items #7-34) (EN DECREASE GF RV See Note)",
+   "role": "cosponsor",
+   "date": "2016-06-28",
+   "url": "https://legiscan.com/LA/bill/HB51/2016",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-06-09",
+     "motion": "House Vote on HB 51 FINAL PASSAGE (#8)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2016-06-23",
+     "motion": "House Vote on HB 51 REJECT SENATE AMENDMENTS (#50)",
+     "option": "absent",
+     "result": "pass"
+    },
+    {
+     "date": "2016-06-23",
+     "motion": "House Vote on HB 51 MOTION TO ADOPT (#54)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2016-06-23",
+     "motion": "House Vote on HB 51 REJECT SENATE AMENDMENTS (#50)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2016-06-23",
+     "motion": "House Vote on HB 51 MOTION TO ADOPT (#54)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB51-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Second Extraordinary Session",
+   "year": "2016",
+   "identifier": "HB 50",
+   "title": "Reduces the individual income tax deduction for net capital gains (Item #41) (EN INCREASE GF RV See Note)",
+   "role": null,
+   "date": "2016-06-23",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=162ES&b=HB50&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-06-13",
+     "motion": "House Vote on HB 50 FINAL PASSAGE (#18)",
+     "option": "no",
+     "result": "pass"
+    },
+    {
+     "date": "2016-06-23",
+     "motion": "House Vote on HB 50 CONCUR IN SENATE AMENDMENTS (#51)",
+     "option": "no",
+     "result": "pass"
+    },
+    {
+     "date": "2016-06-23",
+     "motion": "House Vote on HB 50 CONCUR IN SENATE AMENDMENTS (#51)",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB50-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Second Extraordinary Session",
+   "year": "2016",
+   "identifier": "HB 53",
+   "title": "Provides with respect to sales of certain services and tangible personal property at certain publicly owned facilities (Item #35) (EN SEE FISC NOTE GF RV)",
+   "role": null,
+   "date": "2016-06-23",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=162ES&b=HB53&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-06-09",
+     "motion": "House Vote on HB 53 FINAL PASSAGE (#11)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2016-06-23",
+     "motion": "House Vote on HB 53 CONCUR IN SENATE AMENDMENTS (#52)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB53-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Second Extraordinary Session",
+   "year": "2016",
+   "identifier": "HCR3",
+   "title": "Expresses condolences upon the death of Patrick R. \"Pat\" Pickens, longtime facilities manager at the state capitol",
+   "role": "cosponsor",
+   "date": "2016-06-23",
+   "url": "https://legiscan.com/LA/bill/HCR3/2016",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "LA-HCR3-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Second Extraordinary Session",
+   "year": "2016",
+   "identifier": "HR24",
+   "title": "Commends and expresses appreciation to the Honorable Joseph P. \"Joe\" Lopinto, III, for his outstanding legislative service and recognizes his contributions to his district and the state",
+   "role": "cosponsor",
+   "date": "2016-06-23",
+   "url": "https://legiscan.com/LA/bill/HR24/2016",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "LA-HR24-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Second Extraordinary Session",
+   "year": "2016",
+   "identifier": "HR25",
+   "title": "Commends and expresses appreciation to the Honorable Bryan Adams for his outstanding legislative service and recognizes his contributions to his district and the state",
+   "role": "cosponsor",
+   "date": "2016-06-23",
+   "url": "https://legiscan.com/LA/bill/HR25/2016",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "LA-HR25-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Second Extraordinary Session",
+   "year": "2016",
+   "identifier": "HR37",
+   "title": "Requests the House Committee on Commerce to study the state of the automotive manufacturing industry in the state of Louisiana since the onset of the most recent worldwide economic downturn",
+   "role": "cosponsor",
+   "date": "2016-06-23",
+   "url": "https://legiscan.com/LA/bill/HR37/2016",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "LA-HR37-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB1019",
+   "title": "Prohibits abortion based on genetic abnormality",
+   "role": "cosponsor",
+   "date": "2016-06-17",
+   "url": "https://legiscan.com/LA/bill/HB1019/2016",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-04-28",
+     "motion": "House Vote on HB 1019 FINAL PASSAGE (#534)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2016-06-03",
+     "motion": "House Vote on HB 1019 CONCUR IN SENATE AMENDMENTS (#1279)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB1019-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Second Extraordinary Session",
+   "year": "2016",
+   "identifier": "HB 24",
+   "title": "Provides relative to the insurance premium tax credit (Item #6) (EN -$1,300,000 GF RV See Note)",
+   "role": null,
+   "date": "2016-06-17",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=162ES&b=HB24&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-06-09",
+     "motion": "House Vote on HB 24 FINAL PASSAGE (#5)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2016-06-17",
+     "motion": "House Vote on HB 24 CONCUR IN SENATE AMENDMENTS (#28)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB24-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB308",
+   "title": "(16RS) Prohibits the granting of increases in pay for state executive branch officials and employees during a certain period of time and provides for personal liability for the aggregate amount of such increases for a period of three years",
+   "role": "cosponsor",
+   "date": "2016-06-17",
+   "url": "https://legiscan.com/LA/bill/HB308/2016",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-05-10",
+     "motion": "House Vote on HB 308 FINAL PASSAGE (#716)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2016-06-03",
+     "motion": "House Vote on HB 308 CONCUR IN SENATE AMENDMENTS (#1275)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2016-06-20",
+     "motion": "House Vote on HB 308 SUSTAIN GOV'S VETO (#37)",
+     "option": "absent",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB308-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB505",
+   "title": "(Constitutional Amendment) Establishes a total ad valorem property tax exemption for the surviving spouse of a member of the armed forces of the Unites States, the La. National Guard, the La. State Police, or a law enforcement or fire protection officer killed in the line of duty (EN SEE FISC NOTE LF RV See Note)",
+   "role": "sponsor",
+   "date": "2016-06-17",
+   "url": "https://legiscan.com/LA/bill/HB505/2016",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-04-19",
+     "motion": "House Vote on HB 505 FINAL PASSAGE (#374)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2016-06-03",
+     "motion": "House Vote on HB 505 CONCUR IN SENATE AMENDMENTS (#1237)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB505-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB947",
+   "title": "Requires certain state entities to report to the legislature information concerning administration of the entities",
+   "role": "cosponsor",
+   "date": "2016-06-17",
+   "url": "https://legiscan.com/LA/bill/HB947/2016",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-04-21",
+     "motion": "House Vote on HB 947 FINAL PASSAGE (#419)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2016-06-03",
+     "motion": "House Vote on HB 947 CONCUR IN SENATE AMENDMENTS (#1233)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB947-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Second Extraordinary Session",
+   "year": "2016",
+   "identifier": "HR6",
+   "title": "Expresses condolences upon the death of the Reverend Dr. E. Edward Jones, Sr.",
+   "role": "cosponsor",
+   "date": "2016-06-17",
+   "url": "https://legiscan.com/LA/bill/HR6/2016",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "LA-HR6-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "SB135",
+   "title": "Authorizes political subdivisions to open proceedings with voluntary prayer. (8/1/16)",
+   "role": "cosponsor",
+   "date": "2016-06-17",
+   "url": "https://legiscan.com/LA/bill/SB135/2016",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-06-01",
+     "motion": "House Vote on SB 135 FINAL PASSAGE (#1161)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-SB135-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB171",
+   "title": "Requires birthing centers, hospitals, and licensed midwives to offer information to parents of newborns on shaken baby syndrome and sudden unexpected infant death",
+   "role": "cosponsor",
+   "date": "2016-06-16",
+   "url": "https://legiscan.com/LA/bill/HB171/2016",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-04-06",
+     "motion": "House Vote on HB 171 FINAL PASSAGE (#196)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2016-05-31",
+     "motion": "House Vote on HB 171 CONCUR IN SENATE AMENDMENTS (#1094)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB171-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Second Extraordinary Session",
+   "year": "2016",
+   "identifier": "SCR6",
+   "title": "Commends Joseph \"Joe\" Donchess, Executive Director of the Louisiana Nursing Home Association, upon his well-deserved retirement.",
+   "role": "cosponsor",
+   "date": "2016-06-16",
+   "url": "https://legiscan.com/LA/bill/SCR6/2016",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "LA-SCR6-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Second Extraordinary Session",
+   "year": "2016",
+   "identifier": "SCR7",
+   "title": "Expresses sincere condolences upon the passing of Elward J.Stephens of St. Martin Parish.",
+   "role": "cosponsor",
+   "date": "2016-06-16",
+   "url": "https://legiscan.com/LA/bill/SCR7/2016",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "LA-SCR7-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Second Extraordinary Session",
+   "year": "2016",
+   "identifier": "HR4",
+   "title": "Directs the Louisiana State Law Institute to hold certain meetings at the Louisiana State Capitol",
+   "role": "sponsor",
+   "date": "2016-06-15",
+   "url": "https://legiscan.com/LA/bill/HR4/2016",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "LA-HR4-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB145",
+   "title": "Provides for the issuance of a certificate of employability by a reentry division of court under certain circumstances",
+   "role": "cosponsor",
+   "date": "2016-06-13",
+   "url": "https://legiscan.com/LA/bill/HB145/2016",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-04-05",
+     "motion": "House Vote on HB 145 FINAL PASSAGE (#164)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2016-05-31",
+     "motion": "House Vote on HB 145 CONCUR IN SENATE AMENDMENTS (#1092)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB145-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "SB474",
+   "title": "Names a certain complex of state buildings and area in the city of Lafayette the Edgar G. \"Sonny\" Mouton, Jr. Sports and Entertainment Plaza. (gov sig)",
+   "role": "cosponsor",
+   "date": "2016-06-13",
+   "url": "https://legiscan.com/LA/bill/SB474/2016",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-05-25",
+     "motion": "House Vote on SB 474 FINAL PASSAGE (#1033)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-SB474-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB1155",
+   "title": "Provides with respect to temporary concealed carry permits for certain victims of domestic violence (EN INCREASE SD RV See Note)",
+   "role": "cosponsor",
+   "date": "2016-06-09",
+   "url": "https://legiscan.com/LA/bill/HB1155/2016",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-05-11",
+     "motion": "House Vote on HB 1155 FINAL PASSAGE (#737)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB1155-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Second Extraordinary Session",
+   "year": "2016",
+   "identifier": "HB 20",
+   "title": "Provides relative to the apportionment ratio for purposes of computing corporate income tax and provides for the sourcing of sales (Item #44) (EN INCREASE GF RV See Note)",
+   "role": null,
+   "date": "2016-06-09",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=162ES&b=HB20&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-06-09",
+     "motion": "House Vote on HB 20 FINAL PASSAGE (#13)",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB20-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Second Extraordinary Session",
+   "year": "2016",
+   "identifier": "HB 47",
+   "title": "Provides with respect to the net operating loss deduction for corporate income tax (Item #37) (EN NO IMPACT GF RV See Note)",
+   "role": null,
+   "date": "2016-06-09",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=162ES&b=HB47&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-06-09",
+     "motion": "House Vote on HB 47 FINAL PASSAGE (#15)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB47-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HCR67",
+   "title": "Requests the Department of State Civil Service to review the span of control of supervisors in state government and to report to specified legislative committees no later than August 15, 2016",
+   "role": "sponsor",
+   "date": "2016-06-06",
+   "url": "https://legiscan.com/LA/bill/HCR67/2016",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-04-25",
+     "motion": "House Vote on HCR 67 FINAL CONSIDERATION (#427)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2016-06-06",
+     "motion": "House Vote on HCR 67 CONCUR IN SENATE AMENDMENTS (#1347)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HCR67-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HR239",
+   "title": "Commends the Phi Kappa Psi Louisiana Alpha Chapter upon the celebration of its fiftieth anniversary at Louisiana State University",
+   "role": "sponsor",
+   "date": "2016-06-06",
+   "url": "https://legiscan.com/LA/bill/HR239/2016",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "LA-HR239-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HCR151",
+   "title": "Expresses condolences upon the death of Rita Doughty Thompson",
+   "role": "cosponsor",
+   "date": "2016-06-05",
+   "url": "https://legiscan.com/LA/bill/HCR151/2016",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "LA-HCR151-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HR231",
+   "title": "Directs the treasurer to allocate money deposited into the state treasury from constitutional and statutory dedications that flow through the Bond Security and Redemption Fund for the purpose of paying state debt",
+   "role": "cosponsor",
+   "date": "2016-06-05",
+   "url": "https://legiscan.com/LA/bill/HR231/2016",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-06-03",
+     "motion": "House Vote on HR 231 FINAL CONSIDERATION (#1295)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HR231-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "SB468",
+   "title": "Prohibits establishments that sell alcoholic beverages from employing persons under twenty-one years of age for certain purposes. (8/1/16)",
+   "role": "cosponsor",
+   "date": "2016-06-05",
+   "url": "https://legiscan.com/LA/bill/SB468/2016",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-05-18",
+     "motion": "House Vote on SB 468 FINAL PASSAGE (#894)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-SB468-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB1035",
+   "title": "Requires local school boards to require students in grades four through six to recite a specified passage from the Declaration of Independence (EG NO IMPACT LF EX See Note)",
+   "role": "cosponsor",
+   "date": "2016-06-03",
+   "url": "https://legiscan.com/LA/bill/HB1035/2016",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-06-02",
+     "motion": "House Vote on HB 1035 AMENDMENT # 4777 BY PRICE END CONSIDERATION OF AMENDMENTS (#1197)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2016-06-02",
+     "motion": "House Vote on HB 1035 AMENDMENT # 4777 BY PRICE MOTION TO ADOPT (#1198)",
+     "option": "no",
+     "result": "fail"
+    },
+    {
+     "date": "2016-06-02",
+     "motion": "House Vote on HB 1035 FINAL PASSAGE (#1199)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2016-06-02",
+     "motion": "House Vote on HB 1035 AMENDMENT # 4777 BY PRICE MOTION TO ADOPT (#1198)",
+     "option": "no",
+     "result": "fail"
+    },
+    {
+     "date": "2016-06-02",
+     "motion": "House Vote on HB 1035 FINAL PASSAGE (#1199)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB1035-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB 1099",
+   "title": "Provides relative to the assessment of a license fee imposed by the Department of Agriculture and Forestry for the production of marijuana for therapeutic use (EN SEE FISC NOTE GF EX See Note)",
+   "role": null,
+   "date": "2016-06-03",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=16rs&b=HB1099&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-05-23",
+     "motion": "House Vote on HB 1099 FINAL PASSAGE (#967)",
+     "option": "no",
+     "result": "pass"
+    },
+    {
+     "date": "2016-06-03",
+     "motion": "House Vote on HB 1099 CONCUR IN SENATE AMENDMENTS (#1271)",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB1099-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB 146",
+   "title": "Provides a limitation of liability for certain persons mentoring an offender on probation",
+   "role": null,
+   "date": "2016-06-03",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=16rs&b=HB146&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-04-05",
+     "motion": "House Vote on HB 146 FINAL PASSAGE (#166)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2016-06-03",
+     "motion": "House Vote on HB 146 CONCUR IN SENATE AMENDMENTS (#1224)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB146-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB 735",
+   "title": "Provides relative to the deadlines for the payment of certain taxes and the time and place for the filing of certain income tax returns (RE1 NO IMPACT GF RV See Note)",
+   "role": null,
+   "date": "2016-06-03",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=16rs&b=HB735&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-04-13",
+     "motion": "House Vote on HB 735 FINAL PASSAGE (#304)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2016-06-03",
+     "motion": "House Vote on HB 735 CONCUR IN SENATE AMENDMENTS (#1282)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB735-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB 830",
+   "title": "Provides relative to criminal background checks for owners, employees, volunteers, and inspectors of early learning centers (EN INCREASE FF EX See Note)",
+   "role": null,
+   "date": "2016-06-03",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=16rs&b=HB830&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-05-04",
+     "motion": "House Vote on HB 830 FINAL PASSAGE (#612)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2016-06-03",
+     "motion": "House Vote on HB 830 CONCUR IN SENATE AMENDMENTS (#1232)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB830-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB 858",
+   "title": "Provides relative to the members of the municipal fire and police civil service board",
+   "role": null,
+   "date": "2016-06-03",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=16rs&b=HB858&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-06-03",
+     "motion": "House Vote on HB 858 CONCUR IN SENATE AMENDMENTS (#1278)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB858-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HCR147",
+   "title": "Commends Edgar \"Dooky\" Chase, Jr., and Leah Chase upon the seventy-fifth anniversary of their Dooky Chase Restaurant and recognizes Leah Chase upon her receipt of the 2016 James Beard Lifetime Achievement Award",
+   "role": "cosponsor",
+   "date": "2016-06-03",
+   "url": "https://legiscan.com/LA/bill/HCR147/2016",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "LA-HCR147-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HR205",
+   "title": "Commends Corey Ingersoll upon his selection as a representative of Louisiana at the Hugh O'Brian World Leadership Congress",
+   "role": "sponsor",
+   "date": "2016-06-03",
+   "url": "https://legiscan.com/LA/bill/HR205/2016",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "LA-HR205-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HR206",
+   "title": "Commends the organizers of the Louisiana Hugh O'Brian Youth Leadership seminars and designates June 1, 2016, as Hugh O'Brian Youth Leadership Day",
+   "role": "cosponsor",
+   "date": "2016-06-03",
+   "url": "https://legiscan.com/LA/bill/HR206/2016",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "LA-HR206-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB 1151",
+   "title": "Provides relative to notice and appeal of a change in coverage of medically necessary prescription drugs and intravenous infusions",
+   "role": null,
+   "date": "2016-06-02",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=16rs&b=HB1151&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-06-02",
+     "motion": "House Vote on HB 1151 CONCUR IN SENATE AMENDMENTS (#1192)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB1151-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB 158",
+   "title": "Provides relative to the secretary for the municipal fire and police civil service board in the city of Lafayette",
+   "role": null,
+   "date": "2016-06-02",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=16rs&b=HB158&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-04-04",
+     "motion": "House Vote on HB 158 FINAL PASSAGE (#125)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2016-06-02",
+     "motion": "House Vote on HB 158 CONCUR IN SENATE AMENDMENTS (#1174)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB158-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB606",
+   "title": "Prohibits entities that perform abortions from receiving public funding for any purpose (EN NO IMPACT See Note)",
+   "role": "cosponsor",
+   "date": "2016-06-02",
+   "url": "https://legiscan.com/LA/bill/HB606/2016",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-04-27",
+     "motion": "House Vote on HB 606 FINAL PASSAGE (#509)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB606-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HR186",
+   "title": "Urges and requests the Department of Environmental Quality to study the feasibility of sharing internal real-time emissions data from certain facilities with first responders",
+   "role": "cosponsor",
+   "date": "2016-06-02",
+   "url": "https://legiscan.com/LA/bill/HR186/2016",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-06-01",
+     "motion": "House Vote on HR 186 FINAL CONSIDERATION (#1124)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HR186-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HR202",
+   "title": "Commends and expresses appreciation to Mary F. Quaid upon her retirement as executive director of House Legislative Services of the La. House of Representatives",
+   "role": "cosponsor",
+   "date": "2016-06-02",
+   "url": "https://legiscan.com/LA/bill/HR202/2016",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "LA-HR202-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "SB16",
+   "title": "Provides for a benefit for survivors of members of the Sheriff'sPension and Relief Fund killed in the line of duty by an intentional violent act. (2/3 - CA10s29(F)) (6/30/16) (EN INCREASE APV)",
+   "role": "cosponsor",
+   "date": "2016-06-02",
+   "url": "https://legiscan.com/LA/bill/SB16/2016",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-05-18",
+     "motion": "House Vote on SB 16 FINAL PASSAGE (#878)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-SB16-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "SB326",
+   "title": "Provides relative to reporting of child abuse and neglect. (8/1/16)",
+   "role": "cosponsor",
+   "date": "2016-06-02",
+   "url": "https://legiscan.com/LA/bill/SB326/2016",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-05-19",
+     "motion": "House Vote on SB 326 FINAL PASSAGE (#937)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-SB326-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB 1135",
+   "title": "Provides for the termination of parental rights in certain circumstances",
+   "role": null,
+   "date": "2016-06-01",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=16rs&b=HB1135&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-04-18",
+     "motion": "House Vote on HB 1135 FINAL PASSAGE (#358)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2016-06-01",
+     "motion": "House Vote on HB 1135 CONCUR IN SENATE AMENDMENTS (#1146)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB1135-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB 361",
+   "title": "Provides penalties for persons operating early learning centers without a valid license (EN SEE FISC NOTE SG RV See Note)",
+   "role": null,
+   "date": "2016-06-01",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=16rs&b=HB361&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-04-27",
+     "motion": "House Vote on HB 361 FINAL PASSAGE (#498)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2016-06-01",
+     "motion": "House Vote on HB 361 CONCUR IN SENATE AMENDMENTS (#1131)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB361-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB 702",
+   "title": "Provides for the issuance of REAL ID compliant special identification cards (EN SEE FISC NOTE GF EX See Note)",
+   "role": null,
+   "date": "2016-06-01",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=16rs&b=HB702&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-04-13",
+     "motion": "House Vote on HB 702 FINAL PASSAGE (#287)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2016-06-01",
+     "motion": "House Vote on HB 702 CONCUR IN SENATE AMENDMENTS (#1135)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB702-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB 856",
+   "title": "Provides a limitation of liability for landowners who grant a right of passage to cemeteries",
+   "role": null,
+   "date": "2016-06-01",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=16rs&b=HB856&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-04-20",
+     "motion": "House Vote on HB 856 FINAL PASSAGE (#394)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2016-06-01",
+     "motion": "House Vote on HB 856 CONCUR IN SENATE AMENDMENTS (#1138)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB856-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HCR79",
+   "title": "Directs the Louisiana State Law Institute to study and make recommendations to the legislature regarding abuse of incentives in the adoption process",
+   "role": "cosponsor",
+   "date": "2016-06-01",
+   "url": "https://legiscan.com/LA/bill/HCR79/2016",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-05-02",
+     "motion": "House Vote on HCR 79 FINAL CONSIDERATION (#542)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2016-05-31",
+     "motion": "House Vote on HCR 79 CONCUR IN SENATE AMENDMENTS (#1080)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HCR79-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "SB 337",
+   "title": "Provides relative to the sale of dogs and cats in retail stores. (gov sig)",
+   "role": null,
+   "date": "2016-06-01",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=16rs&b=SB337&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-06-01",
+     "motion": "House Vote on SB 337 FINAL PASSAGE (#1155)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-SB337-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "SB 443",
+   "title": "Provides for mandatory meetings of the Health and Social Services Estimating Conference for purposes of developing budget recommendations for the Medicaid program. (8/1/16) (EN SEE FISC NOTE GF EX)",
+   "role": null,
+   "date": "2016-06-01",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=16rs&b=SB443&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-06-01",
+     "motion": "House Vote on SB 443 FINAL PASSAGE (#1160)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-SB443-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "SCR142",
+   "title": "Commends Dan Borné upon his retirement.",
+   "role": "cosponsor",
+   "date": "2016-06-01",
+   "url": "https://legiscan.com/LA/bill/SCR142/2016",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "LA-SCR142-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB 241",
+   "title": "Relative to administrative and budgetary services for the Coastal Protection and Restoration Authority",
+   "role": null,
+   "date": "2016-05-31",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=16rs&b=HB241&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-04-13",
+     "motion": "House Vote on HB 241 FINAL PASSAGE (#300)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2016-05-31",
+     "motion": "House Vote on HB 241 CONCUR IN SENATE AMENDMENTS (#1097)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB241-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HCR 107",
+   "title": "Establishes a consortium of emergency care facilities designated in the Safe Haven Law and provides for a registry of such facilities",
+   "role": null,
+   "date": "2016-05-31",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=16rs&b=HCR107&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-05-31",
+     "motion": "House Vote on HCR 107 CONCUR IN SENATE AMENDMENTS (#1083)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HCR107-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HCR 87",
+   "title": "Requests a study and report by the Dept. of Health and Hospitals concerning the possibility of reversing the effects of an abortion induced with drugs or chemicals",
+   "role": null,
+   "date": "2016-05-31",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=16rs&b=HCR87&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-05-31",
+     "motion": "House Vote on HCR 87 CONCUR IN SENATE AMENDMENTS (#1082)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HCR87-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "SB 398",
+   "title": "Exempts video or audio recordings generated by law enforcement body-worn cameras from Public Records Law. (8/1/16)",
+   "role": null,
+   "date": "2016-05-31",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=16rs&b=SB398&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-05-31",
+     "motion": "House Vote on SB 398 FINAL PASSAGE (#1109)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-SB398-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "SB90",
+   "title": "Expands crime of human trafficking to specific elements regarding trafficking of persons under the age of twenty-one engaged in commercial sexual activity. (8/1/16)",
+   "role": "cosponsor",
+   "date": "2016-05-27",
+   "url": "https://legiscan.com/LA/bill/SB90/2016",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-05-16",
+     "motion": "House Vote on SB 90 FINAL PASSAGE (#803)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-SB90-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB1081",
+   "title": "Provides for the Unborn Child Protection from Dismemberment Abortion Act",
+   "role": "sponsor",
+   "date": "2016-05-26",
+   "url": "https://legiscan.com/LA/bill/HB1081/2016",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-04-28",
+     "motion": "House Vote on HB 1081 FINAL PASSAGE (#537)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB1081-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB1141",
+   "title": "Provides relative to eligibility and requirements of the Veterans Court program",
+   "role": "cosponsor",
+   "date": "2016-05-26",
+   "url": "https://legiscan.com/LA/bill/HB1141/2016",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-04-26",
+     "motion": "House Vote on HB 1141 FINAL PASSAGE (#472)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB1141-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB142",
+   "title": "Provides with respect to eligibility requirement for concealed carry permits",
+   "role": "cosponsor",
+   "date": "2016-05-26",
+   "url": "https://legiscan.com/LA/bill/HB142/2016",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-04-18",
+     "motion": "House Vote on HB 142 FINAL PASSAGE (#332)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2016-05-17",
+     "motion": "House Vote on HB 142 CONCUR IN SENATE AMENDMENTS (#822)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB142-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB55",
+   "title": "Provides for the dismissal of certain criminal charges upon completion of the Veterans Court program",
+   "role": "cosponsor",
+   "date": "2016-05-26",
+   "url": "https://legiscan.com/LA/bill/HB55/2016",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-04-25",
+     "motion": "House Vote on HB 55 FINAL PASSAGE (#435)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB55-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB924",
+   "title": "Creates the \"Louisiana The Energy State\" prestige license plate",
+   "role": "cosponsor",
+   "date": "2016-05-26",
+   "url": "https://legiscan.com/LA/bill/HB924/2016",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-04-20",
+     "motion": "House Vote on HB 924 FINAL PASSAGE (#395)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2016-05-17",
+     "motion": "House Vote on HB 924 CONCUR IN SENATE AMENDMENTS (#817)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB924-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "SB 109",
+   "title": "Provides for confidentiality of applications and client case records for child care assistance clients. (gov sig)",
+   "role": null,
+   "date": "2016-05-26",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=16rs&b=SB109&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-05-26",
+     "motion": "House Vote on SB 109 FINAL PASSAGE (#1070)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-SB109-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "SB 260",
+   "title": "Provides relative to local charter authorizers and Type 1B charter schools. (gov sig)",
+   "role": null,
+   "date": "2016-05-26",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=16rs&b=SB260&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-05-26",
+     "motion": "House Vote on SB 260 FINAL PASSAGE (#1061)",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-SB260-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "SB 270",
+   "title": "Provides relative to student data privacy. (gov sig)",
+   "role": null,
+   "date": "2016-05-26",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=16rs&b=SB270&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-05-26",
+     "motion": "House Vote on SB 270 FINAL PASSAGE (#1062)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-SB270-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "SB33",
+   "title": "Prohibits the sale, or transport of organs or body parts of aborted babies. (8/1/16) (EN INCREASE GF EX See Note)",
+   "role": "cosponsor",
+   "date": "2016-05-26",
+   "url": "https://legiscan.com/LA/bill/SB33/2016",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-05-11",
+     "motion": "House Vote on SB 33 FINAL PASSAGE (#749)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-SB33-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HCR140",
+   "title": "Expresses condolences upon the death of former state representative and lieutenant governor Robert L. \"Bobby\" Freeman",
+   "role": "cosponsor",
+   "date": "2016-05-25",
+   "url": "https://legiscan.com/LA/bill/HCR140/2016",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "LA-HCR140-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "SB 227",
+   "title": "Provides for the issuance of REAL ID compliant driver's licenses and special identification cards. (gov sig) (EN SEE FISC NOTE GF EX See Note)",
+   "role": null,
+   "date": "2016-05-25",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=16rs&b=SB227&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-05-25",
+     "motion": "House Vote on SB 227 FINAL PASSAGE (#1043)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-SB227-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "SB 394",
+   "title": "Provides relative to unlawful playing of gaming devices by persons under the age of 21. (8/1/16)",
+   "role": null,
+   "date": "2016-05-25",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=16rs&b=SB394&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-05-25",
+     "motion": "House Vote on SB 394 FINAL PASSAGE (#1028)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-SB394-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "SB 180",
+   "title": "Provides exemption from prosecution for anyone lawfully in possession of medical marijuana. (8/1/16)",
+   "role": null,
+   "date": "2016-05-24",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=16rs&b=SB180&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-05-24",
+     "motion": "House Vote on SB 180 FINAL PASSAGE (#1009)",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-SB180-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "SB 319",
+   "title": "Provides relative to advanced police and service dog training programs. (8/1/16)",
+   "role": null,
+   "date": "2016-05-24",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=16rs&b=SB319&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-05-24",
+     "motion": "House Vote on SB 319 FINAL PASSAGE (#996)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-SB319-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "SB 335",
+   "title": "Prohibits charter schools from requiring disclosure of certain student information and provides for the submission of petitions by certain students with exceptionalities. (gov sig)",
+   "role": null,
+   "date": "2016-05-24",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=16rs&b=SB335&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-05-24",
+     "motion": "House Vote on SB 335 FINAL PASSAGE (#998)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-SB335-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "SB 453",
+   "title": "Adds Medicaid fraud to crimes governed by racketeering laws. (gov sig)",
+   "role": null,
+   "date": "2016-05-24",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=16rs&b=SB453&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-05-24",
+     "motion": "House Vote on SB 453 FINAL PASSAGE (#1001)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-SB453-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "SCR128",
+   "title": "Expresses condolences upon the death of former Lieutenant Governor Bobby Freeman.",
+   "role": "cosponsor",
+   "date": "2016-05-24",
+   "url": "https://legiscan.com/LA/bill/SCR128/2016",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "LA-SCR128-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB 117",
+   "title": "Provides relative to the classified police service in the city of Crowley",
+   "role": null,
+   "date": "2016-05-23",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=16rs&b=HB117&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-04-04",
+     "motion": "House Vote on HB 117 FINAL PASSAGE (#120)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2016-05-23",
+     "motion": "House Vote on HB 117 CONCUR IN SENATE AMENDMENTS (#955)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB117-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "SB 199",
+   "title": "Provides for prior approval by the commissioner of insurance for the merger of a domestic insurer or health maintenance organization. (8/1/16)",
+   "role": null,
+   "date": "2016-05-23",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=16rs&b=SB199&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-05-23",
+     "motion": "House Vote on SB 199 FINAL PASSAGE (#972)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-SB199-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "SB 210",
+   "title": "Provides relative to behavioral health services. (gov sig)",
+   "role": null,
+   "date": "2016-05-23",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=16rs&b=SB210&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-05-23",
+     "motion": "House Vote on SB 210 FINAL PASSAGE (#973)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-SB210-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB355",
+   "title": "Provides relative to military honor license plates for \"Bronze Star Medal\" recipients",
+   "role": "sponsor",
+   "date": "2016-05-19",
+   "url": "https://legiscan.com/LA/bill/HB355/2016",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-03-29",
+     "motion": "House Vote on HB 355 FINAL PASSAGE (#66)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB355-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB386",
+   "title": "Extends the mandatory waiting period between certain required pre-abortion procedures and the performance of an abortion",
+   "role": "cosponsor",
+   "date": "2016-05-19",
+   "url": "https://legiscan.com/LA/bill/HB386/2016",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-04-06",
+     "motion": "House Vote on HB 386 FINAL PASSAGE (#211)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2016-05-11",
+     "motion": "House Vote on HB 386 CONCUR IN SENATE AMENDMENTS (#724)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB386-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB482",
+   "title": "Creates a task force to recommend means by which the state may better facilitate permanency for foster children",
+   "role": "cosponsor",
+   "date": "2016-05-19",
+   "url": "https://legiscan.com/LA/bill/HB482/2016",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-03-21",
+     "motion": "House Vote on HB 482 FINAL PASSAGE (#15)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB482-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB488",
+   "title": "Provides relative to qualifications of physicians who perform elective abortions",
+   "role": "cosponsor",
+   "date": "2016-05-19",
+   "url": "https://legiscan.com/LA/bill/HB488/2016",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-04-06",
+     "motion": "House Vote on HB 488 FINAL PASSAGE (#217)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB488-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB969",
+   "title": "Requires adult residential care providers and nursing homes to disseminate information on shingles and pneumonia immunizations",
+   "role": "cosponsor",
+   "date": "2016-05-19",
+   "url": "https://legiscan.com/LA/bill/HB969/2016",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-04-21",
+     "motion": "House Vote on HB 969 FINAL PASSAGE (#421)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB969-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB987",
+   "title": "Authorizes a qui tam action for persons who disclose certain cases of fraud",
+   "role": "sponsor",
+   "date": "2016-05-19",
+   "url": "https://legiscan.com/LA/bill/HB987/2016",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-05-18",
+     "motion": "House Vote on HB 987 FINAL PASSAGE (#903)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB987-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "SB 117",
+   "title": "Provides for the Medicaid Pharmaceutical and Therapeutics Committee.",
+   "role": null,
+   "date": "2016-05-19",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=16rs&b=SB117&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-05-19",
+     "motion": "House Vote on SB 117 FINAL PASSAGE (#934)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-SB117-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "SB 381",
+   "title": "Provides for appointment of ex officio notaries for the Causeway Police Department. (gov sig)",
+   "role": null,
+   "date": "2016-05-19",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=16rs&b=SB381&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-05-19",
+     "motion": "House Vote on SB 381 FINAL PASSAGE (#939)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-SB381-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "SCR122",
+   "title": "Expresses condolences to the family of former state legislator Edgar G. \"Sonny\" Mouton Jr.",
+   "role": "cosponsor",
+   "date": "2016-05-19",
+   "url": "https://legiscan.com/LA/bill/SCR122/2016",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "LA-SCR122-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB 1164",
+   "title": "Creates a task force to study the delivery of integrated physical and behavioral health services for Medicaid enrollees with serious mental illness",
+   "role": null,
+   "date": "2016-05-18",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=16rs&b=HB1164&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-05-18",
+     "motion": "House Vote on HB 1164 FINAL PASSAGE (#906)",
+     "option": "no",
+     "result": "fail"
+    }
+   ],
+   "key": "LA-HB1164-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB 157",
+   "title": "Provides relative to the classified police service in the city of DeRidder",
+   "role": null,
+   "date": "2016-05-18",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=16rs&b=HB157&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-04-04",
+     "motion": "House Vote on HB 157 FINAL PASSAGE (#127)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2016-05-18",
+     "motion": "House Vote on HB 157 CONCUR IN SENATE AMENDMENTS (#866)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB157-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB 842",
+   "title": "Provides for the consolidation of certain boards and commissions into the Board of Regents (EN SEE FISC NOTE GF EX See Note)",
+   "role": null,
+   "date": "2016-05-18",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=16rs&b=HB842&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-04-18",
+     "motion": "House Vote on HB 842 FINAL PASSAGE (#351)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2016-05-18",
+     "motion": "House Vote on HB 842 CONCUR IN SENATE AMENDMENTS (#859)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB842-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB 906",
+   "title": "Provides relative to postsecondary education services for homeless and foster youth (EN DECREASE SG RV See Note)",
+   "role": null,
+   "date": "2016-05-18",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=16rs&b=HB906&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-04-18",
+     "motion": "House Vote on HB 906 FINAL PASSAGE (#339)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2016-05-18",
+     "motion": "House Vote on HB 906 CONCUR IN SENATE AMENDMENTS (#873)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB906-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "SB 216",
+   "title": "Creates the Louisiana Animal Shelter Registry. (8/1/16)",
+   "role": null,
+   "date": "2016-05-18",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=16rs&b=SB216&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-05-18",
+     "motion": "House Vote on SB 216 FINAL PASSAGE (#888)",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-SB216-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "SB 84",
+   "title": "Provides relative to the sanctions for engaging in political activities for municipal fire and police civil service classified employees. (8/1/16) (EN SEE FISC NOTE LF EX See Note)",
+   "role": null,
+   "date": "2016-05-18",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=16rs&b=SB84&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-05-18",
+     "motion": "House Vote on SB 84 FINAL PASSAGE (#883)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-SB84-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB 1167",
+   "title": "Provides for public school choice within a public school system",
+   "role": null,
+   "date": "2016-05-17",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=16rs&b=HB1167&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-05-17",
+     "motion": "House Vote on HB 1167 FINAL PASSAGE (#847)",
+     "option": "yes",
+     "result": "fail"
+    }
+   ],
+   "key": "LA-HB1167-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB 165",
+   "title": "Provides relative to sick leave granted to teachers, school bus drivers, and other public school employees in certain instances (RE SEE FISC NOTE LF EX See Note)",
+   "role": null,
+   "date": "2016-05-17",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=16rs&b=HB165&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-05-17",
+     "motion": "House Vote on HB 165 FINAL PASSAGE (#843)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB165-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB 441",
+   "title": "Provides relative to physician participation with Medicaid managed care organizations",
+   "role": null,
+   "date": "2016-05-17",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=16rs&b=HB441&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-04-13",
+     "motion": "House Vote on HB 441 FINAL PASSAGE (#302)",
+     "option": "no",
+     "result": "pass"
+    },
+    {
+     "date": "2016-05-17",
+     "motion": "House Vote on HB 441 CONCUR IN SENATE AMENDMENTS (#832)",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB441-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "SB 73",
+   "title": "Provides for the crime of resisting an officer when one knowingly interferes with a police cordon. (8/1/16)",
+   "role": null,
+   "date": "2016-05-16",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=16rs&b=SB73&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-05-16",
+     "motion": "House Vote on SB 73 FINAL PASSAGE (#802)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-SB73-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB 1157",
+   "title": "Provides relative to the Medicaid provider claims review process (EN SEE FISC NOTE GF EX)",
+   "role": null,
+   "date": "2016-05-11",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=16rs&b=HB1157&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-05-11",
+     "motion": "House Vote on HB 1157 FINAL PASSAGE (#740)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB1157-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB175",
+   "title": "Provides for requirements for training early learning center employees on recognizing and preventing shaken baby syndrome (EN NO IMPACT See Note)",
+   "role": "cosponsor",
+   "date": "2016-05-11",
+   "url": "https://legiscan.com/LA/bill/HB175/2016",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-03-30",
+     "motion": "House Vote on HB 175 FINAL PASSAGE (#79)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB175-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB237",
+   "title": "Provides for an official symbol to identify emergency care facilities designated in the Safe Haven Law",
+   "role": "cosponsor",
+   "date": "2016-05-11",
+   "url": "https://legiscan.com/LA/bill/HB237/2016",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-03-21",
+     "motion": "House Vote on HB 237 FINAL PASSAGE (#10)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB237-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB269",
+   "title": "Provides with respect to successions and donations",
+   "role": "cosponsor",
+   "date": "2016-05-11",
+   "url": "https://legiscan.com/LA/bill/HB269/2016",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-03-28",
+     "motion": "House Vote on HB 269 FINAL PASSAGE (#40)",
+     "option": "absent",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB269-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "SB 271",
+   "title": "Provides for medical marijuana. (See Act) (RE1 SEE FISC NOTE GF EX See Note)",
+   "role": null,
+   "date": "2016-05-11",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=16rs&b=SB271&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-05-11",
+     "motion": "House Vote on SB 271 FINAL PASSAGE (#757)",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-SB271-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB304",
+   "title": "Provides with respect to cost of concealed handgun permit for veterans (EN DECREASE SD RV See Note)",
+   "role": "cosponsor",
+   "date": "2016-05-10",
+   "url": "https://legiscan.com/LA/bill/HB304/2016",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-04-06",
+     "motion": "House Vote on HB 304 FINAL PASSAGE (#208)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB304-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB618",
+   "title": "Requires a health facility to provide notice of a parent's right to determine the final disposition of fetal remains",
+   "role": "cosponsor",
+   "date": "2016-05-10",
+   "url": "https://legiscan.com/LA/bill/HB618/2016",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-04-14",
+     "motion": "House Vote on HB 618 FINAL PASSAGE (#313)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB618-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HCR86",
+   "title": "Creates a study group to make recommendations concerning the prospective establishment of an independent health professions scope of practice review committee",
+   "role": "cosponsor",
+   "date": "2016-05-10",
+   "url": "https://legiscan.com/LA/bill/HCR86/2016",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-05-10",
+     "motion": "House Vote on HCR 86 FINAL CONSIDERATION (#680)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HCR86-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB110",
+   "title": "Designates a bridge located on Louisiana Highway 154 in Bossier Parish as the \"Officer Thomas LaValley Memorial Bridge\" (EN +$3,360 SD EX See Note)",
+   "role": "cosponsor",
+   "date": "2016-05-09",
+   "url": "https://legiscan.com/LA/bill/HB110/2016",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-03-29",
+     "motion": "House Vote on HB 110 FINAL PASSAGE (#53)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB110-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB236",
+   "title": "Provides grace period in order to pay certain taxes and fees related to motor vehicles for persons separating from active duty military service (EN NO IMPACT See Note)",
+   "role": "cosponsor",
+   "date": "2016-05-09",
+   "url": "https://legiscan.com/LA/bill/HB236/2016",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-04-05",
+     "motion": "House Vote on HB 236 FINAL PASSAGE (#168)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB236-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB1148",
+   "title": "Prohibits sanctuary policies",
+   "role": "cosponsor",
+   "date": "2016-05-05",
+   "url": "https://legiscan.com/LA/bill/HB1148/2016",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-05-04",
+     "motion": "House Vote on HB 1148 AMENDMENT # 3706 BY HUNTER MOTION TO ADOPT (#621)",
+     "option": "no",
+     "result": "fail"
+    },
+    {
+     "date": "2016-05-04",
+     "motion": "House Vote on HB 1148 AMENDMENT # 3419 BY HUNTER MOTION TO ADOPT (#622)",
+     "option": "no",
+     "result": "fail"
+    },
+    {
+     "date": "2016-05-04",
+     "motion": "House Vote on HB 1148 FINAL PASSAGE (#623)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB1148-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB453",
+   "title": "Provides relative to the role of local governments with respect to immigration enforcement",
+   "role": "cosponsor",
+   "date": "2016-05-05",
+   "url": "https://legiscan.com/LA/bill/HB453/2016",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-05-04",
+     "motion": "House Vote on HB 453 FINAL PASSAGE (#624)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB453-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB1005",
+   "title": "Requires prior approval of certain purchases made by state agencies in the last two months of the fiscal year (EG SEE FISC NOTE GF EX See Note)",
+   "role": "cosponsor",
+   "date": "2016-05-04",
+   "url": "https://legiscan.com/LA/bill/HB1005/2016",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-05-03",
+     "motion": "House Vote on HB 1005 FINAL PASSAGE (#588)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB1005-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB 182",
+   "title": "Provides with respect to the possession of alcoholic beverages by persons under the age of 21 years",
+   "role": null,
+   "date": "2016-05-04",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=16rs&b=HB182&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-05-04",
+     "motion": "House Vote on HB 182 FINAL PASSAGE (#609)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB182-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB558",
+   "title": "Requires certain contracting entities to submit information to the legislative auditor prior to contracting with a state agency or receiving state monies (RE INCREASE GF EX See Note)",
+   "role": "cosponsor",
+   "date": "2016-05-04",
+   "url": "https://legiscan.com/LA/bill/HB558/2016",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-05-03",
+     "motion": "House Vote on HB 558 FINAL PASSAGE (#578)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB558-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB 1044",
+   "title": "Provides an exception to the prohibition on closed specification of products for construction of certain integrated coastal protection projects",
+   "role": null,
+   "date": "2016-05-03",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=16rs&b=HB1044&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-05-03",
+     "motion": "House Vote on HB 1044 FINAL PASSAGE (#582)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB1044-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HCR24",
+   "title": "Urges the office of behavioral health to raise awareness of addictive disorders involving abuse of inhalants",
+   "role": "cosponsor",
+   "date": "2016-05-02",
+   "url": "https://legiscan.com/LA/bill/HCR24/2016",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-04-19",
+     "motion": "House Vote on HCR 24 FINAL CONSIDERATION (#362)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HCR24-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "SB 28",
+   "title": "Provides relative to the qualifications of the chief of police for the town of Gueydan. (8/1/16)",
+   "role": null,
+   "date": "2016-05-02",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=16rs&b=SB28&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-05-02",
+     "motion": "House Vote on SB 28 FINAL PASSAGE (#561)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-SB28-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "SB1",
+   "title": "To designate a portion of LA Highway 14 in Calcasieu Parish as the \"Louisiana State Trooper Steven Vincent Memorial Highway\". (8/1/16)",
+   "role": "cosponsor",
+   "date": "2016-04-29",
+   "url": "https://legiscan.com/LA/bill/SB1/2016",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-04-19",
+     "motion": "House Vote on SB 1 FINAL PASSAGE (#387)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-SB1-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HR106",
+   "title": "Expresses condolences upon the death of Jerry Barksdale Byrd, Sr.",
+   "role": "cosponsor",
+   "date": "2016-04-28",
+   "url": "https://legiscan.com/LA/bill/HR106/2016",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "LA-HR106-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB 589",
+   "title": "Exempts certain vendors who sell trolling motors from licensing requirements",
+   "role": null,
+   "date": "2016-04-27",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=16rs&b=HB589&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-04-27",
+     "motion": "House Vote on HB 589 FINAL PASSAGE (#520)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB589-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB 695",
+   "title": "Provides relative to the types of debt the office of debt recovery is charged with collecting (RE SEE FISC NOTE SG RV See Note)",
+   "role": null,
+   "date": "2016-04-27",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=16rs&b=HB695&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-04-27",
+     "motion": "House Vote on HB 695 FINAL PASSAGE (#521)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB695-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB 815",
+   "title": "Prohibits post-abortion harvesting of fetal remains and requires burial or cremation of such remains",
+   "role": null,
+   "date": "2016-04-27",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=16rs&b=HB815&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-04-27",
+     "motion": "House Vote on HB 815 FINAL PASSAGE (#515)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB815-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB 244",
+   "title": "Extends term limit for South Tangipahoa Parish Port Commission to three full terms",
+   "role": null,
+   "date": "2016-04-26",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=16rs&b=HB244&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-04-26",
+     "motion": "House Vote on HB 244 FINAL PASSAGE (#475)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB244-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB 774",
+   "title": "Establishes an annual fee for electric vehicles operating on the highways of this state (EG INCREASE SD RV See Note)",
+   "role": null,
+   "date": "2016-04-26",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=16rs&b=HB774&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-04-26",
+     "motion": "House Vote on HB 774 FINAL PASSAGE (#469)",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB774-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB 918",
+   "title": "Provides relative to background checks for persons applying for licensure by the La. State Board of Practical Nurse Examiners",
+   "role": null,
+   "date": "2016-04-21",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=16rs&b=HB918&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-04-21",
+     "motion": "House Vote on HB 918 FINAL PASSAGE (#418)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB918-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HCR85",
+   "title": "Expresses the condolences of the legislature upon the death of Clarence \"Cat Daddy\" Spurs",
+   "role": "cosponsor",
+   "date": "2016-04-21",
+   "url": "https://legiscan.com/LA/bill/HCR85/2016",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "LA-HCR85-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB597",
+   "title": "Provides for the Pastor Protection Act",
+   "role": "sponsor",
+   "date": "2016-04-20",
+   "url": "https://legiscan.com/LA/bill/HB597/2016",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-04-19",
+     "motion": "House Vote on HB 597 FINAL PASSAGE (#381)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB597-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB 758",
+   "title": "Provides relative to school bus inspection fees (EN INCREASE LF EX See Note)",
+   "role": null,
+   "date": "2016-04-20",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=16rs&b=HB758&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-04-20",
+     "motion": "House Vote on HB 758 FINAL PASSAGE (#389)",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB758-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB 419",
+   "title": "Authorizes an automobile expense allowance for the assessors in LaSalle, Red River, and Union parishes (EG INCREASE LF EX See Note)",
+   "role": null,
+   "date": "2016-04-19",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=16rs&b=HB419&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-04-19",
+     "motion": "House Vote on HB 419 FINAL PASSAGE (#370)",
+     "option": "no",
+     "result": "fail"
+    }
+   ],
+   "key": "LA-HB419-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "SCR70",
+   "title": "Expresses condolences on the death of John McConathy.",
+   "role": "cosponsor",
+   "date": "2016-04-19",
+   "url": "https://legiscan.com/LA/bill/SCR70/2016",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "LA-SCR70-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB 1136",
+   "title": "Authorizes the disclosure of vital records data to law enforcement (EN NO IMPACT GF EX See Note)",
+   "role": null,
+   "date": "2016-04-18",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=16rs&b=HB1136&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-04-18",
+     "motion": "House Vote on HB 1136 FINAL PASSAGE (#342)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB1136-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB594",
+   "title": "Requires legislative authorization for any waiver of SNAP work requirements for able-bodied adults without dependents (EG SEE FISC NOTE GF EX See Note)",
+   "role": "cosponsor",
+   "date": "2016-04-18",
+   "url": "https://legiscan.com/LA/bill/HB594/2016",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-04-14",
+     "motion": "House Vote on HB 594 AMENDMENT # 2816 BY CHANEY MOTION TO ADOPT (#326)",
+     "option": "absent",
+     "result": "fail"
+    },
+    {
+     "date": "2016-04-14",
+     "motion": "House Vote on HB 594 FINAL PASSAGE (#327)",
+     "option": "absent",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB594-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HR66",
+   "title": "Commends Porter May upon being named Louisiana Private School Middle School Student of the Year",
+   "role": "sponsor",
+   "date": "2016-04-14",
+   "url": "https://legiscan.com/LA/bill/HR66/2016",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "LA-HR66-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB 95",
+   "title": "Adds additional members to the Louisiana Commission on Law Enforcement and Administration of Criminal Justice",
+   "role": null,
+   "date": "2016-04-13",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=16rs&b=HB95&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-04-13",
+     "motion": "House Vote on HB 95 FINAL PASSAGE (#295)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB95-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HCR63",
+   "title": "Expresses condolences of the legislature upon the death of Will Smith, former defensive end for the New Orleans Saints",
+   "role": "cosponsor",
+   "date": "2016-04-13",
+   "url": "https://legiscan.com/LA/bill/HCR63/2016",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "LA-HCR63-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HCR64",
+   "title": "Designates Wednesday, April 13, 2016, as LSU Day at the state capitol",
+   "role": "cosponsor",
+   "date": "2016-04-13",
+   "url": "https://legiscan.com/LA/bill/HCR64/2016",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "LA-HCR64-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB 31",
+   "title": "Establishes a legal holiday in Union Parish",
+   "role": null,
+   "date": "2016-04-11",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=16rs&b=HB31&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-04-11",
+     "motion": "House Vote on HB 31 FINAL PASSAGE (#242)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB31-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB 252",
+   "title": "Provides relative to the Provisional Licenses for Ex-Offenders Act",
+   "role": null,
+   "date": "2016-04-07",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=16rs&b=HB252&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-04-07",
+     "motion": "House Vote on HB 252 FINAL PASSAGE (#238)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB252-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB 937",
+   "title": "Provides relative to background checks of certain persons who perform services relative to motor vehicles",
+   "role": null,
+   "date": "2016-04-07",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=16rs&b=HB937&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-04-07",
+     "motion": "House Vote on HB 937 FINAL PASSAGE (#237)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB937-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB275",
+   "title": "(Constitutional Amendment) Prohibits, subject to certain exceptions, a person convicted of a felony from holding elective or appointive office",
+   "role": "cosponsor",
+   "date": "2016-04-06",
+   "url": "https://legiscan.com/LA/bill/HB275/2016",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-04-05",
+     "motion": "House Vote on HB 275 AMENDMENT # 2122 BY JENKINS MOTION TO ADOPT (#171)",
+     "option": "no",
+     "result": "fail"
+    },
+    {
+     "date": "2016-04-05",
+     "motion": "House Vote on HB 275 AMENDMENT # 2295 BY HUNTER MOTION TO ADOPT (#172)",
+     "option": "no",
+     "result": "fail"
+    },
+    {
+     "date": "2016-04-05",
+     "motion": "House Vote on HB 275 AMENDMENT # 2293 BY HUNTER MOTION TO ADOPT (#173)",
+     "option": "no",
+     "result": "fail"
+    },
+    {
+     "date": "2016-04-05",
+     "motion": "House Vote on HB 275 ADD CO-AUTHORS (#175)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2016-04-05",
+     "motion": "House Vote on HB 275 FINAL PASSAGE (#174)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB275-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HCR42",
+   "title": "Designates April 6, 2016, as National Multiple Sclerosis Society Louisiana State Action Day at the state capitol",
+   "role": "cosponsor",
+   "date": "2016-04-06",
+   "url": "https://legiscan.com/LA/bill/HCR42/2016",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "LA-HCR42-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB 38",
+   "title": "Provides relative to reenrollment in the Firefighters' Retirement System by employees covered by Social Security (EN NO IMPACT APV)",
+   "role": null,
+   "date": "2016-04-05",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=16rs&b=HB38&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-04-05",
+     "motion": "House Vote on HB 38 FINAL PASSAGE (#159)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB38-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB 119",
+   "title": "Provides relative to the powers granted to the chief of police for the city of Rayne",
+   "role": null,
+   "date": "2016-04-04",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=16rs&b=HB119&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-04-04",
+     "motion": "House Vote on HB 119 FINAL PASSAGE (#122)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB119-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB483",
+   "title": "Provides relative to penalties for certain election offenses",
+   "role": "sponsor",
+   "date": "2016-04-04",
+   "url": "https://legiscan.com/LA/bill/HB483/2016",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-03-31",
+     "motion": "House Vote on HB 483 FINAL PASSAGE (#104)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB483-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB 446",
+   "title": "Establishes an application fee for a new marijuana pharmacy permit and limits eligibility for the permit",
+   "role": null,
+   "date": "2016-03-30",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=16rs&b=HB446&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-03-30",
+     "motion": "House Vote on HB 446 FINAL PASSAGE (#96)",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB446-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HR26",
+   "title": "Recognizes the North Louisiana Delegation of the House of Representatives",
+   "role": "cosponsor",
+   "date": "2016-03-29",
+   "url": "https://legiscan.com/LA/bill/HR26/2016",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "LA-HR26-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HCR21",
+   "title": "Expresses sympathies of the legislature to those affected by the March 2016 floods and offers condolences to the families of those who lost their lives across the state in those disasters",
+   "role": "cosponsor",
+   "date": "2016-03-23",
+   "url": "https://legiscan.com/LA/bill/HCR21/2016",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "LA-HCR21-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB 680",
+   "title": "Requires healthcare services providers to conduct background checks on prospective employees",
+   "role": null,
+   "date": "2016-03-22",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=16rs&b=HB680&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-03-22",
+     "motion": "House Vote on HB 680 FINAL PASSAGE (#22)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB680-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB 763",
+   "title": "Authorizes and provides for behavioral health intervention and stabilization units (EN INCREASE GF EX See Note)",
+   "role": null,
+   "date": "2016-03-22",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=16rs&b=HB763&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-03-22",
+     "motion": "House Vote on HB 763 FINAL PASSAGE (#23)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB763-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HR13",
+   "title": "Commends the Reverend E. Edward Jones, Sr., upon his fifty-seventh anniversary as pastor of Galilee Baptist Church in Shreveport",
+   "role": "cosponsor",
+   "date": "2016-03-21",
+   "url": "https://legiscan.com/LA/bill/HR13/2016",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "LA-HR13-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "SCR16",
+   "title": "Expresses condolences of the legislature upon the death of Louisiana State Trooper Steven Vincent.",
+   "role": "cosponsor",
+   "date": "2016-03-21",
+   "url": "https://legiscan.com/LA/bill/SCR16/2016",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "LA-SCR16-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HR5",
+   "title": "Expresses condolences upon the death of Dallas W. Greene, former fire chief for the Shreveport Fire Department",
+   "role": "sponsor",
+   "date": "2016-03-15",
+   "url": "https://legiscan.com/LA/bill/HR5/2016",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "LA-HR5-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 First Extraordinary Session",
+   "year": "2016",
+   "identifier": "HB 111",
+   "title": "To eliminate the Debt Recovery Fund (Item #7) (EN SEE FISC NOTE SD EX See Note)",
+   "role": null,
+   "date": "2016-03-08",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=161ES&b=HB111&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-03-02",
+     "motion": "House Vote on HB 111 FINAL PASSAGE (#64)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2016-03-08",
+     "motion": "House Vote on HB 111 CONCUR IN SENATE AMENDMENTS (#112)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB111-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 First Extraordinary Session",
+   "year": "2016",
+   "identifier": "HCR11",
+   "title": "Creates the Task Force on Structural Changes in Budget and Tax Policy to continue the budget and tax reform evaluations begun in the 2016 First Extraordinary Session and urges and requests the governor to support and implement initiatives for structural change introduced in upcoming sessions that will lead to savings through more efficient and effective state operations",
+   "role": "cosponsor",
+   "date": "2016-03-08",
+   "url": "https://legiscan.com/LA/bill/HCR11/2016",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-03-06",
+     "motion": "House Vote on HCR 11 FINAL CONSIDERATION (#86)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2016-03-08",
+     "motion": "House Vote on HCR 11 CONCUR IN SENATE AMENDMENTS (#116)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HCR11-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 First Extraordinary Session",
+   "year": "2016",
+   "identifier": "SB 22",
+   "title": "Modifies the sales and use tax exemption for domed stadium facilities, baseball facilities, and other publicly owned facilities. (Item #36)(gov sig) (REF INCREASE GF RV See Note)",
+   "role": null,
+   "date": "2016-03-08",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=161ES&b=SB22&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-03-08",
+     "motion": "House Vote on SB 22 FINAL PASSAGE (#121)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-SB22-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 First Extraordinary Session",
+   "year": "2016",
+   "identifier": "HB 23",
+   "title": "Repeals three-year sunset of certain reductions to corporate income tax deductions, exemptions, and exclusions (Item #12) (RE1 SEE FISC NOTE GF RV See Note)",
+   "role": null,
+   "date": "2016-03-06",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=161ES&b=HB23&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-03-06",
+     "motion": "House Vote on HB 23 FINAL PASSAGE (#88)",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB23-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB744",
+   "title": "Authorizes the attorney general to issue a civil investigative demand prior to the commencement of a civil proceeding for the production of documents relevant to an investigation",
+   "role": "cosponsor",
+   "date": "2016-03-04",
+   "url": "https://legiscan.com/LA/bill/HB744/2016",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "LA-HB744-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 First Extraordinary Session",
+   "year": "2016",
+   "identifier": "HCR2",
+   "title": "Directs the commissioner of administration, the commissioner of higher education, and statewide elected officials to review certain state contracts to identify any that can be terminated and report to the Joint Legislative Committee on the Budget by March 1, 2016 (EN NO IMPACT See Note)",
+   "role": "cosponsor",
+   "date": "2016-03-04",
+   "url": "https://legiscan.com/LA/bill/HCR2/2016",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-02-24",
+     "motion": "House Vote on HCR 2 FINAL CONSIDERATION (#13)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2016-03-03",
+     "motion": "House Vote on HCR 2 CONCUR IN SENATE AMENDMENTS (#67)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HCR2-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB324",
+   "title": "Requires a copayment in the Medicaid program for all nonemergency services provided by a hospital emergency department (OR -$396,949 GF EX See Note)",
+   "role": "sponsor",
+   "date": "2016-03-02",
+   "url": "https://legiscan.com/LA/bill/HB324/2016",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "LA-HB324-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 First Extraordinary Session",
+   "year": "2016",
+   "identifier": "HCR9",
+   "title": "Expresses condolences upon the death of state representative Rodnette \"Ronnie\" Bethley Edwards",
+   "role": "cosponsor",
+   "date": "2016-03-02",
+   "url": "https://legiscan.com/LA/bill/HCR9/2016",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "LA-HCR9-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB258",
+   "title": "Provides relative to grounds and procedures for denial or revocation of Medicaid provider enrollment and eligibility for health facility licensure (OR SEE FISC NOTE GF EX)",
+   "role": "sponsor",
+   "date": "2016-03-01",
+   "url": "https://legiscan.com/LA/bill/HB258/2016",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "LA-HB258-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 First Extraordinary Session",
+   "year": "2016",
+   "identifier": "HB 99",
+   "title": "Provides relative to the apportionment ratio for purposes of computing corporate income tax (Item #5) (EG SEE FISC NOTE GF RV See Note)",
+   "role": null,
+   "date": "2016-02-26",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=161ES&b=HB99&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-02-26",
+     "motion": "House Vote on HB 99 FINAL PASSAGE (#54)",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB99-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 First Extraordinary Session",
+   "year": "2016",
+   "identifier": "SCR5",
+   "title": "Expresses condolences upon the death of State Representative Ronnie Edwards.",
+   "role": "cosponsor",
+   "date": "2016-02-26",
+   "url": "https://legiscan.com/LA/bill/SCR5/2016",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "LA-SCR5-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 First Extraordinary Session",
+   "year": "2016",
+   "identifier": "HB42",
+   "title": "Requires certain contracting entities to submit information to the legislative auditor prior to contracting with a state agency or receiving state monies (Item #33) (RE INCREASE GF EX See Note)",
+   "role": "cosponsor",
+   "date": "2016-02-25",
+   "url": "https://legiscan.com/LA/bill/HB42/2016",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-02-24",
+     "motion": "House Vote on HB 42 FINAL PASSAGE (#15)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB42-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 First Extraordinary Session",
+   "year": "2016",
+   "identifier": "HB 77",
+   "title": "Establishes the Payments Toward State Debt Fund as a special treasury fund (Item #7) (EG SEE FISC NOTE SD RV See Note)",
+   "role": null,
+   "date": "2016-02-25",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=161ES&b=HB77&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-02-25",
+     "motion": "House Vote on HB 77 FINAL PASSAGE (#43)",
+     "option": "no",
+     "result": "fail"
+    }
+   ],
+   "key": "LA-HB77-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB151",
+   "title": "Prohibits the creation of sanctuary cities",
+   "role": "cosponsor",
+   "date": "2016-02-24",
+   "url": "https://legiscan.com/LA/bill/HB151/2016",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "LA-HB151-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2016 First Extraordinary Session",
+   "year": "2016",
+   "identifier": "SCR3",
+   "title": "Commends and recognizes the Steve Hoyle Intensive Substance Abuse Program.",
+   "role": "cosponsor",
+   "date": "2016-02-17",
+   "url": "https://legiscan.com/LA/bill/SCR3/2016",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "LA-SCR3-2016"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HB287",
+   "title": "Provides relative to textbooks and other instructional materials (EN DECREASE SG EX See Note)",
+   "role": "cosponsor",
+   "date": "2015-07-01",
+   "url": "https://legiscan.com/LA/bill/HB287/2015",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-05-19",
+     "motion": "House Vote on HB 287 FINAL PASSAGE (#396)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2015-05-19",
+     "motion": "House Vote on HB 287 FINAL PASSAGE (#396)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2015-06-09",
+     "motion": "House Vote on HB 287 CONCUR IN SENATE AMENDMENTS (#939)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB287-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HB499",
+   "title": "Provides relative to state identification for certain offenders upon release from a correctional facility (EN INCREASE SG RV See Note)",
+   "role": "cosponsor",
+   "date": "2015-07-01",
+   "url": "https://legiscan.com/LA/bill/HB499/2015",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-04-28",
+     "motion": "House Vote on HB 499 FINAL PASSAGE (#83)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2015-06-09",
+     "motion": "House Vote on HB 499 CONCUR IN SENATE AMENDMENTS (#957)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB499-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HB598",
+   "title": "Provides for implementation of the ABLE Account savings program for persons with disabilities (EN +$64,000 GF RV See Note)",
+   "role": "cosponsor",
+   "date": "2015-07-01",
+   "url": "https://legiscan.com/LA/bill/HB598/2015",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-05-06",
+     "motion": "House Vote on HB 598 FINAL PASSAGE (#229)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2015-06-09",
+     "motion": "House Vote on HB 598 CONCUR IN SENATE AMENDMENTS (#965)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB598-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "SB174",
+   "title": "Provides certain accommodations upon reasonable documentation presented by domestic abuse victims who lease residential dwellings. (8/1/15) (EN NO IMPACT See Note)",
+   "role": "cosponsor",
+   "date": "2015-07-01",
+   "url": "https://legiscan.com/LA/bill/SB174/2015",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-06-08",
+     "motion": "House Vote on SB 174 FINAL PASSAGE (#871)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-SB174-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "SB283",
+   "title": "Provides relative to the content of certain Civics courses. (gov sig) (EN NO IMPACT LF EX See Note)",
+   "role": "cosponsor",
+   "date": "2015-07-01",
+   "url": "https://legiscan.com/LA/bill/SB283/2015",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-06-04",
+     "motion": "House Vote on SB 283 FINAL PASSAGE (#798)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-SB283-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HB216",
+   "title": "Provides relative to the hotel occupancy tax that the Shreveport-Bossier Convention and Tourist Bureau is authorized to levy (EN INCREASE LF RV See Note)",
+   "role": "cosponsor",
+   "date": "2015-06-29",
+   "url": "https://legiscan.com/LA/bill/HB216/2015",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-05-04",
+     "motion": "House Vote on HB 216 FINAL PASSAGE (#139)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2015-06-03",
+     "motion": "House Vote on HB 216 CONCUR IN SENATE AMENDMENTS (#728)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB216-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HB261",
+   "title": "Enacts the Quality Parenting for Children in Foster Care Act (EN +$3,080 GF EX See Note)",
+   "role": "cosponsor",
+   "date": "2015-06-29",
+   "url": "https://legiscan.com/LA/bill/HB261/2015",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-05-06",
+     "motion": "House Vote on HB 261 FINAL PASSAGE (#212)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2015-06-08",
+     "motion": "House Vote on HB 261 CONCUR IN SENATE AMENDMENTS (#878)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB261-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HB373",
+   "title": "Provides for the review, development, and implementation of state content standards for public school students",
+   "role": "cosponsor",
+   "date": "2015-06-29",
+   "url": "https://legiscan.com/LA/bill/HB373/2015",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-04-20",
+     "motion": "House Vote on HB 373 JUDICIARY (#13)",
+     "option": "yes",
+     "result": "fail"
+    },
+    {
+     "date": "2015-05-27",
+     "motion": "House Vote on HB 373 FINAL PASSAGE (#531)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB373-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HB640",
+   "title": "Provides relative to election offenses",
+   "role": "sponsor",
+   "date": "2015-06-29",
+   "url": "https://legiscan.com/LA/bill/HB640/2015",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-05-06",
+     "motion": "House Vote on HB 640 FINAL PASSAGE (#235)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB640-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "SB132",
+   "title": "Provides for the reverse transfer of academic credits and the award of certain credits to veterans and their spouses. (gov sig) (EN SEE FISC NOTE GF EX See Note)",
+   "role": "cosponsor",
+   "date": "2015-06-26",
+   "url": "https://legiscan.com/LA/bill/SB132/2015",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-06-04",
+     "motion": "House Vote on SB 132 FINAL PASSAGE (#787)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-SB132-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HB489",
+   "title": "Creates the crime of nonconsensual disclosure of a private image (EN INCREASE GF EX See Note)",
+   "role": "cosponsor",
+   "date": "2015-06-25",
+   "url": "https://legiscan.com/LA/bill/HB489/2015",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-04-28",
+     "motion": "House Vote on HB 489 FINAL PASSAGE (#78)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2015-06-02",
+     "motion": "House Vote on HB 489 CONCUR IN SENATE AMENDMENTS (#681)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB489-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HB140",
+   "title": "Dedicates the interchange of I-20 and LA Hwy. 149 in Lincoln Parish in memory of former State Representative Pinkie Wilkerson",
+   "role": "cosponsor",
+   "date": "2015-06-23",
+   "url": "https://legiscan.com/LA/bill/HB140/2015",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-04-28",
+     "motion": "House Vote on HB 140 FINAL PASSAGE (#94)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2015-06-01",
+     "motion": "House Vote on HB 140 CONCUR IN SENATE AMENDMENTS (#640)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB140-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HB153",
+   "title": "Creates the crime of unlawful distribution of material harmful to minors through the Internet (EN INCREASE LF RV See Note)",
+   "role": "cosponsor",
+   "date": "2015-06-23",
+   "url": "https://legiscan.com/LA/bill/HB153/2015",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-05-13",
+     "motion": "House Vote on HB 153 FINAL PASSAGE (#344)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB153-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HB420",
+   "title": "Designates portions of certain highways in Bossier Parish",
+   "role": "cosponsor",
+   "date": "2015-06-23",
+   "url": "https://legiscan.com/LA/bill/HB420/2015",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-04-21",
+     "motion": "House Vote on HB 420 FINAL PASSAGE (#23)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2015-06-02",
+     "motion": "House Vote on HB 420 CONCUR IN SENATE AMENDMENTS (#678)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB420-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HB603",
+   "title": "Provides for annual communications and public information plans concerning the Safe Haven Law",
+   "role": "cosponsor",
+   "date": "2015-06-23",
+   "url": "https://legiscan.com/LA/bill/HB603/2015",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-04-28",
+     "motion": "House Vote on HB 603 FINAL PASSAGE (#87)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB603-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HB835",
+   "title": "Provides relative to the examination, treatment, and billing of victims of sexually-oriented criminal offenses",
+   "role": "cosponsor",
+   "date": "2015-06-23",
+   "url": "https://legiscan.com/LA/bill/HB835/2015",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-05-13",
+     "motion": "House Vote on HB 835 FINAL PASSAGE (#339)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2015-06-02",
+     "motion": "House Vote on HB 835 CONCUR IN SENATE AMENDMENTS (#685)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB835-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HB508",
+   "title": "Authorizes an income tax deduction for taxpayers who employ certain qualified disabled individuals (EN DECREASE GF RV See Note)",
+   "role": "cosponsor",
+   "date": "2015-06-19",
+   "url": "https://legiscan.com/LA/bill/HB508/2015",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-05-27",
+     "motion": "House Vote on HB 508 FINAL PASSAGE (#526)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2015-06-09",
+     "motion": "House Vote on HB 508 REJECT SENATE AMENDMENTS (#959)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2015-06-10",
+     "motion": "House Vote on HB 508 ADOPT CONFERENCE REPORT (#1064)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB508-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HCR 180",
+   "title": "Creates a task force to study and make recommendations concerning the use of body cameras by law enforcement agencies in this state",
+   "role": null,
+   "date": "2015-06-11",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=15rs&b=HCR180&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-06-11",
+     "motion": "House Vote on HCR 180 CONCUR IN SENATE AMENDMENTS (#1125)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HCR180-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HR199",
+   "title": "Commends and expresses appreciation to the Honorable Austin J. Badon, Jr., for his outstanding legislative service and recognizes his contributions to his district and the state",
+   "role": "cosponsor",
+   "date": "2015-06-11",
+   "url": "https://legiscan.com/LA/bill/HR199/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "LA-HR199-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HR200",
+   "title": "Commends and expresses appreciation to the Honorable Karen Gaudet St. Germain for her outstanding legislative service and recognizes her contributions to her district and the state",
+   "role": "cosponsor",
+   "date": "2015-06-11",
+   "url": "https://legiscan.com/LA/bill/HR200/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "LA-HR200-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HR201",
+   "title": "Commends and expresses appreciation to the Honorable James R. \"Jim\" Fannin for his outstanding legislative service and recognizes his contributions to his district and the state",
+   "role": "cosponsor",
+   "date": "2015-06-11",
+   "url": "https://legiscan.com/LA/bill/HR201/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "LA-HR201-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HR214",
+   "title": "Commends and expresses appreciation to the Honorable Charles E. \"Chuck\" Kleckley, Speaker of the House, for his outstanding legislative service and recognizes his contributions to his district, the House, and the state",
+   "role": "cosponsor",
+   "date": "2015-06-11",
+   "url": "https://legiscan.com/LA/bill/HR214/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "LA-HR214-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HR215",
+   "title": "Commends and expresses appreciation to the Honorable Jeffery \"Jeff\" Arnold for his outstanding legislative service and recognizes his contributions to his district and the state",
+   "role": "cosponsor",
+   "date": "2015-06-11",
+   "url": "https://legiscan.com/LA/bill/HR215/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "LA-HR215-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HR216",
+   "title": "Commends and expresses appreciation to the Honorable Brett F. Geymann for his outstanding legislative service and recognizes his contributions to his district and the state",
+   "role": "cosponsor",
+   "date": "2015-06-11",
+   "url": "https://legiscan.com/LA/bill/HR216/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "LA-HR216-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HR217",
+   "title": "Commends and expresses appreciation to the Honorable Eddie J. Lambert for his outstanding legislative service and recognizes his contributions to his district and the state",
+   "role": "cosponsor",
+   "date": "2015-06-11",
+   "url": "https://legiscan.com/LA/bill/HR217/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "LA-HR217-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HR148",
+   "title": "Directs the La. State Law Institute to study the issue of adding assault on a school teacher and battery of a school teacher to the list of crimes of violence",
+   "role": "sponsor",
+   "date": "2015-06-10",
+   "url": "https://legiscan.com/LA/bill/HR148/2015",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-06-10",
+     "motion": "House Vote on HR 148 FINAL CONSIDERATION (#1041)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HR148-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HR189",
+   "title": "Commends and expresses appreciation to the Honorable Harold L. Ritchie for his outstanding legislative service and recognizes his contributions to his district and the state",
+   "role": "cosponsor",
+   "date": "2015-06-10",
+   "url": "https://legiscan.com/LA/bill/HR189/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "LA-HR189-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HR190",
+   "title": "Commends and expresses appreciation to the Honorable Gordon E. Dove, Sr., for his outstanding legislative service and recognizes his contributions to his district and the state",
+   "role": "cosponsor",
+   "date": "2015-06-10",
+   "url": "https://legiscan.com/LA/bill/HR190/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "LA-HR190-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HR191",
+   "title": "Commends and expresses appreciation to the Honorable Roy A. Burrell for his outstanding legislative service and recognizes his contributions to his district and the state",
+   "role": "cosponsor",
+   "date": "2015-06-10",
+   "url": "https://legiscan.com/LA/bill/HR191/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "LA-HR191-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HB 137",
+   "title": "Creates the Privatization Review Act (EN SEE FISC NOTE GF EX See Note)",
+   "role": null,
+   "date": "2015-06-09",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=15rs&b=HB137&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-05-20",
+     "motion": "House Vote on HB 137 FINAL PASSAGE (#427)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2015-06-09",
+     "motion": "House Vote on HB 137 CONCUR IN SENATE AMENDMENTS (#927)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB137-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HB 186",
+   "title": "Provides for notification to patients concerning supplemental breast cancer screening and access by patients to mammography and ultrasound reports",
+   "role": null,
+   "date": "2015-06-09",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=15rs&b=HB186&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-06-09",
+     "motion": "House Vote on HB 186 CONCUR IN SENATE AMENDMENTS (#918)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB186-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HB 839",
+   "title": "Provides a limitation of liability for certain facilities operated by nonprofit youth organizations",
+   "role": null,
+   "date": "2015-06-09",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=15rs&b=HB839&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-06-09",
+     "motion": "House Vote on HB 839 CONCUR IN SENATE AMENDMENTS (#993)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB839-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HR164",
+   "title": "Commends the Bossier Little League softball team for their outstanding achievements and for representing the state of La. in the 2014 Little League Softball World Series",
+   "role": "sponsor",
+   "date": "2015-06-09",
+   "url": "https://legiscan.com/LA/bill/HR164/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "LA-HR164-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HR165",
+   "title": "Commends Katie Walker, native of Bossier City, Louisiana, for her performance in the film \"8 Days\"",
+   "role": "sponsor",
+   "date": "2015-06-09",
+   "url": "https://legiscan.com/LA/bill/HR165/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "LA-HR165-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HR168",
+   "title": "Commends and expresses appreciation to the Honorable Joel C. Robideaux, former speaker pro tempore, for his outstanding legislative service and recognizes his contributions to his district and the state",
+   "role": "cosponsor",
+   "date": "2015-06-09",
+   "url": "https://legiscan.com/LA/bill/HR168/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "LA-HR168-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HR169",
+   "title": "Commends and expresses appreciation to the Honorable Mickey J. Guillory for his outstanding legislative service and recognizes his contributions to his district and the state",
+   "role": "cosponsor",
+   "date": "2015-06-09",
+   "url": "https://legiscan.com/LA/bill/HR169/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "LA-HR169-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HR170",
+   "title": "Commends and expresses appreciation to the Honorable Timothy G. \"Tim\" Burns for his outstanding legislative service and recognizes his contributions to his district and the state",
+   "role": "cosponsor",
+   "date": "2015-06-09",
+   "url": "https://legiscan.com/LA/bill/HR170/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "LA-HR170-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HR183",
+   "title": "Expresses intention and support of the House of Representatives to meet in veto session if the governor vetoes any appropriation or funding the legislature has provided for healthcare and higher education",
+   "role": "cosponsor",
+   "date": "2015-06-09",
+   "url": "https://legiscan.com/LA/bill/HR183/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "LA-HR183-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HB 149",
+   "title": "Amends certain criminal penalties for possession of marijuana (EN -$1,727,056 GF EX See Note)",
+   "role": null,
+   "date": "2015-06-08",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=15rs&b=HB149&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-05-13",
+     "motion": "House Vote on HB 149 FINAL PASSAGE (#343)",
+     "option": "no",
+     "result": "pass"
+    },
+    {
+     "date": "2015-06-08",
+     "motion": "House Vote on HB 149 CONCUR IN SENATE AMENDMENTS (#874)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB149-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "SB 149",
+   "title": "Creates and provides relative to the Law Enforcement Management District of Orleans Parish. (gov sig)",
+   "role": null,
+   "date": "2015-06-08",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=15rs&b=SB149&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-06-08",
+     "motion": "House Vote on SB 149 FINAL PASSAGE (#836)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-SB149-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "SB 267",
+   "title": "Provides relative to charter school funding and enrollment of at-risk students. (gov sig) (EN SEE FISC NOTE LF EX See Note)",
+   "role": null,
+   "date": "2015-06-08",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=15rs&b=SB267&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-06-08",
+     "motion": "House Vote on SB 267 FINAL PASSAGE (#901)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-SB267-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HCR124",
+   "title": "Requests that the North Louisiana Criminalistics Laboratory be named in honor of Charles Rex Scott",
+   "role": "cosponsor",
+   "date": "2015-06-07",
+   "url": "https://legiscan.com/LA/bill/HCR124/2015",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-06-03",
+     "motion": "House Vote on HCR 124 CONCUR IN SENATE AMENDMENTS (#721)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HCR124-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HCR172",
+   "title": "Directs the Louisiana National Guard not to accept certain waste at Camp Minden",
+   "role": "cosponsor",
+   "date": "2015-06-07",
+   "url": "https://legiscan.com/LA/bill/HCR172/2015",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-06-03",
+     "motion": "House Vote on HCR 172 FINAL CONSIDERATION (#714)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HCR172-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HCR217",
+   "title": "Requests the Louisiana Congressional Delegation to urge the secretary for the United States Army to allow the burial of a national guardsman at Arlington National Cemetery",
+   "role": "cosponsor",
+   "date": "2015-06-07",
+   "url": "https://legiscan.com/LA/bill/HCR217/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "LA-HCR217-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HR150",
+   "title": "Commends and expresses appreciation to the Honorable Regina Ashford Barrow for her outstanding legislative service and recognizes her contributions to her district and the state",
+   "role": "cosponsor",
+   "date": "2015-06-07",
+   "url": "https://legiscan.com/LA/bill/HR150/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "LA-HR150-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "SB 11",
+   "title": "Authorizes the Sabine Parish Tourist and Recreation Commission to levy additional occupancy taxes on hotel rooms, motel rooms, and camping facilities if approved by parish voters. (8/1/15)",
+   "role": null,
+   "date": "2015-06-07",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=15rs&b=SB11&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-06-07",
+     "motion": "House Vote on SB 11 FINAL PASSAGE (#813)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-SB11-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HB425",
+   "title": "Provides relative to death and disability benefits for La. National Guardsmen",
+   "role": "cosponsor",
+   "date": "2015-06-05",
+   "url": "https://legiscan.com/LA/bill/HB425/2015",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-05-12",
+     "motion": "House Vote on HB 425 FINAL PASSAGE (#303)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB425-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HB46",
+   "title": "Provides relative to benefits for minor children of certain wildlife agents in the enforcement division of the Department of Wildlife and Fisheries (EN INCREASE APV)",
+   "role": "cosponsor",
+   "date": "2015-06-05",
+   "url": "https://legiscan.com/LA/bill/HB46/2015",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-05-11",
+     "motion": "House Vote on HB 46 FINAL PASSAGE (#271)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB46-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HB 435",
+   "title": "Provides relative to the electronic filing and payment of tax returns (EG NO IMPACT GF EX See Note)",
+   "role": null,
+   "date": "2015-06-04",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=15rs&b=HB435&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-06-04",
+     "motion": "House Vote on HB 435 FINAL PASSAGE (#764)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB435-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "SB 143",
+   "title": "Enacts Alison Neustrom Act and provides relative to prescribed marijuana for therapeutic uses and the development of rules and regulations by the Louisiana Board of Pharmacy and the Louisiana State Board of Medical Examiners. (gov sig)",
+   "role": null,
+   "date": "2015-06-04",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=15rs&b=SB143&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-06-04",
+     "motion": "House Vote on SB 143 FINAL PASSAGE (#790)",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-SB143-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "SB 272",
+   "title": "Exempts from local sales tax prosthetic devices prescribed by physicians for personal consumption or use, when the patient is covered by Medicaid or a Medicaid program administered by a third party on behalf of the state. (7/1/15) (EN DECREASE LF RV See Note)",
+   "role": null,
+   "date": "2015-06-04",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=15rs&b=SB272&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-06-04",
+     "motion": "House Vote on SB 272 FINAL PASSAGE (#779)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-SB272-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "SB 43",
+   "title": "Provides relative to the adoption of BESE rules and the role of legislative committees and the governor for oversight purposes. (See Act)",
+   "role": null,
+   "date": "2015-06-04",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=15rs&b=SB43&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-06-04",
+     "motion": "House Vote on SB 43 FINAL PASSAGE (#784)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-SB43-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "SB 98",
+   "title": "Requires sellers of motion picture investor tax credits to qualify for and be included in a Public Registry of Motion Picture Investor Tax Credit Brokers. (1/1/16) (EN +$60,000 GF EX See Note)",
+   "role": null,
+   "date": "2015-06-04",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=15rs&b=SB98&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-06-04",
+     "motion": "House Vote on SB 98 FINAL PASSAGE (#769)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-SB98-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "SB 172",
+   "title": "Provide with respect to the Transportation Network Company Motor Vehicle Responsibility Law. (See Act)",
+   "role": null,
+   "date": "2015-06-03",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=15rs&b=SB172&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-06-03",
+     "motion": "House Vote on SB 172 FINAL PASSAGE (#739)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-SB172-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "SB 245",
+   "title": "Provides for the reasonable and prudent parent standard and for certain considerations in foster care case plans and licensing requirements. (gov sig) (EN +$3,080 GF EX See Note)",
+   "role": null,
+   "date": "2015-06-03",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=15rs&b=SB245&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-06-03",
+     "motion": "House Vote on SB 245 FINAL PASSAGE (#750)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-SB245-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HB 36",
+   "title": "Designates a bridge located on Louisiana Highway 2 in Union Parish as the \"Alvin Green Memorial Bridge\"",
+   "role": null,
+   "date": "2015-06-01",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=15rs&b=HB36&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-04-20",
+     "motion": "House Vote on HB 36 FINAL PASSAGE (#15)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2015-06-01",
+     "motion": "House Vote on HB 36 CONCUR IN SENATE AMENDMENTS (#627)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB36-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HB 531",
+   "title": "Requires that certain deductible items be added-back on certain corporate income tax returns (EG INCREASE GF RV See Note)",
+   "role": null,
+   "date": "2015-06-01",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=15rs&b=HB531&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-06-01",
+     "motion": "House Vote on HB 531 FINAL PASSAGE (#613)",
+     "option": "no",
+     "result": "fail"
+    }
+   ],
+   "key": "LA-HB531-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HB 71",
+   "title": "Provides with respect to the determination of prior service for supplemental pay for law enforcement officers (EN INCREASE GF EX See Note)",
+   "role": null,
+   "date": "2015-06-01",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=15rs&b=HB71&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-06-01",
+     "motion": "House Vote on HB 71 FINAL PASSAGE (#598)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB71-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "SB 182",
+   "title": "Enacts the Kelsey Smith Act to require commercial mobile service device providers to provide device location information to law enforcement agencies in certain circumstances. (gov sig)",
+   "role": null,
+   "date": "2015-06-01",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=15rs&b=SB182&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-06-01",
+     "motion": "House Vote on SB 182 FINAL PASSAGE (#622)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-SB182-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "SB 83",
+   "title": "Provides to exceptions from the issuance of provisional licenses to ex-offenders of certain crimes in order to work in certain professional fields. (8/1/15)",
+   "role": null,
+   "date": "2015-06-01",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=15rs&b=SB83&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-06-01",
+     "motion": "House Vote on SB 83 FINAL PASSAGE (#617)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-SB83-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "SCR120",
+   "title": "Expresses sincere and heartfelt condolences upon the death of respected and longtime Capitol Bureau reporter Edmund \"Ed\" James Anderson Jr.",
+   "role": "cosponsor",
+   "date": "2015-06-01",
+   "url": "https://legiscan.com/LA/bill/SCR120/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "LA-SCR120-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "SB 37",
+   "title": "Requires the Council on Peace Officer Standards and Training to develop and continuously update certain training programs for peace officers and college or university police officers. (gov sig)",
+   "role": null,
+   "date": "2015-05-28",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=15rs&b=SB37&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-05-28",
+     "motion": "House Vote on SB 37 FINAL PASSAGE (#587)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-SB37-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HB 528",
+   "title": "Authorizes the city of New Orleans to create a municipal revenue amnesty program (EN SEE FISC NOTE LF RV See Note)",
+   "role": null,
+   "date": "2015-05-27",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=15rs&b=HB528&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-05-27",
+     "motion": "House Vote on HB 528 FINAL PASSAGE (#529)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB528-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HCR163",
+   "title": "Requests the U.S. Army and federal government to fully support and maintain Ft. Polk at its present level of personnel and troops",
+   "role": "cosponsor",
+   "date": "2015-05-27",
+   "url": "https://legiscan.com/LA/bill/HCR163/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "LA-HCR163-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HCR171",
+   "title": "Urges and requests the governor and DOTD to complete the I-49 North Corridor",
+   "role": "sponsor",
+   "date": "2015-05-27",
+   "url": "https://legiscan.com/LA/bill/HCR171/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "LA-HCR171-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "SB 60",
+   "title": "Provides relative to Medicaid fraud. (gov sig)",
+   "role": null,
+   "date": "2015-05-27",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=15rs&b=SB60&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-05-27",
+     "motion": "House Vote on SB 60 FINAL PASSAGE (#555)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-SB60-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HB 392",
+   "title": "Creates a database for certain training and hiring information for all law enforcement officers (EN INCREASE SD EX See Note)",
+   "role": null,
+   "date": "2015-05-26",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=15rs&b=HB392&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-05-26",
+     "motion": "House Vote on HB 392 FINAL PASSAGE (#509)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB392-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HR101",
+   "title": "Requests United States Army and federal government to fully support and maintain Fort Polk at its present level of personnel and troops",
+   "role": "cosponsor",
+   "date": "2015-05-26",
+   "url": "https://legiscan.com/LA/bill/HR101/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "LA-HR101-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "SCR116",
+   "title": "Commends Jim Hawthorne on his retirement as the legendary \"Voice of the Tigers\" at LSU football, baseball, and men's basketball athletic competitions.",
+   "role": "cosponsor",
+   "date": "2015-05-26",
+   "url": "https://legiscan.com/LA/bill/SCR116/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "LA-SCR116-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HB417",
+   "title": "Creates an ALS special prestige license plate",
+   "role": "cosponsor",
+   "date": "2015-05-22",
+   "url": "https://legiscan.com/LA/bill/HB417/2015",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-04-20",
+     "motion": "House Vote on HB 417 FINAL PASSAGE (#20)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB417-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HB653",
+   "title": "Provides relative to exemptions from the requirements for school instructional time under certain circumstances",
+   "role": "sponsor",
+   "date": "2015-05-20",
+   "url": "https://legiscan.com/LA/bill/HB653/2015",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-05-20",
+     "motion": "House Vote on HB 653 FINAL PASSAGE (#442)",
+     "option": "absent",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB653-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HB 359",
+   "title": "Requires public school governing authorities in Orleans Parish to offer sex education instruction to students in certain grades (EG +$500,000 LF EX See Note)",
+   "role": null,
+   "date": "2015-05-19",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=15rs&b=HB359&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-05-19",
+     "motion": "House Vote on HB 359 FINAL PASSAGE (#418)",
+     "option": "no",
+     "result": "fail"
+    }
+   ],
+   "key": "LA-HB359-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "SCR69",
+   "title": "Expresses support of Louisiana students to assemble for religious expression and to express their religious beliefs in public elementary and secondary schools and public postsecondary education institutions.",
+   "role": "cosponsor",
+   "date": "2015-05-19",
+   "url": "https://legiscan.com/LA/bill/SCR69/2015",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-06-03",
+     "motion": "House Vote on SCR 69 FINAL CONSIDERATION (#734)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-SCR69-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HB701",
+   "title": "Prohibits abortion based on sex selection",
+   "role": "cosponsor",
+   "date": "2015-05-18",
+   "url": "https://legiscan.com/LA/bill/HB701/2015",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-05-14",
+     "motion": "House Vote on HB 701 FINAL PASSAGE (#364)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB701-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HB 301",
+   "title": "Provides relative to court-ordered outpatient mental health treatment",
+   "role": null,
+   "date": "2015-05-13",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=15rs&b=HB301&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-05-13",
+     "motion": "House Vote on HB 301 FINAL PASSAGE (#326)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB301-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HB43",
+   "title": "Increases the salary cap in the Teachers' Retirement System of Louisiana retire-rehire law for retirees employed as substitute classroom teachers (RE INCREASE FC SG EX)",
+   "role": "cosponsor",
+   "date": "2015-05-12",
+   "url": "https://legiscan.com/LA/bill/HB43/2015",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-05-11",
+     "motion": "House Vote on HB 43 FINAL PASSAGE (#269)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB43-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HB 39",
+   "title": "Provides relative to retirement contributions for employees of the city of Mandeville to the Municipal Employees' Retirement System (EN NO IMPACT APV)",
+   "role": null,
+   "date": "2015-05-11",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=15rs&b=HB39&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-05-11",
+     "motion": "House Vote on HB 39 FINAL PASSAGE (#286)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB39-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HB 9",
+   "title": "Provides relative to enrollment of judges and employees of the Local Tax Division of the Board of Tax Appeals in the Municipal Employees' Retirement System (EN INCREASE APV)",
+   "role": null,
+   "date": "2015-05-11",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=15rs&b=HB9&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-05-11",
+     "motion": "House Vote on HB 9 FINAL PASSAGE (#267)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB9-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HB 218",
+   "title": "Provides with respect to the net operating loss deduction for purposes of the corporate income tax (EN +$29,000,000 GF RV See Note)",
+   "role": null,
+   "date": "2015-05-07",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=15rs&b=HB218&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-05-07",
+     "motion": "House Vote on HB 218 FINAL PASSAGE (#245)",
+     "option": "no",
+     "result": "pass"
+    },
+    {
+     "date": "2015-05-07",
+     "motion": "House Vote on HB 218 FINAL PASSAGE (#245)",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB218-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HB 624",
+   "title": "Reduces the amount of certain corporate income tax exclusions and deductions (EN +$122,000,000 GF RV See Note)",
+   "role": null,
+   "date": "2015-05-07",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=15rs&b=HB624&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-05-07",
+     "motion": "House Vote on HB 624 FINAL PASSAGE (#258)",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB624-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HB 270",
+   "title": "Provides relative to filing of Medicaid claims (EN NO IMPACT See Note)",
+   "role": null,
+   "date": "2015-05-06",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=15rs&b=HB270&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-05-06",
+     "motion": "House Vote on HB 270 FINAL PASSAGE (#214)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB270-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HB 339",
+   "title": "Provides for the functions and responsibilities of the Coastal Protection and Restoration Authority relative to certain projects",
+   "role": null,
+   "date": "2015-05-06",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=15rs&b=HB339&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-05-06",
+     "motion": "House Vote on HB 339 FINAL PASSAGE (#219)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB339-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HB 352",
+   "title": "Relative to approval for land acquisition for integrated coastal protection projects by \"acquiring authorities\"",
+   "role": null,
+   "date": "2015-05-06",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=15rs&b=HB352&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-05-06",
+     "motion": "House Vote on HB 352 FINAL PASSAGE (#223)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB352-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HB 625",
+   "title": "Revises provisions of law relative to child in need of care proceedings, guardianship, and foster care",
+   "role": null,
+   "date": "2015-05-06",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=15rs&b=HB625&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-05-06",
+     "motion": "House Vote on HB 625 FINAL PASSAGE (#233)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB625-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HCR109",
+   "title": "Expresses condolences upon the death of Alphonse Jackson, Jr., former state representative and a founding member of the La. Legislative Black Caucus",
+   "role": "cosponsor",
+   "date": "2015-05-06",
+   "url": "https://legiscan.com/LA/bill/HCR109/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "LA-HCR109-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HR67",
+   "title": "Commends First Baptist Church School fifth grader Sutton Smith on being named Private School Elementary Student of the Year for the state of Louisiana",
+   "role": "cosponsor",
+   "date": "2015-05-06",
+   "url": "https://legiscan.com/LA/bill/HR67/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "LA-HR67-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HB 456",
+   "title": "Requires commercial mobile service providers and telecommunications carriers to disclose call location information to law enforcement agencies during emergency situations (RE1 NO IMPACT SD EX See Note)",
+   "role": null,
+   "date": "2015-05-05",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=15rs&b=HB456&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-05-05",
+     "motion": "House Vote on HB 456 FINAL PASSAGE (#188)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB456-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HR63",
+   "title": "Designates Tuesday, May 5, 2015, as AARP Louisiana Caregiver Day at the state capitol",
+   "role": "cosponsor",
+   "date": "2015-05-05",
+   "url": "https://legiscan.com/LA/bill/HR63/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "LA-HR63-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "SCR64",
+   "title": "Expresses condolences upon the death of Charles H. Grisbaum Jr. former legislator and retired Chief Judge of the Louisiana Fifth Circuit Court of Appeal.",
+   "role": "cosponsor",
+   "date": "2015-04-30",
+   "url": "https://legiscan.com/LA/bill/SCR64/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "LA-SCR64-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HB 44",
+   "title": "Requires employers who terminate participation in the Municipal Police Employees' Retirement System to pay the portion of the system's unfunded accrued liability attributable to the employer's participation in the system (EN NO IMPACT APV)",
+   "role": null,
+   "date": "2015-04-29",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=15rs&b=HB44&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-04-29",
+     "motion": "House Vote on HB 44 FINAL PASSAGE (#106)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB44-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HB 8",
+   "title": "Provides relative to the powers granted to the chief of police for the city of Crowley",
+   "role": null,
+   "date": "2015-04-29",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=15rs&b=HB8&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-04-29",
+     "motion": "House Vote on HB 8 FINAL PASSAGE (#102)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB8-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HB 381",
+   "title": "Exempts certain providers from licensure as behavioral health services providers",
+   "role": null,
+   "date": "2015-04-28",
+   "url": "http://www.legis.la.gov/legis/BillInfo.aspx?s=15rs&b=HB381&sbi=y",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-04-28",
+     "motion": "House Vote on HB 381 FINAL PASSAGE (#72)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB381-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HB495",
+   "title": "Requires the Joint Legislative Committee on Capital Outlay to approve line of credit recommendations for nonstate entity projects (EG NO IMPACT GF EX See Note)",
+   "role": "cosponsor",
+   "date": "2015-04-28",
+   "url": "https://legiscan.com/LA/bill/HB495/2015",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-04-28",
+     "motion": "House Vote on HB 495 FINAL PASSAGE (#81)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "LA-HB495-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HR40",
+   "title": "Commends Mr. Hebert B. Dixon, Sr. for his many years of dedicated public service",
+   "role": "cosponsor",
+   "date": "2015-04-28",
+   "url": "https://legiscan.com/LA/bill/HR40/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "LA-HR40-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "SCR58",
+   "title": "Expresses condolences upon the death of Vanessa M. Prejean, legislative human resources analyst.",
+   "role": "cosponsor",
+   "date": "2015-04-28",
+   "url": "https://legiscan.com/LA/bill/SCR58/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "LA-SCR58-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HCR60",
+   "title": "Expresses condolences upon the death of Staff Sergeant Thomas Florich",
+   "role": "cosponsor",
+   "date": "2015-04-27",
+   "url": "https://legiscan.com/LA/bill/HCR60/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "LA-HCR60-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HCR61",
+   "title": "Expresses condolences upon the death of Staff Sergeant Lance Bergeron",
+   "role": "cosponsor",
+   "date": "2015-04-27",
+   "url": "https://legiscan.com/LA/bill/HCR61/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "LA-HCR61-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HCR63",
+   "title": "Expresses condolences upon the death of Chief Warrant Officer 4 George David Strother",
+   "role": "cosponsor",
+   "date": "2015-04-27",
+   "url": "https://legiscan.com/LA/bill/HCR63/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "LA-HCR63-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "SCR51",
+   "title": "Commends James K. Elrod for 50 years of dynamic and innovative leadership as president of Willis-Knighton Health System.",
+   "role": "cosponsor",
+   "date": "2015-04-27",
+   "url": "https://legiscan.com/LA/bill/SCR51/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "LA-SCR51-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HR32",
+   "title": "Commends the Chalmette Refinery for 100 years of operation in St. Bernard Parish",
+   "role": "cosponsor",
+   "date": "2015-04-21",
+   "url": "https://legiscan.com/LA/bill/HR32/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "LA-HR32-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HCR22",
+   "title": "Commends our United States Armed Forces and recognizes May 2015 as Military Appreciation Month",
+   "role": "cosponsor",
+   "date": "2015-04-15",
+   "url": "https://legiscan.com/LA/bill/HCR22/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "LA-HCR22-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HCR36",
+   "title": "Recognizes Wednesday, May 13, 2015, as Liquefied Natural Gas Day at the state capitol",
+   "role": "cosponsor",
+   "date": "2015-04-15",
+   "url": "https://legiscan.com/LA/bill/HCR36/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "LA-HCR36-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HCR38",
+   "title": "Commends Xavier University President Norman Francis upon his retirement",
+   "role": "cosponsor",
+   "date": "2015-04-15",
+   "url": "https://legiscan.com/LA/bill/HCR38/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "LA-HCR38-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HCR40",
+   "title": "Commemorates the life of Kate Lemon, senior librarian with the David R. Poynter Legislative Research Library",
+   "role": "cosponsor",
+   "date": "2015-04-15",
+   "url": "https://legiscan.com/LA/bill/HCR40/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "LA-HCR40-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HCR46",
+   "title": "Expresses condolences upon the death of Colonel Gene C. Hazel",
+   "role": "cosponsor",
+   "date": "2015-04-15",
+   "url": "https://legiscan.com/LA/bill/HCR46/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "LA-HCR46-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HB672",
+   "title": "Provides relative to the development, review, and adoption of state content standards and related assessments for public school students (OR INCREASE GF EX See Note)",
+   "role": "cosponsor",
+   "date": "2015-04-03",
+   "url": "https://legiscan.com/LA/bill/HB672/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "LA-HB672-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HB707",
+   "title": "Creates the Marriage and Conscience Act",
+   "role": "sponsor",
+   "date": "2015-04-03",
+   "url": "https://legiscan.com/LA/bill/HB707/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "LA-HB707-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HB771",
+   "title": "Establishes an incentive program for development of new tourism infrastructure and assets in exchange for certain sales and use tax revenues (OR DECREASE GF RV See Note)",
+   "role": "sponsor",
+   "date": "2015-04-03",
+   "url": "https://legiscan.com/LA/bill/HB771/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "LA-HB771-2015"
+  },
+  {
+   "state": "LA",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HSR3",
+   "title": "Requests the House Ways and Means Committee to study the feasibility of establishing an incentive program for development of new tourism infrastructure and assets in exchange for certain sales and use tax collections",
+   "role": "sponsor",
+   "date": null,
+   "url": "https://legiscan.com/LA/bill/HSR3/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "LA-HSR3-2015"
+  }
+ ]
+}

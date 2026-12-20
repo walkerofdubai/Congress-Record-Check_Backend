@@ -71,9 +71,17 @@ test('no action: allegedly broken after 6 months in office while others acted; w
   const none=judge(promise,[],office,{today,activity:()=>12});
   assert.deepEqual([none.status,none.rule],['alleged','no-action']);assert.match(none.why,/other members of the Senate acted on it 12 times\. Nothing they said on it since is on file\./);
   assert.match(judge(promise,[],office,{today,activity:()=>3,spoke:'2024-05-01'}).why,/They last spoke on it on May 1, 2024\./);
-  // Nobody else in their chamber acted on it either: the records may have no bill on it then, so a reviewer decides.
+  // Rule A: nobody else in their chamber acted on it either, so it is not tested yet (it used to wait for a reviewer).
   const quiet=judge(promise,[],office,{today,activity:()=>0});
-  assert.deepEqual([quiet.status,quiet.rule],['unclear','no-record']);
+  assert.deepEqual([quiet.status,quiet.rule],['not-tested','no-record']);
+  // Rule B: no action after the promise, but 2+ bills joined this Congress on its side and none against: kept. Votes don't count.
+  const joined=[act('2025-06-10',0,'119-hr-18','c'),act('2025-06-10',0,'119-hr-3868','c')];
+  const p2={...promise,date:'2026-03-22'},o2={...office,from:'2025-01-03'};
+  assert.deepEqual([judge(p2,joined,o2,{today}).status,judge(p2,joined,o2,{today}).rule],['kept','joined-this-congress']);
+  assert.equal(judge(p2,[joined[0]],o2,{today,activity:()=>3}).status,'no-action'.replace('no-action','alleged'),'one bill is not enough');
+  assert.notEqual(judge(p2,[...joined,act('2025-07-01',1,'119-hr-9','c')],o2,{today,activity:()=>3}).rule,'joined-this-congress','a bill the other way blocks it');
+  assert.notEqual(judge(p2,[act('2025-06-10',0,'119-hr-18#H1','y'),act('2025-06-11',0,'119-hr-3868#H2','y')],o2,{today,activity:()=>3}).rule,'joined-this-congress','votes alone do not count');
+  assert.notEqual(judge(p2,[act('2023-06-10',0,'118-hr-18','c'),act('2023-06-11',0,'118-hr-3868','c')],o2,{today,activity:()=>3}).rule,'joined-this-congress','an earlier Congress does not count');
   const fresh=judge({date:'2026-08-01',qs:promise.qs},[],office,{today});
   assert.deepEqual([fresh.status,fresh.deadline],['no-action','2027-02-01']);
   assert.equal(judge({...promise,date:'2026-10-01'},[],{from:null,to:null,current:false,takes:true},{today}).status,'not-tested','a member-elect');
@@ -131,7 +139,8 @@ test('public/promises.json: every promise has a known status, a reason, a dated 
   const P=read('public/promises.json'),Q=new Set(read('public/questions.json').questions.map(q=>q.id));
   const R=read('public/research.json'),ids=new Set([...R.members,...R.cands,...(R.featured||[])].map(p=>p.id));
   // Since Nov. 26, 2026 every sitting senator and House member too: in short here, in full in public/promises/<id>.json.
-  const seats=new Set([...read('public/senate.json').senators,...read('public/house.json').members].map(p=>p.id));
+  // and every member-elect (their campaign promises wait, not tested, until they take office).
+  const seats=new Set([...read('public/senate.json').senators,...read('public/house.json').members,...(read('public/members-elect.json').members||[])].map(p=>p.id));
   assert.equal(P.graceMonths,GRACE_MONTHS);
   for(const [id,short] of Object.entries(P.people)){
     assert.ok(ids.has(id)||seats.has(id),`${id} has a profile or a seat`);
@@ -166,4 +175,13 @@ test('a basic profile\'s promise in short keeps what the grade needs and nothing
   const p={key:'tariffs@2026-02-23',qs:[['tariffs',1]],quote:'we will do everything we can to stop these odious tariffs',date:'2026-02-23',kind:'statement',status:'no-action',deadline:'2026-08-23',why:'x',acts:[[1]],before:[],url:'u'};
   assert.deepEqual(compactPromise(p),{key:'tariffs@2026-02-23',qs:[['tariffs',1]],status:'no-action',date:'2026-02-23',kind:'statement',deadline:'2026-08-23'});
   assert.equal(promiseStatus(compactPromise(p),'2026-11-26'),promiseStatus(p,'2026-11-26'));
+});
+
+test('a clear majority of bills its way is kept; a closer split waits for a reviewer',()=>{
+  const ways=(n,m)=>[...Array(n).keys()].map(i=>act(`2022-0${i+1}-01`,0,`118-s-${i+10}`)).concat([...Array(m).keys()].map(i=>act(`2021-0${i+1}-15`,1,`118-s-${i+50}`)));
+  const five=judge(promise,ways(5,1),office,{today});
+  assert.deepEqual([five.status,five.rule],['kept','clear-majority'],'5 of 6 bills its way');
+  assert.equal(judge(promise,ways(4,1),office,{today}).status,'unclear','4 bills is under the 5-bill minimum');
+  assert.equal(judge(promise,ways(5,2),office,{today}).status,'unclear','5 of 7 is 71%, under 80%');
+  assert.equal(judge(promise,[...ways(8,0),act('2023-01-01',1,'119-s-80'),act('2023-02-01',1,'119-s-81')],office,{today}).rule,'reversal','a reversal is still checked first');
 });

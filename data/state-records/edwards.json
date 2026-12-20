@@ -1,0 +1,5179 @@
+{
+ "about": "The state legislature bills this person sponsored or cosponsored, with their votes on them, from Open States and LegiScan as the local refresh collected them, and (with --legiscan, since Dec. 2, 2026) the other bills on the issue questions they voted on (role null), with the votes that decided them. Written by npm run state:export (scripts/export-state-records.mjs); matched to the alignment questions with npm run state:acts.",
+ "person": "edwards",
+ "name": "Chuck Edwards",
+ "built": "2026-12-17",
+ "counts": {
+  "bills": 260,
+  "votes": 278
+ },
+ "bills": [
+  {
+   "state": "NC",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "S101",
+   "title": "Require Cooperation with ICE 2.0",
+   "role": "sponsor",
+   "date": "2022-07-11",
+   "url": "https://legiscan.com/NC/bill/S101/2021",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-03-11",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2021-03-11",
+     "motion": "Amendment 2",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2021-03-11",
+     "motion": "Amendment 1",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2022-07-01",
+     "motion": "Motion 9 To Concur",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S101-2021"
+  },
+  {
+   "state": "NC",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "S435",
+   "title": "Terminations of States of Emergency",
+   "role": "sponsor",
+   "date": "2022-07-08",
+   "url": "https://legiscan.com/NC/bill/S435/2021",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-04-26",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S435-2021"
+  },
+  {
+   "state": "NC",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "S496",
+   "title": "DOI Omnibus Bill",
+   "role": "sponsor",
+   "date": "2022-07-07",
+   "url": "https://legiscan.com/NC/bill/S496/2021",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-05-11",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2022-06-15",
+     "motion": "Motion 9 To Concur",
+     "option": "no",
+     "result": "fail"
+    },
+    {
+     "date": "2022-06-29",
+     "motion": "Conference Rpt Motion 8 To Adopt",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S496-2021"
+  },
+  {
+   "state": "NC",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "S347",
+   "title": "Captive Insurance Amendments",
+   "role": "sponsor",
+   "date": "2022-06-14",
+   "url": "https://legiscan.com/NC/bill/S347/2021",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-05-04",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S347-2021"
+  },
+  {
+   "state": "NC",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "S914",
+   "title": "Buncombe County Occupancy Tax Modifications",
+   "role": "sponsor",
+   "date": "2022-05-31",
+   "url": "https://legiscan.com/NC/bill/S914/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S914-2021"
+  },
+  {
+   "state": "NC",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "S828",
+   "title": "Child Abuse - Positive Drug Test",
+   "role": "sponsor",
+   "date": "2022-05-26",
+   "url": "https://legiscan.com/NC/bill/S828/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S828-2021"
+  },
+  {
+   "state": "NC",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "S750",
+   "title": "Asheville Deannexation",
+   "role": "sponsor",
+   "date": "2022-05-18",
+   "url": "https://legiscan.com/NC/bill/S750/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S750-2021"
+  },
+  {
+   "state": "NC",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "S743",
+   "title": "Remove/Replace Voting Equipment Having Modems",
+   "role": "sponsor",
+   "date": "2022-01-27",
+   "url": "https://legiscan.com/NC/bill/S743/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S743-2021"
+  },
+  {
+   "state": "NC",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "S219",
+   "title": "Surveyor Lic.& Ed.Req's/Constr.Contract Rev's",
+   "role": "cosponsor",
+   "date": "2022-01-26",
+   "url": "https://legiscan.com/NC/bill/S219/2021",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-05-11",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2021-05-11",
+     "motion": "Amendment 1",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2021-11-29",
+     "motion": "Motion 9 To Concur",
+     "option": "no",
+     "result": "fail"
+    },
+    {
+     "date": "2022-01-19",
+     "motion": "Conference Rpt Motion 8 To Adopt",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S219-2021"
+  },
+  {
+   "state": "NC",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "S473",
+   "title": "Enhance Local Gov't Transparency",
+   "role": "sponsor",
+   "date": "2021-12-09",
+   "url": "https://legiscan.com/NC/bill/S473/2021",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-05-06",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2021-05-06",
+     "motion": "Amendment 1",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2021-11-29",
+     "motion": "Motion 9 To Concur",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S473-2021"
+  },
+  {
+   "state": "NC",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "S326",
+   "title": "Election Day Integrity Act",
+   "role": "cosponsor",
+   "date": "2021-12-02",
+   "url": "https://legiscan.com/NC/bill/S326/2021",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-06-16",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2021-06-16",
+     "motion": "Amendment 1",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S326-2021"
+  },
+  {
+   "state": "NC",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "S308",
+   "title": "Various Building Code Amend",
+   "role": "cosponsor",
+   "date": "2021-11-23",
+   "url": "https://legiscan.com/NC/bill/S308/2021",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-04-01",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2021-04-01",
+     "motion": "Amendment 1",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2021-11-02",
+     "motion": "Motion 9 To Concur",
+     "option": "no",
+     "result": "fail"
+    },
+    {
+     "date": "2021-11-16",
+     "motion": "Conference Rpt Motion 8 To Adopt",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S308-2021"
+  },
+  {
+   "state": "NC",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "S105",
+   "title": "2021 Appropriations Act",
+   "role": "cosponsor",
+   "date": "2021-11-18",
+   "url": "https://legiscan.com/NC/bill/S105/2021",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-06-24",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2021-06-24",
+     "motion": "Amendment 12 Motion 1 To Table",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2021-06-24",
+     "motion": "Amendment 11 Motion 1 To Table",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2021-06-24",
+     "motion": "Amendment 10 Motion 1 To Table",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2021-06-24",
+     "motion": "Amendment 9 Motion 1 To Table",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2021-06-24",
+     "motion": "Amendment 8 Motion 1 To Table",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2021-06-24",
+     "motion": "Amendment 7 Motion 1 To Table",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2021-06-24",
+     "motion": "Amendment 6 Motion 1 To Table",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2021-06-24",
+     "motion": "Amendment 5 Motion 1 To Table",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2021-06-24",
+     "motion": "Amendment 4",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2021-06-24",
+     "motion": "Amendment 3",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2021-06-24",
+     "motion": "Amendment 2",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2021-06-24",
+     "motion": "Amendment 1",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2021-06-25",
+     "motion": "Third Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2021-08-17",
+     "motion": "Second Reading For Concurrence",
+     "option": "no",
+     "result": "fail"
+    },
+    {
+     "date": "2021-11-16",
+     "motion": "Conference Rpt Second Reading For Adoption",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2021-11-17",
+     "motion": "Conference Rpt Third Reading For Adoption",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S105-2021"
+  },
+  {
+   "state": "NC",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "S 311",
+   "title": "No Waiting Period Under LGERS/VFDF Grants",
+   "role": null,
+   "date": "2021-11-02",
+   "url": "https://www.ncleg.gov/BillLookUp/2021/S311",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-11-02",
+     "motion": "Motion 9 To Concur",
+     "option": "no",
+     "result": "fail"
+    }
+   ],
+   "key": "NC-S311-2021"
+  },
+  {
+   "state": "NC",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "S360",
+   "title": "Prohibit Collusive Settlements by the AG",
+   "role": "cosponsor",
+   "date": "2021-09-27",
+   "url": "https://legiscan.com/NC/bill/S360/2021",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-04-27",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S360-2021"
+  },
+  {
+   "state": "NC",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "S257",
+   "title": "Medication Cost Transparency Act",
+   "role": "cosponsor",
+   "date": "2021-09-20",
+   "url": "https://legiscan.com/NC/bill/S257/2021",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-06-01",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2021-06-01",
+     "motion": "Amendment 1",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2021-08-19",
+     "motion": "Motion 9 To Concur",
+     "option": "no",
+     "result": "fail"
+    },
+    {
+     "date": "2021-09-08",
+     "motion": "Conference Rpt Motion 8 To Adopt",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S257-2021"
+  },
+  {
+   "state": "NC",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "S321",
+   "title": "Amend NC Controlled Substances Act",
+   "role": "sponsor",
+   "date": "2021-09-16",
+   "url": "https://legiscan.com/NC/bill/S321/2021",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-04-01",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2021-04-01",
+     "motion": "Amendment 1",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S321-2021"
+  },
+  {
+   "state": "NC",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "S389",
+   "title": "DEQ/DNCR Omnibus.-AB",
+   "role": "sponsor",
+   "date": "2021-09-16",
+   "url": "https://legiscan.com/NC/bill/S389/2021",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-04-22",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2021-09-08",
+     "motion": "Motion 9 To Concur",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S389-2021"
+  },
+  {
+   "state": "NC",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "S228",
+   "title": "Allow Employers to Offer EPO Benefit Plans",
+   "role": "sponsor",
+   "date": "2021-09-10",
+   "url": "https://legiscan.com/NC/bill/S228/2021",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-05-05",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2021-08-26",
+     "motion": "Motion 9 To Concur",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S228-2021"
+  },
+  {
+   "state": "NC",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "S693",
+   "title": "Expedite Child Safety and Permanency",
+   "role": "sponsor",
+   "date": "2021-09-01",
+   "url": "https://legiscan.com/NC/bill/S693/2021",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-05-11",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2021-08-24",
+     "motion": "Motion 9 To Concur",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S693-2021"
+  },
+  {
+   "state": "NC",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "S35",
+   "title": "Max 4-Yr Age Diff to Marry Under 18 Yrs",
+   "role": "cosponsor",
+   "date": "2021-08-26",
+   "url": "https://legiscan.com/NC/bill/S35/2021",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-05-12",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2021-05-12",
+     "motion": "Amendment 1",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2021-08-17",
+     "motion": "Motion 9 To Concur",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S35-2021"
+  },
+  {
+   "state": "NC",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "S 207",
+   "title": "Various Raise the Age Changes/JJAC Recs",
+   "role": null,
+   "date": "2021-08-24",
+   "url": "https://www.ncleg.gov/BillLookUp/2021/S207",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-08-24",
+     "motion": "Motion 9 To Concur",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S207-2021"
+  },
+  {
+   "state": "NC",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "S196",
+   "title": "GSC Sale of Property Amend/Delay Prosec Split",
+   "role": "sponsor",
+   "date": "2021-07-22",
+   "url": "https://legiscan.com/NC/bill/S196/2021",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-04-01",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2021-07-14",
+     "motion": "Motion 9 To Concur",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S196-2021"
+  },
+  {
+   "state": "NC",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "S198",
+   "title": "GSC Good Funds Settlement/Comm. Receivership",
+   "role": "sponsor",
+   "date": "2021-07-22",
+   "url": "https://legiscan.com/NC/bill/S198/2021",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-04-01",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2021-07-14",
+     "motion": "Motion 9 To Concur",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S198-2021"
+  },
+  {
+   "state": "NC",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "S197",
+   "title": "GSC Trusts & Estates Amendments",
+   "role": "sponsor",
+   "date": "2021-07-08",
+   "url": "https://legiscan.com/NC/bill/S197/2021",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-04-01",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S197-2021"
+  },
+  {
+   "state": "NC",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "S605",
+   "title": "North Carolina Farm Act of 2021",
+   "role": "sponsor",
+   "date": "2021-07-02",
+   "url": "https://legiscan.com/NC/bill/S605/2021",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-05-11",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2021-05-11",
+     "motion": "Amendment 1",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2021-06-29",
+     "motion": "Motion 9 To Concur",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S605-2021"
+  },
+  {
+   "state": "NC",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "S 594",
+   "title": "Medicaid Admin. Changes & Tech. Corrections",
+   "role": null,
+   "date": "2021-06-25",
+   "url": "https://www.ncleg.gov/BillLookUp/2021/S594",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-06-25",
+     "motion": "Motion 9 To Concur",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S594-2021"
+  },
+  {
+   "state": "NC",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "H 383",
+   "title": "Medicaid Modernized Hospital Assessments",
+   "role": null,
+   "date": "2021-06-15",
+   "url": "https://www.ncleg.gov/BillLookUp/2021/H383",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-06-15",
+     "motion": "Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-H383-2021"
+  },
+  {
+   "state": "NC",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "S 69",
+   "title": "DMV Licensing Requirements",
+   "role": null,
+   "date": "2021-05-17",
+   "url": "https://www.ncleg.gov/BillLookUp/2021/S69",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-05-17",
+     "motion": "Motion 9 To Concur",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S69-2021"
+  },
+  {
+   "state": "NC",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "S580",
+   "title": "Dental Practice Act Revisions/HIE Exemption",
+   "role": "sponsor",
+   "date": "2021-05-13",
+   "url": "https://legiscan.com/NC/bill/S580/2021",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-05-13",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S580-2021"
+  },
+  {
+   "state": "NC",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "S429",
+   "title": "Comm. Receivership and Real Property Amends",
+   "role": "sponsor",
+   "date": "2021-05-12",
+   "url": "https://legiscan.com/NC/bill/S429/2021",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-05-11",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S429-2021"
+  },
+  {
+   "state": "NC",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "S113",
+   "title": "Modify Termination of Parental Rights Appeals",
+   "role": "cosponsor",
+   "date": "2021-05-07",
+   "url": "https://legiscan.com/NC/bill/S113/2021",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-03-09",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2021-03-09",
+     "motion": "Amendment 1",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2021-04-27",
+     "motion": "Motion 9 To Concur",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S113-2021"
+  },
+  {
+   "state": "NC",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "S717",
+   "title": "Taxpayer Bill of Rights",
+   "role": "cosponsor",
+   "date": "2021-04-15",
+   "url": "https://legiscan.com/NC/bill/S717/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S717-2021"
+  },
+  {
+   "state": "NC",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "S387",
+   "title": "Excellent Public Schools Act of 2021",
+   "role": "cosponsor",
+   "date": "2021-04-09",
+   "url": "https://legiscan.com/NC/bill/S387/2021",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-03-31",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2021-03-31",
+     "motion": "Amendment 1",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S387-2021"
+  },
+  {
+   "state": "NC",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "S678",
+   "title": "Confidentiality/GA Information Requests",
+   "role": "sponsor",
+   "date": "2021-04-07",
+   "url": "https://legiscan.com/NC/bill/S678/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S678-2021"
+  },
+  {
+   "state": "NC",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "S685",
+   "title": "Personal Privacy Protection Act",
+   "role": "sponsor",
+   "date": "2021-04-07",
+   "url": "https://legiscan.com/NC/bill/S685/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S685-2021"
+  },
+  {
+   "state": "NC",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "S700",
+   "title": "Balanced Political Discussion in Classrooms",
+   "role": "sponsor",
+   "date": "2021-04-07",
+   "url": "https://legiscan.com/NC/bill/S700/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S700-2021"
+  },
+  {
+   "state": "NC",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "S703",
+   "title": "Strengthen Child Fatality Prevention System",
+   "role": "sponsor",
+   "date": "2021-04-07",
+   "url": "https://legiscan.com/NC/bill/S703/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S703-2021"
+  },
+  {
+   "state": "NC",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "S715",
+   "title": "Hospitality Business Assistance",
+   "role": "sponsor",
+   "date": "2021-04-07",
+   "url": "https://legiscan.com/NC/bill/S715/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S715-2021"
+  },
+  {
+   "state": "NC",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "S583",
+   "title": "Standard Deduction; Late Penalties; SALT Cap",
+   "role": "sponsor",
+   "date": "2021-04-06",
+   "url": "https://legiscan.com/NC/bill/S583/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S583-2021"
+  },
+  {
+   "state": "NC",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "S607",
+   "title": "Substance Use Disorder Safety Act",
+   "role": "sponsor",
+   "date": "2021-04-06",
+   "url": "https://legiscan.com/NC/bill/S607/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S607-2021"
+  },
+  {
+   "state": "NC",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "S630",
+   "title": "Improve Boating Safety",
+   "role": "sponsor",
+   "date": "2021-04-06",
+   "url": "https://legiscan.com/NC/bill/S630/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S630-2021"
+  },
+  {
+   "state": "NC",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "S514",
+   "title": "Youth Health Protection Act",
+   "role": "cosponsor",
+   "date": "2021-04-05",
+   "url": "https://legiscan.com/NC/bill/S514/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S514-2021"
+  },
+  {
+   "state": "NC",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "S515",
+   "title": "Health Care Heroes Conscience Protection Act",
+   "role": "cosponsor",
+   "date": "2021-04-05",
+   "url": "https://legiscan.com/NC/bill/S515/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S515-2021"
+  },
+  {
+   "state": "NC",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "S517",
+   "title": "Innovative Statewide Broadband Infrastructure",
+   "role": "cosponsor",
+   "date": "2021-04-05",
+   "url": "https://legiscan.com/NC/bill/S517/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S517-2021"
+  },
+  {
+   "state": "NC",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "S518",
+   "title": "Protecting and Supporting NC's Children",
+   "role": "sponsor",
+   "date": "2021-04-05",
+   "url": "https://legiscan.com/NC/bill/S518/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S518-2021"
+  },
+  {
+   "state": "NC",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "S543",
+   "title": "Establish Key Indicators/Internal Audits",
+   "role": "sponsor",
+   "date": "2021-04-05",
+   "url": "https://legiscan.com/NC/bill/S543/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S543-2021"
+  },
+  {
+   "state": "NC",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "S544",
+   "title": "2021 Water Safety Act",
+   "role": "sponsor",
+   "date": "2021-04-05",
+   "url": "https://legiscan.com/NC/bill/S544/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S544-2021"
+  },
+  {
+   "state": "NC",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "S545",
+   "title": "Universal Licensure Recognition Act",
+   "role": "sponsor",
+   "date": "2021-04-05",
+   "url": "https://legiscan.com/NC/bill/S545/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S545-2021"
+  },
+  {
+   "state": "NC",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "S464",
+   "title": "Smart Start Funds",
+   "role": "cosponsor",
+   "date": "2021-04-01",
+   "url": "https://legiscan.com/NC/bill/S464/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S464-2021"
+  },
+  {
+   "state": "NC",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "S472",
+   "title": "Expand Occup. Cancer Benefits/Firefighters",
+   "role": "cosponsor",
+   "date": "2021-04-01",
+   "url": "https://legiscan.com/NC/bill/S472/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S472-2021"
+  },
+  {
+   "state": "NC",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "S491",
+   "title": "Create an Additional 5-Tier System",
+   "role": "sponsor",
+   "date": "2021-04-01",
+   "url": "https://legiscan.com/NC/bill/S491/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S491-2021"
+  },
+  {
+   "state": "NC",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "S495",
+   "title": "CCRC Sales Tax Modifications",
+   "role": "sponsor",
+   "date": "2021-04-01",
+   "url": "https://legiscan.com/NC/bill/S495/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S495-2021"
+  },
+  {
+   "state": "NC",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "S423",
+   "title": "Housing Finance Agency/PED Study",
+   "role": "sponsor",
+   "date": "2021-03-31",
+   "url": "https://legiscan.com/NC/bill/S423/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S423-2021"
+  },
+  {
+   "state": "NC",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "S431",
+   "title": "Permanent DV Protective Orders",
+   "role": "sponsor",
+   "date": "2021-03-31",
+   "url": "https://legiscan.com/NC/bill/S431/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S431-2021"
+  },
+  {
+   "state": "NC",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "S432",
+   "title": "Modify EDPNC Legal Obligations",
+   "role": "sponsor",
+   "date": "2021-03-31",
+   "url": "https://legiscan.com/NC/bill/S432/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S432-2021"
+  },
+  {
+   "state": "NC",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "S114",
+   "title": "DES COVID Modifications and Technical Changes",
+   "role": "sponsor",
+   "date": "2021-03-30",
+   "url": "https://legiscan.com/NC/bill/S114/2021",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-03-09",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2021-03-10",
+     "motion": "Third Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2021-03-30",
+     "motion": "Motion 9 To Concur",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S114-2021"
+  },
+  {
+   "state": "NC",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "S224",
+   "title": "San. Dist. Amendment/Property Transfer",
+   "role": "cosponsor",
+   "date": "2021-03-30",
+   "url": "https://legiscan.com/NC/bill/S224/2021",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-03-25",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S224-2021"
+  },
+  {
+   "state": "NC",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "S395",
+   "title": "DOT & Council of Internal Audit/PED Study",
+   "role": "sponsor",
+   "date": "2021-03-30",
+   "url": "https://legiscan.com/NC/bill/S395/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S395-2021"
+  },
+  {
+   "state": "NC",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "S406",
+   "title": "Education Funding Transparency",
+   "role": "sponsor",
+   "date": "2021-03-30",
+   "url": "https://legiscan.com/NC/bill/S406/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S406-2021"
+  },
+  {
+   "state": "NC",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "S414",
+   "title": "Compact for Balanced Budget",
+   "role": "sponsor",
+   "date": "2021-03-30",
+   "url": "https://legiscan.com/NC/bill/S414/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S414-2021"
+  },
+  {
+   "state": "NC",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "S377",
+   "title": "Remove Foreign Citizens from Voting Rolls",
+   "role": "cosponsor",
+   "date": "2021-03-29",
+   "url": "https://legiscan.com/NC/bill/S377/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S377-2021"
+  },
+  {
+   "state": "NC",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "S378",
+   "title": "Eminent Domain",
+   "role": "sponsor",
+   "date": "2021-03-29",
+   "url": "https://legiscan.com/NC/bill/S378/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S378-2021"
+  },
+  {
+   "state": "NC",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "S355",
+   "title": "Government Transparency Act of 2021",
+   "role": "cosponsor",
+   "date": "2021-03-25",
+   "url": "https://legiscan.com/NC/bill/S355/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S355-2021"
+  },
+  {
+   "state": "NC",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "S365",
+   "title": "Open Venues for Receptions and Parties",
+   "role": "cosponsor",
+   "date": "2021-03-25",
+   "url": "https://legiscan.com/NC/bill/S365/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S365-2021"
+  },
+  {
+   "state": "NC",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "S344",
+   "title": "Funds/Workforce Development Hospitality",
+   "role": "sponsor",
+   "date": "2021-03-24",
+   "url": "https://legiscan.com/NC/bill/S344/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S344-2021"
+  },
+  {
+   "state": "NC",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "S349",
+   "title": "Increase Housing Opportunities",
+   "role": "sponsor",
+   "date": "2021-03-24",
+   "url": "https://legiscan.com/NC/bill/S349/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S349-2021"
+  },
+  {
+   "state": "NC",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "S337",
+   "title": "Tax Relief and Recovery Act",
+   "role": "cosponsor",
+   "date": "2021-03-23",
+   "url": "https://legiscan.com/NC/bill/S337/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S337-2021"
+  },
+  {
+   "state": "NC",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "S312",
+   "title": "Clarify Emergency Powers",
+   "role": "sponsor",
+   "date": "2021-03-16",
+   "url": "https://legiscan.com/NC/bill/S312/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S312-2021"
+  },
+  {
+   "state": "NC",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "S297",
+   "title": "Homeschool Tax Credit",
+   "role": "sponsor",
+   "date": "2021-03-15",
+   "url": "https://legiscan.com/NC/bill/S297/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S297-2021"
+  },
+  {
+   "state": "NC",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "S220",
+   "title": "The Reopen Our Schools Act of 2021",
+   "role": "cosponsor",
+   "date": "2021-03-11",
+   "url": "https://legiscan.com/NC/bill/S220/2021",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-03-10",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S220-2021"
+  },
+  {
+   "state": "NC",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "S249",
+   "title": "The SAVE Act",
+   "role": "cosponsor",
+   "date": "2021-03-11",
+   "url": "https://legiscan.com/NC/bill/S249/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S249-2021"
+  },
+  {
+   "state": "NC",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "S271",
+   "title": "Rate-Making Legislation",
+   "role": "cosponsor",
+   "date": "2021-03-11",
+   "url": "https://legiscan.com/NC/bill/S271/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S271-2021"
+  },
+  {
+   "state": "NC",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "S200",
+   "title": "CPS Intake Screening/PED Study",
+   "role": "sponsor",
+   "date": "2021-03-08",
+   "url": "https://legiscan.com/NC/bill/S200/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S200-2021"
+  },
+  {
+   "state": "NC",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "S186",
+   "title": "Strengthening DWI Laws",
+   "role": "sponsor",
+   "date": "2021-03-04",
+   "url": "https://legiscan.com/NC/bill/S186/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S186-2021"
+  },
+  {
+   "state": "NC",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "S37",
+   "title": "In-Person Learning Choice for Families",
+   "role": "cosponsor",
+   "date": "2021-02-26",
+   "url": "https://legiscan.com/NC/bill/S37/2021",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-02-04",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2021-02-04",
+     "motion": "Amendment 5 Motion 1 To Table",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2021-02-04",
+     "motion": "Amendment 4 Motion 1 To Table",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2021-02-04",
+     "motion": "Amendment 3 Motion 1 To Table",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2021-02-04",
+     "motion": "Amendment 2 Substitute Amendment",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2021-02-09",
+     "motion": "Third Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2021-02-11",
+     "motion": "Motion 9 To Concur",
+     "option": "no",
+     "result": "fail"
+    },
+    {
+     "date": "2021-02-16",
+     "motion": "Conference Rpt Motion 8 To Adopt",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2021-03-01",
+     "motion": "Motion 11 Veto Override",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S37-2021"
+  },
+  {
+   "state": "NC",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "S130",
+   "title": "UNC Building Reserves/Certain Projects",
+   "role": "sponsor",
+   "date": "2021-02-23",
+   "url": "https://legiscan.com/NC/bill/S130/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S130-2021"
+  },
+  {
+   "state": "NC",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "S134",
+   "title": "Concealed Carry/Emergency Medical Personnel",
+   "role": "cosponsor",
+   "date": "2021-02-23",
+   "url": "https://legiscan.com/NC/bill/S134/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S134-2021"
+  },
+  {
+   "state": "NC",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "S106",
+   "title": "2021 Appropriations Act",
+   "role": "cosponsor",
+   "date": "2021-02-17",
+   "url": "https://legiscan.com/NC/bill/S106/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S106-2021"
+  },
+  {
+   "state": "NC",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "S107",
+   "title": "2021 Appropriations Act",
+   "role": "cosponsor",
+   "date": "2021-02-17",
+   "url": "https://legiscan.com/NC/bill/S107/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S107-2021"
+  },
+  {
+   "state": "NC",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "S54",
+   "title": "Confirm Governor's Appts/Mining Commission",
+   "role": "sponsor",
+   "date": "2021-02-17",
+   "url": "https://legiscan.com/NC/bill/S54/2021",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-02-11",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S54-2021"
+  },
+  {
+   "state": "NC",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "S104",
+   "title": "Align PPP Tax Treatment to Federal Treatment",
+   "role": "sponsor",
+   "date": "2021-02-16",
+   "url": "https://legiscan.com/NC/bill/S104/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S104-2021"
+  },
+  {
+   "state": "NC",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "S100",
+   "title": "Police Funding Protection Act",
+   "role": "sponsor",
+   "date": "2021-02-15",
+   "url": "https://legiscan.com/NC/bill/S100/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S100-2021"
+  },
+  {
+   "state": "NC",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "S93",
+   "title": "Assisting NC Families in Crisis",
+   "role": "cosponsor",
+   "date": "2021-02-15",
+   "url": "https://legiscan.com/NC/bill/S93/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S93-2021"
+  },
+  {
+   "state": "NC",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "S96",
+   "title": "Local LEO Weapon Purchase",
+   "role": "cosponsor",
+   "date": "2021-02-15",
+   "url": "https://legiscan.com/NC/bill/S96/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S96-2021"
+  },
+  {
+   "state": "NC",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "S55",
+   "title": "Confirm Reid Wilson/Sec. N & CR",
+   "role": "sponsor",
+   "date": "2021-02-11",
+   "url": "https://legiscan.com/NC/bill/S55/2021",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-02-11",
+     "motion": "Motion 8 To Adopt",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2021-02-11",
+     "motion": "Amendment 1",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S55-2021"
+  },
+  {
+   "state": "NC",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "S88",
+   "title": "NC FAST Child Welfare Case Mgmt./PED Study",
+   "role": "cosponsor",
+   "date": "2021-02-11",
+   "url": "https://legiscan.com/NC/bill/S88/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S88-2021"
+  },
+  {
+   "state": "NC",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "S89",
+   "title": "Regional Supervision/Reforms/CWBTC Recs",
+   "role": "cosponsor",
+   "date": "2021-02-11",
+   "url": "https://legiscan.com/NC/bill/S89/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S89-2021"
+  },
+  {
+   "state": "NC",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "S90",
+   "title": "Social Services Reform/CWBTC Recs",
+   "role": "cosponsor",
+   "date": "2021-02-11",
+   "url": "https://legiscan.com/NC/bill/S90/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S90-2021"
+  },
+  {
+   "state": "NC",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "S36",
+   "title": "2020 COVID Relief Bill Modifications",
+   "role": "cosponsor",
+   "date": "2021-02-10",
+   "url": "https://legiscan.com/NC/bill/S36/2021",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-02-03",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2021-02-03",
+     "motion": "Amendment 1",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S36-2021"
+  },
+  {
+   "state": "NC",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "S62",
+   "title": "Volunteer Fire Department Preservation Act",
+   "role": "cosponsor",
+   "date": "2021-02-08",
+   "url": "https://legiscan.com/NC/bill/S62/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S62-2021"
+  },
+  {
+   "state": "NC",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "S10",
+   "title": "Add Member to NC Training Standards Commiss",
+   "role": "cosponsor",
+   "date": "2021-01-27",
+   "url": "https://legiscan.com/NC/bill/S10/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S10-2021"
+  },
+  {
+   "state": "NC",
+   "session": "2021-2022 Session",
+   "year": "2021",
+   "identifier": "S6",
+   "title": "48th Senatorial District Local Act-1",
+   "role": "sponsor",
+   "date": "2021-01-27",
+   "url": "https://legiscan.com/NC/bill/S6/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S6-2021"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S599",
+   "title": "Open Skating Rinks/Bowling Alleys",
+   "role": "sponsor",
+   "date": "2020-07-02",
+   "url": "https://legiscan.com/NC/bill/S599/2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-05-07",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2020-06-18",
+     "motion": "Motion 9 To Concur",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2020-07-08",
+     "motion": "Motion 11 Veto Override",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S599-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S808",
+   "title": "Medicaid Funding Act",
+   "role": "cosponsor",
+   "date": "2020-07-02",
+   "url": "https://legiscan.com/NC/bill/S808/2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2020-06-16",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2020-06-16",
+     "motion": "Amendment 1",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2020-06-17",
+     "motion": "Third Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2020-06-25",
+     "motion": "Motion 9 To Concur",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S808-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S212",
+   "title": "Capital Appropriations/R&R/DIT/Cybersecurity",
+   "role": "cosponsor",
+   "date": "2020-07-01",
+   "url": "https://legiscan.com/NC/bill/S212/2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-05-02",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-07-15",
+     "motion": "Motion 9 To Concur",
+     "option": "no",
+     "result": "fail"
+    },
+    {
+     "date": "2020-06-26",
+     "motion": "Conference Rpt Motion 8 To Adopt",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S212-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S361",
+   "title": "Healthy NC",
+   "role": "cosponsor",
+   "date": "2020-07-01",
+   "url": "https://legiscan.com/NC/bill/S361/2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-06-26",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-06-26",
+     "motion": "Amendment 2",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-06-26",
+     "motion": "Amendment 1",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-08-20",
+     "motion": "Motion 9 To Concur",
+     "option": "no",
+     "result": "fail"
+    },
+    {
+     "date": "2020-06-26",
+     "motion": "Conference Rpt Motion 8 To Adopt",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S361-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S782",
+   "title": "Merchandise Sales Limit/Meck Dist Ct",
+   "role": "sponsor",
+   "date": "2020-07-01",
+   "url": "https://legiscan.com/NC/bill/S782/2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2020-06-23",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2020-06-23",
+     "motion": "Amendment 1",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2020-06-25",
+     "motion": "Motion 9 To Concur",
+     "option": "no",
+     "result": "fail"
+    },
+    {
+     "date": "2020-06-26",
+     "motion": "Conference Rpt Motion 8 To Adopt",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S782-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S813",
+   "title": "UNC Building Reserve/Certain Project/FY 20-21",
+   "role": "cosponsor",
+   "date": "2020-07-01",
+   "url": "https://legiscan.com/NC/bill/S813/2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2020-06-16",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S813-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S816",
+   "title": "CC Funds/CIHS Funds/CR Funds and Offsets",
+   "role": "cosponsor",
+   "date": "2020-07-01",
+   "url": "https://legiscan.com/NC/bill/S816/2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2020-06-08",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2020-06-16",
+     "motion": "Motion 9 To Concur",
+     "option": "no",
+     "result": "fail"
+    },
+    {
+     "date": "2020-06-23",
+     "motion": "Conference Rpt Motion 8 To Adopt",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S816-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S817",
+   "title": "Funds for UNC Enrollment Growth/FY 2020-2021",
+   "role": "cosponsor",
+   "date": "2020-07-01",
+   "url": "https://legiscan.com/NC/bill/S817/2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2020-06-16",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S817-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S719",
+   "title": "Retirement Tech./Protect./& Other Changes",
+   "role": "sponsor",
+   "date": "2020-06-26",
+   "url": "https://legiscan.com/NC/bill/S719/2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2020-05-27",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2020-06-16",
+     "motion": "Motion 9 To Concur",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S719-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S811",
+   "title": "Connect NC Park Facilities Operating Reserves",
+   "role": "cosponsor",
+   "date": "2020-06-26",
+   "url": "https://legiscan.com/NC/bill/S811/2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2020-06-08",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S811-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S812",
+   "title": "Agricultural Sciences Center Funds",
+   "role": "cosponsor",
+   "date": "2020-06-26",
+   "url": "https://legiscan.com/NC/bill/S812/2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2020-06-08",
+     "motion": "Amendment 1",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2020-06-08",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S812-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S814",
+   "title": "NC Promise Tuition Plan Funds",
+   "role": "cosponsor",
+   "date": "2020-06-26",
+   "url": "https://legiscan.com/NC/bill/S814/2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2020-06-08",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S814-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S818",
+   "title": "Compensation of Certain School Employees",
+   "role": "cosponsor",
+   "date": "2020-06-26",
+   "url": "https://legiscan.com/NC/bill/S818/2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2020-06-15",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2020-06-15",
+     "motion": "Amendment 2 Motion 1 To Table",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2020-06-15",
+     "motion": "Amendment 1",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S818-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S 739",
+   "title": "Personal Delivery Device/PDD/Delivery Robots",
+   "role": null,
+   "date": "2020-06-25",
+   "url": "https://www.ncleg.gov/BillLookUp/2019/S739",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2020-06-25",
+     "motion": "Motion 9 To Concur",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S739-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "H 918",
+   "title": "Expedite Permanency/DHHS Report SNAP/TANF",
+   "role": null,
+   "date": "2020-06-24",
+   "url": "https://www.ncleg.gov/BillLookUp/2019/H918",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2020-06-24",
+     "motion": "Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-H918-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S708",
+   "title": "CPS Intake Screening/PED Recommendations",
+   "role": "sponsor",
+   "date": "2020-06-19",
+   "url": "https://legiscan.com/NC/bill/S708/2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2020-06-19",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2020-06-19",
+     "motion": "Amendment 1",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S708-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S720",
+   "title": "GSC Conforming Amends./2019 Land-Use Changes",
+   "role": "sponsor",
+   "date": "2020-06-19",
+   "url": "https://legiscan.com/NC/bill/S720/2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2020-06-01",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S720-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S729",
+   "title": "GSC Modernize Partition Laws",
+   "role": "sponsor",
+   "date": "2020-06-19",
+   "url": "https://legiscan.com/NC/bill/S729/2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2020-06-01",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S729-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S801",
+   "title": "Military Presence Stabilization Fund/Funding",
+   "role": "cosponsor",
+   "date": "2020-06-19",
+   "url": "https://legiscan.com/NC/bill/S801/2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2020-06-02",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S801-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S806",
+   "title": "Capital Appropriation - Western Carolina Univ",
+   "role": "cosponsor",
+   "date": "2020-06-19",
+   "url": "https://legiscan.com/NC/bill/S806/2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2020-06-02",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S806-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S803",
+   "title": "Capital Appropriation - Repairs & Renovations",
+   "role": "cosponsor",
+   "date": "2020-06-15",
+   "url": "https://legiscan.com/NC/bill/S803/2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2020-06-15",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2020-06-15",
+     "motion": "Amendment 1",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S803-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S805",
+   "title": "Coronavirus Relief Funds/Create Offsets",
+   "role": "cosponsor",
+   "date": "2020-06-15",
+   "url": "https://legiscan.com/NC/bill/S805/2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2020-06-15",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S805-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S315",
+   "title": "North Carolina Farm Act of 2019-20",
+   "role": "cosponsor",
+   "date": "2020-06-12",
+   "url": "https://legiscan.com/NC/bill/S315/2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-06-17",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-06-17",
+     "motion": "Amendment 3",
+     "option": "no",
+     "result": "fail"
+    },
+    {
+     "date": "2019-06-17",
+     "motion": "Amendment 2 Motion 1 To Table",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-06-17",
+     "motion": "Motion 11 Divide Question",
+     "option": "no",
+     "result": "fail"
+    },
+    {
+     "date": "2019-06-17",
+     "motion": "Amendment 1",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-10-01",
+     "motion": "Motion 9 To Concur",
+     "option": "no",
+     "result": "fail"
+    },
+    {
+     "date": "2019-10-28",
+     "motion": "Conference Rpt Motion 8 To Adopt",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2020-06-04",
+     "motion": "Conference Rpt Motion 8 To Adopt",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S315-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S390",
+   "title": "DuPont State Forest-Financial Study",
+   "role": "sponsor",
+   "date": "2020-06-12",
+   "url": "https://legiscan.com/NC/bill/S390/2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-04-17",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2020-06-08",
+     "motion": "Motion 9 To Concur",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S390-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S267",
+   "title": "Buncombe 1/4 Cent Sales Tax Use Restriction",
+   "role": "sponsor",
+   "date": "2020-06-08",
+   "url": "https://legiscan.com/NC/bill/S267/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S267-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S717",
+   "title": "PED/Military Occupational Licensure",
+   "role": "cosponsor",
+   "date": "2020-06-01",
+   "url": "https://legiscan.com/NC/bill/S717/2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2020-06-01",
+     "motion": "Amendment 1",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2020-06-01",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2020-06-02",
+     "motion": "Amendment 2",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2020-06-02",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S717-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S800",
+   "title": "Law Enforcement & Teacher Protection Act",
+   "role": "cosponsor",
+   "date": "2020-05-19",
+   "url": "https://legiscan.com/NC/bill/S800/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S800-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S802",
+   "title": "Capital Appropriation - Data Centers/DIT",
+   "role": "cosponsor",
+   "date": "2020-05-19",
+   "url": "https://legiscan.com/NC/bill/S802/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S802-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S804",
+   "title": "Capital Appropriation - Dix Relocation",
+   "role": "cosponsor",
+   "date": "2020-05-19",
+   "url": "https://legiscan.com/NC/bill/S804/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S804-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S807",
+   "title": "Savings Reserve/Additional Funding",
+   "role": "cosponsor",
+   "date": "2020-05-19",
+   "url": "https://legiscan.com/NC/bill/S807/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S807-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S809",
+   "title": "Salary-Related Contrib/Debt Service Funds",
+   "role": "cosponsor",
+   "date": "2020-05-19",
+   "url": "https://legiscan.com/NC/bill/S809/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S809-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S810",
+   "title": "Water/Wastewater Public Enterprise Reform",
+   "role": "cosponsor",
+   "date": "2020-05-19",
+   "url": "https://legiscan.com/NC/bill/S810/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S810-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S815",
+   "title": "Funds for NCSSM-Morganton Campus/FY 2020-2021",
+   "role": "cosponsor",
+   "date": "2020-05-19",
+   "url": "https://legiscan.com/NC/bill/S815/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S815-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S762",
+   "title": "Clarify Motor Vehicle Cause of Death",
+   "role": "sponsor",
+   "date": "2020-05-14",
+   "url": "https://legiscan.com/NC/bill/S762/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S762-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S773",
+   "title": "Universal License Recognition Act",
+   "role": "sponsor",
+   "date": "2020-05-14",
+   "url": "https://legiscan.com/NC/bill/S773/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S773-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S710",
+   "title": "Strengthening DWI Laws",
+   "role": "sponsor",
+   "date": "2020-05-05",
+   "url": "https://legiscan.com/NC/bill/S710/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S710-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S712",
+   "title": "NC Freedom to Work Act",
+   "role": "cosponsor",
+   "date": "2020-05-05",
+   "url": "https://legiscan.com/NC/bill/S712/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S712-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S704",
+   "title": "COVID-19 Recovery Act",
+   "role": "sponsor",
+   "date": "2020-05-04",
+   "url": "https://legiscan.com/NC/bill/S704/2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2020-04-29",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2020-04-29",
+     "motion": "Amendment 7",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2020-04-29",
+     "motion": "Amendment 6",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2020-04-29",
+     "motion": "Amendment 5",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2020-04-29",
+     "motion": "Amendment 4",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2020-04-29",
+     "motion": "Amendment 3",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2020-04-29",
+     "motion": "Amendment 1",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2020-05-02",
+     "motion": "Motion 9 To Concur",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S704-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S705",
+   "title": "Buncombe County Job Recovery Act",
+   "role": "sponsor",
+   "date": "2020-04-28",
+   "url": "https://legiscan.com/NC/bill/S705/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S705-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S356",
+   "title": "DOT Cash and Accountability",
+   "role": "cosponsor",
+   "date": "2019-11-18",
+   "url": "https://legiscan.com/NC/bill/S356/2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-04-18",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-08-06",
+     "motion": "Motion 9 To Concur",
+     "option": "absent",
+     "result": "fail"
+    },
+    {
+     "date": "2019-11-14",
+     "motion": "Conference Rpt Motion 8 To Adopt",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S356-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S354",
+   "title": "Strengthening Educators' Pay Act",
+   "role": "sponsor",
+   "date": "2019-11-08",
+   "url": "https://legiscan.com/NC/bill/S354/2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-05-08",
+     "motion": "Second Reading",
+     "option": "absent",
+     "result": "pass"
+    },
+    {
+     "date": "2019-07-15",
+     "motion": "Motion 9 To Concur",
+     "option": "no",
+     "result": "fail"
+    },
+    {
+     "date": "2019-10-31",
+     "motion": "Conference Rpt Motion 8 To Adopt",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2020-01-14",
+     "motion": "Motion 11 Veto Override",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S354-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S250",
+   "title": "Remove Foreign Citizens from Voting Rolls",
+   "role": "cosponsor",
+   "date": "2019-11-06",
+   "url": "https://legiscan.com/NC/bill/S250/2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-04-10",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-04-10",
+     "motion": "Amendment 1",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-10-08",
+     "motion": "Motion 9 To Concur",
+     "option": "no",
+     "result": "fail"
+    },
+    {
+     "date": "2019-10-30",
+     "motion": "Conference Rpt Motion 8 To Adopt",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S250-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S 118",
+   "title": "Prison Safety/TANF State Plan/Clarifications",
+   "role": null,
+   "date": "2019-09-12",
+   "url": "https://www.ncleg.gov/BillLookUp/2019/S118",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-09-12",
+     "motion": "Motion 9 To Concur",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S118-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S 683",
+   "title": "Combat Absentee Ballot Fraud",
+   "role": null,
+   "date": "2019-09-11",
+   "url": "https://www.ncleg.gov/BillLookUp/2019/S683",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-07-09",
+     "motion": "Third Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-09-11",
+     "motion": "Motion 9 To Concur",
+     "option": "no",
+     "result": "fail"
+    }
+   ],
+   "key": "NC-S683-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S621",
+   "title": "Testing Reduction Act of 2019",
+   "role": "cosponsor",
+   "date": "2019-09-04",
+   "url": "https://legiscan.com/NC/bill/S621/2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-04-29",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-07-15",
+     "motion": "Motion 9 To Concur",
+     "option": "no",
+     "result": "fail"
+    },
+    {
+     "date": "2019-08-26",
+     "motion": "Conference Rpt Motion 8 To Adopt",
+     "option": "absent",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S621-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "H 555",
+   "title": "Medicaid Transformation Implementation",
+   "role": null,
+   "date": "2019-08-27",
+   "url": "https://www.ncleg.gov/BillLookUp/2019/H555",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-08-27",
+     "motion": "Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-H555-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S86",
+   "title": "Small Business Health Care Act",
+   "role": "sponsor",
+   "date": "2019-08-26",
+   "url": "https://legiscan.com/NC/bill/S86/2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-03-13",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-03-13",
+     "motion": "Amendment 3 Motion 1 To Table",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-03-13",
+     "motion": "Amendment 2 Motion 1 To Table",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-03-13",
+     "motion": "Amendment 1 Motion 1 To Table",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-03-14",
+     "motion": "Third Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-08-13",
+     "motion": "Motion 9 To Concur",
+     "option": "absent",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S86-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S438",
+   "title": "Excellent Public Schools Act of 2019",
+   "role": "cosponsor",
+   "date": "2019-08-23",
+   "url": "https://legiscan.com/NC/bill/S438/2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-05-02",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-07-24",
+     "motion": "Motion 9 To Concur",
+     "option": "no",
+     "result": "fail"
+    },
+    {
+     "date": "2019-08-07",
+     "motion": "Conference Rpt Motion 8 To Adopt",
+     "option": "absent",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S438-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S366",
+   "title": "9th/10th Grade/College Transfer Pathways",
+   "role": "cosponsor",
+   "date": "2019-08-01",
+   "url": "https://legiscan.com/NC/bill/S366/2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-05-06",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-06-25",
+     "motion": "Motion 9 To Concur",
+     "option": "no",
+     "result": "fail"
+    },
+    {
+     "date": "2019-07-22",
+     "motion": "Conference Rpt Motion 8 To Adopt",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S366-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S9",
+   "title": "Female Genital Mutilation/Clarify Prohibition",
+   "role": "cosponsor",
+   "date": "2019-08-01",
+   "url": "https://legiscan.com/NC/bill/S9/2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-03-25",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-07-22",
+     "motion": "Motion 9 To Concur",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S9-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S392",
+   "title": "Various Charter School Changes",
+   "role": "cosponsor",
+   "date": "2019-07-29",
+   "url": "https://legiscan.com/NC/bill/S392/2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-04-17",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-07-16",
+     "motion": "Motion 9 To Concur",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S392-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S154",
+   "title": "Allow Sports/Horse Race Wagering Tribal Lands",
+   "role": "cosponsor",
+   "date": "2019-07-26",
+   "url": "https://legiscan.com/NC/bill/S154/2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-04-09",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S154-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S391",
+   "title": "Expand Youth Internship Opportunities",
+   "role": "cosponsor",
+   "date": "2019-07-26",
+   "url": "https://legiscan.com/NC/bill/S391/2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-04-17",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-07-15",
+     "motion": "Motion 9 To Concur",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S391-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S532",
+   "title": "Amends Probate/Trusts/Wills Choice of Law",
+   "role": "sponsor",
+   "date": "2019-07-26",
+   "url": "https://legiscan.com/NC/bill/S532/2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-05-07",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-05-07",
+     "motion": "Amendment 1",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S532-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S 413",
+   "title": "Raise the Age Modifications",
+   "role": null,
+   "date": "2019-07-22",
+   "url": "https://www.ncleg.gov/BillLookUp/2019/S413",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-07-22",
+     "motion": "Motion 9 To Concur",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S413-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S 476",
+   "title": "School-Based Mental Health",
+   "role": null,
+   "date": "2019-07-22",
+   "url": "https://www.ncleg.gov/BillLookUp/2019/S476",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-04-18",
+     "motion": "Third Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-07-22",
+     "motion": "Motion 9 To Concur",
+     "option": "no",
+     "result": "fail"
+    }
+   ],
+   "key": "NC-S476-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S316",
+   "title": "Affordable Housing",
+   "role": "sponsor",
+   "date": "2019-07-19",
+   "url": "https://legiscan.com/NC/bill/S316/2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-05-02",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-05-02",
+     "motion": "Amendment 1",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S316-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S535",
+   "title": "Authorize State Park/Clarify Corps Name",
+   "role": "sponsor",
+   "date": "2019-07-19",
+   "url": "https://legiscan.com/NC/bill/S535/2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-05-07",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S535-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S355",
+   "title": "Land-Use Regulatory Changes",
+   "role": "cosponsor",
+   "date": "2019-07-11",
+   "url": "https://legiscan.com/NC/bill/S355/2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-05-06",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-06-27",
+     "motion": "Motion 9 To Concur",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S355-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S127",
+   "title": "Protect Governmental Accountability",
+   "role": "cosponsor",
+   "date": "2019-07-04",
+   "url": "https://legiscan.com/NC/bill/S127/2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-03-07",
+     "motion": "Amendment 2",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-03-07",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-03-07",
+     "motion": "Amendment 1",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S127-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S219",
+   "title": "Modify Teacher Licensing Requirements",
+   "role": "cosponsor",
+   "date": "2019-07-01",
+   "url": "https://legiscan.com/NC/bill/S219/2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-05-06",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-06-13",
+     "motion": "Motion 9 To Concur",
+     "option": "no",
+     "result": "fail"
+    },
+    {
+     "date": "2019-06-24",
+     "motion": "Conference Rpt Motion 8 To Adopt",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S219-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S55",
+   "title": "Continuing Education for General Contractors",
+   "role": "cosponsor",
+   "date": "2019-07-01",
+   "url": "https://legiscan.com/NC/bill/S55/2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-04-18",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S55-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S556",
+   "title": "GSC People First Language 2019",
+   "role": "sponsor",
+   "date": "2019-07-01",
+   "url": "https://legiscan.com/NC/bill/S556/2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-05-02",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-06-25",
+     "motion": "Motion 9 To Concur",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S556-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S 191",
+   "title": "Out-of-State Law Enforcement/2020 Rep Convtn",
+   "role": null,
+   "date": "2019-06-27",
+   "url": "https://www.ncleg.gov/BillLookUp/2019/S191",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-06-27",
+     "motion": "Motion 9 To Concur",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S191-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S 262",
+   "title": "Union/Prohibit Certain Hunting Acts",
+   "role": null,
+   "date": "2019-06-26",
+   "url": "https://www.ncleg.gov/BillLookUp/2019/S262",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-06-26",
+     "motion": "Motion 9 To Concur",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S262-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S466",
+   "title": "EDPNC Modifications",
+   "role": "sponsor",
+   "date": "2019-06-26",
+   "url": "https://legiscan.com/NC/bill/S466/2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-05-02",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S466-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S 227",
+   "title": "TP3/Principal Fellows Consolidation",
+   "role": null,
+   "date": "2019-06-25",
+   "url": "https://www.ncleg.gov/BillLookUp/2019/S227",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-06-25",
+     "motion": "Motion 9 To Concur",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S227-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S381",
+   "title": "Reconstitute/Clarify Boards and Commissions",
+   "role": "sponsor",
+   "date": "2019-06-21",
+   "url": "https://legiscan.com/NC/bill/S381/2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-04-18",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-06-11",
+     "motion": "Motion 9 To Concur",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S381-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S138",
+   "title": "Even-Yr Municipal Elections/Town of Black Mtn",
+   "role": "sponsor",
+   "date": "2019-06-17",
+   "url": "https://legiscan.com/NC/bill/S138/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S138-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S139",
+   "title": "Even-Yr. Municipal Elections/Town of Montreat",
+   "role": "sponsor",
+   "date": "2019-06-17",
+   "url": "https://legiscan.com/NC/bill/S139/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S139-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S 500",
+   "title": "Modify Advanced Math Course Enrollment",
+   "role": null,
+   "date": "2019-06-17",
+   "url": "https://www.ncleg.gov/BillLookUp/2019/S500",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-05-07",
+     "motion": "Third Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-06-17",
+     "motion": "Motion 9 To Concur",
+     "option": "no",
+     "result": "fail"
+    }
+   ],
+   "key": "NC-S500-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S310",
+   "title": "Electric Co-Op Rural Broadband Services",
+   "role": "cosponsor",
+   "date": "2019-05-30",
+   "url": "https://legiscan.com/NC/bill/S310/2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-05-02",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S310-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S622",
+   "title": "Reduce Threshold/Medical Expense Deduction",
+   "role": "cosponsor",
+   "date": "2019-05-20",
+   "url": "https://legiscan.com/NC/bill/S622/2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-05-16",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-05-16",
+     "motion": "Amendment 2 Motion 1 To Table",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-05-16",
+     "motion": "Amendment 1",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-05-20",
+     "motion": "Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S622-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S505",
+   "title": "Rural Job Retention Act",
+   "role": "cosponsor",
+   "date": "2019-05-16",
+   "url": "https://legiscan.com/NC/bill/S505/2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-04-29",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S505-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S551",
+   "title": "Child Support Cooperation Act of 2019",
+   "role": "cosponsor",
+   "date": "2019-05-07",
+   "url": "https://legiscan.com/NC/bill/S551/2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-05-06",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S551-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S359",
+   "title": "Born-Alive Abortion Survivors Protection Act",
+   "role": "cosponsor",
+   "date": "2019-04-18",
+   "url": "https://legiscan.com/NC/bill/S359/2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-04-15",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-04-30",
+     "motion": "Motion 11 Override Veto",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S359-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S591",
+   "title": "One NC Funding for Small Businesses",
+   "role": "cosponsor",
+   "date": "2019-04-03",
+   "url": "https://legiscan.com/NC/bill/S591/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S591-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S596",
+   "title": "Disorderly Conduct/Unreasonable Noise",
+   "role": "sponsor",
+   "date": "2019-04-03",
+   "url": "https://legiscan.com/NC/bill/S596/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S596-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S597",
+   "title": "Create an Additional 5 Tier System",
+   "role": "sponsor",
+   "date": "2019-04-03",
+   "url": "https://legiscan.com/NC/bill/S597/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S597-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S598",
+   "title": "Clarify State Fire Protection Grant Fund",
+   "role": "sponsor",
+   "date": "2019-04-03",
+   "url": "https://legiscan.com/NC/bill/S598/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S598-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S607",
+   "title": "Prevent Highway to General Fund Transfers",
+   "role": "cosponsor",
+   "date": "2019-04-03",
+   "url": "https://legiscan.com/NC/bill/S607/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S607-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S626",
+   "title": "Assistance/Verification/Absentee Ballots",
+   "role": "cosponsor",
+   "date": "2019-04-03",
+   "url": "https://legiscan.com/NC/bill/S626/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S626-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S637",
+   "title": "48 Hour Hold for Certain Criminal Detainees",
+   "role": "sponsor",
+   "date": "2019-04-03",
+   "url": "https://legiscan.com/NC/bill/S637/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S637-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S638",
+   "title": "DOA/DOI Auth. Clar. for State-Owned Build",
+   "role": "sponsor",
+   "date": "2019-04-03",
+   "url": "https://legiscan.com/NC/bill/S638/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S638-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S639",
+   "title": "Education Funding Transparency",
+   "role": "sponsor",
+   "date": "2019-04-03",
+   "url": "https://legiscan.com/NC/bill/S639/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S639-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S649",
+   "title": "SAVE Our Benefits Act",
+   "role": "cosponsor",
+   "date": "2019-04-03",
+   "url": "https://legiscan.com/NC/bill/S649/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S649-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S475",
+   "title": "Study School Accountability Measures",
+   "role": "cosponsor",
+   "date": "2019-04-02",
+   "url": "https://legiscan.com/NC/bill/S475/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S475-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S487",
+   "title": "Student Meal Debt Policy",
+   "role": "cosponsor",
+   "date": "2019-04-02",
+   "url": "https://legiscan.com/NC/bill/S487/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S487-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S507",
+   "title": "Private Process Servers- Evictions",
+   "role": "sponsor",
+   "date": "2019-04-02",
+   "url": "https://legiscan.com/NC/bill/S507/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S507-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S520",
+   "title": "School Ethics Training & Finance Officers",
+   "role": "sponsor",
+   "date": "2019-04-02",
+   "url": "https://legiscan.com/NC/bill/S520/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S520-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S531",
+   "title": "Small Business Venture Fund",
+   "role": "cosponsor",
+   "date": "2019-04-02",
+   "url": "https://legiscan.com/NC/bill/S531/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S531-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S533",
+   "title": "Patriotic Society Presentations in Schools",
+   "role": "sponsor",
+   "date": "2019-04-02",
+   "url": "https://legiscan.com/NC/bill/S533/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S533-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S534",
+   "title": "Revisions to Outdoor Advertising Laws",
+   "role": "sponsor",
+   "date": "2019-04-02",
+   "url": "https://legiscan.com/NC/bill/S534/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S534-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S536",
+   "title": "Water/Wastewater Public Enterprise Reform",
+   "role": "cosponsor",
+   "date": "2019-04-02",
+   "url": "https://legiscan.com/NC/bill/S536/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S536-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S542",
+   "title": "Cybersecurity Regional Training Center",
+   "role": "cosponsor",
+   "date": "2019-04-02",
+   "url": "https://legiscan.com/NC/bill/S542/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S542-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S415",
+   "title": "Grand Jury if LEO Charged Performing Duties",
+   "role": "sponsor",
+   "date": "2019-03-28",
+   "url": "https://legiscan.com/NC/bill/S415/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S415-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S382",
+   "title": "Sch. Psychologist Compensation & Recruitment",
+   "role": "sponsor",
+   "date": "2019-03-27",
+   "url": "https://legiscan.com/NC/bill/S382/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S382-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S386",
+   "title": "Greater Transparency in Health Care Billing",
+   "role": "cosponsor",
+   "date": "2019-03-27",
+   "url": "https://legiscan.com/NC/bill/S386/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S386-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S387",
+   "title": "Medicaid Work and Community Engagement Opp",
+   "role": "cosponsor",
+   "date": "2019-03-27",
+   "url": "https://legiscan.com/NC/bill/S387/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S387-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S393",
+   "title": "Provisional License/Teacher from Other State",
+   "role": "cosponsor",
+   "date": "2019-03-27",
+   "url": "https://legiscan.com/NC/bill/S393/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S393-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S360",
+   "title": "Amend Law Regarding University Discipline",
+   "role": "cosponsor",
+   "date": "2019-03-26",
+   "url": "https://legiscan.com/NC/bill/S360/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S360-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S342",
+   "title": "NC Military Business Center Funds",
+   "role": "sponsor",
+   "date": "2019-03-21",
+   "url": "https://legiscan.com/NC/bill/S342/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S342-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S326",
+   "title": "Travel and Tourism Funding",
+   "role": "sponsor",
+   "date": "2019-03-20",
+   "url": "https://legiscan.com/NC/bill/S326/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S326-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S268",
+   "title": "Ag Disaster Fund/Excessive Rain & Flooding",
+   "role": "sponsor",
+   "date": "2019-03-14",
+   "url": "https://legiscan.com/NC/bill/S268/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S268-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S269",
+   "title": "Cut Stone/Product Manufacturing Exemption",
+   "role": "sponsor",
+   "date": "2019-03-14",
+   "url": "https://legiscan.com/NC/bill/S269/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S269-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S211",
+   "title": "Insurance Technical Changes.-AB",
+   "role": "sponsor",
+   "date": "2019-03-11",
+   "url": "https://legiscan.com/NC/bill/S211/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S211-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S174",
+   "title": "Confirm Raymond Grace/Banking Commissioner",
+   "role": "sponsor",
+   "date": "2019-02-28",
+   "url": "https://legiscan.com/NC/bill/S174/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S174-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S134",
+   "title": "Economics & Financial Literacy Act",
+   "role": "cosponsor",
+   "date": "2019-02-26",
+   "url": "https://legiscan.com/NC/bill/S134/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S134-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S140",
+   "title": "48th Senatorial District Local Act-1",
+   "role": "sponsor",
+   "date": "2019-02-26",
+   "url": "https://legiscan.com/NC/bill/S140/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S140-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S141",
+   "title": "NAIC Accreditation Amendments.-AB",
+   "role": "sponsor",
+   "date": "2019-02-26",
+   "url": "https://legiscan.com/NC/bill/S141/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S141-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S143",
+   "title": "The SAVE Act",
+   "role": "cosponsor",
+   "date": "2019-02-26",
+   "url": "https://legiscan.com/NC/bill/S143/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S143-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S5",
+   "title": "School Safety Omnibus",
+   "role": "cosponsor",
+   "date": "2019-02-20",
+   "url": "https://legiscan.com/NC/bill/S5/2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-02-20",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-02-20",
+     "motion": "Amendment 4",
+     "option": "no",
+     "result": "fail"
+    },
+    {
+     "date": "2019-02-20",
+     "motion": "Amendment 3",
+     "option": "no",
+     "result": "fail"
+    },
+    {
+     "date": "2019-02-20",
+     "motion": "Amendment 2",
+     "option": "no",
+     "result": "fail"
+    },
+    {
+     "date": "2019-02-20",
+     "motion": "Amendment 1",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S5-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S46",
+   "title": "Standing Up for Rape Victims Act of 2019",
+   "role": "cosponsor",
+   "date": "2019-02-12",
+   "url": "https://legiscan.com/NC/bill/S46/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S46-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S51",
+   "title": "Unborn Child Protection From Dismemberment",
+   "role": "cosponsor",
+   "date": "2019-02-12",
+   "url": "https://legiscan.com/NC/bill/S51/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S51-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2019-2020 Session",
+   "year": "2019",
+   "identifier": "S52",
+   "title": "A Second Chance For LIFE",
+   "role": "cosponsor",
+   "date": "2019-02-12",
+   "url": "https://legiscan.com/NC/bill/S52/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S52-2019"
+  },
+  {
+   "state": "NC",
+   "session": "2017-2018 Session",
+   "year": "2017",
+   "identifier": "S 824",
+   "title": "Implementation of Voter ID Const. Amendment",
+   "role": null,
+   "date": "2018-12-18",
+   "url": "http://www.ncga.state.nc.us/gascripts/BillLookUp/BillLookUp.pl?Session=2017&BillID=S824&votesToView=all",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-11-29",
+     "motion": "Third Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2018-12-06",
+     "motion": "Motion 9 To Concur",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2018-12-18",
+     "motion": "Motion 11 Veto Override",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S824-2017"
+  },
+  {
+   "state": "NC",
+   "session": "2018 Extra Session 3",
+   "year": "2018",
+   "identifier": "S3",
+   "title": "2018 Hurricane Florence Disaster Recovery Act",
+   "role": "cosponsor",
+   "date": "2018-10-16",
+   "url": "https://legiscan.com/NC/bill/S3/2018",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-10-15",
+     "motion": "Amendment 1",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2018-10-15",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S3-2018"
+  },
+  {
+   "state": "NC",
+   "session": "2018 Extra Session 3",
+   "year": "2018",
+   "identifier": "S2",
+   "title": "School Calendar & Pay/Hurricane Florence",
+   "role": "cosponsor",
+   "date": "2018-10-03",
+   "url": "https://legiscan.com/NC/bill/S2/2018",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-10-02",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S2-2018"
+  },
+  {
+   "state": "NC",
+   "session": "2017-2018 Session",
+   "year": "2017",
+   "identifier": "H 1092",
+   "title": "Const. Amendment - Require Photo ID to Vote",
+   "role": null,
+   "date": "2018-06-29",
+   "url": "http://www.ncga.state.nc.us/gascripts/BillLookUp/BillLookUp.pl?Session=2017&BillID=H1092&votesToView=all",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-06-29",
+     "motion": "Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-H1092-2017"
+  },
+  {
+   "state": "NC",
+   "session": "2017-2018 Session",
+   "year": "2017",
+   "identifier": "S813",
+   "title": "Asheville City Council Districts",
+   "role": "sponsor",
+   "date": "2018-06-29",
+   "url": "https://legiscan.com/NC/bill/S813/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-06-25",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2018-06-25",
+     "motion": "Amendment 1",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2018-06-28",
+     "motion": "Motion 9 To Concur",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S813-2017"
+  },
+  {
+   "state": "NC",
+   "session": "2017-2018 Session",
+   "year": "2017",
+   "identifier": "S75",
+   "title": "Const. Amd. - Max. Income Tax Rate of 7.0%",
+   "role": "cosponsor",
+   "date": "2018-06-28",
+   "url": "https://legiscan.com/NC/bill/S75/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-14",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-03-14",
+     "motion": "Third Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2018-06-28",
+     "motion": "Motion 9 To Concur",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S75-2017"
+  },
+  {
+   "state": "NC",
+   "session": "2017-2018 Session",
+   "year": "2017",
+   "identifier": "S807",
+   "title": "Extend Sunset/Buncombe Co./CC Projects",
+   "role": "sponsor",
+   "date": "2018-06-28",
+   "url": "https://legiscan.com/NC/bill/S807/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S807-2017"
+  },
+  {
+   "state": "NC",
+   "session": "2017-2018 Session",
+   "year": "2017",
+   "identifier": "S808",
+   "title": "Domestic Violence Fatality Review in Buncombe",
+   "role": "sponsor",
+   "date": "2018-06-28",
+   "url": "https://legiscan.com/NC/bill/S808/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S808-2017"
+  },
+  {
+   "state": "NC",
+   "session": "2017-2018 Session",
+   "year": "2017",
+   "identifier": "S325",
+   "title": "The Uniform & Expanded Early Voting Act",
+   "role": "cosponsor",
+   "date": "2018-06-27",
+   "url": "https://legiscan.com/NC/bill/S325/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-04",
+     "motion": "Amendment 1",
+     "option": "no",
+     "result": "fail"
+    },
+    {
+     "date": "2017-04-04",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-04-05",
+     "motion": "Third Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2018-06-15",
+     "motion": "Motion 9 To Concur",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2018-06-26",
+     "motion": "Motion 11 Veto Override",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S325-2017"
+  },
+  {
+   "state": "NC",
+   "session": "2017-2018 Session",
+   "year": "2017",
+   "identifier": "S775",
+   "title": "Black Mountain/Montreat Corporate Limits",
+   "role": "sponsor",
+   "date": "2018-06-27",
+   "url": "https://legiscan.com/NC/bill/S775/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-06-12",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2018-06-13",
+     "motion": "Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S775-2017"
+  },
+  {
+   "state": "NC",
+   "session": "2017-2018 Session",
+   "year": "2017",
+   "identifier": "S776",
+   "title": "Hendersonville Deannexation",
+   "role": "sponsor",
+   "date": "2018-06-27",
+   "url": "https://legiscan.com/NC/bill/S776/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-06-12",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2018-06-13",
+     "motion": "Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S776-2017"
+  },
+  {
+   "state": "NC",
+   "session": "2017-2018 Session",
+   "year": "2017",
+   "identifier": "S145",
+   "title": "DOT/DMV Legislative Requests",
+   "role": "cosponsor",
+   "date": "2018-06-25",
+   "url": "https://legiscan.com/NC/bill/S145/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-26",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2018-06-15",
+     "motion": "Motion 9 To Concur",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S145-2017"
+  },
+  {
+   "state": "NC",
+   "session": "2017-2018 Session",
+   "year": "2017",
+   "identifier": "S 162",
+   "title": "Human Trafficking Restorative Justice",
+   "role": null,
+   "date": "2018-06-15",
+   "url": "http://www.ncga.state.nc.us/gascripts/BillLookUp/BillLookUp.pl?Session=2017&BillID=S162&votesToView=all",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-06-15",
+     "motion": "Motion 9 To Concur",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S162-2017"
+  },
+  {
+   "state": "NC",
+   "session": "2017-2018 Session",
+   "year": "2017",
+   "identifier": "H 933",
+   "title": "Reciprocity/School Psychologist Licensure",
+   "role": null,
+   "date": "2018-06-14",
+   "url": "http://www.ncga.state.nc.us/gascripts/BillLookUp/BillLookUp.pl?Session=2017&BillID=H933&votesToView=all",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-06-14",
+     "motion": "Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-H933-2017"
+  },
+  {
+   "state": "NC",
+   "session": "2017-2018 Session",
+   "year": "2017",
+   "identifier": "S 559",
+   "title": "Study on Indian Tribes Eligibility for Grants",
+   "role": null,
+   "date": "2018-06-14",
+   "url": "http://www.ncga.state.nc.us/gascripts/BillLookUp/BillLookUp.pl?Session=2017&BillID=S559&votesToView=all",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-06-14",
+     "motion": "Motion 9 To Concur",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S559-2017"
+  },
+  {
+   "state": "NC",
+   "session": "2017-2018 Session",
+   "year": "2017",
+   "identifier": "S 630",
+   "title": "Revise IVC Laws to Improve Behavioral Health",
+   "role": null,
+   "date": "2018-06-14",
+   "url": "http://www.ncga.state.nc.us/gascripts/BillLookUp/BillLookUp.pl?Session=2017&BillID=S630&votesToView=all",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-06-14",
+     "motion": "Motion 9 To Concur",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S630-2017"
+  },
+  {
+   "state": "NC",
+   "session": "2017-2018 Session",
+   "year": "2017",
+   "identifier": "H 514",
+   "title": "Permit Municipal Charter School/Certain Towns",
+   "role": null,
+   "date": "2018-06-04",
+   "url": "http://www.ncga.state.nc.us/gascripts/BillLookUp/BillLookUp.pl?Session=2017&BillID=H514&votesToView=all",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-06-04",
+     "motion": "Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-H514-2017"
+  },
+  {
+   "state": "NC",
+   "session": "2017-2018 Session",
+   "year": "2017",
+   "identifier": "S793",
+   "title": "School Nurses Reform",
+   "role": "sponsor",
+   "date": "2018-05-31",
+   "url": "https://legiscan.com/NC/bill/S793/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S793-2017"
+  },
+  {
+   "state": "NC",
+   "session": "2017-2018 Session",
+   "year": "2017",
+   "identifier": "S759",
+   "title": "DOA Efficiency/PED",
+   "role": "sponsor",
+   "date": "2018-05-29",
+   "url": "https://legiscan.com/NC/bill/S759/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S759-2017"
+  },
+  {
+   "state": "NC",
+   "session": "2017-2018 Session",
+   "year": "2017",
+   "identifier": "S760",
+   "title": "IDD Data Sharing/Longitudinal Data System",
+   "role": "sponsor",
+   "date": "2018-05-29",
+   "url": "https://legiscan.com/NC/bill/S760/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S760-2017"
+  },
+  {
+   "state": "NC",
+   "session": "2017-2018 Session",
+   "year": "2017",
+   "identifier": "S761",
+   "title": "Oversight IDD Employment/Educ. Programs",
+   "role": "sponsor",
+   "date": "2018-05-29",
+   "url": "https://legiscan.com/NC/bill/S761/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S761-2017"
+  },
+  {
+   "state": "NC",
+   "session": "2017-2018 Session",
+   "year": "2017",
+   "identifier": "S762",
+   "title": "State as a Model Employer/IDD",
+   "role": "sponsor",
+   "date": "2018-05-29",
+   "url": "https://legiscan.com/NC/bill/S762/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S762-2017"
+  },
+  {
+   "state": "NC",
+   "session": "2017-2018 Session",
+   "year": "2017",
+   "identifier": "S763",
+   "title": "ABLE Act Changes/Study",
+   "role": "sponsor",
+   "date": "2018-05-29",
+   "url": "https://legiscan.com/NC/bill/S763/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S763-2017"
+  },
+  {
+   "state": "NC",
+   "session": "2017-2018 Session",
+   "year": "2017",
+   "identifier": "S771",
+   "title": "GSC Technical Corrections 2018",
+   "role": "sponsor",
+   "date": "2018-05-29",
+   "url": "https://legiscan.com/NC/bill/S771/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S771-2017"
+  },
+  {
+   "state": "NC",
+   "session": "2017-2018 Session",
+   "year": "2017",
+   "identifier": "S772",
+   "title": "VIPER - Survey/Outreach/In-Kind Contributions",
+   "role": "sponsor",
+   "date": "2018-05-29",
+   "url": "https://legiscan.com/NC/bill/S772/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S772-2017"
+  },
+  {
+   "state": "NC",
+   "session": "2017-2018 Session",
+   "year": "2017",
+   "identifier": "S773",
+   "title": "Appropriate Funds for VIPER Build-Out",
+   "role": "sponsor",
+   "date": "2018-05-29",
+   "url": "https://legiscan.com/NC/bill/S773/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S773-2017"
+  },
+  {
+   "state": "NC",
+   "session": "2017-2018 Session",
+   "year": "2017",
+   "identifier": "S774",
+   "title": "Monitor State Agency Spans of Control/PED",
+   "role": "sponsor",
+   "date": "2018-05-29",
+   "url": "https://legiscan.com/NC/bill/S774/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S774-2017"
+  },
+  {
+   "state": "NC",
+   "session": "2017-2018 Session",
+   "year": "2017",
+   "identifier": "S756",
+   "title": "School Security Act of 2018",
+   "role": "cosponsor",
+   "date": "2018-05-24",
+   "url": "https://legiscan.com/NC/bill/S756/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S756-2017"
+  },
+  {
+   "state": "NC",
+   "session": "2017-2018 Session",
+   "year": "2017",
+   "identifier": "S413",
+   "title": "Clarify Motor Vehicle Dealer Laws",
+   "role": "cosponsor",
+   "date": "2017-07-20",
+   "url": "https://legiscan.com/NC/bill/S413/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-24",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-06-26",
+     "motion": "Motion 9 To Concur",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S413-2017"
+  },
+  {
+   "state": "NC",
+   "session": "2017-2018 Session",
+   "year": "2017",
+   "identifier": "S119",
+   "title": "Pisgah Conservancy Special Registration Plate",
+   "role": "sponsor",
+   "date": "2017-07-12",
+   "url": "https://legiscan.com/NC/bill/S119/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-06-29",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S119-2017"
+  },
+  {
+   "state": "NC",
+   "session": "2017-2018 Session",
+   "year": "2017",
+   "identifier": "S 105",
+   "title": "Fairmont Vol. Annex.; Troutman Land Use Reg",
+   "role": null,
+   "date": "2017-06-29",
+   "url": "http://www.ncga.state.nc.us/gascripts/BillLookUp/BillLookUp.pl?Session=2017&BillID=S105&votesToView=all",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-05-12",
+     "motion": "Third Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-06-28",
+     "motion": "For Concurrence Second Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-06-29",
+     "motion": "For Concurrence Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S105-2017"
+  },
+  {
+   "state": "NC",
+   "session": "2017-2018 Session",
+   "year": "2017",
+   "identifier": "S285",
+   "title": "Equal Representation for Asheville",
+   "role": "sponsor",
+   "date": "2017-06-29",
+   "url": "https://legiscan.com/NC/bill/S285/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-26",
+     "motion": "Amendment 1",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-04-26",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-06-29",
+     "motion": "Motion 9 To Concur",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S285-2017"
+  },
+  {
+   "state": "NC",
+   "session": "2017-2018 Session",
+   "year": "2017",
+   "identifier": "S 53",
+   "title": "Law Enforcement Authority/Custody of Child",
+   "role": null,
+   "date": "2017-05-18",
+   "url": "http://www.ncga.state.nc.us/gascripts/BillLookUp/BillLookUp.pl?Session=2017&BillID=S53&votesToView=all",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-05-18",
+     "motion": "Motion 9 To Concur",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S53-2017"
+  },
+  {
+   "state": "NC",
+   "session": "2017-2018 Session",
+   "year": "2017",
+   "identifier": "S 219",
+   "title": "Indian Beach Annex/Morehead City Charter Chgs",
+   "role": null,
+   "date": "2017-05-12",
+   "url": "http://www.ncga.state.nc.us/gascripts/BillLookUp/BillLookUp.pl?Session=2017&BillID=S219&votesToView=all",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-05-12",
+     "motion": "Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S219-2017"
+  },
+  {
+   "state": "NC",
+   "session": "2017-2018 Session",
+   "year": "2017",
+   "identifier": "S592",
+   "title": "Small Business Access to Capital Act",
+   "role": "cosponsor",
+   "date": "2017-04-04",
+   "url": "https://legiscan.com/NC/bill/S592/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S592-2017"
+  },
+  {
+   "state": "NC",
+   "session": "2017-2018 Session",
+   "year": "2017",
+   "identifier": "S620",
+   "title": "Eliminate Duplication/PED Study",
+   "role": "sponsor",
+   "date": "2017-04-04",
+   "url": "https://legiscan.com/NC/bill/S620/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S620-2017"
+  },
+  {
+   "state": "NC",
+   "session": "2017-2018 Session",
+   "year": "2017",
+   "identifier": "S631",
+   "title": "Protect Right to Work/Conforming Changes",
+   "role": "sponsor",
+   "date": "2017-04-04",
+   "url": "https://legiscan.com/NC/bill/S631/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S631-2017"
+  },
+  {
+   "state": "NC",
+   "session": "2017-2018 Session",
+   "year": "2017",
+   "identifier": "S632",
+   "title": "Protect NC Right to Work Constitutional Amend",
+   "role": "sponsor",
+   "date": "2017-04-04",
+   "url": "https://legiscan.com/NC/bill/S632/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S632-2017"
+  },
+  {
+   "state": "NC",
+   "session": "2017-2018 Session",
+   "year": "2017",
+   "identifier": "S641",
+   "title": "Uniform System Development Fees for Water",
+   "role": "sponsor",
+   "date": "2017-04-04",
+   "url": "https://legiscan.com/NC/bill/S641/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S641-2017"
+  },
+  {
+   "state": "NC",
+   "session": "2017-2018 Session",
+   "year": "2017",
+   "identifier": "S517",
+   "title": "North Carolina New Teacher Support Act",
+   "role": "sponsor",
+   "date": "2017-03-29",
+   "url": "https://legiscan.com/NC/bill/S517/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S517-2017"
+  },
+  {
+   "state": "NC",
+   "session": "2017-2018 Session",
+   "year": "2017",
+   "identifier": "S453",
+   "title": "Driver Instruction/Law Enforcement Stops",
+   "role": "cosponsor",
+   "date": "2017-03-28",
+   "url": "https://legiscan.com/NC/bill/S453/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S453-2017"
+  },
+  {
+   "state": "NC",
+   "session": "2017-2018 Session",
+   "year": "2017",
+   "identifier": "S252",
+   "title": "North Carolina Teaching Fellows",
+   "role": "cosponsor",
+   "date": "2017-03-14",
+   "url": "https://legiscan.com/NC/bill/S252/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S252-2017"
+  },
+  {
+   "state": "NC",
+   "session": "2017-2018 Session",
+   "year": "2017",
+   "identifier": "S216",
+   "title": "Local Firefighter Relief Fund Reporting",
+   "role": "sponsor",
+   "date": "2017-03-08",
+   "url": "https://legiscan.com/NC/bill/S216/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S216-2017"
+  },
+  {
+   "state": "NC",
+   "session": "2017-2018 Session",
+   "year": "2017",
+   "identifier": "S197",
+   "title": "Adopt Bobcat as State Cat",
+   "role": "cosponsor",
+   "date": "2017-03-07",
+   "url": "https://legiscan.com/NC/bill/S197/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S197-2017"
+  },
+  {
+   "state": "NC",
+   "session": "2017-2018 Session",
+   "year": "2017",
+   "identifier": "S206",
+   "title": "Municipal Elections in Even-Numbered Years",
+   "role": "sponsor",
+   "date": "2017-03-07",
+   "url": "https://legiscan.com/NC/bill/S206/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S206-2017"
+  },
+  {
+   "state": "NC",
+   "session": "2017-2018 Session",
+   "year": "2017",
+   "identifier": "S135",
+   "title": "Domestic Violence Fatality Review in Buncombe",
+   "role": "sponsor",
+   "date": "2017-02-28",
+   "url": "https://legiscan.com/NC/bill/S135/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S135-2017"
+  },
+  {
+   "state": "NC",
+   "session": "2017-2018 Session",
+   "year": "2017",
+   "identifier": "S137",
+   "title": "Surcharge Transparency",
+   "role": "cosponsor",
+   "date": "2017-02-28",
+   "url": "https://legiscan.com/NC/bill/S137/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S137-2017"
+  },
+  {
+   "state": "NC",
+   "session": "2017-2018 Session",
+   "year": "2017",
+   "identifier": "S90",
+   "title": "Enhance Oversight of Service Contracts/PED",
+   "role": "sponsor",
+   "date": "2017-02-14",
+   "url": "https://legiscan.com/NC/bill/S90/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S90-2017"
+  },
+  {
+   "state": "NC",
+   "session": "2017-2018 Session",
+   "year": "2017",
+   "identifier": "S67",
+   "title": "48th Senatorial District Local Act-1",
+   "role": "sponsor",
+   "date": "2017-02-09",
+   "url": "https://legiscan.com/NC/bill/S67/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S67-2017"
+  },
+  {
+   "state": "NC",
+   "session": "2017-2018 Session",
+   "year": "2017",
+   "identifier": "S60",
+   "title": "Record of Excusals From Jury Duty",
+   "role": "cosponsor",
+   "date": "2017-02-08",
+   "url": "https://legiscan.com/NC/bill/S60/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S60-2017"
+  },
+  {
+   "state": "NC",
+   "session": "2017-2018 Session",
+   "year": "2017",
+   "identifier": "S44",
+   "title": "BOR/Independent Staff/Data Tracking",
+   "role": "sponsor",
+   "date": "2017-02-07",
+   "url": "https://legiscan.com/NC/bill/S44/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S44-2017"
+  },
+  {
+   "state": "NC",
+   "session": "2017-2018 Session",
+   "year": "2017",
+   "identifier": "S22",
+   "title": "Study Unfunded Liability/Retiree Health Fund",
+   "role": "sponsor",
+   "date": "2017-01-31",
+   "url": "https://legiscan.com/NC/bill/S22/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S22-2017"
+  }
+ ]
+}

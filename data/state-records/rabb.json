@@ -2,10 +2,10 @@
  "about": "The state legislature bills this person sponsored or cosponsored, with their votes on them, from Open States and LegiScan as the local refresh collected them, and (with --legiscan, since Dec. 2, 2026) the other bills on the issue questions they voted on (role null), with the votes that decided them. Written by npm run state:export (scripts/export-state-records.mjs); matched to the alignment questions with npm run state:acts.",
  "person": "rabb",
  "name": "Chris Rabb",
- "built": "2026-12-03",
+ "built": "2026-12-16",
  "counts": {
-  "bills": 1717,
-  "votes": 999
+  "bills": 1754,
+  "votes": 1040
  },
  "bills": [
   {
@@ -60,13 +60,13 @@
    "votes": [
     {
      "date": "2026-10-20",
-     "motion": "A4646",
+     "motion": "A4626",
      "option": "yes",
      "result": "pass"
     },
     {
      "date": "2026-10-20",
-     "motion": "A4626",
+     "motion": "A4646",
      "option": "yes",
      "result": "pass"
     },
@@ -314,13 +314,13 @@
     },
     {
      "date": "2025-06-17",
-     "motion": "A1127",
+     "motion": "A1126",
      "option": "no",
      "result": "fail"
     },
     {
      "date": "2025-06-17",
-     "motion": "A1126",
+     "motion": "A1127",
      "option": "no",
      "result": "fail"
     },
@@ -1314,6 +1314,26 @@
    "state": "PA",
    "session": "2025-2026 Regular Session",
    "year": "2025",
+   "identifier": "HB 2162",
+   "title": "Further providing for definitions and for license application.",
+   "role": null,
+   "date": "2026-06-24",
+   "url": "https://www.palegis.us/legislation/bills/2025/hb2162",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2026-06-24",
+     "motion": "House Floor: PN3680, FINAL PASSAGE",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "PA-HB2162-2025"
+  },
+  {
+   "state": "PA",
+   "session": "2025-2026 Regular Session",
+   "year": "2025",
    "identifier": "HB 2496",
    "title": "In general provisions, providing for pause on data center proposals.",
    "role": null,
@@ -1362,8 +1382,8 @@
    "source": "Open States",
    "votes": [
     {
-     "date": "2025-06-10",
-     "motion": "A782",
+     "date": "2025-06-11",
+     "motion": "FINAL PASSAGE",
      "option": "yes",
      "result": "pass"
     },
@@ -1374,8 +1394,8 @@
      "result": "fail"
     },
     {
-     "date": "2025-06-11",
-     "motion": "FINAL PASSAGE",
+     "date": "2025-06-10",
+     "motion": "A782",
      "option": "yes",
      "result": "pass"
     },
@@ -1446,16 +1466,16 @@
      "result": "pass"
     },
     {
-     "date": "2026-06-08",
-     "motion": "A3443",
-     "option": "no",
-     "result": "fail"
-    },
-    {
      "date": "2026-06-03",
      "motion": "Committee vote (Finance): Report Bill As Committed",
      "option": "yes",
      "result": "pass"
+    },
+    {
+     "date": "2026-06-08",
+     "motion": "A3443",
+     "option": "no",
+     "result": "fail"
     },
     {
      "date": "2026-06-09",
@@ -1838,6 +1858,26 @@
   },
   {
    "state": "PA",
+   "session": "2025-2026 Regular Session",
+   "year": "2025",
+   "identifier": "HB 1485",
+   "title": "Further providing for death benefits for public works employees, coroners and staff persons and for definitions; and making an editorial change.",
+   "role": null,
+   "date": "2026-05-05",
+   "url": "https://www.palegis.us/legislation/bills/2025/hb1485",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2026-05-05",
+     "motion": "House Floor: PN2881, FINAL PASSAGE",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "PA-HB1485-2025"
+  },
+  {
+   "state": "PA",
    "session": "2025-2026",
    "year": "2026",
    "identifier": "HR 350",
@@ -1875,6 +1915,26 @@
     }
    ],
    "key": "PA-HB1970-2026"
+  },
+  {
+   "state": "PA",
+   "session": "2025-2026 Regular Session",
+   "year": "2025",
+   "identifier": "HB 1104",
+   "title": "In rules of evidence, further providing for subpoena of records.",
+   "role": null,
+   "date": "2026-04-27",
+   "url": "https://www.palegis.us/legislation/bills/2025/hb1104",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2026-04-27",
+     "motion": "House Floor: PN1225, FINAL PASSAGE",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "PA-HB1104-2025"
   },
   {
    "state": "PA",
@@ -2222,6 +2282,26 @@
   },
   {
    "state": "PA",
+   "session": "2025-2026 Regular Session",
+   "year": "2025",
+   "identifier": "HB 2189",
+   "title": "Further providing for definitions, for minimum wages and for exemptions.",
+   "role": null,
+   "date": "2026-03-24",
+   "url": "https://www.palegis.us/legislation/bills/2025/hb2189",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2026-03-24",
+     "motion": "House Floor: PN3059, FINAL PASSAGE",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "PA-HB2189-2025"
+  },
+  {
+   "state": "PA",
    "session": "2025-2026",
    "year": "2026",
    "identifier": "HB 2312",
@@ -2265,6 +2345,26 @@
     }
    ],
    "key": "PA-HB300-2026"
+  },
+  {
+   "state": "PA",
+   "session": "2025-2026 Regular Session",
+   "year": "2025",
+   "identifier": "HB 802",
+   "title": "In procedure, further providing for exceptions for public records.",
+   "role": null,
+   "date": "2026-03-24",
+   "url": "https://www.palegis.us/legislation/bills/2025/hb802",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2026-03-24",
+     "motion": "House Floor: PN0830, FINAL PASSAGE",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "PA-HB802-2025"
   },
   {
    "state": "PA",
@@ -2419,6 +2519,46 @@
   },
   {
    "state": "PA",
+   "session": "2025-2026 Regular Session",
+   "year": "2025",
+   "identifier": "HB 144",
+   "title": "In juvenile matters, further providing for informal adjustment; and making an editorial change.",
+   "role": null,
+   "date": "2026-02-04",
+   "url": "https://www.palegis.us/legislation/bills/2025/hb144",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2026-02-04",
+     "motion": "House Floor: PN2858, FINAL PASSAGE",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "PA-HB144-2025"
+  },
+  {
+   "state": "PA",
+   "session": "2025-2026 Regular Session",
+   "year": "2025",
+   "identifier": "HB 1936",
+   "title": "In juvenile matters, further providing for release or holding of hearing, for disposition of delinquent child and for limitation on and change in place of commitment and disposition review hearing.",
+   "role": null,
+   "date": "2026-02-04",
+   "url": "https://www.palegis.us/legislation/bills/2025/hb1936",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2026-02-04",
+     "motion": "House Floor: PN2861, FINAL PASSAGE",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "PA-HB1936-2025"
+  },
+  {
+   "state": "PA",
    "session": "2025-2026",
    "year": "2026",
    "identifier": "HB 2005",
@@ -2465,6 +2605,32 @@
   },
   {
    "state": "PA",
+   "session": "2025-2026 Regular Session",
+   "year": "2025",
+   "identifier": "HB 331",
+   "title": "In budget and finance, further providing for expenses; in facilities and supplies, further providing for deposits into account; and, in access to justice, providing for performance audit of account.",
+   "role": null,
+   "date": "2026-02-04",
+   "url": "https://www.palegis.us/legislation/bills/2025/hb331",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2026-01-28",
+     "motion": "House Floor: PN2718, FINAL PASSAGE",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2026-02-04",
+     "motion": "House Floor: PN2859, CONCURRENCE",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "PA-HB331-2025"
+  },
+  {
+   "state": "PA",
    "session": "2025-2026",
    "year": "2026",
    "identifier": "HB 670",
@@ -2496,13 +2662,13 @@
    "votes": [
     {
      "date": "2026-02-04",
-     "motion": "House Resolution 381",
+     "motion": "MOTION TO SUSPEND RULES",
      "option": "yes",
      "result": "pass"
     },
     {
      "date": "2026-02-04",
-     "motion": "MOTION TO SUSPEND RULES",
+     "motion": "House Resolution 381",
      "option": "yes",
      "result": "pass"
     }
@@ -2624,14 +2790,14 @@
    "source": "Open States",
    "votes": [
     {
-     "date": "2025-11-17",
-     "motion": "Committee vote (Agriculture & Rural Affairs): Reported As Amended",
+     "date": "2025-11-19",
+     "motion": "A2169",
      "option": "yes",
      "result": "pass"
     },
     {
-     "date": "2025-11-19",
-     "motion": "A2169",
+     "date": "2025-11-17",
+     "motion": "Committee vote (Agriculture & Rural Affairs): Reported As Amended",
      "option": "yes",
      "result": "pass"
     },
@@ -2754,12 +2920,6 @@
    "source": "Open States",
    "votes": [
     {
-     "date": "2025-02-05",
-     "motion": "A65",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
      "date": "2025-03-17",
      "motion": "A67",
      "option": "yes",
@@ -2768,6 +2928,12 @@
     {
      "date": "2025-02-05",
      "motion": "MOTION TO SUSPEND RULES",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2025-02-05",
+     "motion": "A65",
      "option": "yes",
      "result": "pass"
     },
@@ -3086,14 +3252,14 @@
    "source": "Open States",
    "votes": [
     {
-     "date": "2025-06-23",
-     "motion": "A1173",
+     "date": "2025-06-24",
+     "motion": "FINAL PASSAGE",
      "option": "yes",
      "result": "pass"
     },
     {
-     "date": "2025-06-24",
-     "motion": "FINAL PASSAGE",
+     "date": "2025-06-23",
+     "motion": "A1173",
      "option": "yes",
      "result": "pass"
     }
@@ -3289,6 +3455,26 @@
    "source": "LegiScan",
    "votes": [],
    "key": "PA-HB23-2025"
+  },
+  {
+   "state": "PA",
+   "session": "2025-2026 Regular Session",
+   "year": "2025",
+   "identifier": "HB 1874",
+   "title": "In value capture approaches, further providing for creation of value capture area and providing for redevelopment authority use of incremental tax revenue in value capture area.",
+   "role": null,
+   "date": "2025-10-08",
+   "url": "https://www.palegis.us/legislation/bills/2025/hb1874",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-10-08",
+     "motion": "House Floor: PN2419, FINAL PASSAGE",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "PA-HB1874-2025"
   },
   {
    "state": "PA",
@@ -3646,6 +3832,12 @@
    "source": "Open States",
    "votes": [
     {
+     "date": "2025-07-01",
+     "motion": "FINAL PASSAGE",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
      "date": "2025-06-30",
      "motion": "A1329",
      "option": "no",
@@ -3654,12 +3846,6 @@
     {
      "date": "2025-06-30",
      "motion": "MOTION TO TABLE",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2025-07-01",
-     "motion": "FINAL PASSAGE",
      "option": "yes",
      "result": "pass"
     }
@@ -3718,6 +3904,26 @@
    "source": "LegiScan",
    "votes": [],
    "key": "PA-HB1707-2025"
+  },
+  {
+   "state": "PA",
+   "session": "2025-2026 Regular Session",
+   "year": "2025",
+   "identifier": "SB 475",
+   "title": "In organization and jurisdiction of courts of common pleas, further providing for problem-solving courts; and, in sentencing, further providing for modification or revocation of order of probation.",
+   "role": null,
+   "date": "2025-07-08",
+   "url": "https://www.palegis.us/legislation/bills/2025/sb475",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-07-08",
+     "motion": "House Floor: SB 475 PN 430, FINAL PASSAGE",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "PA-SB475-2025"
   },
   {
    "state": "PA",
@@ -3833,6 +4039,26 @@
     }
    ],
    "key": "PA-HB1340-2025"
+  },
+  {
+   "state": "PA",
+   "session": "2025-2026 Regular Session",
+   "year": "2025",
+   "identifier": "SB 255",
+   "title": "In sentencing, further providing for sexual offenses and tier system.",
+   "role": null,
+   "date": "2025-06-26",
+   "url": "https://www.palegis.us/legislation/bills/2025/sb255",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-06-26",
+     "motion": "House Floor: SB 255 PN 207, FINAL PASSAGE",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "PA-SB255-2025"
   },
   {
    "state": "PA",
@@ -4226,6 +4452,26 @@
    "state": "PA",
    "session": "2025-2026 Regular Session",
    "year": "2025",
+   "identifier": "HB 1549",
+   "title": "Further providing for definitions, for minimum wages and for exemptions.",
+   "role": null,
+   "date": "2025-06-11",
+   "url": "https://www.palegis.us/legislation/bills/2025/hb1549",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-06-11",
+     "motion": "House Floor: HB 1549 PN 1881, FINAL PASSAGE",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "PA-HB1549-2025"
+  },
+  {
+   "state": "PA",
+   "session": "2025-2026 Regular Session",
+   "year": "2025",
    "identifier": "HR245",
    "title": "Designating the week of June 9 through 13, 2025, as \"Union Organizing Week\" in Pennsylvania, in honor of those workers who have fought for their right to organize and bargain collectively at their workplace.",
    "role": "cosponsor",
@@ -4254,6 +4500,26 @@
    "source": "Open States",
    "votes": [],
    "key": "PA-HB1384-2025"
+  },
+  {
+   "state": "PA",
+   "session": "2025-2026 Regular Session",
+   "year": "2025",
+   "identifier": "HB 462",
+   "title": "In limitation of time, further providing for infancy, insanity or imprisonment; in matters affecting government units, further providing for exceptions to sovereign immunity and for exceptions to governmental immunity; and making a repeal.",
+   "role": null,
+   "date": "2025-06-09",
+   "url": "https://www.palegis.us/legislation/bills/2025/hb462",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-06-09",
+     "motion": "House Floor: HB 462 PN 445, FINAL PASSAGE",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "PA-HB462-2025"
   },
   {
    "state": "PA",
@@ -4313,12 +4579,6 @@
    "source": "Open States",
    "votes": [
     {
-     "date": "2025-04-23",
-     "motion": "Committee vote (Agriculture & Rural Affairs): Report Bill As Committed",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
      "date": "2025-06-03",
      "motion": "FINAL PASSAGE",
      "option": "yes",
@@ -4327,6 +4587,12 @@
     {
      "date": "2025-06-02",
      "motion": "MOTION TO TABLE",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2025-04-23",
+     "motion": "Committee vote (Agriculture & Rural Affairs): Report Bill As Committed",
      "option": "yes",
      "result": "pass"
     }
@@ -4345,16 +4611,16 @@
    "source": "Open States",
    "votes": [
     {
-     "date": "2025-06-02",
-     "motion": "A749",
-     "option": "no",
-     "result": "fail"
-    },
-    {
      "date": "2025-06-03",
      "motion": "FINAL PASSAGE",
      "option": "yes",
      "result": "pass"
+    },
+    {
+     "date": "2025-06-02",
+     "motion": "A749",
+     "option": "no",
+     "result": "fail"
     }
    ],
    "key": "PA-HB1140-2025"
@@ -4462,14 +4728,14 @@
    "source": "Open States",
    "votes": [
     {
-     "date": "2025-05-14",
-     "motion": "FINAL PASSAGE",
+     "date": "2025-05-13",
+     "motion": "MOTION TO APPEAL RULING OF THE CHAIR",
      "option": "yes",
      "result": "pass"
     },
     {
-     "date": "2025-05-13",
-     "motion": "MOTION TO APPEAL RULING OF THE CHAIR",
+     "date": "2025-05-14",
+     "motion": "FINAL PASSAGE",
      "option": "yes",
      "result": "pass"
     },
@@ -4506,16 +4772,16 @@
    "source": "Open States",
    "votes": [
     {
-     "date": "2025-05-12",
-     "motion": "A363",
-     "option": "no",
-     "result": "fail"
-    },
-    {
      "date": "2025-05-13",
      "motion": "FINAL PASSAGE",
      "option": "yes",
      "result": "pass"
+    },
+    {
+     "date": "2025-05-12",
+     "motion": "A363",
+     "option": "no",
+     "result": "fail"
     }
    ],
    "key": "PA-HB721-2025"
@@ -4553,13 +4819,13 @@
    "votes": [
     {
      "date": "2025-05-12",
-     "motion": "MOTION TO SUSPEND RULES",
+     "motion": "A629",
      "option": "yes",
      "result": "pass"
     },
     {
      "date": "2025-05-12",
-     "motion": "A629",
+     "motion": "MOTION TO SUSPEND RULES",
      "option": "yes",
      "result": "pass"
     },
@@ -5481,6 +5747,26 @@
    "source": "Open States",
    "votes": [],
    "key": "PA-HB1020-2025"
+  },
+  {
+   "state": "PA",
+   "session": "2025-2026 Regular Session",
+   "year": "2025",
+   "identifier": "HB 491",
+   "title": "In juvenile matters, providing for concurrent jurisdiction on military installations.",
+   "role": null,
+   "date": "2025-04-08",
+   "url": "https://www.palegis.us/legislation/bills/2025/hb491",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-04-08",
+     "motion": "House Floor: HB 491 PN 1294, FINAL PASSAGE",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "PA-HB491-2025"
   },
   {
    "state": "PA",
@@ -6767,6 +7053,26 @@
    "state": "PA",
    "session": "2023-2024 Regular Session",
    "year": "2023",
+   "identifier": "SB 169",
+   "title": "In juvenile matters, further providing for limitation on and change in place of commitment; and making editorial changes.",
+   "role": null,
+   "date": "2024-10-08",
+   "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2023&sind=0&body=S&type=B&bn=169",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2024-10-08",
+     "motion": "House Floor: SB 169 PN 159, FINAL PASSAGE",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "PA-SB169-2023"
+  },
+  {
+   "state": "PA",
+   "session": "2023-2024 Regular Session",
+   "year": "2023",
    "identifier": "HB2597",
    "title": "In school health services, providing for school-based health centers.",
    "role": "cosponsor",
@@ -7158,6 +7464,32 @@
     }
    ],
    "key": "PA-SB831-2023"
+  },
+  {
+   "state": "PA",
+   "session": "2023-2024 Regular Session",
+   "year": "2023",
+   "identifier": "HB 1466",
+   "title": "In particular rights and immunities, providing for a cause of action on protected public expression and for immunity for protected public expression; and imposing a duty upon the Administrative Office of Pennsylvania Courts and the Legislative Reference Bureau.",
+   "role": null,
+   "date": "2024-07-10",
+   "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2023&sind=0&body=H&type=B&bn=1466",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2023-10-05",
+     "motion": "House Floor: HB 1466 PN 1650, FINAL PASSAGE",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2024-07-10",
+     "motion": "House Floor: HB 1466 PN 3487, CONCURRENCE",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "PA-HB1466-2023"
   },
   {
    "state": "PA",
@@ -7556,6 +7888,26 @@
     }
    ],
    "key": "PA-HB2433-2023"
+  },
+  {
+   "state": "PA",
+   "session": "2023-2024 Regular Session",
+   "year": "2023",
+   "identifier": "SB 149",
+   "title": "Further providing for the title of the act; and, in sale of property, providing for county demolition and rehabilitation fund.",
+   "role": null,
+   "date": "2024-07-01",
+   "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2023&sind=0&body=S&type=B&bn=149",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2024-07-01",
+     "motion": "House Floor: SB 149 PN 734, FINAL PASSAGE",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "PA-SB149-2023"
   },
   {
    "state": "PA",
@@ -8215,6 +8567,26 @@
    "state": "PA",
    "session": "2023-2024 Regular Session",
    "year": "2023",
+   "identifier": "HB 2017",
+   "title": "Providing for protection of minors on social media; and imposing penalties.",
+   "role": null,
+   "date": "2024-05-08",
+   "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2023&sind=0&body=H&type=B&bn=2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2024-05-08",
+     "motion": "House Floor: HB 2017 PN 3072, FINAL PASSAGE",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "PA-HB2017-2023"
+  },
+  {
+   "state": "PA",
+   "session": "2023-2024 Regular Session",
+   "year": "2023",
    "identifier": "HB2274",
    "title": "In school health services, providing for mental health awareness and model curriculum and establishing the Mental Health Education Advisory Committee.",
    "role": "cosponsor",
@@ -8527,6 +8899,26 @@
    "state": "PA",
    "session": "2023-2024 Regular Session",
    "year": "2023",
+   "identifier": "HB 2084",
+   "title": "Further providing for definitions, for license application and for storage, handling and recordkeeping.",
+   "role": null,
+   "date": "2024-04-29",
+   "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2023&sind=0&body=H&type=B&bn=2084",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2024-04-29",
+     "motion": "House Floor: HB 2084 PN 2818, FINAL PASSAGE",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "PA-HB2084-2023"
+  },
+  {
+   "state": "PA",
+   "session": "2023-2024 Regular Session",
+   "year": "2023",
    "identifier": "HB2238",
    "title": "Providing for consumer protection and prohibiting the use of perfluoroalkyl and polyfluoroalkyl substances in certain products; imposing powers and duties on the Department of Environmental Protection; and imposing penalties.",
    "role": "cosponsor",
@@ -8707,6 +9099,32 @@
    "state": "PA",
    "session": "2023-2024 Regular Session",
    "year": "2023",
+   "identifier": "HB 917",
+   "title": "Adopting the Uniform Family Law Arbitration Act.",
+   "role": null,
+   "date": "2024-04-10",
+   "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2023&sind=0&body=H&type=B&bn=917",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2023-05-22",
+     "motion": "House Floor: HB 917 PN 1151, FINAL PASSAGE",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2024-04-10",
+     "motion": "House Floor: HB 917 PN 2874, CONCURRENCE",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "PA-HB917-2023"
+  },
+  {
+   "state": "PA",
+   "session": "2023-2024 Regular Session",
+   "year": "2023",
    "identifier": "HR326",
    "title": "Designating the week of April 8 through 14, 2024, as \"Local Government Week\" and April 10, 2024, as \"Local Government Day\" in Pennsylvania.",
    "role": "cosponsor",
@@ -8762,6 +9180,26 @@
     }
    ],
    "key": "PA-HR373-2023"
+  },
+  {
+   "state": "PA",
+   "session": "2023-2024 Regular Session",
+   "year": "2023",
+   "identifier": "SB 1111",
+   "title": "In sentencing, further providing for definitions and for sexual offenses and tier system.",
+   "role": null,
+   "date": "2024-04-10",
+   "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2023&sind=0&body=S&type=B&bn=1111",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2024-04-10",
+     "motion": "House Floor: SB 1111 PN 1429, FINAL PASSAGE",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "PA-SB1111-2023"
   },
   {
    "state": "PA",
@@ -9216,6 +9654,26 @@
    "state": "PA",
    "session": "2023-2024 Regular Session",
    "year": "2023",
+   "identifier": "HB 1843",
+   "title": "In depositions and witnesses, providing for sentencing considerations for child victim offenders.",
+   "role": null,
+   "date": "2024-03-18",
+   "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2023&sind=0&body=H&type=B&bn=1843",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2024-03-18",
+     "motion": "House Floor: HB 1843 PN 2447, FINAL PASSAGE",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "PA-HB1843-2023"
+  },
+  {
+   "state": "PA",
+   "session": "2023-2024 Regular Session",
+   "year": "2023",
    "identifier": "SB 753",
    "title": "In associations and organizations, further providing for associations and organizations for mayors; in elections of officers, further providing for eligibility, for officers elected and for decrease in number of members of council; in powers, duties and rights of appointed officers and employees, further providing for appointments and incompatible offices and for police serving under cooperative agreement or contract; in corporate powers, further providing for specific powers; in taxation and finance, further providing for investment of funds; providing for solid waste collection and disposition; in ordinances, further providing for ordinances and resolutions and for publication; and making an editorial change.",
    "role": null,
@@ -9595,6 +10053,46 @@
     }
    ],
    "key": "PA-SB140-2023"
+  },
+  {
+   "state": "PA",
+   "session": "2023-2024 Regular Session",
+   "year": "2023",
+   "identifier": "SB 361",
+   "title": "In organization and jurisdiction of courts of common pleas, further providing for courts of common pleas.",
+   "role": null,
+   "date": "2023-12-13",
+   "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2023&sind=0&body=S&type=B&bn=361",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2023-12-13",
+     "motion": "House Floor: SB 361 PN 1283, FINAL PASSAGE",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "PA-SB361-2023"
+  },
+  {
+   "state": "PA",
+   "session": "2023-2024 Regular Session",
+   "year": "2023",
+   "identifier": "SB 838",
+   "title": "In sentencing, further providing for order of probation, for conditions of probation and for modification or revocation of order of probation and providing for probation review conference.",
+   "role": null,
+   "date": "2023-12-13",
+   "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2023&sind=0&body=S&type=B&bn=838",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2023-12-13",
+     "motion": "House Floor: SB 838 PN 1289, FINAL PASSAGE",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "PA-SB838-2023"
   },
   {
    "state": "PA",
@@ -10354,6 +10852,26 @@
     }
    ],
    "key": "PA-HB1474-2023"
+  },
+  {
+   "state": "PA",
+   "session": "2023-2024 Regular Session",
+   "year": "2023",
+   "identifier": "HB 1556",
+   "title": "In State-related institutions, further providing for reporting, for contents of report and for copies and posting and providing for contracts.",
+   "role": null,
+   "date": "2023-10-30",
+   "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2023&sind=0&body=H&type=B&bn=1556",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2023-10-30",
+     "motion": "House Floor: HB 1556 PN 1817, FINAL PASSAGE",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "PA-HB1556-2023"
   },
   {
    "state": "PA",
@@ -11880,6 +12398,26 @@
    "source": "LegiScan",
    "votes": [],
    "key": "PA-HR158-2023"
+  },
+  {
+   "state": "PA",
+   "session": "2023-2024 Regular Session",
+   "year": "2023",
+   "identifier": "HB 1500",
+   "title": "Further providing for definitions, for minimum wages and for exemptions.",
+   "role": null,
+   "date": "2023-06-20",
+   "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2023&sind=0&body=H&type=B&bn=1500",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2023-06-20",
+     "motion": "House Floor: HB 1500 PN 1615, FINAL PASSAGE",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "PA-HB1500-2023"
   },
   {
    "state": "PA",
@@ -15419,6 +15957,26 @@
    "state": "PA",
    "session": "2023-2024 Regular Session",
    "year": "2023",
+   "identifier": "HB 2",
+   "title": "In limitation of time, further providing for infancy, insanity or imprisonment; in matters affecting government units, further providing for exceptions to sovereign immunity and for exceptions to governmental immunity; and making a repeal.",
+   "role": null,
+   "date": "2023-03-07",
+   "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2023&sind=0&body=H&type=B&bn=2",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2023-03-07",
+     "motion": "House Floor: HB 2 PN 5, FINAL PASSAGE",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "PA-HB2-2023"
+  },
+  {
+   "state": "PA",
+   "session": "2023-2024 Regular Session",
+   "year": "2023",
    "identifier": "HB87",
    "title": "In construction and renovation of buildings by school entities, further providing for maintenance program.",
    "role": "cosponsor",
@@ -15753,6 +16311,26 @@
    "state": "PA",
    "session": "2021-2022 Regular Session",
    "year": "2021",
+   "identifier": "SB 1208",
+   "title": "In sentencing, further providing for payment of court costs, restitution and fines and for collection of court costs, restitution and fines by private collection agency.",
+   "role": null,
+   "date": "2022-10-26",
+   "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2021&sind=0&body=S&type=B&bn=1208",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2022-10-26",
+     "motion": "House Floor: SB 1208 PN 2006, FINAL PASSAGE",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "PA-SB1208-2021"
+  },
+  {
+   "state": "PA",
+   "session": "2021-2022 Regular Session",
+   "year": "2021",
    "identifier": "HB 2637",
    "title": "Designating a bridge, identified as Bridge Key 41606, carrying State Route 3011, also known as Branch Road, over Spring Creek in College Township, Centre County, as the Private John W. Coble Memorial Bridge; designating a bridge, identified as Bridge Key 8536, carrying Pennsylvania Route 869, also known as Locust Street, over Topper Run, located in Adams Township, Cambria County, as the Corporal William T. Costlow, Sr., Memorial Bridge; designating a bridge, identified as Bridge Key 11656, carrying State Route 1009, also known as Powell Street, over Emigh Run in Morris Township, Clearfield County, as the PFC Robert Lee Quick Memorial Bridge; designating a bridge, identified as Bridge Key 68567, on that portion of Pennsylvania Route 772 over Donegal Creek, East Donegal Township, Lancaster County, as the Kenneth C. Depoe, DFCA, Bridge; designating a bridge, identified as Bridge Key 46002, on U.S. Route 119 in Punxsutawney Borough, Jefferson County, over the Mahoning Creek as the A1C Robert P. Pape Memorial Bridge; designating a bridge, identified as Bridge Key 36017, on that portion of Pennsylvania Route 56 over the Kiskiminetas River, Vandergrift Borough, Westmoreland County, and Parks Township, Armstrong County, as the Rudy Minarcin Memorial Bridge; designating a bridge, identified as Bridge Key 8463, carrying U.S. Route 219 over State Route 3043, also known as Jackson Street, in Summerhill Borough, Cambria County, as the Staff Sergeant Paul Regis Wilburn Memorial Bridge; designating a bridge, identified as Bridge Key 12099, carrying Pennsylvania Route 120, also known as Renovo Road, over Young Women's Creek in Chapman Township, Clinton County, as the John F. Curcio Memorial Bridge; designating a bridge, identified as Bridge Key 11447, carrying Pennsylvania Route 255 over Narrows Creek in Sandy Township, Clearfield County, as the Sgt. Dennis Michael Resinger Memorial Bridge; designating a bridge, identified as Bridge Key 47626, carrying Pennsylvania Route 255 over Sandy Lick Creek, Sandy Township, Clearfield County, as the Sergeant Norman Lee Tinker Memorial Bridge; designating a portion of Pennsylvania Route 255 near the western intersection of Hemlock Avenue, Segment 0030/Offset 1077, to near the intersection of Gardner Hill Road, Segment 0040/Offset 2935, in Jay Township, Elk County, as the Dr. Betty Hayes Memorial Highway; designating a bridge, identified as Bridge Key 54168, carrying U.S. Route 30 over Little Conewago Creek, between N. Grant Road and Stone Lane in Thomasville, Jackson Township, York County, as the Second Lieutenant John H. Sterner Memorial Bridge; designating a bridge, identified as Bridge Key 15552, on that portion of U.S. Route 219 over Elk Creek, Ridgway Borough, Elk County, as the Elk County Vietnam Veterans Memorial Bridge; designating a portion of Pennsylvania Route 611 from the intersection of Upper Barness Road and K Street (Segment 0040/Offset 2133) to the intersection of Oakfield Road (Segment 0030/Offset 1879) in Warrington Township, Bucks County, as the Officer Stephen C. Plum, Jr., Memorial Highway; designating a portion of Pennsylvania Route 611 from the intersection of Upper Barness Road and K Street (Segment 0040/Offset 2133) to the intersection of Park Road (Segment 0050/Offset 908) in Warrington Township, Bucks County, as the William Bell, Sr., Memorial Highway; designating the interchange of U.S. Route 322 with State Route 2005 on the border of Hummelstown Borough and Derry Township, Dauphin County, as the Officer Michael L. Henry, Jr., Memorial Interchange; designating a bridge, identified as Bridge Key 37108, carrying Pennsylvania Route 29 over the Susquehanna River in Tunkhannock Borough and Eaton Township, Wyoming County, as the Wyoming County Veteran and First Responder Bridge of Valor; designating the portion of State Route 4031, also known as Main Street, between Fifth Avenue and State Route 4048, also known as Seventh Avenue, in Trappe Borough, Montgomery County, as the Trooper Branden T. Sisca Memorial Highway; designating a portion of State Route 2025, also known as Morton Avenue, between Pennsylvania Route 420, also known as Woodland Avenue, in Morton Borough and Linden Avenue in Rutledge Borough, Delaware County, as the Captain Daniel Clement Memorial Highway; designating a bridge, identified as Bridge Key 27664, on that portion of State Route 2040 over the Pennypack Creek, Hatboro Borough, Montgomery County, as the SPC John Kulick Memorial Bridge; designating a bridge, identified as Bridge Key 8344, carrying U.S. Route 22 over Pennsylvania Route 160, also known as New Germany Road, in Cambria Township, Cambria County, as the Charles J. Vizzini Memorial Bridge; designating the portion of State Route 1009, also known as Bridge Street, between State Route 1007, also known as Tacony Street, and State Route 2001, also known as Richmond Street, in the City of Philadelphia as the Joseph A. Ferko Memorial Boulevard; designating a bridge, identified as Bridge Key 8619, carrying State Route 3006 over Stonycreek River on the border of Stonycreek Township and Upper Yoder Township, Cambria County, as the Sgt. John T. Boxler Memorial Bridge; designating a portion of State Route 3001 from the intersection with State Route 3012, also known as Walton Road, on the border of Whitpain Township and Plymouth Township, to the intersection with Pennsylvania Route 363, in Worcester Township, Montgomery County, as the Dr. Jean Griswold Memorial Highway; designating a bridge, identified as Bridge Key 19129, carrying Pennsylvania Route 403 over Yellow Creek in Pine Township, Indiana County, as the PVT George Holuta Memorial Bridge; designating a bridge, identified as Bridge Key 44052, carrying State Route 3035 over Yellow Creek in Homer City Borough, Indiana County, as the Sgt. Walter F. Novak Memorial Bridge; designating a bridge, identified as Bridge Key 8706, on that portion of State Route 4021 over a tributary of the West Branch of the Susquehanna River, Susquehanna Township, Cambria County, as the Petty Officer Iral William Stoltz Memorial Bridge; designating a bridge, identified as Bridge Key 11523, on that portion of Pennsylvania Route 729 over Muddy Run, on the border of Beccaria Township and Gulich Township, Clearfield County, as the Technical Sergeant Arthur K. Stiles Memorial Bridge; designating a bridge, identified as Bridge Key 41697, on that portion of State Route 3019 over Clearfield Creek, on the border of Coalport Borough and Beccaria Township, Clearfield County, as the Technical Sergeant Richard L. Beers Memorial Bridge; designating a bridge, identified as Bridge Key 67464, carrying State Route 4019 over the Norfolk Southern Railway in North Huntingdon Township, Westmoreland County, as the WWII Veteran Warren \"Bizz\" Watson Memorial Bridge; designating a bridge, identified as Bridge Key 41673, carrying State Route 3102, also known as Oakridge Drive, over U.S. 219 in Richland Township, Cambria County, as the Cambria County Vietnam Veterans Memorial Bridge; and making a related repeal.",
    "role": null,
@@ -15787,6 +16365,26 @@
    "source": "LegiScan",
    "votes": [],
    "key": "PA-HB2896-2021"
+  },
+  {
+   "state": "PA",
+   "session": "2021-2022 Regular Session",
+   "year": "2021",
+   "identifier": "SB 118",
+   "title": "In sentencing, further providing for sexual offenses and tier system.",
+   "role": null,
+   "date": "2022-10-24",
+   "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2021&sind=0&body=S&type=B&bn=118",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2022-10-24",
+     "motion": "House Floor: SB 118 PN 89, FINAL PASSAGE",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "PA-SB118-2021"
   },
   {
    "state": "PA",
@@ -16225,6 +16823,26 @@
     }
    ],
    "key": "PA-HB2702-2021"
+  },
+  {
+   "state": "PA",
+   "session": "2021-2022 Regular Session",
+   "year": "2021",
+   "identifier": "HB 2709",
+   "title": "In particular rights and immunities, further providing for definitions, for lessee's right to acquire ownership and for advertising and display of property.",
+   "role": null,
+   "date": "2022-07-08",
+   "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2021&sind=0&body=H&type=B&bn=2709",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2022-07-08",
+     "motion": "House Floor: HB 2709 PN 3378, CONCUR",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "PA-HB2709-2021"
   },
   {
    "state": "PA",
@@ -17050,6 +17668,26 @@
    "source": "LegiScan",
    "votes": [],
    "key": "PA-HB2211-2021"
+  },
+  {
+   "state": "PA",
+   "session": "2021-2022 Regular Session",
+   "year": "2021",
+   "identifier": "HB 1255",
+   "title": "In facilities and supplies, providing for additional surcharge; in limitation of time, providing for real estate appraisals; and making a related repeal.",
+   "role": null,
+   "date": "2021-12-15",
+   "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2021&sind=0&body=H&type=B&bn=1255",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-12-15",
+     "motion": "House Floor: HB 1255 PN 2532, CONCUR",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "PA-HB1255-2021"
   },
   {
    "state": "PA",
@@ -20731,6 +21369,46 @@
    "source": "LegiScan",
    "votes": [],
    "key": "PA-HB2097-2019"
+  },
+  {
+   "state": "PA",
+   "session": "2019-2020 Regular Session",
+   "year": "2019",
+   "identifier": "HB 1171",
+   "title": "In particular rights and immunities, providing for contracts or agreements for nondisclosure of certain conduct.",
+   "role": null,
+   "date": "2019-11-21",
+   "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2019&sind=0&body=H&type=B&bn=1171",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-11-21",
+     "motion": "House Floor: HB 1171 PN 2892, CONCUR",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "PA-HB1171-2019"
+  },
+  {
+   "state": "PA",
+   "session": "2019-2020 Regular Session",
+   "year": "2019",
+   "identifier": "HB 962",
+   "title": "Reforming remedies for victims of sexual abuse: in limitation of time, further providing for six months limitation, for infancy, insanity or imprisonment, for no limitation applicable and for other offenses; in matters affecting government units, further providing for exceptions to sovereign immunity, for limitations on damages in actions against Commonwealth parties, for exceptions to governmental immunity and for limitations on damages in actions against local parties; in sentencing alternatives, providing for counseling services for victims of sexual abuse; and transferring money from the General Fund into the Crime Victim's Compensation Fund.",
+   "role": null,
+   "date": "2019-11-21",
+   "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2019&sind=0&body=H&type=B&bn=962",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-11-21",
+     "motion": "House Floor: HB 962 PN 2938, CONCUR",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "PA-HB962-2019"
   },
   {
    "state": "PA",
@@ -25487,6 +26165,46 @@
    "state": "PA",
    "session": "2017-2018 Regular Session",
    "year": "2017",
+   "identifier": "HB 159",
+   "title": "In juvenile matters, further providing for definitions, for summary offenses and for adjudication.",
+   "role": null,
+   "date": "2018-06-22",
+   "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2017&sind=0&body=H&type=B&bn=159",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-06-22",
+     "motion": "House Floor: HB 159 PN 3607, CONCUR",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "PA-HB159-2017"
+  },
+  {
+   "state": "PA",
+   "session": "2017-2018 Regular Session",
+   "year": "2017",
+   "identifier": "HB 1644",
+   "title": "In civil actions and proceedings, extensively revising statutory arbitration and providing for collaborative law process; and making editorial changes.",
+   "role": null,
+   "date": "2018-06-22",
+   "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2017&sind=0&body=H&type=B&bn=1644",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-06-22",
+     "motion": "House Floor: HB 1644 PN 3783, CONCUR",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "PA-HB1644-2017"
+  },
+  {
+   "state": "PA",
+   "session": "2017-2018 Regular Session",
+   "year": "2017",
    "identifier": "HB 1738",
    "title": "In commencement of proceedings, further providing for definitions, providing for nonmunicipal police extraterritorial jurisdiction for purposes of municipal police jurisdiction and for agents of the Office of Attorney General for purposes of municipal police jurisdiction.",
    "role": null,
@@ -25562,6 +26280,26 @@
     }
    ],
    "key": "PA-HB2468-2017"
+  },
+  {
+   "state": "PA",
+   "session": "2017-2018 Regular Session",
+   "year": "2017",
+   "identifier": "HB 2477",
+   "title": "In academic clinical research centers, further providing for chapter heading, providing for legislative findings and declaration of policy, further providing for definitions, providing for academic clinical research centers, further providing for clinical registrants and for research study and providing for temporary regulations.",
+   "role": null,
+   "date": "2018-06-22",
+   "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2017&sind=0&body=H&type=B&bn=2477",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-06-22",
+     "motion": "House Floor: HB 2477 PN 3804, CONCUR",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "PA-HB2477-2017"
   },
   {
    "state": "PA",
@@ -26935,6 +27673,32 @@
     }
    ],
    "key": "PA-HB674-2017"
+  },
+  {
+   "state": "PA",
+   "session": "2017-2018 Regular Session",
+   "year": "2017",
+   "identifier": "HB 785",
+   "title": "In capital facilities, further providing for bonds, issue of bonds and notes, maturity, interest and for appropriation for and limitation on redevelopment assistance capital projects; and providing for capital budgets.",
+   "role": null,
+   "date": "2017-10-24",
+   "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2017&sind=0&body=H&type=B&bn=785",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-10-04",
+     "motion": "House Floor: HB 785 PN 2537, CONCUR",
+     "option": "no",
+     "result": "pass"
+    },
+    {
+     "date": "2017-10-24",
+     "motion": "House Floor: HB 785 PN 2632, CONCUR",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "PA-HB785-2017"
   },
   {
    "state": "PA",

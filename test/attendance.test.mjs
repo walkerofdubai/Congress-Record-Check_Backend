@@ -56,3 +56,10 @@ test('Showing Up joins the Integrity preview; the saved attendance file, when bu
     assert.equal(Object.values(p.missed).reduce((n,x)=>n+x,0),Object.values(p.years).reduce((n,v)=>n+v.missed,0),`${id}: misses by day add up to misses by year`);
   }
 });
+
+test("A candidate or member-elect who served before is read from data/former-members.json, and a profile's own Bioguide ID wins",()=>{
+  const ids=trackedIds({people:[{id:'ossoff',bioguide:'O000174'}]},{members:[],cands:[]},{about:'x',luria:'L000591',dupe:'O000174'});
+  assert.deepEqual([...ids],[['O000174','ossoff'],['L000591','luria']]);
+  const real=JSON.parse(fs.readFileSync(new URL('../data/former-members.json',import.meta.url),'utf8')).people;
+  assert.deepEqual(Object.keys(real).sort(),['allred','carl','luria','mcadams']);
+});

@@ -1,0 +1,57 @@
+{
+ "about": "Records that name someone whose legal record is checked automatically (scripts/legal-check.mjs): each waits to be read and decided individually (data/legal-reviews.json), as for a full profile. A name match can be someone else with the same name.",
+ "built": "2026-12-20",
+ "people": {
+  "mills": {
+   "name": "Cory Mills",
+   "checked": "2026-12-20",
+   "found": [
+    {
+     "source": "house-ethics",
+     "title": "Statement of the Chairman and Ranking Member of the Committee on Ethics Regarding Representative Cory Mills",
+     "url": "https://ethics.house.gov/press-releases/statement-of-the-chairman-and-ranking-member-of-the-committee-on-ethics-regarding-representative-cory-mills-5/",
+     "date": "2026-12-18"
+    },
+    {
+     "source": "house-ethics",
+     "title": "In the Matter of Allegations Relating to Representative Cory Mills",
+     "url": "https://ethics.house.gov/committee-reports/in-the-matter-of-allegations-relating-to-representative-cory-mills/",
+     "date": "2026-12-18"
+    }
+   ],
+   "decided": 3
+  },
+  "ogles": {
+   "name": "Andrew Ogles",
+   "checked": "2026-12-20",
+   "found": [
+    {
+     "source": "house-ethics",
+     "title": "Statement of the Chairman and Ranking Member of the Committee on Ethics Regarding Representative Andy Ogles",
+     "url": "https://ethics.house.gov/press-releases/statement-of-the-chairman-and-ranking-member-of-the-committee-on-ethics-regarding-representative-andy-ogles-2/",
+     "date": "2026-12-17"
+    },
+    {
+     "source": "house-ethics",
+     "title": "In the Matter of Allegations Relating to Representative Andy Ogles",
+     "url": "https://ethics.house.gov/committee-reports/in-the-matter-of-allegations-relating-to-representative-andy-ogles/",
+     "date": "2026-12-17"
+    }
+   ],
+   "decided": 2
+  },
+  "omar": {
+   "name": "Ilhan Omar",
+   "checked": "2026-12-20",
+   "found": [
+    {
+     "source": "house-ethics",
+     "title": "Statement of the Chairman and Ranking Member of the Committee on Ethics Regarding Representative Ilhan Omar",
+     "url": "https://ethics.house.gov/press-releases/statement-of-the-chairman-and-ranking-member-of-the-committee-on-ethics-regarding-representative-ilhan-omar/",
+     "date": "2026-12-17"
+    }
+   ],
+   "decided": 2
+  }
+ }
+}

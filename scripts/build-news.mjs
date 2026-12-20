@@ -17,6 +17,9 @@
 //   superpac  a tracker's own super PAC's spending for or against a candidate, from the cycle's independent-expenditure
 //             file (each transaction at its latest amendment): one item per super PAC, candidate, side and day, at least
 //             $10,000
+// A super PAC item, and a PAC check to one member, carry the running total (since Dec. 3, 2026, for the cards' arrows):
+// total, the money through its day this cycle (that super PAC for or against that candidate; that tracker to that
+// member), and was, before its day, worked out from the dated records so it never moves.
 // Each item keeps "seen", when a run first found it (the last file's, else now); on the first file, items have none and
 // go by their own date. An item stays while its "seen" (or date) is under 45 days old, even after its source moves on (a
 // grade change the next monthly log takes in stays listed). The bulk files are read when they're on disk (npm run
@@ -113,17 +116,31 @@ export function promiseNews(reviews,promises){
   }
   return out;
 }
-// A tracker's PAC checks, grouped: checks are [{cmte, pac, id (member), amount, date, keys}].
+// Running totals (since Dec. 3, 2026, for the cards' arrows): for each group, the money through each day and before it.
+// rows: [{group, date, amount}]. Returns (group, date) -> {total, was}, worked out from the dated records themselves, so
+// a card's "up from" never moves when the builder runs again.
+export function runningTotals(rows){
+  const by=new Map();
+  for(const r of rows){if(!r.date||!Number.isFinite(r.amount))continue;const g=by.get(r.group)||by.set(r.group,new Map()).get(r.group);g.set(r.date,(g.get(r.date)||0)+r.amount);}
+  const out=new Map();
+  for(const [group,days] of by){let sum=0;for(const d of [...days.keys()].sort()){const was=sum;sum+=days.get(d);out.set(`${group}|${d}`,{total:Math.round(sum*100)/100,was:Math.round(was*100)/100});}}
+  return out;
+}
+// A tracker's PAC checks, grouped: checks are [{cmte, pac, id (member), amount, date, keys}]. A check to one member
+// carries the member's total from that tracker this cycle through its day, and before it (total, was).
 export function lobbyNews(checks,{limit=NEWS_LIMIT.lobby}={}){
+  const sums=runningTotals((checks||[]).filter(c=>c.amount>0&&c.date).flatMap(c=>(c.keys||[]).map(k=>({group:`${k}|${c.id}`,date:c.date,amount:c.amount}))));
   const by=new Map();
   for(const c of checks||[]){
     if(!(c.amount>0)||!c.date||!c.keys?.length)continue;
     const k=`lobby:${c.cmte}:${c.date}:${c.amount}`,o=by.get(k)||{key:k,kind:'lobby',tracker:c.keys[0],trackers:c.keys,pac:c.pac||c.cmte,cmte:c.cmte,amount:c.amount,date:c.date,ids:[]};
     if(!o.ids.includes(c.id))o.ids.push(c.id);by.set(k,o);
   }
-  return [...by.values()].sort((a,b)=>b.date.localeCompare(a.date)||b.amount*b.ids.length-a.amount*a.ids.length).slice(0,limit);
+  return [...by.values()].map(o=>{const t=o.ids.length===1?sums.get(`${o.tracker}|${o.ids[0]}|${o.date}`):null;return t?{...o,...t}:o;})
+    .sort((a,b)=>b.date.localeCompare(a.date)||b.amount*b.ids.length-a.amount*a.ids.length).slice(0,limit);
 }
-// The trackers' own super PACs' spending, a day at a time: records are the independent-expenditure file's.
+// The trackers' own super PACs' spending, a day at a time: records are the independent-expenditure file's. Each day
+// carries that super PAC's total for or against the candidate this cycle through it, and before it (total, was).
 export function superPacNews(records,{limit=NEWS_LIMIT.superpac,min=SUPER_PAC_MIN}={}){
   const by=new Map();
   for(const r of latestVersions(records||[])){
@@ -134,7 +151,8 @@ export function superPacNews(records,{limit=NEWS_LIMIT.superpac,min=SUPER_PAC_MI
       ele:String(r.ele_type||'').toUpperCase()[0]||'',amount:0,date};
     o.amount+=Number(r.exp_amo)||0;by.set(k,o);
   }
-  return [...by.values()].map(o=>({...o,amount:Math.round(o.amount*100)/100})).filter(o=>o.amount>=min)
+  const sums=runningTotals([...by.values()].map(o=>({group:`${o.cmte}|${o.cand}|${o.so}`,date:o.date,amount:o.amount})));
+  return [...by.values()].map(o=>({...o,amount:Math.round(o.amount*100)/100,...sums.get(`${o.cmte}|${o.cand}|${o.so}|${o.date}`)})).filter(o=>o.amount>=min)
     .sort((a,b)=>b.date.localeCompare(a.date)||b.amount-a.amount).slice(0,limit);
 }
 // data/site-updates.md's lines as site updates: "- **Nov. 25: Title.** text" under a month heading, "## November 2026"

@@ -535,7 +535,9 @@
    "groups": {
     "sba": 0,
     "rfa": 1,
-    "ppaction": 1
+    "ppaction": 1,
+    "nrlc": 0,
+    "sfla": 0
    }
   },
   {
@@ -809,7 +811,7 @@
   },
   {
    "id": "epstein-files",
-   "cat": "governance",
+   "cat": "criminal",
    "q": "Should the federal government release all of its Jeffrey Epstein files, including the client list, without redactions?",
    "statement": "The government should release all of the Epstein files, client list included, without redactions.",
    "agree": 0,
@@ -2078,7 +2080,10 @@
    ],
    "liberal": 1,
    "axis": "econ",
-   "axisSide": 1
+   "axisSide": 1,
+   "groups": {
+    "nea": 1
+   }
   },
   {
    "id": "universal-preschool",
@@ -2386,7 +2391,10 @@
     "No"
    ],
    "liberal": 0,
-   "axis": null
+   "axis": null,
+   "groups": {
+    "ecu": 0
+   }
   },
   {
    "id": "candidate-tax-returns",

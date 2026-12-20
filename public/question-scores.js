@@ -20,7 +20,9 @@
 // Contradiction rule: a statement is cancelled when a vote on the question taken after it went the other way. A
 // statement made after an opposite vote counts, as a changed position, and the old vote still counts too.
 export const QFORMULA='questions-3';
-export const QPOINTS={statement:3,statementWithRecord:1,ratingMax:3,s:1.5,act:1.5,c:1,y:1,n:1,vote:1,state:1};
+// A president's signature counts like a Yea and a veto like a Nay (1 point each, on the side the veto points to), and the
+// White House's formal position on a bill half as much (0.5), a signature or veto on the same bill winning (approved Dec. 15, 2026).
+export const QPOINTS={statement:3,statementWithRecord:1,ratingMax:3,s:1.5,act:1.5,c:1,y:1,n:1,vote:1,state:1,signed:1,vetoed:1,wh:0.5};
 export const MIN_POINTS=3;
 export const IDEOLOGY_MIN_CATEGORIES=3;
 export const IMPORTANCE=[[1,'Least'],[2,'Less'],[3,'Somewhat'],[4,'More'],[5,'Most']];
@@ -38,7 +40,7 @@ export function keyQuestions(questions,coded={},n=KEY_PER_CATEGORY){
   }
   return key;
 }
-const VOTE_KINDS=new Set(['y','n','vote','state']);
+const VOTE_KINDS=new Set(['y','n','vote','state','signed','vetoed']);
 export const isVoteKind=k=>VOTE_KINDS.has(k);
 const day=d=>String(d||'').slice(0,10);
 
@@ -218,7 +220,7 @@ export function legacyEvidence(evidence,{hasRecord=false}={}){
       if(e.type==='stated'){q.statements.push({side,date:e.date||null,title:e.title,why:e.why,src:e.src||null,ref:e.ref||null});continue;}
       const kind=LEGACY_KIND[e.type];if(!kind)continue;
       if(hasRecord&&['vote','s','c'].includes(kind))continue;
-      q.items.push({ref:`legacy:${issue}:${e.ref||e.title}`,kind,date:e.date||null,side,title:e.title,why:e.why,src:e.src||null,pos:e.pos||null});
+      q.items.push({ref:`legacy:${issue}:${e.ref||e.title}`,kind,date:e.date||null,side,title:e.title,why:e.why,src:e.src||null,pos:e.pos||null,bill:e.bill||null});
     }
   }
   return out;
@@ -240,16 +242,37 @@ export function stateItems(state){
     ref:`state:${title}${kind==='state'?`#${date||''}`:''}`,kind,date:date||null,side,title,why,src:url?{u:url,t:'The bill'}:null}));
   return out;
 }
+// A president's items, from public/exec-actions.json "ideology" ({question, bill, kind: 'signed'|'vetoed'|'wh', date, side,
+// title, law, url}), as record items by question.
+// The White House often takes one position on a question again and again (a dozen war-powers resolutions, each with its own
+// statement), so its positions count once for each question, side and Congress, the latest one, the way a member's votes on
+// one family of bills count once a Congress; a signature or veto counts for every bill.
+export function execItems(list){
+  const out={},wh=new Map();
+  for(const x of list||[]){
+    if(x?.kind==='wh'){const k=`${x.question}|${x.side}|${/^(\d+)-/.exec(x.bill||'')?.[1]||''}`,o=wh.get(k);if(!o||String(x.date||'')>String(o.date||''))wh.set(k,x);}
+  }
+  for(const x of (list||[]).filter(x=>x?.kind!=='wh').concat([...wh.values()])){
+    if(!x?.question||!x.bill||!['signed','vetoed','wh'].includes(x.kind)||(x.side!==0&&x.side!==1))continue;
+    (out[x.question]||(out[x.question]=[])).push({bill:x.bill,kind:x.kind,date:x.date||null,side:x.side,title:x.title,
+      why:x.kind==='signed'?`Signed into law${x.law?` (Public Law ${x.law})`:''}`:x.kind==='vetoed'?'Vetoed':'The White House\'s formal position on the bill (Statement of Administration Policy)',
+      src:x.url?{u:x.url,t:x.kind==='wh'?'The statement':'The bill'}:null});
+  }
+  return out;
+}
 // One person's stance on every question: their row in public/question-stances.json (rec: {question: [a, b, firstA,
 // lastA, firstB, lastB]}), their carried-over evidence, what they said (said: their rows in
 // public/question-statements.json; statements fall under the contradiction rule) and the group ratings on each question
 // (ratings: their rows in public/group-ratings.json; questions: public/questions.json's list). A carried-over statement
 // with the same link as a tagged one on the question counts once.
-export function personStances(rec,evidence,{ratings=null,questions=null,said=null,state=null}={}){
-  const legacy=legacyEvidence(evidence,{hasRecord:!!rec}),rated=ratingItems(ratings,questions),tagged=taggedStatements(said),inState=stateItems(state),out={};
-  for(const qid of new Set([...Object.keys(rec||{}),...Object.keys(legacy),...Object.keys(rated),...Object.keys(tagged),...Object.keys(inState)])){
+export function personStances(rec,evidence,{ratings=null,questions=null,said=null,state=null,exec=null}={}){
+  const legacy=legacyEvidence(evidence,{hasRecord:!!rec}),rated=ratingItems(ratings,questions),tagged=taggedStatements(said),inState=stateItems(state),execBy=execItems(exec),out={};
+  for(const qid of new Set([...Object.keys(rec||{}),...Object.keys(legacy),...Object.keys(rated),...Object.keys(tagged),...Object.keys(inState),...Object.keys(execBy)])){
     const r=rec?.[qid],L0=legacy[qid]||{items:[],statements:[]},T=tagged[qid]||[],links=new Set(T.map(x=>x.src?.u).filter(Boolean));
-    const L={items:[...L0.items,...(inState[qid]||[])],statements:[...T,...L0.statements.filter(x=>!x.src?.u||!links.has(x.src.u))]};
+    // A president's signatures and vetoes (and the White House's positions) on the question; the reviewed record's own
+    // official act on the same bill is left out, so the bill counts once.
+    const E=execBy[qid]||[],eb=new Set(E.map(x=>x.bill)),carried=L0.items.filter(x=>!(x.kind==='act'&&x.bill&&eb.has(x.bill)));
+    const L={items:[...carried,...E.map(({bill,...x})=>({...x,ref:bill})),...(inState[qid]||[])],statements:[...T,...L0.statements.filter(x=>!x.src?.u||!links.has(x.src.u))]};
     const base=r?{a:r[0],b:r[1],firstA:r[2]||'',lastA:r[3]||'',firstB:r[4]||'',lastB:r[5]||''}:{a:0,b:0,firstA:'',lastA:'',firstB:'',lastB:''};
     const lp=recordPoints(L.items),dates={firstA:[base.firstA,lp.firstA].filter(Boolean).sort()[0]||'',lastA:[base.lastA,lp.lastA].filter(Boolean).sort().at(-1)||'',
       firstB:[base.firstB,lp.firstB].filter(Boolean).sort()[0]||'',lastB:[base.lastB,lp.lastB].filter(Boolean).sort().at(-1)||''};
@@ -268,7 +291,7 @@ export function personStances(rec,evidence,{ratings=null,questions=null,said=nul
 // ---------- Showing the record items ----------
 const TYPE_LABEL={hr:'H.R.',s:'S.',hjres:'H.J.Res.',sjres:'S.J.Res.',hres:'H.Res.',sres:'S.Res.',hconres:'H.Con.Res.',sconres:'S.Con.Res.',hamdt:'H.Amdt.',samdt:'S.Amdt.'};
 const TYPE_PATH={hr:'house-bill',s:'senate-bill',hjres:'house-joint-resolution',sjres:'senate-joint-resolution',hres:'house-resolution',sres:'senate-resolution',hconres:'house-concurrent-resolution',sconres:'senate-concurrent-resolution',hamdt:'house-amendment',samdt:'senate-amendment'};
-const KIND_LABEL={s:'Sponsored',c:'Cosponsored',y:'Voted Yea',n:'Voted Nay',vote:'Voted',state:'State vote',act:'Official act'};
+const KIND_LABEL={s:'Sponsored',c:'Cosponsored',y:'Voted Yea',n:'Voted Nay',vote:'Voted',state:'State vote',act:'Official act',signed:'Signed into law',vetoed:'Vetoed',wh:'White House position'};
 // "H117-123" -> Voteview's page for that roll call.
 export const rollUrl=k=>{const m=/^([HS])(\d+)-(\d+)$/.exec(String(k||''));return m?`https://voteview.com/rollcall/R${m[1]}${m[2]}${m[3].padStart(4,'0')}`:null;};
 // A bill or amendment id -> its label and Congress.gov page; "vote:H117-9" -> the roll call.

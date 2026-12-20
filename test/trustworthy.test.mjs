@@ -19,21 +19,32 @@ const st=a=>({assessment:a});
 const fc=rating=>({kind:'factcheck',claim:'x',rating,url:'https://example.org/'+Math.random()});
 
 test('the formula: 70% promises and 30% truthful statements; a part without enough drops out',()=>{
-  assert.deepEqual(TRUSTWORTHY,{promises:0.70,truth:0.30,minClaims:5,minFactChecks:1});
+  assert.deepEqual(TRUSTWORTHY,{promises:0.70,truth:0.30,minClaims:5,minFactChecks:1,firm:{promises:7,claims:10,factChecks:3}});
   assert.deepEqual(TRUTH_POINTS,{'true':1,'mostly-true':0.75,'half-true':0.5,'mostly-false':0.25,'false':0});
   assert.equal(SIX.find(s=>s.key==='word').name,'Trustworthy');
   assert.equal(keepsTheirWord,trustworthy,'the old name still works');
   // 4 kept, 2 partly, 1 broken: 71.4. Claims: true, mostly true, half true, false, a record check that matches: 3.25 ÷ 5 = 65.
   const promises={statements:[st('consistent'),st('consistent'),st('consistent'),st('consistent'),st('partial'),st('compromise'),st('contradiction')]};
   const truth={claims:[fc('true'),fc('mostly-true'),fc('half-true'),fc('false'),{kind:'record',claim:'I voted for it',matches:true}]};
-  const both=trustworthy(promises,{truth});
-  assert.deepEqual([both.score.pct,both.truth.pct,both.pct,both.letter],[71.4,65,69.5,'D']);
+  // (since Dec. 6, 2026 a grade needs 7 decided promises: these 7 have enough, the 5 claims (short of 10 with 3 fact-checks) drop out)
+  const fewer={statements:promises.statements.slice(1)};
+  const both=trustworthy(fewer,{truth});
+  assert.deepEqual([both.score.pct,both.truth.pct,both.pct,both.provisional.pct],[66.7,65,null,66.2],'6 decided promises and 5 claims: provisional');
+  assert.equal(trustworthy(promises,{truth}).pct,71.4,'7 decided promises: graded, the 5 claims drop out');
   assert.deepEqual(both.weights,{promises:0.7,truth:0.3});
-  assert.equal(trustworthy(promises,{truth:{claims:truth.claims.slice(0,4)}}).pct,71.4,'4 claims: Truthful Statements drops out, promises count in full');
+  assert.match(both.why,/^Provisional: based on only 6 decided promises, 5 checked claims, 4 from fact-checkers; a grade needs at least 7 decided promises, or at least 10 checked claims, at least 3 of them from published fact-checkers$/);
+  assert.equal(trustworthy(fewer,{truth:{claims:truth.claims.slice(0,4)}}).provisional.pct,66.7,'4 claims: Truthful Statements drops out, promises count in full');
   const onlyTruth=trustworthy({statements:[st('consistent')]},{truth});
-  assert.deepEqual([onlyTruth.pct,onlyTruth.weights.truth],[65,1],'1 promise: Truthful Statements counts in full');
+  assert.deepEqual([onlyTruth.provisional.pct,onlyTruth.weights.truth],[65,1],'1 promise: Truthful Statements counts in full');
+  // A grade: 7 decided promises, or 10 checked claims with 3 from fact-checkers; a part with enough counts alone
+  const ten={statements:[...promises.statements,st('consistent'),st('consistent'),st('contradiction')]};
+  const g=trustworthy(ten,{truth});assert.equal(g.score.clear,10);assert.equal(g.pct,g.score.pct,'promises with enough; the 5 claims drop out');assert.equal(g.provisional,null);
+  assert.deepEqual(g.weights,{promises:1,truth:0});
+  const tenClaims={claims:[...truth.claims,fc('true'),fc('true'),fc('mostly-true'),fc('false'),fc('true')]};
+  const t10=trustworthy({},{truth:tenClaims});assert.equal(t10.truth.firm,true);assert.ok(Number.isFinite(t10.pct));
+  assert.equal(trustworthy({},{truth:{claims:[...Array.from({length:8},()=>({kind:'record',claim:'I voted for it',matches:true})),fc('true'),fc('true')]}}).truth.firm,false,'10 claims, only 2 fact-checks: provisional');
   const none=trustworthy({},{});
-  assert.equal(none.pct,null);assert.match(none.why,/3 counted promises \(0 so far\) or at least 5 checked claims, at least one of them a published fact-check \(0 so far, 0 fact-checked\)/);
+  assert.equal(none.pct,null);assert.equal(none.provisional,null);assert.match(none.why,/^Needs at least 7 decided promises \(0 so far\), or at least 10 checked claims, at least 3 of them from published fact-checkers \(0 so far, 0 fact-checked\)$/);
   // Since Dec. 2, 2026: what they say about their own votes can't grade them alone.
   const votes={claims:Array.from({length:5},()=>({kind:'record',claim:'I voted for it',matches:true}))};
   assert.deepEqual([truthfulStatements(votes).n,truthfulStatements(votes).pct],[5,null],'5 vote claims, no fact-check: not counted');
@@ -68,6 +79,12 @@ test('the export keeps only claims the person made',()=>{
   const p={name:'Jon Ossoff',short:'Jon'};
   assert.ok(claimantIs('Jon Ossoff',p));assert.ok(claimantIs('Sen. Jon Ossoff',p));
   assert.ok(!claimantIs('Ossoff',p),'a surname alone could be anyone');assert.ok(!claimantIs('Viral image',p));assert.ok(!claimantIs('Jon Smith',p));
+  const trump={name:'Donald J. Trump',short:'Trump'};
+  assert.ok(claimantIs('Donald Trump',trump));assert.ok(claimantIs('Donald J. Trump',trump));
+  assert.ok(!claimantIs('Donald Trump Jr.',trump),'his son is someone else');assert.ok(!claimantIs('Donald J. Trump Jr.',trump));
+  assert.ok(!claimantIs('Eric Trump',trump));
+  const jr={name:'Hank Johnson Jr.',short:'Johnson'};
+  assert.ok(claimantIs('Hank Johnson Jr.',jr));assert.ok(claimantIs('Hank Johnson',jr),'people often drop their own suffix');assert.ok(!claimantIs('Hank Johnson Sr.',jr));
   const out=exportClaims([{subject:'ossoff',payload:JSON.stringify({claim:'X',claimant:'Jon Ossoff',url:'https://p/1',date:'2024-05-01',rating:'True',publisher:'PolitiFact'})},
     {subject:'ossoff',payload:{claim:'Y',claimant:'Facebook posts',url:'https://p/2'}}],new Map([['ossoff',p]]));
   assert.deepEqual(out.ossoff.map(c=>c.claim),['X']);
@@ -116,6 +133,6 @@ test('the tab, Rankings and the monthly job',()=>{
   assert.ok(app.includes("{label:'Campaign Promises Kept',tip:TM.promises,")&&app.includes("{label:'Truthful Statements',tip:TM.truth,"));
   assert.ok(!/Mockup|tw-mock/.test(app+css),'no mockup leftovers');
   assert.deepEqual([RANK_BY.word.name,RANK_BY.word.left,RANK_BY.word.right],['Trustworthy','Top 10 Most Trustworthy','Top 10 Least Trustworthy']);
-  const job=JOBS.find(j=>j.key==='truth');assert.deepEqual(job.steps.map(s=>s[0]),['scripts/export-truth.mjs','scripts/build-truth.mjs']);
+  const job=JOBS.find(j=>j.key==='truth');assert.deepEqual(job.steps.map(s=>s[0]),['scripts/export-truth.mjs','scripts/find-record-claims.mjs','scripts/check-vote-claims.mjs','scripts/auto-vote-claims.mjs','scripts/build-truth.mjs'],'since Dec. 3, 2026 the vote claims are found, looked up and decided automatically too');
   assert.ok(fs.existsSync(new URL('../public/truth.json',import.meta.url)));
 });

@@ -1,0 +1,27 @@
+name: Tests
+
+# Runs npm test on every push (including the daily "Automatic data update" pushes) and on every pull request.
+# A red run means the data or code on that commit breaks a check. When the site is hosted, its deploy will wait for this.
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: tests-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm test

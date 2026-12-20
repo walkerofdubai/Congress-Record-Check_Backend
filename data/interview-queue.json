@@ -1,0 +1,47 @@
+{
+ "about": "Interview and press Q&A answers where a member of Congress said yes or no to one of the Stance on Mainstream Issues items (public/mainstream-issues.js). Found each week by the scheduled interview finder (docs/INTERVIEW_FINDER.md). Nothing here shows on the site until the owner approves it. items: [{id, person, issue, side, kind, asked, quote, date, url, outlet, found, status}]. Check with: npm run interviews:check",
+ "items": [
+  {
+   "id": "khanna-ban-congressional-stock-trading-2026-12-09",
+   "person": "khanna",
+   "issue": "Ban Congressional Stock Trading",
+   "side": "support",
+   "kind": "direct",
+   "asked": "Fox News Digital asked whether he would commit to outlawing stock trading among government officials, their dependents and their spouses.",
+   "quote": "I’m for the full ban,",
+   "date": "2026-12-09",
+   "url": "https://www.foxnews.com/politics/watch-far-left-2028-hopeful-backs-congress-stock-ban-faces-questions-shady-trade-allegations",
+   "outlet": "Fox News",
+   "found": "2026-12-17",
+   "status": "approved"
+  },
+  {
+   "id": "fetterman-abolish-the-filibuster-2026-12-09",
+   "person": "fetterman",
+   "issue": "Abolish the Filibuster",
+   "side": "oppose",
+   "kind": "reported",
+   "asked": "Interview on Fox News's Hannity (Dec. 9, 2026) about whether Democrats should end the filibuster when they take the Senate majority; the exact question is not quoted in the stories.",
+   "quote": "Abolish the filibuster, that’s the most dangerous thing that we can do because we turn us into a majority-driven institution",
+   "date": "2026-12-09",
+   "url": "https://www.washingtonexaminer.com/news/senate/4829547/john-fetterman-abolishing-filibuster-most-dangerous-thing-we-can-do/",
+   "outlet": "Washington Examiner",
+   "found": "2026-12-18",
+   "status": "pending"
+  },
+  {
+   "id": "ramirez-abolish-ice-2026-12-19",
+   "person": "ramirez",
+   "issue": "Abolish ICE",
+   "side": "support",
+   "kind": "direct",
+   "asked": "El País English interview: \"Which DHS functions should disappear, and which should remain?\" (the interview date is not given; the story ran Dec. 19, 2026, so that is used as the date).",
+   "quote": "We abolish ICE and Customs and Border Protection (CBP), and transfer everything related to customs and the Coast Guard to the Transportation Security Administration (TSA).",
+   "date": "2026-12-19",
+   "url": "https://english.elpais.com/usa/2026-12-19/democratic-representative-delia-ramirez-congress-needs-more-courage-and-fewer-excuses.html",
+   "outlet": "El País English",
+   "found": "2026-12-19",
+   "status": "pending"
+  }
+ ]
+}

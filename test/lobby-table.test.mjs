@@ -19,9 +19,9 @@ test('the table: a column for each lobby, three rows, notes under it',()=>{
   assert.ok(app.includes('<ul class="lkx-notes small muted">'),'spending against an opponent and passed-on gifts as notes');
 });
 
-test('career rank: the rank, "Never took any" (a real result), or "Not ranked yet" (not worked out)',()=>{
+test('career rank: the rank, "None" (a real result), or "Not ranked yet" (not worked out)',()=>{
   assert.ok(app.includes('#${c.rank}<small>of ${r.of}</small></a>'));
-  assert.ok(app.includes('✓ Never took any</a>')&&app.includes('No checks or passed-on gifts from ${x.name} in any cycle since 1979'));
+  assert.ok(app.includes('✓ None</a>')&&app.includes('No checks or passed-on gifts from ${x.name} in any cycle since 1979'));
   assert.ok(app.includes(">Not ranked yet</span>")&&app.includes("Career totals from ${x.name} aren't worked out yet"));
   assert.ok(app.includes('<b>Not ranked yet</b>: that group\'s career totals aren\'t worked out yet.'),'explained in How to read this');
 });

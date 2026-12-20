@@ -1,0 +1,10 @@
+# Security headers for every page and file the site serves (Cloudflare reads this file with the site's assets).
+# The site loads only its own scripts, styles, fonts, images and data. Its many outside links are plain links, which
+# these rules do not touch. 'unsafe-inline' is allowed for styles only, because the pages set colors and sizes inline.
+/*
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'
+  X-Frame-Options: DENY
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
+  Cross-Origin-Opener-Policy: same-origin

@@ -15,7 +15,7 @@ import fs from 'node:fs';
 import crypto from 'node:crypto';
 import {pathToFileURL} from 'node:url';
 import {ETHICS_COST,CASE_KIND,CASE_AGE,INDEX_COST,INSIDER,DODGER,LATE_DAYS,WEIGHT,MIN_CHECKS,MIN_PVP_ACTIONS,CORP_COMPROMISED} from '../public/grades.js';
-import {makeScorer,gradedPeople,sixContext,LOGGED_GRADES} from '../public/scoring.js';
+import {makeScorer,gradedPeople,sixContext,LOGGED_GRADES,withPresident} from '../public/scoring.js';
 import {PEOPLE_FIRST,EFFECTIVENESS,ACROSS_MIN,TRUSTWORTHY,TRUTH_POINTS} from '../public/six-scores.js';
 import {SHOWING_UP_PER_POINT,SHOWING_UP_MIN_VOTES,GET_IT_DONE_MIN_BILLS,SHOWING_UP_PARTS} from '../public/integrity.js';
 import {timingFlags,SWING,WINDOW_MONTHS,TOP_DONORS} from '../public/influence.js';
@@ -36,7 +36,8 @@ export function personScores(s,scorer,history,ctx={}){
     for(const g of s.funderPos||[]){const series={};for(const [m,v] of (h[g.key]||{}).c||[])series[m]=(series[m]||0)+v;
       flags+=timingFlags(g.org,series,(g.compared||[]).map(c=>({date:c.date,match:c.match})),through).length;}}
   return {
-    word:{pct:x.word.pct,kept:w.kept,half:w.half,broken:w.broken+(w.alleged||0),counted:w.clear,claims:x.word.truth?.n||0,truth:x.word.truth?.pct??null},
+    // (a provisional Trustworthy, under 7 decided promises since Dec. 6, 2026, logs its number, marked, as Working Families First's)
+    word:{pct:x.word.pct??x.word.provisional?.pct??null,...(x.word.provisional?{provisional:true}:{}),kept:w.kept,half:w.half,broken:w.broken+(w.alleged||0),counted:w.clear,claims:x.word.truth?.n||0,truth:x.word.truth?.pct??null},
     showsup:{pct:u.pct,missed:a.complete?a.missed:null,votes:a.complete?a.votes:null,getItDone:d.complete?round1(d.value):null,across:u.across?.complete?round1(u.across.value):null},
     // Counts of actions on each side (each one is weighted by its bill's strength in the grade itself).
     // A provisional Working Families First (too few scored actions for a grade) logs its number, marked, so the log stays continuous.
@@ -76,16 +77,19 @@ export function compare(before,after){
 }
 // files: the parsed senate.json, house.json, attendance.json, get-it-done.json, across.json, conflicts.json, group-ratings.json,
 // promises.json and lobbied-bills.json.
-export function buildEntry(research,committees,sectors,history,config,date,tallies=null,files={}){
+export function buildEntry(research0,committees,sectors,history,config,date,tallies=null,files={}){
+  // The president's own files go on a copy, so the research hash below still names research.json as saved.
+  const research=withPresident(research0,files);
   const scorer=makeScorer(research,committees,sectors.committees||{},tallies,{statePvp:files.statePvp||null}),ctx=sixContext({...files,today:date});
   const people=gradedPeople(research,{senate:files.senate?.senators||[],house:files.house?.members||[]});
   const scores=Object.fromEntries(people.map(s=>[s.id,personScores(s,scorer,history,ctx)]));
-  return {date,formula:SIX,grades:LOGGED_GRADES,reviewedAt:config.reviewedAt,research:crypto.createHash('sha256').update(JSON.stringify(research)).digest('hex').slice(0,12),
+  return {date,formula:SIX,grades:LOGGED_GRADES,reviewedAt:config.reviewedAt,research:crypto.createHash('sha256').update(JSON.stringify(research0)).digest('hex').slice(0,12),
     rules:{MIN_CHECKS,MIN_PVP_ACTIONS,TRUSTWORTHY,TRUTH_POINTS,PEOPLE_FIRST,SHOWING_UP_PER_POINT,SHOWING_UP_MIN_VOTES,GET_IT_DONE_MIN_BILLS,SHOWING_UP_PARTS,EFFECTIVENESS,ACROSS_MIN,CORP_COMPROMISED,SWING,WINDOW_MONTHS,TOP_DONORS},scores};
 }
 // The files the page scores with, as buildEntry takes them (a missing one is null, as on the page).
 export const sixFiles=()=>({statePvp:readIf('public/state-pvp.json'),senate:readIf('public/senate.json'),house:readIf('public/house.json'),attendance:readIf('public/attendance.json'),
-  getItDone:readIf('public/get-it-done.json'),across:readIf('public/across.json'),truth:readIf('public/truth.json'),conflicts:readIf('public/conflicts.json'),ratings:readIf('public/group-ratings.json'),promises:readIf('public/promises.json'),lobbying:readIf('public/lobbied-bills.json')});
+  getItDone:readIf('public/get-it-done.json'),across:readIf('public/across.json'),truth:readIf('public/truth.json'),conflicts:readIf('public/conflicts.json'),ratings:readIf('public/group-ratings.json'),promises:readIf('public/promises.json'),lobbying:readIf('public/lobbied-bills.json'),businessDonors:readIf('public/business-donors.json'),
+  execTrades:readIf('public/exec-trades.json'),execActions:readIf('public/exec-actions.json'),execMoney:readIf('public/president-money.json'),execHoldings:readIf('public/exec-holdings.json'),execGifts:readIf('public/exec-gifts.json')});
 // The entry before this one to compare with: the latest of the same formula, not from today.
 export const previousOf=(entries,entry)=>entries.filter(e=>e.date!==entry.date&&formulaOf(e)===formulaOf(entry)).at(-1)||null;
 export const ABOUT='Monthly recalculations, after review, of the grades the profiles show from the site\'s own files (Trustworthy, Effectiveness and Working Families First), for the reviewed profiles and every senator\'s and House member\'s basic profile, with every change and why. Entries marked "retired" logged the grades the six scores replaced (Promises delivered, Ethics and the earlier People First formula) and are kept as they were. Written by scripts/scores-monthly.mjs; newest last.';

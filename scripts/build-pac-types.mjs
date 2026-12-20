@@ -4,7 +4,8 @@
 //      their reports cover give each contributor's name as filed and its FEC committee ID. The saved names are matched
 //      to those (FEC filings cut names off at about 40 characters, so a saved name also matches a longer name it
 //      starts; a name that could be two committees is left unmatched).
-//   2. Names still unmatched are looked up in the FEC's committee names, and kept only on one exact match.
+//   2. Names still unmatched, and with no ID from an earlier run, are looked up in the FEC's committee names, and kept
+//      only on one exact match.
 //   3. Each committee's registration (committee type, designation, sponsoring organization's type) is read in batches
 //      of 100 from the FEC's committee list.
 // Writes pacIds (parallel to pacNames: the committee ID, or null), pacCommittees ({id: [name, type, designation,
@@ -54,6 +55,13 @@ export async function lookupCommittees(ids,get){
   }
   return out;
 }
+// The names step 2 looks up by name: matched in no filing this run and with no ID from an earlier run, largest amounts
+// first. A name with an earlier ID keeps it: a name search finds any committee ever registered under that name, and
+// the Dec. 10, 2026 run swapped seven filing-matched IDs for old namesakes (Marlin PAC, Rep. Stutzman's leadership PAC
+// since 2024, became a Marlin PAC that last filed in 2018; Doggett for Congress became a campaign fund closed in 1991).
+export function nameSearchList(amount,votes,previous=[]){
+  return [...amount.keys()].filter(i=>!votes.has(i)&&!previous[i]).sort((a,b)=>amount.get(b)-amount.get(a));
+}
 // The most common ID each name was matched to across people (votes: index -> [id, ...]).
 export function settle(votes,previous=[],n){
   const ids=Array.from({length:n},(_,i)=>previous[i]??null);
@@ -91,7 +99,7 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
   }
   // 2. The FEC's committee-name search for the names still unmatched, largest amounts first.
   const amount=new Map();for(const p of people(data))for(const [i,a] of p.pac?.rows||[])amount.set(i,(amount.get(i)||0)+(a||0));
-  const left=[...amount.keys()].filter(i=>!votes.has(i)).sort((a,b)=>amount.get(b)-amount.get(a));
+  const left=nameSearchList(amount,votes,data.pacIds||[]);
   let searched=0,found=0;
   for(const i of left.slice(0,nameLimit)){
     try{const d=await get(`${FEC}names/committees/?q=${encodeURIComponent(data.pacNames[i])}`);searched++;const id=pickByName(data.pacNames[i],d.results);if(id){vote(i,id);found++;}}

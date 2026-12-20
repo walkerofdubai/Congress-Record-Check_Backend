@@ -2,15 +2,37 @@
  "about": "What this person said that the local refresh collected (floor speeches in their own words, press releases, Bluesky and Threads posts), keeping only the sentences that name an alignment question's search phrases, for tagging to the questions (data/question-statements.json). From scripts/export-statements.mjs.",
  "person": "hageman",
  "name": "Harriet Hageman",
- "built": "2026-12-01",
+ "built": "2026-12-20",
  "since": 2016,
  "counts": {
-  "floor": 66,
+  "floor": 68,
   "press": 2,
   "bluesky": 0,
   "threads": 0
  },
  "statements": [
+  {
+   "date": "2026-12-02",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: American Franchise Act",
+   "url": "https://www.govinfo.gov/app/details/CREC-2026-12-02/CREC-2026-12-02-pt1-PgH6506",
+   "sentences": [
+    "Mr. Speaker, I rise in strong support of H.R. 5267, the American Franchise Act, which codifies a clear joint employer standard and provides much needed certainty for franchise businesses across our great Nation.",
+    "Despite the clear success of the franchise business model, shifting Federal joint employer standards through rulemaking has created significant uncertainty and threatened the independence of local franchise owners.",
+    "Under the Obama and Biden-Harris administrations, longstanding interpretation of what constituted a joint employer was abandoned in place of a far broader standard, creating new liabilities for franchise businesses and discouraging such partnerships.",
+    "By codifying a clear joint employer standard rooted in the exercise of direct and immediate control over the essential terms and conditions of employment, we are putting an end to regulatory limbo and giving franchise businesses the legal certainty they need to operate successfully."
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: Survivor Justice Tax Prevention Act",
+   "url": "https://www.govinfo.gov/app/details/CREC-2026-12-01/CREC-2026-12-01-pt1-PgH6395-3",
+   "sentences": [
+    "Last year, the Supreme Court confirmed that Congress never intended for NEPA to be a mechanism to block our ability to build things.",
+    "We haven't built a new refinery since the 1970s and wonder why gas and diesel prices are so high."
+   ]
+  },
   {
    "date": "2026-09-16",
    "source": "floor",

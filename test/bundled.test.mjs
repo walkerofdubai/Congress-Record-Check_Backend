@@ -3,7 +3,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
-import {conduitTotals,conduitURL,conduitLink,readPages,conduitsToRead,searchPerson,LIMITS,recipientURL} from '../scripts/build-bundled.mjs';
+import {conduitTotals,conduitURL,conduitLink,readPages,conduitsToRead,searchPerson,LIMITS,recipientURL,cyclesToSkip,closedCycles} from '../scripts/build-bundled.mjs';
 import {personFunders,funderChanges} from '../scripts/build-funders.mjs';
 import {donorLoyalty,voteDonorAlignment} from '../public/influence.js';
 import {groupInfo} from '../public/bills.js';
@@ -116,4 +116,26 @@ test('a person is searched completely only when no read failed and no limit cut 
   // A failed read: partial, earlier total kept, as before.
   const failed=await search(fakeFec({givers:{2026:[[gave(AIPAC,'AIPAC PAC')]]},fail:new Set([AIPAC])}),{prev:{aipac:{routed:5000,n:4}}});
   assert.equal(failed.complete,false);assert.deepEqual(failed.entries.aipac,{routed:5000,n:4});assert.match(failed.failed[0],/AIPAC: HTTP 500 \(kept the earlier \$5,000\)/);
+});
+
+test('closed cycles read in full this month are skipped; this cycle and the one before are always read (Dec. 18, 2026)',async()=>{
+  const all=[2026,2024,2022,2020,2018,2016],today=new Date('2026-12-18');
+  assert.deepEqual(closedCycles(all,2026),[2022,2020,2018,2016]);
+  assert.deepEqual(cyclesToSkip(all,2026,{2022:'2026-12-01',2020:'2026-12-01',2018:'2026-10-01',2024:'2026-12-01',2026:'2026-12-01'},today),[2022,2020],'2018 was read over 30 days ago; 2024 and 2026 are never skipped');
+  assert.deepEqual(cyclesToSkip(all,2026,{},today),[],'never read: nothing is skipped');
+  // A skipped cycle makes no FEC request and carries its saved total; a cycle read now replaces its own.
+  const fec=fakeFec({givers:{2026:[[gave(AIPAC,'AIPAC PAC')]]},payments:{[`${AIPAC}:2026`]:[[gift(1000)]]}});
+  const prev={aipac:{routed:1,n:1,byCycle:{2022:{routed:777,n:5},2026:{routed:1,n:1}}}};
+  const r=await search(fec,{allCycles:[2026,2022],prev,skipCycles:[2022]});
+  assert.deepEqual(r.entries.aipac.byCycle,{2022:{routed:777,n:5},2026:{routed:1000,n:1}});
+  assert.ok(fec.calls.every(u=>!/2022/.test(u)),'nothing was asked for 2022');
+  assert.equal(r.complete,true);
+  // A committee found only on a closed cycle's list keeps its saved closed-cycle totals, with nothing for this cycle.
+  const old=await search(fakeFec({givers:{2026:[[gave(AIPAC,'AIPAC PAC')]]},payments:{[`${AIPAC}:2026`]:[[gift(5)]]}}),
+    {allCycles:[2026,2022],skipCycles:[2022],prev:{'fec:C00000077':{routed:10,n:2,byCycle:{2022:{routed:4200,n:3},2026:{routed:10,n:2}},src:'u'}}});
+  assert.deepEqual(old.entries['fec:C00000077'].byCycle,{2022:{routed:4200,n:3}},'the part from a refreshed cycle is not carried');
+  assert.equal(old.entries['fec:C00000077'].routed,0);
+  // The person's own cycles are never skipped, so their totals still add up.
+  const own=await searchPerson({...person,pac:{filings:[{start:'2021-01-01',end:'2022-12-31'}]}},{get:fakeFec({givers:{2022:[[gave(AIPAC,'AIPAC PAC')]],2026:[[gave(AIPAC,'AIPAC PAC')]]},payments:{[`${AIPAC}:2022`]:[[gift(50)]],[`${AIPAC}:2026`]:[[gift(1)]]}}).get,groups,known:new Set([AIPAC]),allCycles:[2026,2022],current:2026,skipCycles:[2022]});
+  assert.equal(own.entries.aipac.byCycle[2022].routed,50);
 });

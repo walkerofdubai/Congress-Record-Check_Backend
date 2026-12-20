@@ -1,0 +1,218 @@
+{
+ "about": "Scanned financial disclosures read from the page images (scripts/scanned-disclosures.mjs). Each item cites its page and quotes the line. Not yet spot-checked by a person; nothing is scored from this file.",
+ "people": {
+  "quigley": {
+   "9116166": {
+    "doc": "9116166",
+    "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/9116166.pdf",
+    "pages": 5,
+    "assets": {
+     "items": [
+      {
+       "name": "Cook County Pension (Not Self-Directed)",
+       "value": "$15,001 - $50,000",
+       "owner": "member",
+       "page": 2,
+       "quote": "Cook County Pension (Not Self-Directed) - value column D marked"
+      }
+     ]
+    },
+    "income": {
+     "items": [
+      {
+       "source": "Cook County",
+       "type": "Pension",
+       "amount": "28,437.27",
+       "page": 3,
+       "quote": "Cook County Pension 28,437 27"
+      },
+      {
+       "source": "University of Chicago",
+       "type": "Approved Teaching Fee",
+       "amount": "23,425.25",
+       "page": 3,
+       "quote": "University of Chicago Approved Teaching Fee 23,425 25"
+      },
+      {
+       "source": "Synergy Connect",
+       "type": "Spouse Salary",
+       "amount": "N/A",
+       "page": 3,
+       "quote": "Synergy Connect Spouse Salary N/A"
+      }
+     ]
+    },
+    "positions": {
+     "items": [
+      {
+       "name": "University of Chicago",
+       "position": "Lecturer (part-time)",
+       "page": 4,
+       "quote": "Lecturer (part-time) University of Chicago"
+      }
+     ]
+    },
+    "liabilities": {
+     "items": [
+      {
+       "name": "Congressional FCU",
+       "type": "Mortgage on Residence",
+       "owner": "JT",
+       "incurred": "09/2023",
+       "value": "$250,001 - $500,000",
+       "page": 4,
+       "quote": "JT Congressional FCU 09/2023 Mortgage on Residence"
+      },
+      {
+       "name": "American Express",
+       "type": "Credit Card",
+       "owner": "SP",
+       "incurred": "12/2016",
+       "value": "$15,001 - $50,000",
+       "page": 4,
+       "quote": "SP American Express 12/2016 Credit Card"
+      },
+      {
+       "name": "Bank of America",
+       "type": "Credit Card",
+       "owner": "SP",
+       "incurred": "12/2017",
+       "value": "$15,001 - $50,000",
+       "page": 4,
+       "quote": "SP Bank of America 12/2017 Credit Card"
+      },
+      {
+       "name": "Congressional FCU",
+       "type": "Reserve Line of Credit",
+       "owner": "JT",
+       "incurred": "12/2016",
+       "value": "$15,001 - $50,000",
+       "page": 4,
+       "quote": "JT Congressional FCU 12/2016 Reserve Line of Credit"
+      }
+     ]
+    },
+    "agreements": {
+     "none": true,
+     "page": 1
+    },
+    "gifts": {
+     "none": true,
+     "page": 1
+    },
+    "transactions": {
+     "none": true,
+     "page": 1
+    },
+    "travel": {
+     "items": [
+      {
+       "source": "Aspen Institute",
+       "dates": "Apr 21 - 26",
+       "route": "Chicago - Italy - Chicago",
+       "lodging": "Y",
+       "food": "Y",
+       "family": "Y",
+       "page": 5,
+       "quote": "Aspen Institute Apr 21 - 26 Chicago Italy Chicago Y Y Y"
+      },
+      {
+       "source": "Sustainable Energy & Environment Coalition (SEEC) Institute",
+       "dates": "Aug 16-18",
+       "route": "Chicago - TN - NC - Chicago",
+       "lodging": "Y",
+       "food": "Y",
+       "family": "N",
+       "page": 5,
+       "quote": "Sustainable Energy & Environment Coalition (SEEC) Institute Aug 16 18 Chicago - TN - NC - Chicago Y Y N"
+      }
+     ]
+    },
+    "status": "read-by-claude",
+    "read": "2026-12-18"
+   }
+  },
+  "gosar": {
+   "9116160": {
+    "doc": "9116160",
+    "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/9116160.pdf",
+    "pages": 9,
+    "notes": [
+     "Page 1 answers Yes to agreements (F), but the Agreements schedule on page 7 is blank, so agreements are left unknown.",
+     "Asset rows read from the X marks on page 2; the value column is the one marked."
+    ],
+    "assets": {
+     "items": [
+      {
+       "name": "Aunt Maude's Store, Flagstaff AZ",
+       "value": "$250,001 - $500,000",
+       "owner": "JT",
+       "page": 2,
+       "quote": "JT Aunt Maude's Store Flagstaff AZ - value column G marked"
+      },
+      {
+       "name": "Raine Valley Rd, Flagstaff AZ",
+       "value": "$1,000,001 - $5,000,000",
+       "owner": "JT",
+       "page": 2,
+       "quote": "JT Raine Valley Rd Flagstaff AZ - value column I marked"
+      },
+      {
+       "name": "222 E Cedar Ave, Flagstaff AZ",
+       "value": "$1,000,001 - $5,000,000",
+       "owner": "JT",
+       "income": "Rent, $15,001 - $50,000",
+       "page": 2,
+       "quote": "JT 222 E Cedar Ave Flagstaff AZ - value column I, Rent, amount VII marked"
+      }
+     ]
+    },
+    "income": {
+     "none": true,
+     "page": 5
+    },
+    "positions": {
+     "none": true,
+     "page": 6
+    },
+    "gifts": {
+     "none": true,
+     "page": 7
+    },
+    "transactions": {
+     "none": true,
+     "page": 1
+    },
+    "agreements": null,
+    "liabilities": {
+     "items": [
+      {
+       "name": "New Residence Mortgage",
+       "type": "Mortgage",
+       "owner": "JT",
+       "value": "$250,001 - $500,000",
+       "page": 6,
+       "quote": "JT New Residence Mortgage Mortgage - column E marked"
+      }
+     ]
+    },
+    "travel": {
+     "items": [
+      {
+       "source": "Conservative Partnership Institute",
+       "dates": "2/7/25 - 2/9/25",
+       "route": "DC - Orlando FL - DC",
+       "lodging": "Y",
+       "food": "Y",
+       "family": "N",
+       "page": 8,
+       "quote": "Conservative Partnership Institute 2/7/25 2/9/25 DC Orlando FL DC Y Y N"
+      }
+     ]
+    },
+    "status": "read-by-claude",
+    "read": "2026-12-18"
+   }
+  }
+ }
+}

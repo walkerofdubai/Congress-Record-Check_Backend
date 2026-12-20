@@ -1,6 +1,6 @@
 {
  "about": "The House members-elect of the November 3, 2026 election with no profile on the site yet, each with a basic profile and the race they won, and the races of winners profiled after the election. From scripts/build-members-elect.mjs (npm run house:elect): who won from Wikipedia's list of new members of the 120th Congress and the news report of each win it cites, the count from Wikipedia's state pages, and the money from the FEC's bulk files. Unofficial until each state certifies.",
- "built": "2026-11-19",
+ "built": "2026-12-20",
  "source": {
   "list": "https://en.wikipedia.org/wiki/List_of_new_members_of_the_120th_United_States_Congress",
   "fec": "https://www.fec.gov/data/browse-data/?tab=bulk-data"
@@ -25,34 +25,34 @@
    "fecCmte": "C00697789",
    "cmteName": "Jerry Carl For Congress",
    "camp": {
-    "receipts": 1452253.91,
-    "indiv": 739240.65,
-    "itemized": 693682.64,
-    "unitemized": 45558.01,
+    "receipts": 1556831.23,
+    "indiv": 768027.57,
+    "itemized": 721994.16,
+    "unitemized": 46033.41,
     "party": 0,
-    "pac": 527559.4,
-    "transfers": 183453.86,
+    "pac": 599809.4,
+    "transfers": 186953.86,
     "candidate": 0,
     "loans": 0,
-    "disbursements": 1353458.03,
-    "cash": 168086.3,
+    "disbursements": 1447652.43,
+    "cash": 178469.22,
     "debts": 254535.87,
     "cmte": "Jerry Carl For Congress",
     "cmteId": "C00697789",
     "start": "2025-01-01",
-    "end": "2026-10-14",
+    "end": "2026-11-23",
     "missing": false,
     "src": "https://www.fec.gov/data/committee/C00697789/?cycle=2026",
-    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14.",
-    "other": 2000,
+    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-11-23.",
+    "other": 2040.4,
     "loansKnown": true,
     "self": 0,
     "selfShare": 0
    },
-   "cycleLabel": "Jan 2025 – Oct 2026",
+   "cycleLabel": "Jan 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-11-30",
+    "end": "2026-12-17",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -135,39 +135,39 @@
    "how": "Open seat; replacing David Schweikert (R)",
    "switched": true,
    "background": "Arizona House of Representatives",
-   "born": "1977/1978",
+   "born": "1977",
    "fecCand": "H4AZ01194",
    "fecCmte": "C00836502",
    "cmteName": "Amish For Arizona",
    "camp": {
-    "receipts": 5654453.93,
-    "indiv": 4145759.68,
-    "itemized": 3332459.32,
-    "unitemized": 813300.36,
-    "party": 340.03,
-    "pac": 534970.4,
-    "transfers": 503975.1,
+    "receipts": 6271109.13,
+    "indiv": 4594173.65,
+    "itemized": 3693657.87,
+    "unitemized": 900515.78,
+    "party": 5000,
+    "pac": 665271.43,
+    "transfers": 537255.33,
     "candidate": 4885.19,
     "loans": 461767.62,
-    "disbursements": 5540210.49,
-    "cash": 206045.34,
-    "debts": 36998.11,
+    "disbursements": 6274429.26,
+    "cash": 88481.77,
+    "debts": 0,
     "cmte": "Amish For Arizona",
     "cmteId": "C00836502",
     "start": "2025-01-01",
-    "end": "2026-10-14",
+    "end": "2026-11-23",
     "missing": false,
     "src": "https://www.fec.gov/data/committee/C00836502/?cycle=2026",
-    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14.",
+    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-11-23.",
     "other": 2755.91,
     "loansKnown": true,
     "self": 466652.81,
-    "selfShare": 8.3
+    "selfShare": 7.4
    },
-   "cycleLabel": "Jan 2025 – Oct 2026",
+   "cycleLabel": "Jan 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-11-30",
+    "end": "2026-12-17",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -266,34 +266,34 @@
    "fecCmte": "C00924084",
    "cmteName": "Mark Lamb For Congress",
    "camp": {
-    "receipts": 1771670.69,
-    "indiv": 1601555.83,
-    "itemized": 836650.11,
-    "unitemized": 764905.72,
+    "receipts": 1938363.94,
+    "indiv": 1747700.22,
+    "itemized": 915643.63,
+    "unitemized": 832056.59,
     "party": 0,
-    "pac": 129150,
+    "pac": 149650,
     "transfers": 0,
     "candidate": 46.61,
     "loans": 40000,
-    "disbursements": 1590920.13,
-    "cash": 180750.56,
+    "disbursements": 1891355.05,
+    "cash": 47008.89,
     "debts": 0,
     "cmte": "Mark Lamb For Congress",
     "cmteId": "C00924084",
     "start": "2025-10-01",
-    "end": "2026-10-14",
+    "end": "2026-11-23",
     "missing": false,
     "src": "https://www.fec.gov/data/committee/C00924084/?cycle=2026",
-    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14.",
-    "other": 918.25,
+    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-11-23.",
+    "other": 967.11,
     "loansKnown": true,
     "self": 40046.61,
-    "selfShare": 2.3
+    "selfShare": 2.1
    },
-   "cycleLabel": "Oct 2025 – Oct 2026",
+   "cycleLabel": "Oct 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-11-30",
+    "end": "2026-12-17",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -381,34 +381,34 @@
    "fecCmte": "C00926519",
    "cmteName": "Mike Mcguire For Congress",
    "camp": {
-    "receipts": 2266830.12,
-    "indiv": 1863207.83,
-    "itemized": 1285743.23,
-    "unitemized": 577464.6,
+    "receipts": 2476492.87,
+    "indiv": 1960539.19,
+    "itemized": 1362459.33,
+    "unitemized": 598079.86,
     "party": 0,
-    "pac": 400352.51,
-    "transfers": 0,
+    "pac": 473802.51,
+    "transfers": 35000,
     "candidate": 0,
     "loans": 0,
-    "disbursements": 2113183.62,
-    "cash": 153646.5,
+    "disbursements": 2412533.45,
+    "cash": 63959.42,
     "debts": 0,
     "cmte": "Mike Mcguire For Congress",
     "cmteId": "C00926519",
     "start": "2025-11-10",
-    "end": "2026-10-14",
+    "end": "2026-11-23",
     "missing": false,
     "src": "https://www.fec.gov/data/committee/C00926519/?cycle=2026",
-    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14.",
-    "other": 3269.78,
+    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-11-23.",
+    "other": 7151.17,
     "loansKnown": true,
     "self": 0,
     "selfShare": 0
    },
-   "cycleLabel": "Nov 2025 – Oct 2026",
+   "cycleLabel": "Nov 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-11-30",
+    "end": "2026-12-17",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -477,7 +477,7 @@
    },
    "race": "H-CA-01",
    "stateLeg": [
-    "California State Senate, 2014–present"
+    "California State Senate, 2014–2026"
    ],
    "stateLegYears": [
     2014,
@@ -507,41 +507,41 @@
    "fecCmte": "C00919100",
    "cmteName": "Eric Jones For Congress",
    "camp": {
-    "receipts": 18058057.13,
-    "indiv": 3185820.63,
-    "itemized": 3172675.39,
-    "unitemized": 13145.24,
+    "receipts": 19174595.73,
+    "indiv": 3201524.23,
+    "itemized": 3187225.39,
+    "unitemized": 14298.84,
     "party": 0,
     "pac": 0,
     "transfers": 0,
     "candidate": 10064133.1,
-    "loans": 4800000,
-    "disbursements": 16516978.44,
-    "cash": 1541078.69,
-    "debts": 5881889.74,
+    "loans": 5900000,
+    "disbursements": 19106666.06,
+    "cash": 67929.67,
+    "debts": 5935359.09,
     "cmte": "Eric Jones For Congress",
     "cmteId": "C00919100",
     "start": "2025-07-01",
-    "end": "2026-10-14",
+    "end": "2026-11-23",
     "missing": false,
     "src": "https://www.fec.gov/data/committee/C00919100/?cycle=2026",
-    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14.",
-    "other": 8103.4,
+    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-11-23.",
+    "other": 8938.4,
     "loansKnown": true,
-    "self": 14864133.1,
-    "selfShare": 82.3
+    "self": 15964133.1,
+    "selfShare": 83.3
    },
-   "cycleLabel": "Jul 2025 – Oct 2026",
+   "cycleLabel": "Jul 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-11-30",
+    "end": "2026-12-17",
     "multi": false,
     "incomplete": [],
     "for": {
-     "super_pac": 2732639.96,
+     "super_pac": 2748124.84,
      "other": 0,
      "party": 0,
-     "total": 2732639.96
+     "total": 2748124.84
     },
     "against": {
      "super_pac": 3625230.22,
@@ -561,7 +561,7 @@
       "party": 0
      },
      "OO": {
-      "super_pac": 2732639.96,
+      "super_pac": 2748124.84,
       "other": 0,
       "party": 0
      },
@@ -582,7 +582,7 @@
      "n": 0,
      "amount": 0
     },
-    "n": 66,
+    "n": 69,
     "uncertain": 0,
     "cms": [],
     "same": null,
@@ -622,34 +622,34 @@
    "fecCmte": "C00923193",
    "cmteName": "Dr. Richard Pan For Congress",
    "camp": {
-    "receipts": 2548242.27,
-    "indiv": 1763631.37,
-    "itemized": 1234168.67,
-    "unitemized": 529462.7,
-    "party": 1704.02,
-    "pac": 619789.3,
-    "transfers": 160760.78,
+    "receipts": 2955802.06,
+    "indiv": 1958324.11,
+    "itemized": 1358120.07,
+    "unitemized": 600204.04,
+    "party": 7072.36,
+    "pac": 738645.11,
+    "transfers": 244278.68,
     "candidate": 0,
     "loans": 0,
-    "disbursements": 2340306.07,
-    "cash": 207936.2,
+    "disbursements": 2819078.91,
+    "cash": 136723.15,
     "debts": 55812,
     "cmte": "Dr. Richard Pan For Congress",
     "cmteId": "C00923193",
     "start": "2025-10-01",
-    "end": "2026-10-14",
+    "end": "2026-11-23",
     "missing": false,
     "src": "https://www.fec.gov/data/committee/C00923193/?cycle=2026",
-    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14.",
-    "other": 2356.8,
+    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-11-23.",
+    "other": 7481.8,
     "loansKnown": true,
     "self": 0,
     "selfShare": 0
    },
-   "cycleLabel": "Oct 2025 – Oct 2026",
+   "cycleLabel": "Oct 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-11-30",
+    "end": "2026-12-17",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -718,13 +718,10 @@
    },
    "race": "H-CA-06",
    "stateLeg": [
-    "California State Senate, 2014–2022",
-    "California State Assembly, 2010–2014"
+    "California State Senate",
+    "California State Assembly"
    ],
-   "stateLegYears": [
-    2010,
-    2022
-   ],
+   "stateLegYears": null,
    "stateLegSrc": {
     "t": "Wikipedia: Richard Pan",
     "u": "https://en.wikipedia.org/wiki/Richard_Pan"
@@ -749,34 +746,34 @@
    "fecCmte": "C00909283",
    "cmteName": "Scott Wiener For Congress",
    "camp": {
-    "receipts": 5808855.03,
-    "indiv": 5561983.88,
-    "itemized": 5349499.74,
-    "unitemized": 212484.14,
+    "receipts": 6161149.22,
+    "indiv": 5900632.31,
+    "itemized": 5665457.41,
+    "unitemized": 235174.9,
     "party": 0,
-    "pac": 154906.69,
+    "pac": 168380.25,
     "transfers": 0,
     "candidate": 10,
     "loans": 0,
-    "disbursements": 5194515.79,
-    "cash": 614339.24,
-    "debts": 116931.78,
+    "disbursements": 5972667.53,
+    "cash": 188481.69,
+    "debts": 4163.46,
     "cmte": "Scott Wiener For Congress",
     "cmteId": "C00909283",
     "start": "2023-01-01",
-    "end": "2026-10-14",
+    "end": "2026-11-23",
     "missing": false,
     "src": "https://www.fec.gov/data/committee/C00909283/?cycle=2026",
-    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14.",
-    "other": 91954.46,
+    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-11-23.",
+    "other": 92126.66,
     "loansKnown": true,
     "self": 10,
     "selfShare": 0
    },
-   "cycleLabel": "Jan 2023 – Oct 2026",
+   "cycleLabel": "Jan 2023 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-11-30",
+    "end": "2026-12-17",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -786,10 +783,10 @@
      "total": 2218296.42
     },
     "against": {
-     "super_pac": 650345.47,
+     "super_pac": 625420.39,
      "other": 170000,
      "party": 0,
-     "total": 820345.47
+     "total": 795420.39
     },
     "parts": {
      "S": {
@@ -798,7 +795,7 @@
       "party": 0
      },
      "O": {
-      "super_pac": 56111.18,
+      "super_pac": 43648.64,
       "other": 145000,
       "party": 0
      },
@@ -808,7 +805,7 @@
       "party": 0
      },
      "SO": {
-      "super_pac": 594234.29,
+      "super_pac": 581771.75,
       "other": 25000,
       "party": 0
      },
@@ -875,34 +872,34 @@
    "fecCmte": "C00933630",
    "cmteName": "Jacqui Irwin For Congress",
    "camp": {
-    "receipts": 1170990.11,
-    "indiv": 860402.31,
-    "itemized": 836453.31,
-    "unitemized": 23949,
+    "receipts": 1306816.11,
+    "indiv": 934928.31,
+    "itemized": 909708.31,
+    "unitemized": 25220,
     "party": 0,
-    "pac": 299025.2,
+    "pac": 360325.2,
     "transfers": 0,
     "candidate": 0,
     "loans": 0,
-    "disbursements": 713178.78,
-    "cash": 457811.33,
-    "debts": 8000,
+    "disbursements": 768314.75,
+    "cash": 538501.36,
+    "debts": 2879.43,
     "cmte": "Jacqui Irwin For Congress",
     "cmteId": "C00933630",
     "start": "2026-01-01",
-    "end": "2026-10-14",
+    "end": "2026-11-23",
     "missing": false,
     "src": "https://www.fec.gov/data/committee/C00933630/?cycle=2026",
-    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14.",
+    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-11-23.",
     "other": 11562.6,
     "loansKnown": true,
     "self": 0,
     "selfShare": 0
    },
-   "cycleLabel": "Jan 2026 – Oct 2026",
+   "cycleLabel": "Jan 2026 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-11-30",
+    "end": "2026-12-17",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -971,7 +968,7 @@
    },
    "race": "H-CA-26",
    "stateLeg": [
-    "California State Assembly, 2014–present"
+    "California State Assembly, 2014–2026"
    ],
    "stateLegYears": [
     2014,
@@ -1001,34 +998,34 @@
    "fecCmte": "C00901652",
    "cmteName": "Angela For Ca34",
    "camp": {
-    "receipts": 509751.75,
-    "indiv": 481409.25,
-    "itemized": 227126.55,
-    "unitemized": 254282.7,
+    "receipts": 759332.94,
+    "indiv": 720717.44,
+    "itemized": 356181.06,
+    "unitemized": 364536.38,
     "party": 0,
-    "pac": 28225,
+    "pac": 37620,
     "transfers": 0,
     "candidate": 0,
     "loans": 0,
-    "disbursements": 404933.43,
-    "cash": 104818.32,
+    "disbursements": 681886.09,
+    "cash": 77446.85,
     "debts": 0,
     "cmte": "Angela For Ca34",
     "cmteId": "C00901652",
     "start": "2025-04-01",
-    "end": "2026-10-14",
+    "end": "2026-11-23",
     "missing": false,
     "src": "https://www.fec.gov/data/committee/C00901652/?cycle=2026",
-    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14.",
-    "other": 117.5,
+    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-11-23.",
+    "other": 995.5,
     "loansKnown": true,
     "self": 0,
     "selfShare": 0
    },
-   "cycleLabel": "Apr 2025 – Oct 2026",
+   "cycleLabel": "Apr 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-11-30",
+    "end": "2026-12-17",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -1108,7 +1105,7 @@
    "seat": "CA-38",
    "elect": true,
    "takesOffice": "2027-01-03",
-   "how": "New seat",
+   "how": "Open seat; replacing Linda Sánchez (D), who was redistricted",
    "switched": false,
    "background": "Los Angeles County Board of Supervisors ; U.S. House of Representatives ; United States Secretary of Labor ; California State Senate ; California State Assembly",
    "born": "1957",
@@ -1116,34 +1113,34 @@
    "fecCmte": "C00917542",
    "cmteName": "Hilda Solis For Congress",
    "camp": {
-    "receipts": 1482148.13,
-    "indiv": 1189057.2,
-    "itemized": 1142002.76,
-    "unitemized": 47054.44,
+    "receipts": 1581184.22,
+    "indiv": 1251093.29,
+    "itemized": 1202544.85,
+    "unitemized": 48548.44,
     "party": 0,
-    "pac": 219249,
+    "pac": 256249,
     "transfers": 0,
     "candidate": 0,
     "loans": 0,
-    "disbursements": 1197641.24,
-    "cash": 284506.89,
-    "debts": 4652.89,
+    "disbursements": 1328554.92,
+    "cash": 252629.3,
+    "debts": 3901.79,
     "cmte": "Hilda Solis For Congress",
     "cmteId": "C00917542",
     "start": "2025-07-01",
-    "end": "2026-10-14",
+    "end": "2026-11-23",
     "missing": false,
     "src": "https://www.fec.gov/data/committee/C00917542/?cycle=2026",
-    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14.",
+    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-11-23.",
     "other": 73841.93,
     "loansKnown": true,
     "self": 0,
     "selfShare": 0
    },
-   "cycleLabel": "Jul 2025 – Oct 2026",
+   "cycleLabel": "Jul 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-11-30",
+    "end": "2026-12-17",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -1243,34 +1240,34 @@
    "fecCmte": "C00918391",
    "cmteName": "Marni Von Wilpert For Congress",
    "camp": {
-    "receipts": 4966576.06,
-    "indiv": 3879384.59,
-    "itemized": 3126850.37,
-    "unitemized": 752534.22,
+    "receipts": 5443381.66,
+    "indiv": 4210335.2,
+    "itemized": 3383102.88,
+    "unitemized": 827232.32,
     "party": 3363.38,
-    "pac": 802871.58,
-    "transfers": 274760.47,
+    "pac": 921362.68,
+    "transfers": 302108.8,
     "candidate": 1975,
     "loans": 0,
-    "disbursements": 4307440.02,
-    "cash": 659136.04,
+    "disbursements": 5312045.43,
+    "cash": 131336.23,
     "debts": 20000,
     "cmte": "Marni Von Wilpert For Congress",
     "cmteId": "C00918391",
     "start": "2025-07-01",
-    "end": "2026-10-14",
+    "end": "2026-11-23",
     "missing": false,
     "src": "https://www.fec.gov/data/committee/C00918391/?cycle=2026",
-    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14.",
-    "other": 4221.04,
+    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-11-23.",
+    "other": 4236.6,
     "loansKnown": true,
     "self": 1975,
     "selfShare": 0
    },
-   "cycleLabel": "Jul 2025 – Oct 2026",
+   "cycleLabel": "Jul 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-11-30",
+    "end": "2026-12-17",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -1358,34 +1355,34 @@
    "fecCmte": "C00909481",
    "cmteName": "Kiros For Congress",
    "camp": {
-    "receipts": 1308527.59,
-    "indiv": 1214663.94,
-    "itemized": 690013.85,
-    "unitemized": 524650.09,
+    "receipts": 1399392.44,
+    "indiv": 1292923.34,
+    "itemized": 745481.21,
+    "unitemized": 547442.13,
     "party": 0,
-    "pac": 65594.67,
+    "pac": 78178.4,
     "transfers": 0,
     "candidate": 3936.35,
     "loans": 1100,
-    "disbursements": 1232803.19,
-    "cash": 75724.4,
+    "disbursements": 1346422.53,
+    "cash": 52969.91,
     "debts": 1100,
     "cmte": "Kiros For Congress",
     "cmteId": "C00909481",
     "start": "2025-07-01",
-    "end": "2026-10-14",
+    "end": "2026-11-23",
     "missing": false,
     "src": "https://www.fec.gov/data/committee/C00909481/?cycle=2026",
-    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14.",
-    "other": 23232.63,
+    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-11-23.",
+    "other": 23254.35,
     "loansKnown": true,
     "self": 5036.35,
     "selfShare": 0.4
    },
-   "cycleLabel": "Jul 2025 – Oct 2026",
+   "cycleLabel": "Jul 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-11-30",
+    "end": "2026-12-17",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -1468,39 +1465,39 @@
    "how": "Defeated Lauren Boebert (R)",
    "switched": true,
    "background": "United States Navy rear admiral ; United States National Security Council",
-   "born": "1968/1969",
+   "born": "1968",
    "fecCand": "H6CO04202",
    "fecCmte": "C00904284",
    "cmteName": "Eileen For Colorado",
    "camp": {
-    "receipts": 13700426.19,
-    "indiv": 13638017.3,
-    "itemized": 4403318.75,
-    "unitemized": 9234698.55,
+    "receipts": 15542122.57,
+    "indiv": 15397693.54,
+    "itemized": 4988394.08,
+    "unitemized": 10409299.46,
     "party": 0,
-    "pac": 37944.04,
-    "transfers": 19046.22,
+    "pac": 52444.04,
+    "transfers": 19086.83,
     "candidate": 0,
     "loans": 0,
-    "disbursements": 11854137.8,
-    "cash": 1846288.39,
+    "disbursements": 14790796.3,
+    "cash": 751326.27,
     "debts": 0,
     "cmte": "Eileen For Colorado",
     "cmteId": "C00904284",
     "start": "2025-05-05",
-    "end": "2026-10-14",
+    "end": "2026-11-23",
     "missing": false,
     "src": "https://www.fec.gov/data/committee/C00904284/?cycle=2026",
-    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14.",
-    "other": 5418.63,
+    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-11-23.",
+    "other": 72898.16,
     "loansKnown": true,
     "self": 0,
     "selfShare": 0
    },
-   "cycleLabel": "May 2025 – Oct 2026",
+   "cycleLabel": "May 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-11-30",
+    "end": "2026-12-17",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -1588,34 +1585,34 @@
    "fecCmte": "C00911941",
    "cmteName": "Killin For Colorado",
    "camp": {
-    "receipts": 5593463.21,
-    "indiv": 4014988.31,
-    "itemized": 3515366.21,
-    "unitemized": 499622.1,
+    "receipts": 6213709.1,
+    "indiv": 4445624.73,
+    "itemized": 3848714.77,
+    "unitemized": 596909.96,
     "party": 7438.85,
-    "pac": 437989.97,
-    "transfers": 113860.03,
-    "candidate": 1007456.56,
+    "pac": 536489.97,
+    "transfers": 150601.59,
+    "candidate": 1057456.56,
     "loans": 0,
-    "disbursements": 5085734.98,
-    "cash": 507728.23,
+    "disbursements": 6143687.34,
+    "cash": 70021.76,
     "debts": 0,
     "cmte": "Killin For Colorado",
     "cmteId": "C00911941",
     "start": "2025-07-01",
-    "end": "2026-10-14",
+    "end": "2026-11-23",
     "missing": false,
     "src": "https://www.fec.gov/data/committee/C00911941/?cycle=2026",
-    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14.",
-    "other": 11729.49,
+    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-11-23.",
+    "other": 16097.4,
     "loansKnown": true,
-    "self": 1007456.56,
-    "selfShare": 18
+    "self": 1057456.56,
+    "selfShare": 17
    },
-   "cycleLabel": "Jul 2025 – Oct 2026",
+   "cycleLabel": "Jul 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-11-30",
+    "end": "2026-12-17",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -1703,34 +1700,34 @@
    "fecCmte": "C00913897",
    "cmteName": "Luke Bronin For Congress",
    "camp": {
-    "receipts": 3865511.27,
-    "indiv": 3786426.01,
-    "itemized": 3639548.44,
-    "unitemized": 146877.57,
+    "receipts": 4392827.62,
+    "indiv": 4256032.39,
+    "itemized": 4101052.44,
+    "unitemized": 154979.95,
     "party": 0,
-    "pac": 78750,
+    "pac": 135850,
     "transfers": 0,
     "candidate": 0,
     "loans": 0,
-    "disbursements": 3474692.98,
-    "cash": 390818.29,
+    "disbursements": 3576496.71,
+    "cash": 816330.91,
     "debts": 0,
     "cmte": "Luke Bronin For Congress",
     "cmteId": "C00913897",
     "start": "2025-07-30",
-    "end": "2026-10-14",
+    "end": "2026-11-23",
     "missing": false,
     "src": "https://www.fec.gov/data/committee/C00913897/?cycle=2026",
-    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14.",
-    "other": 335.26,
+    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-11-23.",
+    "other": 945.23,
     "loansKnown": true,
     "self": 0,
     "selfShare": 0
    },
-   "cycleLabel": "Jul 2025 – Oct 2026",
+   "cycleLabel": "Jul 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-11-30",
+    "end": "2026-12-17",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -1813,39 +1810,39 @@
    "how": "Open seat; replacing Neal Dunn (R)",
    "switched": false,
    "background": "Attorney",
-   "born": "1990/1991",
+   "born": "1990",
    "fecCand": "H6FL02331",
    "fecCmte": "C00936963",
    "cmteName": "Rogers For Florida",
    "camp": {
-    "receipts": 1359851.76,
-    "indiv": 800464.69,
-    "itemized": 780048.18,
-    "unitemized": 20416.51,
+    "receipts": 1605218.45,
+    "indiv": 925062.35,
+    "itemized": 902603.08,
+    "unitemized": 22459.27,
     "party": 0,
-    "pac": 184000,
-    "transfers": 0,
+    "pac": 274750,
+    "transfers": 30019.03,
     "candidate": 0,
     "loans": 375000,
-    "disbursements": 1261556.5,
-    "cash": 98295.26,
-    "debts": 376534.25,
+    "disbursements": 1517619.85,
+    "cash": 87598.6,
+    "debts": 391500,
     "cmte": "Rogers For Florida",
     "cmteId": "C00936963",
     "start": "2026-01-01",
-    "end": "2026-10-14",
+    "end": "2026-11-23",
     "missing": false,
     "src": "https://www.fec.gov/data/committee/C00936963/?cycle=2026",
-    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14.",
+    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-11-23.",
     "other": 387.07,
     "loansKnown": true,
     "self": 375000,
-    "selfShare": 27.6
+    "selfShare": 23.4
    },
-   "cycleLabel": "Jan 2026 – Oct 2026",
+   "cycleLabel": "Jan 2026 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-11-30",
+    "end": "2026-12-17",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -1933,34 +1930,34 @@
    "fecCmte": "C00948661",
    "cmteName": "Ryan Elijah For Congress",
    "camp": {
-    "receipts": 818460.2,
-    "indiv": 520460.2,
-    "itemized": 500462.93,
-    "unitemized": 19997.27,
+    "receipts": 1012511.02,
+    "indiv": 643405.73,
+    "itemized": 621482.43,
+    "unitemized": 21923.3,
     "party": 0,
-    "pac": 125500,
-    "transfers": 38400,
+    "pac": 178500,
+    "transfers": 56505.29,
     "candidate": 100,
     "loans": 134000,
-    "disbursements": 645454.08,
-    "cash": 173006.12,
-    "debts": 125589.8,
+    "disbursements": 1001861.63,
+    "cash": 10649.39,
+    "debts": 138500,
     "cmte": "Ryan Elijah For Congress",
     "cmteId": "C00948661",
     "start": "2026-04-01",
-    "end": "2026-10-14",
+    "end": "2026-11-23",
     "missing": false,
     "src": "https://www.fec.gov/data/committee/C00948661/?cycle=2026",
-    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14.",
+    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-11-23.",
     "other": 0,
     "loansKnown": true,
     "self": 134100,
-    "selfShare": 16.4
+    "selfShare": 13.2
    },
-   "cycleLabel": "Apr 2026 – Oct 2026",
+   "cycleLabel": "Apr 2026 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-11-30",
+    "end": "2026-12-17",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -2048,34 +2045,34 @@
    "fecCmte": "C00952713",
    "cmteName": "Joe Strada For Congress",
    "camp": {
-    "receipts": 5512075.39,
-    "indiv": 413825.39,
-    "itemized": 406397.62,
-    "unitemized": 7427.77,
-    "party": 2500,
-    "pac": 95750,
-    "transfers": 0,
+    "receipts": 5621733.68,
+    "indiv": 472678.39,
+    "itemized": 464440.62,
+    "unitemized": 8237.77,
+    "party": 5000,
+    "pac": 140750,
+    "transfers": 3305.29,
     "candidate": 0,
     "loans": 5000000,
-    "disbursements": 4652007.69,
-    "cash": 860067.7,
+    "disbursements": 5279567.41,
+    "cash": 342166.27,
     "debts": 5000000,
     "cmte": "Joe Strada For Congress",
     "cmteId": "C00952713",
     "start": "2026-04-01",
-    "end": "2026-10-14",
+    "end": "2026-11-23",
     "missing": false,
     "src": "https://www.fec.gov/data/committee/C00952713/?cycle=2026",
-    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14.",
+    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-11-23.",
     "other": 0,
     "loansKnown": true,
     "self": 5000000,
-    "selfShare": 90.7
+    "selfShare": 88.9
    },
-   "cycleLabel": "Apr 2026 – Oct 2026",
+   "cycleLabel": "Apr 2026 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-11-30",
+    "end": "2026-12-17",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -2158,39 +2155,39 @@
    "how": "Open seat; replacing Vern Buchanan (R)",
    "switched": false,
    "background": "Executive director for the New College Foundation; State director for the U.S. Department of Agriculture",
-   "born": "1981/1982",
+   "born": "1981",
    "fecCand": "H6FL16141",
    "fecCmte": "C00945915",
    "cmteName": "Sydney Gruters For Congress",
    "camp": {
-    "receipts": 1618888.17,
-    "indiv": 1212438.56,
-    "itemized": 1206544.26,
-    "unitemized": 5894.3,
+    "receipts": 1820860.1,
+    "indiv": 1279807.44,
+    "itemized": 1273569.11,
+    "unitemized": 6238.33,
     "party": 0,
-    "pac": 351250,
-    "transfers": 48174.61,
+    "pac": 449750,
+    "transfers": 83990.57,
     "candidate": 7000,
     "loans": 0,
-    "disbursements": 1366391.11,
-    "cash": 252497.06,
-    "debts": 0,
+    "disbursements": 1806222.61,
+    "cash": 14637.49,
+    "debts": 21835,
     "cmte": "Sydney Gruters For Congress",
     "cmteId": "C00945915",
     "start": "2026-04-01",
-    "end": "2026-10-14",
+    "end": "2026-11-23",
     "missing": false,
     "src": "https://www.fec.gov/data/committee/C00945915/?cycle=2026",
-    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14.",
-    "other": 25,
+    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-11-23.",
+    "other": 312.09,
     "loansKnown": true,
     "self": 7000,
     "selfShare": 0.4
    },
-   "cycleLabel": "Apr 2026 – Oct 2026",
+   "cycleLabel": "Apr 2026 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-11-30",
+    "end": "2026-12-17",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -2278,34 +2275,34 @@
    "fecCmte": "C00901967",
    "cmteName": "Jim Schwartzel For Congress",
    "camp": {
-    "receipts": 2828902.86,
-    "indiv": 1217866.52,
-    "itemized": 1209701.52,
-    "unitemized": 8165,
+    "receipts": 2923058.15,
+    "indiv": 1278466.52,
+    "itemized": 1269951.52,
+    "unitemized": 8515,
     "party": 6000,
-    "pac": 139500,
-    "transfers": 0,
+    "pac": 169750,
+    "transfers": 3305.29,
     "candidate": 0,
     "loans": 1460000,
-    "disbursements": 2322691.45,
-    "cash": 506211.41,
+    "disbursements": 2573383.83,
+    "cash": 349674.32,
     "debts": 1460000,
     "cmte": "Jim Schwartzel For Congress",
     "cmteId": "C00901967",
     "start": "2025-04-01",
-    "end": "2026-10-14",
+    "end": "2026-11-23",
     "missing": false,
     "src": "https://www.fec.gov/data/committee/C00901967/?cycle=2026",
-    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14.",
+    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-11-23.",
     "other": 5536.34,
     "loansKnown": true,
     "self": 1460000,
-    "selfShare": 51.6
+    "selfShare": 49.9
    },
-   "cycleLabel": "Apr 2025 – Oct 2026",
+   "cycleLabel": "Apr 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-11-30",
+    "end": "2026-12-17",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -2393,34 +2390,34 @@
    "fecCmte": "C00952598",
    "cmteName": "Oliver Gilbert For Congress",
    "camp": {
-    "receipts": 1458355.31,
-    "indiv": 1328355.31,
-    "itemized": 1314561,
-    "unitemized": 13794.31,
+    "receipts": 1700105.27,
+    "indiv": 1525712.06,
+    "itemized": 1510499,
+    "unitemized": 15213.06,
     "party": 0,
-    "pac": 130000,
+    "pac": 173500,
     "transfers": 0,
     "candidate": 0,
     "loans": 0,
-    "disbursements": 1031060.76,
-    "cash": 427294.55,
+    "disbursements": 1421081.06,
+    "cash": 279024.21,
     "debts": 0,
     "cmte": "Oliver Gilbert For Congress",
     "cmteId": "C00952598",
     "start": "2026-04-01",
-    "end": "2026-10-14",
+    "end": "2026-11-23",
     "missing": false,
     "src": "https://www.fec.gov/data/committee/C00952598/?cycle=2026",
-    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14.",
-    "other": 0,
+    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-11-23.",
+    "other": 893.21,
     "loansKnown": true,
     "self": 0,
     "selfShare": 0
    },
-   "cycleLabel": "Apr 2026 – Oct 2026",
+   "cycleLabel": "Apr 2026 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-11-30",
+    "end": "2026-12-17",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -2508,34 +2505,34 @@
    "fecCmte": "C00908624",
    "cmteName": "Friends Of Jim Kingston",
    "camp": {
-    "receipts": 2357233.34,
-    "indiv": 1951208.39,
-    "itemized": 1926261.52,
-    "unitemized": 24946.87,
+    "receipts": 2457913.63,
+    "indiv": 1987083.39,
+    "itemized": 1961511.52,
+    "unitemized": 25571.87,
     "party": 0,
-    "pac": 405950,
+    "pac": 470755.29,
     "transfers": 0,
     "candidate": 0,
     "loans": 0,
-    "disbursements": 2087277.98,
-    "cash": 269955.36,
+    "disbursements": 2399370.56,
+    "cash": 58543.07,
     "debts": 0,
     "cmte": "Friends Of Jim Kingston",
     "cmteId": "C00908624",
     "start": "2025-04-01",
-    "end": "2026-10-14",
+    "end": "2026-11-23",
     "missing": false,
     "src": "https://www.fec.gov/data/committee/C00908624/?cycle=2026",
-    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14.",
+    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-11-23.",
     "other": 74.95,
     "loansKnown": true,
     "self": 0,
     "selfShare": 0
    },
-   "cycleLabel": "Apr 2025 – Oct 2026",
+   "cycleLabel": "Apr 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-11-30",
+    "end": "2026-12-17",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -2595,7 +2592,7 @@
     "pinned": 0
    },
    "call": {
-    "t": "Jim Kingston avoids upset in Coastal Georgia U.S. House raceJim Kingston avoids upset in Coastal Georgia U.S. House race, The Atlanta Journal-Constitution, November 3, 2026",
+    "t": "Jim Kingston avoids upset in Coastal Georgia U.S. House race, The Atlanta Journal-Constitution, November 3, 2026",
     "u": "https://www.ajc.com/news/2026/11/georgia-1st-congressional-district-jim-kingston-wins/"
    },
    "list": {
@@ -2623,34 +2620,34 @@
    "fecCmte": "C00914168",
    "cmteName": "Gaines For Congress",
    "camp": {
-    "receipts": 2816583.39,
-    "indiv": 2323941.44,
-    "itemized": 2238208.86,
-    "unitemized": 85732.58,
+    "receipts": 2930380.53,
+    "indiv": 2354578.38,
+    "itemized": 2246403.22,
+    "unitemized": 108175.16,
     "party": 0,
-    "pac": 372810.25,
-    "transfers": 92079.4,
+    "pac": 425615.54,
+    "transfers": 120184.43,
     "candidate": 0,
     "loans": 0,
-    "disbursements": 1754504.58,
-    "cash": 1062078.81,
+    "disbursements": 1858061.69,
+    "cash": 1072318.84,
     "debts": 0,
     "cmte": "Gaines For Congress",
     "cmteId": "C00914168",
     "start": "2025-07-01",
-    "end": "2026-10-14",
+    "end": "2026-11-23",
     "missing": false,
     "src": "https://www.fec.gov/data/committee/C00914168/?cycle=2026",
-    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14.",
-    "other": 27752.3,
+    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-11-23.",
+    "other": 30002.18,
     "loansKnown": true,
     "self": 0,
     "selfShare": 0
    },
-   "cycleLabel": "Jul 2025 – Oct 2026",
+   "cycleLabel": "Jul 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-11-30",
+    "end": "2026-12-17",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -2749,34 +2746,34 @@
    "fecCmte": "C00938175",
    "cmteName": "Friends Of John Cowan",
    "camp": {
-    "receipts": 2824605.89,
-    "indiv": 619065.2,
-    "itemized": 603958.02,
-    "unitemized": 15107.18,
+    "receipts": 2892356.77,
+    "indiv": 634010.79,
+    "itemized": 614081.08,
+    "unitemized": 19929.71,
     "party": 0,
-    "pac": 331500,
-    "transfers": 123995.69,
+    "pac": 381000,
+    "transfers": 127300.98,
     "candidate": 0,
     "loans": 1750020,
-    "disbursements": 2678787.74,
-    "cash": 145818.15,
+    "disbursements": 2877519.22,
+    "cash": 14837.55,
     "debts": 1774961.67,
     "cmte": "Friends Of John Cowan",
     "cmteId": "C00938175",
     "start": "2026-01-01",
-    "end": "2026-10-14",
+    "end": "2026-11-23",
     "missing": false,
     "src": "https://www.fec.gov/data/committee/C00938175/?cycle=2026",
-    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14.",
+    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-11-23.",
     "other": 25,
     "loansKnown": true,
     "self": 1750020,
-    "selfShare": 62
+    "selfShare": 60.5
    },
-   "cycleLabel": "Jan 2026 – Oct 2026",
+   "cycleLabel": "Jan 2026 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-11-30",
+    "end": "2026-12-17",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -2864,34 +2861,34 @@
    "fecCmte": "C00906875",
    "cmteName": "Jasmine Clark For Georgia",
    "camp": {
-    "receipts": 2386955.4,
-    "indiv": 2246680.18,
-    "itemized": 712602.22,
-    "unitemized": 1534077.96,
+    "receipts": 2612926.88,
+    "indiv": 2423608.47,
+    "itemized": 760214.24,
+    "unitemized": 1663394.23,
     "party": 0,
-    "pac": 138311.85,
+    "pac": 186311.85,
     "transfers": 0,
     "candidate": 0,
     "loans": 0,
-    "disbursements": 2043223.34,
-    "cash": 343732.06,
+    "disbursements": 2299195.18,
+    "cash": 313731.7,
     "debts": 0,
     "cmte": "Jasmine Clark For Georgia",
     "cmteId": "C00906875",
     "start": "2025-06-01",
-    "end": "2026-10-14",
+    "end": "2026-11-23",
     "missing": false,
     "src": "https://www.fec.gov/data/committee/C00906875/?cycle=2026",
-    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14.",
-    "other": 1963.37,
+    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-11-23.",
+    "other": 3006.56,
     "loansKnown": true,
     "self": 0,
     "selfShare": 0
    },
-   "cycleLabel": "Jun 2025 – Oct 2026",
+   "cycleLabel": "Jun 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-11-30",
+    "end": "2026-12-17",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -2990,34 +2987,34 @@
    "fecCmte": "C00911164",
    "cmteName": "Donna Miller For Congress",
    "camp": {
-    "receipts": 2700312.85,
-    "indiv": 2482296.49,
-    "itemized": 2415891.04,
-    "unitemized": 66405.45,
+    "receipts": 2800117.85,
+    "indiv": 2533501.49,
+    "itemized": 2463548.04,
+    "unitemized": 69953.45,
     "party": 1000,
-    "pac": 205050,
+    "pac": 253650,
     "transfers": 11766.38,
     "candidate": 0,
     "loans": 0,
-    "disbursements": 2607906.11,
-    "cash": 92406.74,
+    "disbursements": 2703231.18,
+    "cash": 96886.67,
     "debts": 0,
     "cmte": "Donna Miller For Congress",
     "cmteId": "C00911164",
     "start": "2025-07-01",
-    "end": "2026-10-14",
+    "end": "2026-11-23",
     "missing": false,
     "src": "https://www.fec.gov/data/committee/C00911164/?cycle=2026",
-    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14.",
+    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-11-23.",
     "other": 199.98,
     "loansKnown": true,
     "self": 0,
     "selfShare": 0
    },
-   "cycleLabel": "Jul 2025 – Oct 2026",
+   "cycleLabel": "Jul 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-11-30",
+    "end": "2026-12-17",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -3105,34 +3102,34 @@
    "fecCmte": "C00925495",
    "cmteName": "Patty Garcia For Congress",
    "camp": {
-    "receipts": 526691.49,
-    "indiv": 246390.59,
-    "itemized": 213090,
-    "unitemized": 33300.59,
+    "receipts": 613332.09,
+    "indiv": 288163.27,
+    "itemized": 251979.68,
+    "unitemized": 36183.59,
     "party": 0,
-    "pac": 266626.01,
+    "pac": 307876.01,
     "transfers": 0,
     "candidate": 0,
     "loans": 0,
-    "disbursements": 369980.32,
-    "cash": 156711.17,
+    "disbursements": 495019.18,
+    "cash": 118312.91,
     "debts": 0,
     "cmte": "Patty Garcia For Congress",
     "cmteId": "C00925495",
     "start": "2025-10-01",
-    "end": "2026-10-14",
+    "end": "2026-11-23",
     "missing": false,
     "src": "https://www.fec.gov/data/committee/C00925495/?cycle=2026",
-    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14.",
-    "other": 13674.89,
+    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-11-23.",
+    "other": 17292.81,
     "loansKnown": true,
     "self": 0,
     "selfShare": 0
    },
-   "cycleLabel": "Oct 2025 – Oct 2026",
+   "cycleLabel": "Oct 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-11-30",
+    "end": "2026-12-17",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -3220,34 +3217,34 @@
    "fecCmte": "C00905893",
    "cmteName": "La Shawn K Ford For Congress",
    "camp": {
-    "receipts": 819320.56,
-    "indiv": 511698.34,
-    "itemized": 473307,
-    "unitemized": 38391.34,
+    "receipts": 903019.57,
+    "indiv": 539373.6,
+    "itemized": 499757,
+    "unitemized": 39616.6,
     "party": 0,
-    "pac": 123250,
+    "pac": 179250,
     "transfers": 0,
     "candidate": 0,
     "loans": 175000,
-    "disbursements": 725848.5,
-    "cash": 93472.06,
+    "disbursements": 793140.13,
+    "cash": 109879.44,
     "debts": 175000,
     "cmte": "La Shawn K Ford For Congress",
     "cmteId": "C00905893",
     "start": "2025-04-01",
-    "end": "2026-10-14",
+    "end": "2026-11-23",
     "missing": false,
     "src": "https://www.fec.gov/data/committee/C00905893/?cycle=2026",
-    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14.",
-    "other": 9372.22,
+    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-11-23.",
+    "other": 9395.97,
     "loansKnown": true,
     "self": 175000,
-    "selfShare": 21.4
+    "selfShare": 19.4
    },
-   "cycleLabel": "Apr 2025 – Oct 2026",
+   "cycleLabel": "Apr 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-11-30",
+    "end": "2026-12-17",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -3346,34 +3343,34 @@
    "fecCmte": "C00919183",
    "cmteName": "Melissa Bean For Congress",
    "camp": {
-    "receipts": 2457207.28,
-    "indiv": 1632935.39,
-    "itemized": 1601024.79,
-    "unitemized": 31910.6,
+    "receipts": 2625265.47,
+    "indiv": 1681666.36,
+    "itemized": 1646483.01,
+    "unitemized": 35183.35,
     "party": 0,
-    "pac": 478250,
-    "transfers": 13766.38,
+    "pac": 537500,
+    "transfers": 73766.38,
     "candidate": 24000,
     "loans": 299000,
-    "disbursements": 2155493.75,
-    "cash": 301713.53,
-    "debts": 391124.52,
+    "disbursements": 2446144.8,
+    "cash": 179120.67,
+    "debts": 269000,
     "cmte": "Melissa Bean For Congress",
     "cmteId": "C00919183",
     "start": "2025-07-01",
-    "end": "2026-10-14",
+    "end": "2026-11-23",
     "missing": false,
     "src": "https://www.fec.gov/data/committee/C00919183/?cycle=2026",
-    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14.",
-    "other": 9255.51,
+    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-11-23.",
+    "other": 9332.73,
     "loansKnown": true,
     "self": 323000,
-    "selfShare": 13.1
+    "selfShare": 12.3
    },
-   "cycleLabel": "Jul 2025 – Oct 2026",
+   "cycleLabel": "Jul 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-11-30",
+    "end": "2026-12-17",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -3461,34 +3458,34 @@
    "fecCmte": "C00905307",
    "cmteName": "Biss For Congress",
    "camp": {
-    "receipts": 3446462.65,
-    "indiv": 3131741.22,
-    "itemized": 2969789.92,
-    "unitemized": 161951.3,
+    "receipts": 3564289.24,
+    "indiv": 3212645.72,
+    "itemized": 3047811.92,
+    "unitemized": 164833.8,
     "party": 0,
-    "pac": 307121.09,
-    "transfers": 0,
+    "pac": 337121.09,
+    "transfers": 5750,
     "candidate": 3205,
     "loans": 0,
-    "disbursements": 2837579.86,
-    "cash": 608882.79,
+    "disbursements": 2891029.51,
+    "cash": 673259.73,
     "debts": 0,
     "cmte": "Biss For Congress",
     "cmteId": "C00905307",
     "start": "2025-04-01",
-    "end": "2026-10-14",
+    "end": "2026-11-23",
     "missing": false,
     "src": "https://www.fec.gov/data/committee/C00905307/?cycle=2026",
-    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14.",
-    "other": 4395.34,
+    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-11-23.",
+    "other": 5567.43,
     "loansKnown": true,
     "self": 3205,
     "selfShare": 0.1
    },
-   "cycleLabel": "Apr 2025 – Oct 2026",
+   "cycleLabel": "Apr 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-11-30",
+    "end": "2026-12-17",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -3588,34 +3585,34 @@
    "fecCmte": "C00934505",
    "cmteName": "Neighbors To Elect J.D. Ford",
    "camp": {
-    "receipts": 1410737.39,
-    "indiv": 1278197.71,
-    "itemized": 1044371.09,
-    "unitemized": 233826.62,
-    "party": 0,
-    "pac": 113854.05,
-    "transfers": 16500,
-    "candidate": 615.71,
+    "receipts": 1725227.14,
+    "indiv": 1485837.46,
+    "itemized": 1211126.91,
+    "unitemized": 274710.55,
+    "party": 4000,
+    "pac": 211204.05,
+    "transfers": 21900,
+    "candidate": 715.71,
     "loans": 0,
-    "disbursements": 1086208.73,
-    "cash": 324528.66,
+    "disbursements": 1655327.87,
+    "cash": 69899.27,
     "debts": 0,
     "cmte": "Neighbors To Elect J.D. Ford",
     "cmteId": "C00934505",
     "start": "2026-01-01",
-    "end": "2026-10-14",
+    "end": "2026-11-23",
     "missing": false,
     "src": "https://www.fec.gov/data/committee/C00934505/?cycle=2026",
-    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14.",
+    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-11-23.",
     "other": 1569.92,
     "loansKnown": true,
-    "self": 615.71,
+    "self": 715.71,
     "selfShare": 0
    },
-   "cycleLabel": "Jan 2026 – Oct 2026",
+   "cycleLabel": "Jan 2026 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-11-30",
+    "end": "2026-12-17",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -3714,34 +3711,34 @@
    "fecCmte": "C00916452",
    "cmteName": "Lindsay For Iowa",
    "camp": {
-    "receipts": 3917994.43,
-    "indiv": 3400087.8,
-    "itemized": 2862455.4,
-    "unitemized": 537632.4,
-    "party": 17557.46,
-    "pac": 477405.24,
-    "transfers": 21290,
+    "receipts": 4419489.32,
+    "indiv": 3805770.59,
+    "itemized": 3158301.5,
+    "unitemized": 647469.09,
+    "party": 21900,
+    "pac": 567845.17,
+    "transfers": 22237,
     "candidate": 120,
     "loans": 0,
-    "disbursements": 3652041.16,
-    "cash": 265953.27,
+    "disbursements": 4291346.84,
+    "cash": 128142.48,
     "debts": 0,
     "cmte": "Lindsay For Iowa",
     "cmteId": "C00916452",
     "start": "2025-07-01",
-    "end": "2026-10-14",
+    "end": "2026-11-23",
     "missing": false,
     "src": "https://www.fec.gov/data/committee/C00916452/?cycle=2026",
-    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14.",
-    "other": 1533.93,
+    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-11-23.",
+    "other": 1616.56,
     "loansKnown": true,
     "self": 120,
     "selfShare": 0
    },
-   "cycleLabel": "Jul 2025 – Oct 2026",
+   "cycleLabel": "Jul 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-11-30",
+    "end": "2026-12-17",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -3834,40 +3831,40 @@
    "takesOffice": "2027-01-03",
    "how": "Open seat; replacing Randy Feenstra (R)",
    "switched": false,
-   "background": "Siouxland Chamber of Commerce",
+   "background": "President of the Siouxland Chamber of Commerce",
    "born": "1966",
    "fecCand": "H6IA04167",
    "fecCmte": "C00909788",
    "cmteName": "Mcgowan For Iowa",
    "camp": {
-    "receipts": 862815.88,
-    "indiv": 630423.24,
-    "itemized": 624505.84,
-    "unitemized": 5917.4,
-    "party": 0,
-    "pac": 230750,
-    "transfers": 822.77,
+    "receipts": 906531.8,
+    "indiv": 648633.87,
+    "itemized": 641776.34,
+    "unitemized": 6857.53,
+    "party": 500,
+    "pac": 252450,
+    "transfers": 4128.06,
     "candidate": 0,
     "loans": 0,
-    "disbursements": 418900.79,
-    "cash": 443915.09,
-    "debts": 140,
+    "disbursements": 573550.61,
+    "cash": 332981.19,
+    "debts": 0,
     "cmte": "Mcgowan For Iowa",
     "cmteId": "C00909788",
     "start": "2025-07-01",
-    "end": "2026-10-14",
+    "end": "2026-11-23",
     "missing": false,
     "src": "https://www.fec.gov/data/committee/C00909788/?cycle=2026",
-    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14.",
+    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-11-23.",
     "other": 819.87,
     "loansKnown": true,
     "self": 0,
     "selfShare": 0
    },
-   "cycleLabel": "Jul 2025 – Oct 2026",
+   "cycleLabel": "Jul 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-11-30",
+    "end": "2026-12-17",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -3949,40 +3946,40 @@
    "takesOffice": "2027-01-03",
    "how": "Defeated Thomas Massie (R) in a primary",
    "switched": false,
-   "background": "Dairy farmer; United States Navy SEALs",
+   "background": "Dairy farmer; United States Navy SEAL",
    "born": "1958",
    "fecCand": "H6KY04171",
    "fecCmte": "C00923995",
    "cmteName": "Gallrein For Congress",
    "camp": {
-    "receipts": 4095784.14,
-    "indiv": 3873077.84,
-    "itemized": 3245487.68,
-    "unitemized": 627590.16,
-    "party": 0,
-    "pac": 197129.6,
-    "transfers": 25576.7,
+    "receipts": 4346972.11,
+    "indiv": 4073374.25,
+    "itemized": 3325898.74,
+    "unitemized": 747475.51,
+    "party": 750,
+    "pac": 226379.6,
+    "transfers": 45598.07,
     "candidate": 0,
     "loans": 0,
-    "disbursements": 3662248.65,
-    "cash": 433535.49,
+    "disbursements": 4082475.41,
+    "cash": 264496.7,
     "debts": 0,
     "cmte": "Gallrein For Congress",
     "cmteId": "C00923995",
     "start": "2025-10-01",
-    "end": "2026-10-14",
+    "end": "2026-11-23",
     "missing": false,
     "src": "https://www.fec.gov/data/committee/C00923995/?cycle=2026",
-    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14.",
-    "other": 0,
+    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-11-23.",
+    "other": 870.19,
     "loansKnown": true,
     "self": 0,
     "selfShare": 0
    },
-   "cycleLabel": "Oct 2025 – Oct 2026",
+   "cycleLabel": "Oct 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-11-30",
+    "end": "2026-12-17",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -4070,41 +4067,41 @@
    "fecCmte": "C00912261",
    "cmteName": "Zach Dembo For Congress",
    "camp": {
-    "receipts": 3205461.88,
-    "indiv": 2900486.96,
-    "itemized": 2541870.57,
-    "unitemized": 358616.39,
+    "receipts": 3877944.69,
+    "indiv": 3426718.5,
+    "itemized": 2973666.05,
+    "unitemized": 453052.45,
     "party": 0,
-    "pac": 255739.03,
-    "transfers": 42584.69,
+    "pac": 376150.01,
+    "transfers": 68245.95,
     "candidate": 3665.36,
     "loans": 0,
-    "disbursements": 2585132.32,
-    "cash": 620329.56,
+    "disbursements": 3757781.84,
+    "cash": 120162.85,
     "debts": 0,
     "cmte": "Zach Dembo For Congress",
     "cmteId": "C00912261",
     "start": "2025-06-13",
-    "end": "2026-10-14",
+    "end": "2026-11-23",
     "missing": false,
     "src": "https://www.fec.gov/data/committee/C00912261/?cycle=2026",
-    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14.",
-    "other": 2985.84,
+    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-11-23.",
+    "other": 3164.87,
     "loansKnown": true,
     "self": 3665.36,
     "selfShare": 0.1
    },
-   "cycleLabel": "Jun 2025 – Oct 2026",
+   "cycleLabel": "Jun 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-11-30",
+    "end": "2026-12-17",
     "multi": false,
     "incomplete": [],
     "for": {
-     "super_pac": 5999566.89,
+     "super_pac": 6002566.89,
      "other": 139874,
      "party": 0,
-     "total": 6139440.89
+     "total": 6142440.89
     },
     "against": {
      "super_pac": 6816751.21,
@@ -4124,7 +4121,7 @@
       "party": 0
      },
      "OO": {
-      "super_pac": 4451245.97,
+      "super_pac": 4454245.97,
       "other": 105828,
       "party": 0
      },
@@ -4145,7 +4142,7 @@
      "n": 0,
      "amount": 0
     },
-    "n": 217,
+    "n": 218,
     "uncertain": 0,
     "cms": [],
     "same": null,
@@ -4185,34 +4182,34 @@
    "fecCmte": "C00904094",
    "cmteName": "Paul Lepage For Congress",
    "camp": {
-    "receipts": 3177401.07,
-    "indiv": 1689499.2,
-    "itemized": 1483966.88,
-    "unitemized": 205532.32,
+    "receipts": 3369857.12,
+    "indiv": 1757868.77,
+    "itemized": 1538410.52,
+    "unitemized": 219458.25,
     "party": 5000,
-    "pac": 618812.26,
-    "transfers": 779557.12,
+    "pac": 697537.26,
+    "transfers": 823462.29,
     "candidate": 0,
     "loans": 0,
-    "disbursements": 2329177.43,
-    "cash": 848223.64,
+    "disbursements": 3268804.59,
+    "cash": 101052.53,
     "debts": 0,
     "cmte": "Paul Lepage For Congress",
     "cmteId": "C00904094",
     "start": "2025-04-01",
-    "end": "2026-10-14",
+    "end": "2026-11-23",
     "missing": false,
     "src": "https://www.fec.gov/data/committee/C00904094/?cycle=2026",
-    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14.",
-    "other": 84532.49,
+    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-11-23.",
+    "other": 85988.8,
     "loansKnown": true,
     "self": 0,
     "selfShare": 0
    },
-   "cycleLabel": "Apr 2025 – Oct 2026",
+   "cycleLabel": "Apr 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-11-30",
+    "end": "2026-12-17",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -4300,34 +4297,34 @@
    "fecCmte": "C00933994",
    "cmteName": "Adrian Boafo For Congress",
    "camp": {
-    "receipts": 1906194.02,
-    "indiv": 1662599.38,
-    "itemized": 1636506.19,
-    "unitemized": 26093.19,
+    "receipts": 2018603.35,
+    "indiv": 1688508.71,
+    "itemized": 1661142.19,
+    "unitemized": 27366.52,
     "party": 0,
-    "pac": 243295,
+    "pac": 329795,
     "transfers": 0,
     "candidate": 0,
     "loans": 0,
-    "disbursements": 1814091.58,
-    "cash": 92102.44,
-    "debts": 18867.37,
+    "disbursements": 1936339.11,
+    "cash": 82264.24,
+    "debts": 4161.37,
     "cmte": "Adrian Boafo For Congress",
     "cmteId": "C00933994",
     "start": "2026-01-01",
-    "end": "2026-10-14",
+    "end": "2026-11-23",
     "missing": false,
     "src": "https://www.fec.gov/data/committee/C00933994/?cycle=2026",
-    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14.",
+    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-11-23.",
     "other": 299.64,
     "loansKnown": true,
     "self": 0,
     "selfShare": 0
    },
-   "cycleLabel": "Jan 2026 – Oct 2026",
+   "cycleLabel": "Jan 2026 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-11-30",
+    "end": "2026-12-17",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -4426,34 +4423,34 @@
    "fecCmte": "C00654509",
    "cmteName": "Committee To Elect Dan Koh",
    "camp": {
-    "receipts": 5383420.65,
-    "indiv": 4864498.3,
-    "itemized": 4603737.27,
-    "unitemized": 260761.03,
-    "party": 300,
-    "pac": 179600,
-    "transfers": 68000,
+    "receipts": 5709601.23,
+    "indiv": 5013171.29,
+    "itemized": 4737079.15,
+    "unitemized": 276092.14,
+    "party": 1350,
+    "pac": 252350,
+    "transfers": 170500,
     "candidate": 94317.98,
     "loans": 166000,
-    "disbursements": 4302769.83,
-    "cash": 1081990.54,
+    "disbursements": 4428160.37,
+    "cash": 1282780.58,
     "debts": 234000,
     "cmte": "Committee To Elect Dan Koh",
     "cmteId": "C00654509",
     "start": "2025-01-01",
-    "end": "2026-10-14",
+    "end": "2026-11-23",
     "missing": false,
     "src": "https://www.fec.gov/data/committee/C00654509/?cycle=2026",
-    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14.",
-    "other": 10704.37,
+    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-11-23.",
+    "other": 11911.96,
     "loansKnown": true,
     "self": 260317.98,
-    "selfShare": 4.8
+    "selfShare": 4.6
    },
-   "cycleLabel": "Jan 2025 – Oct 2026",
+   "cycleLabel": "Jan 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-11-30",
+    "end": "2026-12-17",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -4541,34 +4538,34 @@
    "fecCmte": "C00911784",
    "cmteName": "Sean Mccann For Congress",
    "camp": {
-    "receipts": 4699153.23,
-    "indiv": 4037502.97,
-    "itemized": 3228515.85,
-    "unitemized": 808987.12,
-    "party": 4779.21,
-    "pac": 556101.16,
-    "transfers": 96658.59,
-    "candidate": 0,
+    "receipts": 5331580.61,
+    "indiv": 4486275.21,
+    "itemized": 3561134.3,
+    "unitemized": 925140.91,
+    "party": 9779.21,
+    "pac": 681101.16,
+    "transfers": 124308.59,
+    "candidate": 5,
     "loans": 0,
-    "disbursements": 3664710.99,
-    "cash": 1034442.24,
+    "disbursements": 5232581.94,
+    "cash": 98998.67,
     "debts": 0,
     "cmte": "Sean Mccann For Congress",
     "cmteId": "C00911784",
     "start": "2025-07-01",
-    "end": "2026-10-14",
+    "end": "2026-11-23",
     "missing": false,
     "src": "https://www.fec.gov/data/committee/C00911784/?cycle=2026",
-    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14.",
-    "other": 4111.3,
+    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-11-23.",
+    "other": 30111.44,
     "loansKnown": true,
-    "self": 0,
+    "self": 5,
     "selfShare": 0
    },
-   "cycleLabel": "Jul 2025 – Oct 2026",
+   "cycleLabel": "Jul 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-11-30",
+    "end": "2026-12-17",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -4628,7 +4625,7 @@
     "pinned": 0
    },
    "call": {
-    "t": "Rep. John James announces run for Michigan governor, Kalamazoo Gazette, 2026-11-04",
+    "t": "After flipping district blue, Sean McCann aims to follow Fred Upton’s approach, Kalamazoo Gazette, 2026-11-04",
     "u": "https://www.mlive.com/news/kalamazoo/2026/11/after-flipping-district-blue-sean-mccann-aims-to-follow-fred-uptons-approach.html"
    },
    "list": {
@@ -4668,34 +4665,34 @@
    "fecCmte": "C00904581",
    "cmteName": "Jeremy Moss For Congress",
    "camp": {
-    "receipts": 1874871.73,
-    "indiv": 1532988.61,
-    "itemized": 1425424.34,
-    "unitemized": 107564.27,
+    "receipts": 2006813.82,
+    "indiv": 1593708.66,
+    "itemized": 1481113.34,
+    "unitemized": 112595.32,
     "party": 0,
-    "pac": 254907.81,
+    "pac": 326129.84,
     "transfers": 55975,
     "candidate": 7000,
     "loans": 0,
-    "disbursements": 1804872.08,
-    "cash": 69999.65,
+    "disbursements": 1910481.8,
+    "cash": 96332.02,
     "debts": 0,
     "cmte": "Jeremy Moss For Congress",
     "cmteId": "C00904581",
     "start": "2025-05-08",
-    "end": "2026-10-14",
+    "end": "2026-11-23",
     "missing": false,
     "src": "https://www.fec.gov/data/committee/C00904581/?cycle=2026",
-    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14.",
-    "other": 24000.31,
+    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-11-23.",
+    "other": 24000.32,
     "loansKnown": true,
     "self": 7000,
-    "selfShare": 0.4
+    "selfShare": 0.3
    },
-   "cycleLabel": "May 2025 – Oct 2026",
+   "cycleLabel": "May 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-11-30",
+    "end": "2026-12-17",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -4795,34 +4792,34 @@
    "fecCmte": "C00903591",
    "cmteName": "Donavan Mckinney For Congress",
    "camp": {
-    "receipts": 1876779.88,
-    "indiv": 1599208.64,
-    "itemized": 865895.54,
-    "unitemized": 733313.1,
+    "receipts": 1977499.97,
+    "indiv": 1651096.13,
+    "itemized": 906521.01,
+    "unitemized": 744575.12,
     "party": 0,
-    "pac": 180957.92,
+    "pac": 227382.92,
     "transfers": 76287.5,
     "candidate": 0,
     "loans": 0,
-    "disbursements": 1747106.34,
-    "cash": 129673.54,
+    "disbursements": 1820593.95,
+    "cash": 156906.02,
     "debts": 0,
     "cmte": "Donavan Mckinney For Congress",
     "cmteId": "C00903591",
     "start": "2025-04-01",
-    "end": "2026-10-14",
+    "end": "2026-11-23",
     "missing": false,
     "src": "https://www.fec.gov/data/committee/C00903591/?cycle=2026",
-    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14.",
-    "other": 20325.82,
+    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-11-23.",
+    "other": 22733.42,
     "loansKnown": true,
     "self": 0,
     "selfShare": 0
    },
-   "cycleLabel": "Apr 2025 – Oct 2026",
+   "cycleLabel": "Apr 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-11-30",
+    "end": "2026-12-17",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -4913,7 +4910,7 @@
    "seat": "MN-2",
    "elect": true,
    "takesOffice": "2027-01-03",
-   "how": "Open seat; replacing Angie Craig (DFL)",
+   "how": "| No; Open seat; replacing Angie Craig (DFL)",
    "switched": false,
    "background": "Minnesota Senate ; Lawyer",
    "born": "1984",
@@ -4921,34 +4918,34 @@
    "fecCmte": "C00903807",
    "cmteName": "Matt Little For Congress",
    "camp": {
-    "receipts": 1494553.8,
-    "indiv": 1155422.3,
-    "itemized": 941647.55,
-    "unitemized": 213774.75,
-    "party": 10370.5,
-    "pac": 130800,
+    "receipts": 1614059.09,
+    "indiv": 1210477.59,
+    "itemized": 982002.95,
+    "unitemized": 228474.64,
+    "party": 11370.5,
+    "pac": 180250,
     "transfers": 0,
     "candidate": 7000,
-    "loans": 190948,
-    "disbursements": 1289779.35,
-    "cash": 205276.43,
+    "loans": 204948,
+    "disbursements": 1549462.18,
+    "cash": 65098.89,
     "debts": 138000,
     "cmte": "Matt Little For Congress",
     "cmteId": "C00903807",
     "start": "2025-04-01",
-    "end": "2026-10-14",
+    "end": "2026-11-23",
     "missing": false,
     "src": "https://www.fec.gov/data/committee/C00903807/?cycle=2026",
-    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14.",
+    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-11-23.",
     "other": 13,
     "loansKnown": true,
-    "self": 197948,
-    "selfShare": 13.2
+    "self": 211948,
+    "selfShare": 13.1
    },
-   "cycleLabel": "Apr 2025 – Oct 2026",
+   "cycleLabel": "Apr 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-11-30",
+    "end": "2026-12-17",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -5047,34 +5044,34 @@
    "fecCmte": "C00921528",
    "cmteName": "Wellman For Missouri",
    "camp": {
-    "receipts": 2178964.91,
-    "indiv": 2040179.5,
-    "itemized": 1247210.77,
-    "unitemized": 792968.73,
+    "receipts": 2587301.28,
+    "indiv": 2388223.37,
+    "itemized": 1488397.27,
+    "unitemized": 899826.1,
     "party": 0,
-    "pac": 136125,
+    "pac": 196225,
     "transfers": 0,
     "candidate": 1378.46,
     "loans": 0,
-    "disbursements": 1938247.02,
-    "cash": 240717.89,
+    "disbursements": 2548495.81,
+    "cash": 38805.47,
     "debts": 0,
     "cmte": "Wellman For Missouri",
     "cmteId": "C00921528",
     "start": "2025-09-11",
-    "end": "2026-10-14",
+    "end": "2026-11-23",
     "missing": false,
     "src": "https://www.fec.gov/data/committee/C00921528/?cycle=2026",
-    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14.",
-    "other": 1281.95,
+    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-11-23.",
+    "other": 1474.45,
     "loansKnown": true,
     "self": 1378.46,
     "selfShare": 0.1
    },
-   "cycleLabel": "Sep 2025 – Oct 2026",
+   "cycleLabel": "Sep 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-11-30",
+    "end": "2026-12-17",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -5162,34 +5159,34 @@
    "fecCmte": "C00945832",
    "cmteName": "Chris Stigall For Congress",
    "camp": {
-    "receipts": 1045323.71,
-    "indiv": 752003.26,
-    "itemized": 720060.16,
-    "unitemized": 31943.1,
+    "receipts": 1159605.38,
+    "indiv": 800216.54,
+    "itemized": 767316.44,
+    "unitemized": 32900.1,
     "party": 0,
-    "pac": 291600.01,
+    "pac": 357668.4,
     "transfers": 0,
     "candidate": 0,
     "loans": 0,
-    "disbursements": 834318.78,
-    "cash": 211004.93,
-    "debts": 45160.47,
+    "disbursements": 1058979.54,
+    "cash": 100625.84,
+    "debts": 32167.28,
     "cmte": "Chris Stigall For Congress",
     "cmteId": "C00945832",
     "start": "2026-04-01",
-    "end": "2026-10-14",
+    "end": "2026-11-23",
     "missing": false,
     "src": "https://www.fec.gov/data/committee/C00945832/?cycle=2026",
-    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14.",
+    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-11-23.",
     "other": 1720.44,
     "loansKnown": true,
     "self": 0,
     "selfShare": 0
    },
-   "cycleLabel": "Apr 2026 – Oct 2026",
+   "cycleLabel": "Apr 2026 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-11-30",
+    "end": "2026-12-17",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -5277,34 +5274,34 @@
    "fecCmte": "C00932822",
    "cmteName": "Sam For Montana",
    "camp": {
-    "receipts": 4312110.49,
-    "indiv": 3488567.92,
-    "itemized": 2294603.22,
-    "unitemized": 1193964.7,
-    "party": 1700,
-    "pac": 400050,
-    "transfers": 409184.04,
+    "receipts": 5220935.71,
+    "indiv": 4231187.15,
+    "itemized": 2751128.11,
+    "unitemized": 1480059.04,
+    "party": 6359.98,
+    "pac": 519800,
+    "transfers": 449773.23,
     "candidate": 1347.43,
     "loans": 0,
-    "disbursements": 3585984.69,
-    "cash": 726125.8,
+    "disbursements": 5019765.38,
+    "cash": 201170.33,
     "debts": 0,
     "cmte": "Sam For Montana",
     "cmteId": "C00932822",
     "start": "2026-01-01",
-    "end": "2026-10-14",
+    "end": "2026-11-23",
     "missing": false,
     "src": "https://www.fec.gov/data/committee/C00932822/?cycle=2026",
-    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14.",
-    "other": 11261.1,
+    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-11-23.",
+    "other": 12467.92,
     "loansKnown": true,
     "self": 1347.43,
     "selfShare": 0
    },
-   "cycleLabel": "Jan 2026 – Oct 2026",
+   "cycleLabel": "Jan 2026 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-11-30",
+    "end": "2026-12-17",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -5392,34 +5389,34 @@
    "fecCmte": "C00903948",
    "cmteName": "Denise Powell For Congress",
    "camp": {
-    "receipts": 5093103.99,
-    "indiv": 4090635.77,
-    "itemized": 3225249.13,
-    "unitemized": 865386.64,
+    "receipts": 5425660.06,
+    "indiv": 4283837.47,
+    "itemized": 3373635.56,
+    "unitemized": 910201.91,
     "party": 5316.88,
-    "pac": 506266.92,
-    "transfers": 425259.42,
+    "pac": 595666.92,
+    "transfers": 473322.72,
     "candidate": 15033.21,
     "loans": 50000,
-    "disbursements": 4612630.73,
-    "cash": 480473.26,
-    "debts": 90000,
+    "disbursements": 5291489.85,
+    "cash": 134170.21,
+    "debts": 160468.21,
     "cmte": "Denise Powell For Congress",
     "cmteId": "C00903948",
     "start": "2025-05-01",
-    "end": "2026-10-14",
+    "end": "2026-11-23",
     "missing": false,
     "src": "https://www.fec.gov/data/committee/C00903948/?cycle=2026",
-    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14.",
-    "other": 591.79,
+    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-11-23.",
+    "other": 2482.86,
     "loansKnown": true,
     "self": 65033.21,
-    "selfShare": 1.3
+    "selfShare": 1.2
    },
-   "cycleLabel": "May 2025 – Oct 2026",
+   "cycleLabel": "May 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-11-30",
+    "end": "2026-12-17",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -5507,41 +5504,41 @@
    "fecCmte": "C00939488",
    "cmteName": "Elect Teresa",
    "camp": {
-    "receipts": 1054466.93,
-    "indiv": 875997.34,
-    "itemized": 696349.94,
-    "unitemized": 179647.4,
-    "party": 0,
-    "pac": 158469.59,
-    "transfers": 0,
+    "receipts": 1548674.54,
+    "indiv": 1195504.95,
+    "itemized": 959910.07,
+    "unitemized": 235594.88,
+    "party": 5000,
+    "pac": 286469.59,
+    "transfers": 31700,
     "candidate": 0,
     "loans": 20000,
-    "disbursements": 872617.73,
-    "cash": 181849.2,
-    "debts": 50535.2,
+    "disbursements": 1428188.33,
+    "cash": 120486.21,
+    "debts": 152398.37,
     "cmte": "Elect Teresa",
     "cmteId": "C00939488",
     "start": "2026-02-17",
-    "end": "2026-10-14",
+    "end": "2026-11-23",
     "missing": false,
     "src": "https://www.fec.gov/data/committee/C00939488/?cycle=2026",
-    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14.",
-    "other": 0,
+    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-11-23.",
+    "other": 10000,
     "loansKnown": true,
     "self": 20000,
-    "selfShare": 1.9
+    "selfShare": 1.3
    },
-   "cycleLabel": "Feb 2026 – Oct 2026",
+   "cycleLabel": "Feb 2026 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-11-30",
+    "end": "2026-12-17",
     "multi": false,
     "incomplete": [],
     "for": {
-     "super_pac": 2259862.8,
+     "super_pac": 2259863.3,
      "other": 199514.99,
      "party": 0,
-     "total": 2459377.79
+     "total": 2459378.29
     },
     "against": {
      "super_pac": 3985700.01,
@@ -5551,7 +5548,7 @@
     },
     "parts": {
      "S": {
-      "super_pac": 103250.41,
+      "super_pac": 103250.91,
       "other": 137239.99,
       "party": 0
      },
@@ -5633,34 +5630,34 @@
    "fecCmte": "C00906446",
    "cmteName": "Stefany Shaheen For Congress",
    "camp": {
-    "receipts": 3247792.08,
-    "indiv": 2933741.9,
-    "itemized": 2380068.99,
-    "unitemized": 553672.91,
+    "receipts": 3717301.51,
+    "indiv": 3215426.62,
+    "itemized": 2628094.8,
+    "unitemized": 587331.82,
     "party": 0,
-    "pac": 254230,
-    "transfers": 0,
+    "pac": 418930,
+    "transfers": 23000,
     "candidate": 7000,
     "loans": 50000,
-    "disbursements": 2977059.58,
-    "cash": 270732.5,
+    "disbursements": 3551947.14,
+    "cash": 165354.37,
     "debts": 0,
     "cmte": "Stefany Shaheen For Congress",
     "cmteId": "C00906446",
     "start": "2025-04-01",
-    "end": "2026-10-14",
+    "end": "2026-11-23",
     "missing": false,
     "src": "https://www.fec.gov/data/committee/C00906446/?cycle=2026",
-    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14.",
-    "other": 2820.18,
+    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-11-23.",
+    "other": 2944.89,
     "loansKnown": true,
     "self": 57000,
-    "selfShare": 1.8
+    "selfShare": 1.5
    },
-   "cycleLabel": "Apr 2025 – Oct 2026",
+   "cycleLabel": "Apr 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-11-30",
+    "end": "2026-12-17",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -5748,34 +5745,34 @@
    "fecCmte": "C00939280",
    "cmteName": "Mullock For Congress",
    "camp": {
-    "receipts": 960948.05,
-    "indiv": 799598.05,
-    "itemized": 579531,
-    "unitemized": 220067.05,
-    "party": 1900,
-    "pac": 49450,
+    "receipts": 1113848.34,
+    "indiv": 920798.34,
+    "itemized": 655664.94,
+    "unitemized": 265133.4,
+    "party": 2400,
+    "pac": 80650,
     "transfers": 0,
     "candidate": 0,
     "loans": 110000,
-    "disbursements": 855547.83,
-    "cash": 105400.22,
+    "disbursements": 1082681.58,
+    "cash": 31166.76,
     "debts": 110000,
     "cmte": "Mullock For Congress",
     "cmteId": "C00939280",
     "start": "2026-01-01",
-    "end": "2026-10-14",
+    "end": "2026-11-23",
     "missing": false,
     "src": "https://www.fec.gov/data/committee/C00939280/?cycle=2026",
-    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14.",
+    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-11-23.",
     "other": 0,
     "loansKnown": true,
     "self": 110000,
-    "selfShare": 11.4
+    "selfShare": 9.9
    },
-   "cycleLabel": "Jan 2026 – Oct 2026",
+   "cycleLabel": "Jan 2026 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-11-30",
+    "end": "2026-12-17",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -5863,34 +5860,34 @@
    "fecCmte": "C00897165",
    "cmteName": "Rebecca Bennett For Congress",
    "camp": {
-    "receipts": 8757003.38,
-    "indiv": 7664973.26,
-    "itemized": 6308314.51,
-    "unitemized": 1356658.75,
-    "party": 4821.85,
-    "pac": 520754.43,
-    "transfers": 538484.38,
+    "receipts": 9602698.64,
+    "indiv": 8260645.64,
+    "itemized": 6743595.74,
+    "unitemized": 1517049.9,
+    "party": 10844.51,
+    "pac": 640591.17,
+    "transfers": 662637.86,
     "candidate": 327.43,
     "loans": 0,
-    "disbursements": 7703548.93,
-    "cash": 1053454.45,
+    "disbursements": 9416952.82,
+    "cash": 185745.82,
     "debts": 0,
     "cmte": "Rebecca Bennett For Congress",
     "cmteId": "C00897165",
     "start": "2025-01-01",
-    "end": "2026-10-14",
+    "end": "2026-11-23",
     "missing": false,
     "src": "https://www.fec.gov/data/committee/C00897165/?cycle=2026",
-    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14.",
-    "other": 27642.03,
+    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-11-23.",
+    "other": 27652.03,
     "loansKnown": true,
     "self": 327.43,
     "selfShare": 0
    },
-   "cycleLabel": "Jan 2025 – Oct 2026",
+   "cycleLabel": "Jan 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-11-30",
+    "end": "2026-12-17",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -5972,40 +5969,40 @@
    "takesOffice": "2027-01-03",
    "how": "Open seat; replacing Bonnie Watson Coleman (D)",
    "switched": false,
-   "background": "United States Army Medical Corps",
+   "background": "United States Army Medical Corps ; Plastic surgeon",
    "born": "1969/1970",
    "fecCand": "H6NJ12417",
    "fecCmte": "C00934588",
    "cmteName": "Hamawy For New Jersey",
    "camp": {
-    "receipts": 1993156.58,
-    "indiv": 1881025.58,
-    "itemized": 1489632.43,
-    "unitemized": 391393.15,
+    "receipts": 2240827.13,
+    "indiv": 2109332.13,
+    "itemized": 1686701.18,
+    "unitemized": 422630.95,
     "party": 0,
-    "pac": 90806.4,
+    "pac": 110170.4,
     "transfers": 0,
     "candidate": 0,
     "loans": 0,
-    "disbursements": 1753311.27,
-    "cash": 239845.31,
+    "disbursements": 1928579.28,
+    "cash": 312247.85,
     "debts": 0,
     "cmte": "Hamawy For New Jersey",
     "cmteId": "C00934588",
     "start": "2026-01-01",
-    "end": "2026-10-14",
+    "end": "2026-11-23",
     "missing": false,
     "src": "https://www.fec.gov/data/committee/C00934588/?cycle=2026",
-    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14.",
+    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-11-23.",
     "other": 21324.6,
     "loansKnown": true,
     "self": 0,
     "selfShare": 0
    },
-   "cycleLabel": "Jan 2026 – Oct 2026",
+   "cycleLabel": "Jan 2026 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-11-30",
+    "end": "2026-12-17",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -6093,34 +6090,34 @@
    "fecCmte": "C00933515",
    "cmteName": "Claire Valdez For Congress",
    "camp": {
-    "receipts": 1915867.24,
-    "indiv": 1708398.16,
-    "itemized": 1045495.75,
-    "unitemized": 662902.41,
+    "receipts": 1990234.91,
+    "indiv": 1762661.1,
+    "itemized": 1087852.34,
+    "unitemized": 674808.76,
     "party": 0,
-    "pac": 115550,
+    "pac": 135654.73,
     "transfers": 82317.13,
     "candidate": 0,
     "loans": 0,
-    "disbursements": 1805437.7,
-    "cash": 110429.54,
+    "disbursements": 1865451.3,
+    "cash": 124783.61,
     "debts": 0,
     "cmte": "Claire Valdez For Congress",
     "cmteId": "C00933515",
     "start": "2026-01-01",
-    "end": "2026-10-14",
+    "end": "2026-11-23",
     "missing": false,
     "src": "https://www.fec.gov/data/committee/C00933515/?cycle=2026",
-    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14.",
+    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-11-23.",
     "other": 9601.95,
     "loansKnown": true,
     "self": 0,
     "selfShare": 0
    },
-   "cycleLabel": "Jan 2026 – Oct 2026",
+   "cycleLabel": "Jan 2026 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-11-30",
+    "end": "2026-12-17",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -6219,34 +6216,34 @@
    "fecCmte": "C00930123",
    "cmteName": "Lander For Congress",
    "camp": {
-    "receipts": 2785966.92,
-    "indiv": 2681103.94,
-    "itemized": 1983649.29,
-    "unitemized": 697454.65,
+    "receipts": 2890177.28,
+    "indiv": 2744707.94,
+    "itemized": 2032674.75,
+    "unitemized": 712033.19,
     "party": 0,
-    "pac": 95000,
+    "pac": 135500,
     "transfers": 0,
     "candidate": 0,
     "loans": 0,
-    "disbursements": 2705430.72,
-    "cash": 80536.2,
+    "disbursements": 2828401.68,
+    "cash": 61775.6,
     "debts": 0,
     "cmte": "Lander For Congress",
     "cmteId": "C00930123",
     "start": "2025-12-01",
-    "end": "2026-10-14",
+    "end": "2026-11-23",
     "missing": false,
     "src": "https://www.fec.gov/data/committee/C00930123/?cycle=2026",
-    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14.",
-    "other": 9862.98,
+    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-11-23.",
+    "other": 9969.34,
     "loansKnown": true,
     "self": 0,
     "selfShare": 0
    },
-   "cycleLabel": "Dec 2025 – Oct 2026",
+   "cycleLabel": "Dec 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-11-30",
+    "end": "2026-12-17",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -6334,34 +6331,34 @@
    "fecCmte": "C00918565",
    "cmteName": "Lasher For Congress",
    "camp": {
-    "receipts": 3493973.6,
-    "indiv": 2897558.11,
-    "itemized": 2804503.93,
-    "unitemized": 93054.18,
+    "receipts": 3638556.85,
+    "indiv": 2975480.11,
+    "itemized": 2881516.93,
+    "unitemized": 93963.18,
     "party": 0,
-    "pac": 46500,
-    "transfers": 0,
+    "pac": 89000,
+    "transfers": 20775,
     "candidate": 0,
     "loans": 500000,
-    "disbursements": 3184764.31,
-    "cash": 309209.29,
-    "debts": 400000,
+    "disbursements": 3407549.09,
+    "cash": 231007.76,
+    "debts": 250000,
     "cmte": "Lasher For Congress",
     "cmteId": "C00918565",
     "start": "2025-07-01",
-    "end": "2026-10-14",
+    "end": "2026-11-23",
     "missing": false,
     "src": "https://www.fec.gov/data/committee/C00918565/?cycle=2026",
-    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14.",
-    "other": 49915.49,
+    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-11-23.",
+    "other": 53301.74,
     "loansKnown": true,
     "self": 500000,
-    "selfShare": 14.3
+    "selfShare": 13.7
    },
-   "cycleLabel": "Jul 2025 – Oct 2026",
+   "cycleLabel": "Jul 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-11-30",
+    "end": "2026-12-17",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -6455,39 +6452,39 @@
    "how": "Defeated Adriano Espaillat (D) in a primary",
    "switched": false,
    "background": "Community organizer",
-   "born": "1993/1994",
+   "born": "1993",
    "fecCand": "H6NY13279",
    "fecCmte": "C00927541",
    "cmteName": "Darializa For Congress",
    "camp": {
-    "receipts": 1603708.74,
-    "indiv": 1468580.67,
-    "itemized": 1012320.5,
-    "unitemized": 456260.17,
+    "receipts": 1743738.92,
+    "indiv": 1592485.53,
+    "itemized": 1122360.95,
+    "unitemized": 470124.58,
     "party": 0,
-    "pac": 56602.65,
+    "pac": 72602.65,
     "transfers": 73102.35,
     "candidate": 0,
     "loans": 0,
-    "disbursements": 1449148.25,
-    "cash": 154560.49,
+    "disbursements": 1556324.67,
+    "cash": 187414.25,
     "debts": 0,
     "cmte": "Darializa For Congress",
     "cmteId": "C00927541",
     "start": "2025-10-01",
-    "end": "2026-10-14",
+    "end": "2026-11-23",
     "missing": false,
     "src": "https://www.fec.gov/data/committee/C00927541/?cycle=2026",
-    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14.",
-    "other": 5423.07,
+    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-11-23.",
+    "other": 5548.39,
     "loansKnown": true,
     "self": 0,
     "selfShare": 0
    },
-   "cycleLabel": "Oct 2025 – Oct 2026",
+   "cycleLabel": "Oct 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-11-30",
+    "end": "2026-12-17",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -6575,7 +6572,7 @@
    "fecCmte": "C00892737",
    "cmteName": "Constantino For Congress, Inc.",
    "camp": {
-    "receipts": 14464951.19,
+    "receipts": 15715363.43,
     "indiv": 0,
     "itemized": 0,
     "unitemized": 0,
@@ -6583,26 +6580,26 @@
     "pac": 7000,
     "transfers": 0,
     "candidate": 0,
-    "loans": 14400000,
-    "disbursements": 14472853.54,
-    "cash": 2298984.48,
-    "debts": 17000000,
+    "loans": 15550000,
+    "disbursements": 17946228.82,
+    "cash": 76021.44,
+    "debts": 18150000,
     "cmte": "Constantino For Congress, Inc.",
     "cmteId": "C00892737",
     "start": "2025-01-01",
-    "end": "2026-10-14",
+    "end": "2026-11-23",
     "missing": false,
     "src": "https://www.fec.gov/data/committee/C00892737/?cycle=2026",
-    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14.",
-    "other": 57951.19,
+    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-11-23.",
+    "other": 158363.43,
     "loansKnown": true,
-    "self": 14400000,
-    "selfShare": 99.6
+    "self": 15550000,
+    "selfShare": 98.9
    },
-   "cycleLabel": "Jan 2025 – Oct 2026",
+   "cycleLabel": "Jan 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-11-30",
+    "end": "2026-12-17",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -6690,34 +6687,34 @@
    "fecCmte": "C00930784",
    "cmteName": "Raymond Smith For North Carolina",
    "camp": {
-    "receipts": 366580.83,
-    "indiv": 319614.84,
-    "itemized": 198613.85,
-    "unitemized": 121000.99,
+    "receipts": 665686.37,
+    "indiv": 373230.79,
+    "itemized": 233172.85,
+    "unitemized": 140057.94,
     "party": 1000,
-    "pac": 36250,
+    "pac": 50737,
     "transfers": 9508,
     "candidate": 100,
     "loans": 0,
-    "disbursements": 321978.57,
-    "cash": 44282.09,
+    "disbursements": 430926.05,
+    "cash": 234440.15,
     "debts": 0,
     "cmte": "Raymond Smith For North Carolina",
     "cmteId": "C00930784",
     "start": "2026-01-01",
-    "end": "2026-10-14",
+    "end": "2026-11-23",
     "missing": false,
     "src": "https://www.fec.gov/data/committee/C00930784/?cycle=2026",
-    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14.",
-    "other": 107.99,
+    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-11-23.",
+    "other": 231110.58,
     "loansKnown": true,
     "self": 100,
     "selfShare": 0
    },
-   "cycleLabel": "Jan 2026 – Oct 2026",
+   "cycleLabel": "Jan 2026 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-11-30",
+    "end": "2026-12-17",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -6811,39 +6808,39 @@
    "how": "Defeated Addison McDowell (R)",
    "switched": true,
    "background": "Mayor of High Point",
-   "born": "1991/1992",
+   "born": "1992",
    "fecCand": "H6NC06164",
    "fecCmte": "C00907576",
    "cmteName": "Cyril For Congress",
    "camp": {
-    "receipts": 232324.53,
-    "indiv": 212714.57,
-    "itemized": 164255.71,
-    "unitemized": 48458.86,
-    "party": 2500,
-    "pac": 5700,
+    "receipts": 286388.12,
+    "indiv": 248778.16,
+    "itemized": 195415.35,
+    "unitemized": 53362.81,
+    "party": 4500,
+    "pac": 21700,
     "transfers": 0,
     "candidate": 0,
     "loans": 0,
-    "disbursements": 224465.46,
-    "cash": 7859.07,
+    "disbursements": 261760.19,
+    "cash": 24627.93,
     "debts": 0,
     "cmte": "Cyril For Congress",
     "cmteId": "C00907576",
     "start": "2025-07-01",
-    "end": "2026-10-14",
+    "end": "2026-11-23",
     "missing": false,
     "src": "https://www.fec.gov/data/committee/C00907576/?cycle=2026",
-    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14.",
+    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-11-23.",
     "other": 11409.96,
     "loansKnown": true,
     "self": 0,
     "selfShare": 0
    },
-   "cycleLabel": "Jul 2025 – Oct 2026",
+   "cycleLabel": "Jul 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-11-30",
+    "end": "2026-12-17",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -6926,39 +6923,39 @@
    "how": "Defeated Brad Knott (R)",
    "switched": true,
    "background": "Attorney",
-   "born": "1966/1967",
+   "born": "1967",
    "fecCand": "H6NC13228",
    "fecCmte": "C00906057",
    "cmteName": "Paul Barringer For Congress",
    "camp": {
-    "receipts": 1215150.98,
-    "indiv": 727723.01,
-    "itemized": 622168.45,
-    "unitemized": 105554.56,
-    "party": 6213.01,
-    "pac": 10000,
+    "receipts": 1273806.56,
+    "indiv": 774726.86,
+    "itemized": 660021.58,
+    "unitemized": 114705.28,
+    "party": 7864.74,
+    "pac": 20000,
     "transfers": 0,
     "candidate": 150864.96,
     "loans": 320000,
-    "disbursements": 805628.54,
-    "cash": 409522.44,
+    "disbursements": 1244000.01,
+    "cash": 29806.55,
     "debts": 320000,
     "cmte": "Paul Barringer For Congress",
     "cmteId": "C00906057",
     "start": "2025-05-22",
-    "end": "2026-10-14",
+    "end": "2026-11-23",
     "missing": false,
     "src": "https://www.fec.gov/data/committee/C00906057/?cycle=2026",
-    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14.",
+    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-11-23.",
     "other": 350,
     "loansKnown": true,
     "self": 470864.96,
-    "selfShare": 38.7
+    "selfShare": 37
    },
-   "cycleLabel": "May 2025 – Oct 2026",
+   "cycleLabel": "May 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-11-30",
+    "end": "2026-12-17",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -7041,7 +7038,7 @@
    "how": "Defeated Tim Moore (R)",
    "switched": true,
    "background": "Business consultant and minister",
-   "born": "1976/1977",
+   "born": "1977",
    "fecCand": "H6NC14069",
    "fecCmte": "C00929034",
    "cmteName": "The Committee To Elect Lakesha Womack",
@@ -7073,7 +7070,7 @@
    "cycleLabel": "Dec 2025 – Oct 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-11-30",
+    "end": "2026-12-17",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -7156,39 +7153,39 @@
    "how": "Defeated Mike Turner (R)",
    "switched": true,
    "background": "United States Air Force",
-   "born": "1990/1991",
+   "born": "1991",
    "fecCand": "H6OH10121",
    "fecCmte": "C00934240",
    "cmteName": "Knickerbocker For Congress",
    "camp": {
-    "receipts": 1015877.85,
-    "indiv": 900424.82,
-    "itemized": 673757.68,
-    "unitemized": 226667.14,
+    "receipts": 1338565.22,
+    "indiv": 1119978.15,
+    "itemized": 847433.18,
+    "unitemized": 272544.97,
     "party": 0,
-    "pac": 90500,
-    "transfers": 17865,
+    "pac": 187000,
+    "transfers": 24499.04,
     "candidate": 28.02,
     "loans": 7000,
-    "disbursements": 882432.93,
-    "cash": 133444.92,
-    "debts": 18040.5,
+    "disbursements": 1260288.51,
+    "cash": 78276.71,
+    "debts": 8040.5,
     "cmte": "Knickerbocker For Congress",
     "cmteId": "C00934240",
     "start": "2026-01-01",
-    "end": "2026-10-14",
+    "end": "2026-11-23",
     "missing": false,
     "src": "https://www.fec.gov/data/committee/C00934240/?cycle=2026",
-    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14.",
+    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-11-23.",
     "other": 60.01,
     "loansKnown": true,
     "self": 7028.02,
-    "selfShare": 0.7
+    "selfShare": 0.5
    },
-   "cycleLabel": "Jan 2026 – Oct 2026",
+   "cycleLabel": "Jan 2026 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-11-30",
+    "end": "2026-12-17",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -7271,39 +7268,39 @@
    "how": "Defeated Mike Carey (R)",
    "switched": true,
    "background": "Professor",
-   "born": "1977",
+   "born": "1978",
    "fecCand": "H6OH15112",
    "fecCmte": "C00913491",
    "cmteName": "Don Leonard For Ohio",
    "camp": {
-    "receipts": 1329843.67,
-    "indiv": 1094107.61,
-    "itemized": 909696.65,
-    "unitemized": 184410.96,
-    "party": 878,
-    "pac": 50000,
-    "transfers": 172937.66,
+    "receipts": 1609653.92,
+    "indiv": 1302424.34,
+    "itemized": 1024241.32,
+    "unitemized": 278183.02,
+    "party": 1378,
+    "pac": 97500,
+    "transfers": 196431.16,
     "candidate": 1919.63,
     "loans": 10000,
-    "disbursements": 1232136.96,
-    "cash": 97706.71,
-    "debts": 5000,
+    "disbursements": 1489930.24,
+    "cash": 119723.68,
+    "debts": 38061.11,
     "cmte": "Don Leonard For Ohio",
     "cmteId": "C00913491",
     "start": "2025-04-01",
-    "end": "2026-10-14",
+    "end": "2026-11-23",
     "missing": false,
     "src": "https://www.fec.gov/data/committee/C00913491/?cycle=2026",
-    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14.",
-    "other": 0.77,
+    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-11-23.",
+    "other": 0.79,
     "loansKnown": true,
     "self": 11919.63,
-    "selfShare": 0.9
+    "selfShare": 0.7
    },
-   "cycleLabel": "Apr 2025 – Oct 2026",
+   "cycleLabel": "Apr 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-11-30",
+    "end": "2026-12-17",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -7373,132 +7370,6 @@
    "race": "H-OH-15"
   },
   {
-   "id": "tedford",
-   "name": "Mark Tedford",
-   "short": "Tedford",
-   "party": "R",
-   "state": "OK",
-   "stateName": "Oklahoma",
-   "district": 1,
-   "seat": "OK-1",
-   "elect": true,
-   "takesOffice": "2027-01-03",
-   "how": "Open seat; replacing Kevin Hern (R)",
-   "switched": false,
-   "background": "Oklahoma House of Representatives",
-   "born": "1969",
-   "fecCand": "H6OK01235",
-   "fecCmte": "C00943175",
-   "cmteName": "Tedford For U.S. Congress",
-   "camp": {
-    "receipts": 2490273.7,
-    "indiv": 594882.82,
-    "itemized": 587357.82,
-    "unitemized": 7525,
-    "party": 0,
-    "pac": 290500,
-    "transfers": 54522.2,
-    "candidate": 0,
-    "loans": 1550368.68,
-    "disbursements": 2332928.63,
-    "cash": 157345.07,
-    "debts": 1200368.68,
-    "cmte": "Tedford For U.S. Congress",
-    "cmteId": "C00943175",
-    "start": "2026-01-01",
-    "end": "2026-10-14",
-    "missing": false,
-    "src": "https://www.fec.gov/data/committee/C00943175/?cycle=2026",
-    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14.",
-    "other": 0,
-    "loansKnown": true,
-    "self": 1550368.68,
-    "selfShare": 62.3
-   },
-   "cycleLabel": "Jan 2026 – Oct 2026",
-   "out": {
-    "start": "2025-01-01",
-    "end": "2026-11-30",
-    "multi": false,
-    "incomplete": [],
-    "for": {
-     "super_pac": 34112,
-     "other": 0,
-     "party": 0,
-     "total": 34112
-    },
-    "against": {
-     "super_pac": 0,
-     "other": 0,
-     "party": 0,
-     "total": 0
-    },
-    "parts": {
-     "S": {
-      "super_pac": 34112,
-      "other": 0,
-      "party": 0
-     },
-     "O": {
-      "super_pac": 0,
-      "other": 0,
-      "party": 0
-     },
-     "OO": {
-      "super_pac": 0,
-      "other": 0,
-      "party": 0
-     },
-     "SO": {
-      "super_pac": 0,
-      "other": 0,
-      "party": 0
-     },
-     "X": {
-      "super_pac": 0,
-      "other": 0,
-      "party": 0
-     }
-    },
-    "rivals": [],
-    "others": [],
-    "excludedPre": {
-     "n": 0,
-     "amount": 0
-    },
-    "n": 1,
-    "uncertain": 0,
-    "cms": [],
-    "same": null,
-    "dupRemoved": {
-     "n": 0,
-     "amount": 0
-    },
-    "possibleRepeat": 0,
-    "pinned": 0
-   },
-   "call": {
-    "t": "Tedford wins Oklahoma election to replace House's Hern, The Hill (newspaper), November 3, 2026",
-    "u": "https://thehill.com/homenews/campaign/6146027-mark-tedford-oklahoma-1st-congressional-district/"
-   },
-   "list": {
-    "t": "Wikipedia: List of new members of the 120th United States Congress",
-    "u": "https://en.wikipedia.org/wiki/List_of_new_members_of_the_120th_United_States_Congress"
-   },
-   "race": "H-OK-01",
-   "stateLeg": [
-    "Oklahoma House of Representatives, 2022–present"
-   ],
-   "stateLegYears": [
-    2022,
-    2026
-   ],
-   "stateLegSrc": {
-    "t": "Wikipedia: Mark Tedford",
-    "u": "https://en.wikipedia.org/wiki/Mark_Tedford"
-   }
-  },
-  {
    "id": "harvie",
    "name": "Bob Harvie",
    "short": "Harvie",
@@ -7512,46 +7383,46 @@
    "how": "Defeated Brian Fitzpatrick (R)",
    "switched": true,
    "background": "Bucks County Board of Commissioners ; Educator",
-   "born": "1970/1971",
+   "born": "1971",
    "fecCand": "H6PA01181",
    "fecCmte": "C00901348",
    "cmteName": "Bob Harvie For Congress",
    "camp": {
-    "receipts": 3167942.07,
-    "indiv": 2740073.05,
-    "itemized": 2081829.36,
-    "unitemized": 658243.69,
-    "party": 11950,
-    "pac": 267819.01,
-    "transfers": 143850,
+    "receipts": 3630426.95,
+    "indiv": 3107912.29,
+    "itemized": 2322738.24,
+    "unitemized": 785174.05,
+    "party": 15562.14,
+    "pac": 340802.51,
+    "transfers": 161900,
     "candidate": 0,
     "loans": 0,
-    "disbursements": 2758529.53,
-    "cash": 409412.54,
-    "debts": 0,
+    "disbursements": 3557035.98,
+    "cash": 73390.97,
+    "debts": 68403.5,
     "cmte": "Bob Harvie For Congress",
     "cmteId": "C00901348",
     "start": "2025-04-03",
-    "end": "2026-10-14",
+    "end": "2026-11-23",
     "missing": false,
     "src": "https://www.fec.gov/data/committee/C00901348/?cycle=2026",
-    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14.",
+    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-11-23.",
     "other": 4250.01,
     "loansKnown": true,
     "self": 0,
     "selfShare": 0
    },
-   "cycleLabel": "Apr 2025 – Oct 2026",
+   "cycleLabel": "Apr 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-11-30",
+    "end": "2026-12-17",
     "multi": false,
     "incomplete": [],
     "for": {
-     "super_pac": 10213522.93,
+     "super_pac": 10222689.6,
      "other": 67291.6,
      "party": 0,
-     "total": 10280814.53
+     "total": 10289981.2
     },
     "against": {
      "super_pac": 3858391.29,
@@ -7561,7 +7432,7 @@
     },
     "parts": {
      "S": {
-      "super_pac": 749149.77,
+      "super_pac": 758316.44,
       "other": 32302.97,
       "party": 0
      },
@@ -7592,7 +7463,7 @@
      "n": 1,
      "amount": 5500
     },
-    "n": 312,
+    "n": 318,
     "uncertain": 0,
     "cms": [],
     "same": null,
@@ -7632,34 +7503,34 @@
    "fecCmte": "C00852475",
    "cmteName": "Rabb For Congress",
    "camp": {
-    "receipts": 1457911.98,
-    "indiv": 1305435.83,
-    "itemized": 954979.61,
-    "unitemized": 350456.22,
+    "receipts": 1522127.1,
+    "indiv": 1358477.92,
+    "itemized": 992915.05,
+    "unitemized": 365562.87,
     "party": 0,
-    "pac": 116500.36,
+    "pac": 127190.29,
     "transfers": 0,
     "candidate": 0,
     "loans": 0,
-    "disbursements": 1367032,
-    "cash": 90879.98,
+    "disbursements": 1486371.46,
+    "cash": 35755.64,
     "debts": 42000,
     "cmte": "Rabb For Congress",
     "cmteId": "C00852475",
     "start": "2023-10-06",
-    "end": "2026-10-14",
+    "end": "2026-11-23",
     "missing": false,
     "src": "https://www.fec.gov/data/committee/C00852475/?cycle=2026",
-    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14.",
-    "other": 35975.79,
+    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-11-23.",
+    "other": 36458.89,
     "loansKnown": true,
     "self": 0,
     "selfShare": 0
    },
-   "cycleLabel": "Oct 2023 – Oct 2026",
+   "cycleLabel": "Oct 2023 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-11-30",
+    "end": "2026-12-17",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -7728,10 +7599,10 @@
    },
    "race": "H-PA-03",
    "stateLeg": [
-    "Pennsylvania House of Representatives, 2017–present"
+    "Pennsylvania House of Representatives, 2016–2026"
    ],
    "stateLegYears": [
-    2017,
+    2016,
     2026
    ],
    "stateLegSrc": {
@@ -7758,34 +7629,34 @@
    "fecCmte": "C00935379",
    "cmteName": "Nancy Lacore For Congress",
    "camp": {
-    "receipts": 4865629.69,
-    "indiv": 4573914.67,
-    "itemized": 2458815.27,
-    "unitemized": 2115099.4,
-    "party": 5000,
-    "pac": 258468.29,
-    "transfers": 27946.55,
+    "receipts": 5865068.58,
+    "indiv": 5419492.17,
+    "itemized": 2875573.6,
+    "unitemized": 2543918.57,
+    "party": 5100,
+    "pac": 375368.29,
+    "transfers": 64168.23,
     "candidate": 0,
     "loans": 0,
-    "disbursements": 4690325.34,
-    "cash": 175304.35,
+    "disbursements": 5728854.04,
+    "cash": 136214.54,
     "debts": 0,
     "cmte": "Nancy Lacore For Congress",
     "cmteId": "C00935379",
     "start": "2026-01-19",
-    "end": "2026-10-14",
+    "end": "2026-11-23",
     "missing": false,
     "src": "https://www.fec.gov/data/committee/C00935379/?cycle=2026",
-    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14.",
-    "other": 300.18,
+    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-11-23.",
+    "other": 939.89,
     "loansKnown": true,
     "self": 0,
     "selfShare": 0
    },
-   "cycleLabel": "Jan 2026 – Oct 2026",
+   "cycleLabel": "Jan 2026 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-11-30",
+    "end": "2026-12-17",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -7873,34 +7744,34 @@
    "fecCmte": "C00914408",
    "cmteName": "Climer For Congress",
    "camp": {
-    "receipts": 1132483.52,
-    "indiv": 765595.92,
-    "itemized": 742355.88,
-    "unitemized": 23240.04,
+    "receipts": 1220263.81,
+    "indiv": 805070.92,
+    "itemized": 781705.88,
+    "unitemized": 23365.04,
     "party": 0,
-    "pac": 359250,
-    "transfers": 0,
+    "pac": 404250,
+    "transfers": 3305.29,
     "candidate": 7586.49,
     "loans": 0,
-    "disbursements": 863314.06,
-    "cash": 269169.46,
+    "disbursements": 1160519.41,
+    "cash": 59744.4,
     "debts": 0,
     "cmte": "Climer For Congress",
     "cmteId": "C00914408",
     "start": "2025-07-01",
-    "end": "2026-10-14",
+    "end": "2026-11-23",
     "missing": false,
     "src": "https://www.fec.gov/data/committee/C00914408/?cycle=2026",
-    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14.",
+    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-11-23.",
     "other": 51.11,
     "loansKnown": true,
     "self": 7586.49,
-    "selfShare": 0.7
+    "selfShare": 0.6
    },
-   "cycleLabel": "Jul 2025 – Oct 2026",
+   "cycleLabel": "Jul 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-11-30",
+    "end": "2026-12-17",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -7999,34 +7870,34 @@
    "fecCmte": "C00909689",
    "cmteName": "Marty Jackley For Congress",
    "camp": {
-    "receipts": 1737520.15,
-    "indiv": 1417725.65,
-    "itemized": 1398329.96,
-    "unitemized": 19395.69,
+    "receipts": 1831860.74,
+    "indiv": 1452460.95,
+    "itemized": 1431958.04,
+    "unitemized": 20502.91,
     "party": 0,
-    "pac": 299450,
-    "transfers": 19156.99,
+    "pac": 346250,
+    "transfers": 31962.28,
     "candidate": 1000,
     "loans": 0,
-    "disbursements": 687379.37,
-    "cash": 1050140.78,
+    "disbursements": 784344.99,
+    "cash": 1047515.75,
     "debts": 0,
     "cmte": "Marty Jackley For Congress",
     "cmteId": "C00909689",
     "start": "2025-07-01",
-    "end": "2026-10-14",
+    "end": "2026-11-23",
     "missing": false,
     "src": "https://www.fec.gov/data/committee/C00909689/?cycle=2026",
-    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14.",
+    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-11-23.",
     "other": 187.51,
     "loansKnown": true,
     "self": 1000,
     "selfShare": 0.1
    },
-   "cycleLabel": "Jul 2025 – Oct 2026",
+   "cycleLabel": "Jul 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-11-30",
+    "end": "2026-12-17",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -8109,13 +7980,13 @@
    "how": "Defeated Scott DesJarlais (R)",
    "switched": true,
    "background": "Tennessee Democratic Party Executive Committee ; County chair of Lincoln County",
-   "born": "1991/1992",
+   "born": "1992",
    "fecCand": "H4TN04270",
    "fecCmte": null,
    "cmteName": null,
    "out": {
     "start": "2025-01-01",
-    "end": "2026-11-30",
+    "end": "2026-12-17",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -8203,34 +8074,34 @@
    "fecCmte": "C00923383",
    "cmteName": "Charlie Hatcher For Congress",
    "camp": {
-    "receipts": 1803850.94,
-    "indiv": 1490168.06,
-    "itemized": 1462298.37,
-    "unitemized": 27869.69,
+    "receipts": 1948071.24,
+    "indiv": 1586296.62,
+    "itemized": 1556481.57,
+    "unitemized": 29815.05,
     "party": 1250,
-    "pac": 168305.9,
-    "transfers": 0,
-    "candidate": 144126.98,
+    "pac": 212305.9,
+    "transfers": 3305.29,
+    "candidate": 144913.43,
     "loans": 0,
-    "disbursements": 1329308.19,
-    "cash": 474542.75,
-    "debts": 0,
+    "disbursements": 1924414.36,
+    "cash": 23656.88,
+    "debts": 88309.25,
     "cmte": "Charlie Hatcher For Congress",
     "cmteId": "C00923383",
     "start": "2025-08-01",
-    "end": "2026-10-14",
+    "end": "2026-11-23",
     "missing": false,
     "src": "https://www.fec.gov/data/committee/C00923383/?cycle=2026",
-    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14.",
+    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-11-23.",
     "other": 0,
     "loansKnown": true,
-    "self": 144126.98,
-    "selfShare": 8
+    "self": 144913.43,
+    "selfShare": 7.4
    },
-   "cycleLabel": "Aug 2025 – Oct 2026",
+   "cycleLabel": "Aug 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-11-30",
+    "end": "2026-12-17",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -8240,10 +8111,10 @@
      "total": 544082.14
     },
     "against": {
-     "super_pac": 217250,
+     "super_pac": 364750,
      "other": 1600,
      "party": 0,
-     "total": 218850
+     "total": 366350
     },
     "parts": {
      "S": {
@@ -8252,7 +8123,7 @@
       "party": 0
      },
      "O": {
-      "super_pac": 52500,
+      "super_pac": 200000,
       "other": 0,
       "party": 0
      },
@@ -8318,34 +8189,34 @@
    "fecCmte": "C00910935",
    "cmteName": "Johnny Garrett For Congress",
    "camp": {
-    "receipts": 3000586.11,
-    "indiv": 1361871.88,
-    "itemized": 1107210.1,
-    "unitemized": 254661.78,
+    "receipts": 3234878.28,
+    "indiv": 1525858.76,
+    "itemized": 1253489.84,
+    "unitemized": 272368.92,
     "party": 0,
-    "pac": 342700,
-    "transfers": 43722.66,
+    "pac": 409700,
+    "transfers": 47027.95,
     "candidate": 2291.57,
     "loans": 1250000,
-    "disbursements": 2657168.12,
-    "cash": 343417.99,
-    "debts": 1552247.75,
+    "disbursements": 3075085.22,
+    "cash": 159793.06,
+    "debts": 1250000,
     "cmte": "Johnny Garrett For Congress",
     "cmteId": "C00910935",
     "start": "2025-07-01",
-    "end": "2026-10-14",
+    "end": "2026-11-23",
     "missing": false,
     "src": "https://www.fec.gov/data/committee/C00910935/?cycle=2026",
-    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14.",
+    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-11-23.",
     "other": 0,
     "loansKnown": true,
     "self": 1252291.57,
-    "selfShare": 41.7
+    "selfShare": 38.7
    },
-   "cycleLabel": "Jul 2025 – Oct 2026",
+   "cycleLabel": "Jul 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-11-30",
+    "end": "2026-12-17",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -8414,7 +8285,7 @@
    },
    "race": "H-TN-06",
    "stateLeg": [
-    "Tennessee House of Representatives, 2019–present"
+    "Tennessee House of Representatives, 2019–2026"
    ],
    "stateLegYears": [
     2019,
@@ -8444,34 +8315,34 @@
    "fecCmte": "C00949867",
    "cmteName": "Brent Taylor For Tennessee",
    "camp": {
-    "receipts": 2832273.18,
-    "indiv": 967896.01,
-    "itemized": 911001.39,
-    "unitemized": 56894.62,
+    "receipts": 2951062,
+    "indiv": 1038183.33,
+    "itemized": 968471.9,
+    "unitemized": 69711.43,
     "party": 0,
-    "pac": 320350,
+    "pac": 368850,
     "transfers": 0,
     "candidate": 0,
     "loans": 1542523.41,
-    "disbursements": 2308021.89,
-    "cash": 524251.29,
-    "debts": 1542523.41,
+    "disbursements": 2927080.28,
+    "cash": 23981.72,
+    "debts": 1697083.04,
     "cmte": "Brent Taylor For Tennessee",
     "cmteId": "C00949867",
     "start": "2026-04-01",
-    "end": "2026-10-14",
+    "end": "2026-11-23",
     "missing": false,
     "src": "https://www.fec.gov/data/committee/C00949867/?cycle=2026",
-    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14.",
-    "other": 1503.76,
+    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-11-23.",
+    "other": 1505.26,
     "loansKnown": true,
     "self": 1542523.41,
-    "selfShare": 54.5
+    "selfShare": 52.3
    },
-   "cycleLabel": "Apr 2026 – Oct 2026",
+   "cycleLabel": "Apr 2026 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-11-30",
+    "end": "2026-12-17",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -8570,34 +8441,34 @@
    "fecCmte": "C00911669",
    "cmteName": "Toth For Congress",
    "camp": {
-    "receipts": 1035120.97,
-    "indiv": 808323.01,
-    "itemized": 746639.39,
-    "unitemized": 61683.62,
+    "receipts": 1115213.77,
+    "indiv": 826838.2,
+    "itemized": 761679.47,
+    "unitemized": 65158.73,
     "party": 0,
-    "pac": 175310,
-    "transfers": 37141.3,
+    "pac": 224810,
+    "transfers": 49200.16,
     "candidate": 0,
     "loans": 13000,
-    "disbursements": 922740.87,
-    "cash": 112380.1,
+    "disbursements": 1077377.05,
+    "cash": 37836.72,
     "debts": 0,
     "cmte": "Toth For Congress",
     "cmteId": "C00911669",
     "start": "2025-07-01",
-    "end": "2026-10-14",
+    "end": "2026-11-23",
     "missing": false,
     "src": "https://www.fec.gov/data/committee/C00911669/?cycle=2026",
-    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14.",
-    "other": 1346.66,
+    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-11-23.",
+    "other": 1365.41,
     "loansKnown": true,
     "self": 13000,
-    "selfShare": 1.3
+    "selfShare": 1.2
    },
-   "cycleLabel": "Jul 2025 – Oct 2026",
+   "cycleLabel": "Jul 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-11-30",
+    "end": "2026-12-17",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -8696,34 +8567,34 @@
    "fecCmte": "C00919530",
    "cmteName": "Jessica Steinmann For Congress",
    "camp": {
-    "receipts": 2441284.26,
-    "indiv": 889795.84,
-    "itemized": 810303.75,
-    "unitemized": 79492.09,
+    "receipts": 2658010.22,
+    "indiv": 950416.12,
+    "itemized": 866553.54,
+    "unitemized": 83862.58,
     "party": 0,
-    "pac": 471050,
-    "transfers": 430438.42,
+    "pac": 533050.01,
+    "transfers": 524544.09,
     "candidate": 0,
     "loans": 650000,
-    "disbursements": 2361913.74,
-    "cash": 79370.52,
+    "disbursements": 2468304.67,
+    "cash": 189705.55,
     "debts": 200000,
     "cmte": "Jessica Steinmann For Congress",
     "cmteId": "C00919530",
     "start": "2025-07-01",
-    "end": "2026-10-14",
+    "end": "2026-11-23",
     "missing": false,
     "src": "https://www.fec.gov/data/committee/C00919530/?cycle=2026",
-    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14.",
+    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-11-23.",
     "other": 0,
     "loansKnown": true,
     "self": 650000,
-    "selfShare": 26.6
+    "selfShare": 24.5
    },
-   "cycleLabel": "Jul 2025 – Oct 2026",
+   "cycleLabel": "Jul 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-11-30",
+    "end": "2026-12-17",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -8803,7 +8674,7 @@
    "seat": "TX-9",
    "elect": true,
    "takesOffice": "2027-01-03",
-   "how": "New seat",
+   "how": "Open seat; replacing Al Green (D), who was redistricted",
    "switched": false,
    "background": "Community outreach organizer for Air Alliance Houston",
    "born": "1972/1973",
@@ -8811,34 +8682,34 @@
    "fecCmte": "C00931121",
    "cmteName": "Leticia Gutierrez For Congress",
    "camp": {
-    "receipts": 215052.56,
-    "indiv": 214302.56,
-    "itemized": 176205.88,
-    "unitemized": 38096.68,
+    "receipts": 303943.93,
+    "indiv": 289370.77,
+    "itemized": 229640.88,
+    "unitemized": 59729.89,
     "party": 0,
-    "pac": 0,
+    "pac": 13500,
     "transfers": 0,
     "candidate": 0,
     "loans": 500,
-    "disbursements": 104160.83,
-    "cash": 110891.73,
+    "disbursements": 297585.77,
+    "cash": 6358.16,
     "debts": 500,
     "cmte": "Leticia Gutierrez For Congress",
     "cmteId": "C00931121",
     "start": "2025-10-01",
-    "end": "2026-10-14",
+    "end": "2026-11-23",
     "missing": false,
     "src": "https://www.fec.gov/data/committee/C00931121/?cycle=2026",
-    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14.",
-    "other": 250,
+    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-11-23.",
+    "other": 573.16,
     "loansKnown": true,
     "self": 500,
     "selfShare": 0.2
    },
-   "cycleLabel": "Oct 2025 – Oct 2026",
+   "cycleLabel": "Oct 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-11-30",
+    "end": "2026-12-17",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -8926,34 +8797,34 @@
    "fecCmte": "C00922062",
    "cmteName": "Chris Gober For Texas",
    "camp": {
-    "receipts": 3103392.03,
-    "indiv": 764651.02,
-    "itemized": 752165.91,
-    "unitemized": 12485.11,
+    "receipts": 3319835.01,
+    "indiv": 782775.02,
+    "itemized": 769915.91,
+    "unitemized": 12859.11,
     "party": 0,
-    "pac": 279445.5,
-    "transfers": 307000,
+    "pac": 336458.82,
+    "transfers": 448305.64,
     "candidate": 24821.91,
     "loans": 1725000,
-    "disbursements": 2937827.26,
-    "cash": 165564.77,
+    "disbursements": 3266777.2,
+    "cash": 53057.81,
     "debts": 750000,
     "cmte": "Chris Gober For Texas",
     "cmteId": "C00922062",
     "start": "2025-10-01",
-    "end": "2026-10-14",
+    "end": "2026-11-23",
     "missing": false,
     "src": "https://www.fec.gov/data/committee/C00922062/?cycle=2026",
-    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14.",
-    "other": 2473.6,
+    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-11-23.",
+    "other": 2473.62,
     "loansKnown": true,
     "self": 1749821.91,
-    "selfShare": 56.4
+    "selfShare": 52.7
    },
-   "cycleLabel": "Oct 2025 – Oct 2026",
+   "cycleLabel": "Oct 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-11-30",
+    "end": "2026-12-17",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -9035,40 +8906,40 @@
    "takesOffice": "2027-01-03",
    "how": "Open seat; replacing Jodey Arrington (R)",
    "switched": false,
-   "background": "Businessman and attorney; Deputy staff director to the U.S. States House Committee on Agriculture",
+   "background": "Businessman and attorney; Deputy staff director to the U.S. House Committee on Agriculture",
    "born": "1973",
    "fecCand": "H6TX19206",
    "fecCmte": "C00926345",
    "cmteName": "Conservative Tom Sell For Congress",
    "camp": {
-    "receipts": 2502266.26,
-    "indiv": 1699990.38,
-    "itemized": 1690622.02,
+    "receipts": 2613280.16,
+    "indiv": 1709240.38,
+    "itemized": 1699872.02,
     "unitemized": 9368.36,
     "party": 0,
-    "pac": 703039.09,
-    "transfers": 96736.79,
+    "pac": 763839.09,
+    "transfers": 137700.69,
     "candidate": 0,
     "loans": 0,
-    "disbursements": 2234259.45,
-    "cash": 268006.81,
-    "debts": 0,
+    "disbursements": 2348855.56,
+    "cash": 264424.6,
+    "debts": 90000,
     "cmte": "Conservative Tom Sell For Congress",
     "cmteId": "C00926345",
     "start": "2025-10-01",
-    "end": "2026-10-14",
+    "end": "2026-11-23",
     "missing": false,
     "src": "https://www.fec.gov/data/committee/C00926345/?cycle=2026",
-    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14.",
+    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-11-23.",
     "other": 2500,
     "loansKnown": true,
     "self": 0,
     "selfShare": 0
    },
-   "cycleLabel": "Oct 2025 – Oct 2026",
+   "cycleLabel": "Oct 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-11-30",
+    "end": "2026-12-17",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -9156,34 +9027,34 @@
    "fecCmte": "C00917658",
    "cmteName": "Mark Teixeira For Congress",
    "camp": {
-    "receipts": 4392605.96,
-    "indiv": 836171.96,
-    "itemized": 821380.75,
-    "unitemized": 14791.21,
+    "receipts": 4570539.6,
+    "indiv": 895294.49,
+    "itemized": 864795.53,
+    "unitemized": 30498.96,
     "party": 0,
-    "pac": 440565,
-    "transfers": 365869,
+    "pac": 518570.82,
+    "transfers": 406674.29,
     "candidate": 0,
     "loans": 2750000,
-    "disbursements": 3952066.56,
-    "cash": 440539.4,
+    "disbursements": 4103352.99,
+    "cash": 467186.61,
     "debts": 2750000,
     "cmte": "Mark Teixeira For Congress",
     "cmteId": "C00917658",
     "start": "2025-07-01",
-    "end": "2026-10-14",
+    "end": "2026-11-23",
     "missing": false,
     "src": "https://www.fec.gov/data/committee/C00917658/?cycle=2026",
-    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14.",
+    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-11-23.",
     "other": 0,
     "loansKnown": true,
     "self": 2750000,
-    "selfShare": 62.6
+    "selfShare": 60.2
    },
-   "cycleLabel": "Jul 2025 – Oct 2026",
+   "cycleLabel": "Jul 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-11-30",
+    "end": "2026-12-17",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -9271,34 +9142,34 @@
    "fecCmte": "C00930065",
    "cmteName": "Trever Nehls For Congress",
    "camp": {
-    "receipts": 327410.4,
-    "indiv": 136107.89,
-    "itemized": 133174.62,
-    "unitemized": 2933.27,
+    "receipts": 448111.9,
+    "indiv": 211832.89,
+    "itemized": 208074.62,
+    "unitemized": 3758.27,
     "party": 0,
-    "pac": 188550,
-    "transfers": 1681.36,
+    "pac": 224050,
+    "transfers": 11157.86,
     "candidate": 0,
     "loans": 0,
-    "disbursements": 252643.4,
-    "cash": 74767,
+    "disbursements": 307296.5,
+    "cash": 140815.4,
     "debts": 0,
     "cmte": "Trever Nehls For Congress",
     "cmteId": "C00930065",
     "start": "2025-10-01",
-    "end": "2026-10-14",
+    "end": "2026-11-23",
     "missing": false,
     "src": "https://www.fec.gov/data/committee/C00930065/?cycle=2026",
-    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14.",
+    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-11-23.",
     "other": 1071.15,
     "loansKnown": true,
     "self": 0,
     "selfShare": 0
    },
-   "cycleLabel": "Oct 2025 – Oct 2026",
+   "cycleLabel": "Oct 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-11-30",
+    "end": "2026-12-17",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -9386,41 +9257,41 @@
    "fecCmte": "C00926121",
    "cmteName": "Katy Padilla Stout For Congress",
    "camp": {
-    "receipts": 1117715.08,
-    "indiv": 1017398.32,
-    "itemized": 614255.21,
-    "unitemized": 403143.11,
+    "receipts": 1331094.91,
+    "indiv": 1182830.15,
+    "itemized": 738046.37,
+    "unitemized": 444783.78,
     "party": 0,
-    "pac": 67649,
-    "transfers": 18560,
+    "pac": 114649,
+    "transfers": 19508,
     "candidate": 7392.42,
     "loans": 2400,
-    "disbursements": 973291.43,
-    "cash": 144423.65,
-    "debts": 2941.6,
+    "disbursements": 1287072.87,
+    "cash": 44022.04,
+    "debts": 0,
     "cmte": "Katy Padilla Stout For Congress",
     "cmteId": "C00926121",
     "start": "2025-11-01",
-    "end": "2026-10-14",
+    "end": "2026-11-23",
     "missing": false,
     "src": "https://www.fec.gov/data/committee/C00926121/?cycle=2026",
-    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14.",
+    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-11-23.",
     "other": 4315.34,
     "loansKnown": true,
     "self": 9792.42,
-    "selfShare": 0.9
+    "selfShare": 0.7
    },
-   "cycleLabel": "Nov 2025 – Oct 2026",
+   "cycleLabel": "Nov 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-11-30",
+    "end": "2026-12-17",
     "multi": false,
     "incomplete": [],
     "for": {
-     "super_pac": 4807337.72,
+     "super_pac": 4812517.32,
      "other": 385.72,
      "party": 0,
-     "total": 4807723.44
+     "total": 4812903.04
     },
     "against": {
      "super_pac": 3450820.69,
@@ -9430,7 +9301,7 @@
     },
     "parts": {
      "S": {
-      "super_pac": 436122.43,
+      "super_pac": 441302.03,
       "other": 385.72,
       "party": 0
      },
@@ -9461,7 +9332,7 @@
      "n": 0,
      "amount": 0
     },
-    "n": 196,
+    "n": 197,
     "uncertain": 0,
     "cms": [],
     "same": null,
@@ -9493,7 +9364,7 @@
    "seat": "TX-30",
    "elect": true,
    "takesOffice": "2027-01-03",
-   "how": "New seat",
+   "how": "Open seat; replacing Jasmine Crockett (D), who was redistricted",
    "switched": false,
    "background": "Pastor ; Former president and CEO of Rainbow/PUSH",
    "born": "1960",
@@ -9501,34 +9372,34 @@
    "fecCmte": "C00931667",
    "cmteName": "Haynes For Congress",
    "camp": {
-    "receipts": 694864.53,
-    "indiv": 597599.87,
-    "itemized": 504140,
-    "unitemized": 93459.87,
+    "receipts": 773766.79,
+    "indiv": 667502.13,
+    "itemized": 558888.2,
+    "unitemized": 108613.93,
     "party": 0,
-    "pac": 97264.52,
+    "pac": 106264.52,
     "transfers": 0,
     "candidate": 0,
     "loans": 0,
-    "disbursements": 535828.88,
-    "cash": 159035.65,
+    "disbursements": 715749.4,
+    "cash": 58017.39,
     "debts": 0,
     "cmte": "Haynes For Congress",
     "cmteId": "C00931667",
     "start": "2025-12-08",
-    "end": "2026-10-14",
+    "end": "2026-11-23",
     "missing": false,
     "src": "https://www.fec.gov/data/committee/C00931667/?cycle=2026",
-    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14.",
+    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-11-23.",
     "other": 0.14,
     "loansKnown": true,
     "self": 0,
     "selfShare": 0
    },
-   "cycleLabel": "Dec 2025 – Oct 2026",
+   "cycleLabel": "Dec 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-11-30",
+    "end": "2026-12-17",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -9608,42 +9479,42 @@
    "seat": "TX-32",
    "elect": true,
    "takesOffice": "2027-01-03",
-   "how": "New seat",
-   "switched": false,
+   "how": "Open seat; replacing Julie Johnson (D), who was redistricted",
+   "switched": true,
    "background": "Attorney ; United States Air Force",
-   "born": "1986/1987",
+   "born": "1986",
    "fecCand": "H6TX32225",
    "fecCmte": "C00930297",
    "cmteName": "Jace Yarbrough For Congress",
    "camp": {
-    "receipts": 1261760.06,
-    "indiv": 620071.55,
-    "itemized": 506768.37,
-    "unitemized": 113303.18,
+    "receipts": 1517916.99,
+    "indiv": 690570.23,
+    "itemized": 543806.04,
+    "unitemized": 146764.19,
     "party": 0,
-    "pac": 372800,
-    "transfers": 61888.51,
+    "pac": 477800,
+    "transfers": 129108.28,
     "candidate": 0,
     "loans": 207000,
-    "disbursements": 1138666.34,
-    "cash": 123093.72,
+    "disbursements": 1414965.23,
+    "cash": 102951.76,
     "debts": 207000,
     "cmte": "Jace Yarbrough For Congress",
     "cmteId": "C00930297",
     "start": "2025-10-01",
-    "end": "2026-10-14",
+    "end": "2026-11-23",
     "missing": false,
     "src": "https://www.fec.gov/data/committee/C00930297/?cycle=2026",
-    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14.",
-    "other": 0,
+    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-11-23.",
+    "other": 13438.48,
     "loansKnown": true,
     "self": 207000,
-    "selfShare": 16.4
+    "selfShare": 13.6
    },
-   "cycleLabel": "Oct 2025 – Oct 2026",
+   "cycleLabel": "Oct 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-11-30",
+    "end": "2026-12-17",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -9731,34 +9602,34 @@
    "fecCmte": "C00929844",
    "cmteName": "Allred For Texas",
    "camp": {
-    "receipts": 8134455.95,
-    "indiv": 3763448.64,
-    "itemized": 1943990.61,
-    "unitemized": 1819458.03,
+    "receipts": 8370993.74,
+    "indiv": 3981986.43,
+    "itemized": 2071243.67,
+    "unitemized": 1910742.76,
     "party": 300,
-    "pac": 124600,
+    "pac": 142600,
     "transfers": 4237607.67,
     "candidate": 0,
     "loans": 0,
-    "disbursements": 7836027.76,
-    "cash": 298428.19,
+    "disbursements": 8129876.99,
+    "cash": 241116.75,
     "debts": 0,
     "cmte": "Allred For Texas",
     "cmteId": "C00929844",
     "start": "2025-12-08",
-    "end": "2026-10-14",
+    "end": "2026-11-23",
     "missing": false,
     "src": "https://www.fec.gov/data/committee/C00929844/?cycle=2026",
-    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14.",
+    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-11-23.",
     "other": 8499.64,
     "loansKnown": true,
     "self": 0,
     "selfShare": 0
    },
-   "cycleLabel": "Dec 2025 – Oct 2026",
+   "cycleLabel": "Dec 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-11-30",
+    "end": "2026-12-17",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -9838,7 +9709,7 @@
    "seat": "TX-35",
    "elect": true,
    "takesOffice": "2027-01-03",
-   "how": "New seat",
+   "how": "Open seat; replacing Greg Casar (D), who was redistricted",
    "switched": false,
    "background": "Bexar County Sheriff's Department",
    "born": "1987/1988",
@@ -9846,34 +9717,34 @@
    "fecCmte": "C00922799",
    "cmteName": "Johnny Garcia For Congress",
    "camp": {
-    "receipts": 2201578.83,
-    "indiv": 1764055.84,
-    "itemized": 1286557,
-    "unitemized": 477498.84,
-    "party": 5228.77,
-    "pac": 398050.02,
-    "transfers": 32162.64,
-    "candidate": 0,
+    "receipts": 2607630.82,
+    "indiv": 2040465.8,
+    "itemized": 1505449.61,
+    "unitemized": 535016.19,
+    "party": 10008,
+    "pac": 510056.02,
+    "transfers": 44867.64,
+    "candidate": 150,
     "loans": 0,
-    "disbursements": 2052076.08,
-    "cash": 149502.75,
-    "debts": 18830.98,
+    "disbursements": 2567727.81,
+    "cash": 39903.01,
+    "debts": 0,
     "cmte": "Johnny Garcia For Congress",
     "cmteId": "C00922799",
     "start": "2025-10-09",
-    "end": "2026-10-14",
+    "end": "2026-11-23",
     "missing": false,
     "src": "https://www.fec.gov/data/committee/C00922799/?cycle=2026",
-    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14.",
-    "other": 2081.56,
+    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-11-23.",
+    "other": 2083.36,
     "loansKnown": true,
-    "self": 0,
+    "self": 150,
     "selfShare": 0
    },
-   "cycleLabel": "Oct 2025 – Oct 2026",
+   "cycleLabel": "Oct 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-11-30",
+    "end": "2026-12-17",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -9953,42 +9824,42 @@
    "seat": "UT-1",
    "elect": true,
    "takesOffice": "2027-01-03",
-   "how": "New seat",
-   "switched": false,
+   "how": "Open seat; replacing Blake Moore (R), who was redistricted",
+   "switched": true,
    "background": "U.S. House of Representatives ; Mayor of Salt Lake County ; Utah State Senate",
    "born": "1974",
    "fecCand": "H8UT04053",
    "fecCmte": "C00658633",
    "cmteName": "Friends Of Ben Mcadams",
    "camp": {
-    "receipts": 2813806.53,
-    "indiv": 2379738.46,
-    "itemized": 2079386.15,
-    "unitemized": 300352.31,
+    "receipts": 3028551.48,
+    "indiv": 2521298.41,
+    "itemized": 2196312.15,
+    "unitemized": 324986.26,
     "party": 0,
-    "pac": 341790.83,
+    "pac": 413290.83,
     "transfers": 89575,
     "candidate": 0,
     "loans": 0,
-    "disbursements": 2450992.38,
-    "cash": 377817.48,
+    "disbursements": 2565137.6,
+    "cash": 478417.21,
     "debts": 0,
     "cmte": "Friends Of Ben Mcadams",
     "cmteId": "C00658633",
     "start": "2025-01-01",
-    "end": "2026-10-14",
+    "end": "2026-11-23",
     "missing": false,
     "src": "https://www.fec.gov/data/committee/C00658633/?cycle=2026",
-    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14.",
-    "other": 2702.24,
+    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-11-23.",
+    "other": 4387.24,
     "loansKnown": true,
     "self": 0,
     "selfShare": 0
    },
-   "cycleLabel": "Jan 2025 – Oct 2026",
+   "cycleLabel": "Jan 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-11-30",
+    "end": "2026-12-17",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -10087,34 +9958,34 @@
    "fecCmte": "C00918029",
    "cmteName": "Shannon Taylor For VA",
    "camp": {
-    "receipts": 4607379.06,
-    "indiv": 3606484.39,
-    "itemized": 2837562.64,
-    "unitemized": 768921.75,
-    "party": 12386.02,
-    "pac": 614742.62,
-    "transfers": 362233.58,
+    "receipts": 5341094.25,
+    "indiv": 4086437.51,
+    "itemized": 3222511.84,
+    "unitemized": 863925.67,
+    "party": 15910.87,
+    "pac": 753979.77,
+    "transfers": 445418.76,
     "candidate": 0,
     "loans": 0,
-    "disbursements": 4008644.79,
-    "cash": 598734.27,
+    "disbursements": 4969203.73,
+    "cash": 371890.52,
     "debts": 0,
     "cmte": "Shannon Taylor For VA",
     "cmteId": "C00918029",
     "start": "2025-07-01",
-    "end": "2026-10-14",
+    "end": "2026-11-23",
     "missing": false,
     "src": "https://www.fec.gov/data/committee/C00918029/?cycle=2026",
-    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14.",
-    "other": 11532.45,
+    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-11-23.",
+    "other": 39347.34,
     "loansKnown": true,
     "self": 0,
     "selfShare": 0
    },
-   "cycleLabel": "Jul 2025 – Oct 2026",
+   "cycleLabel": "Jul 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-11-30",
+    "end": "2026-12-17",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -10202,34 +10073,34 @@
    "fecCmte": "C00932582",
    "cmteName": "Amanda Mckinney For Washington",
    "camp": {
-    "receipts": 1448473.62,
-    "indiv": 1022798.07,
-    "itemized": 738274.16,
-    "unitemized": 284523.91,
+    "receipts": 1630347.12,
+    "indiv": 1133492.81,
+    "itemized": 796605.49,
+    "unitemized": 336887.32,
     "party": 0,
-    "pac": 262000,
-    "transfers": 80556.64,
+    "pac": 303500,
+    "transfers": 110235.4,
     "candidate": 13791.8,
     "loans": 50000,
-    "disbursements": 1231097.77,
-    "cash": 217375.85,
-    "debts": 0,
+    "disbursements": 1548247.91,
+    "cash": 82099.21,
+    "debts": 75501.87,
     "cmte": "Amanda Mckinney For Washington",
     "cmteId": "C00932582",
     "start": "2026-01-01",
-    "end": "2026-10-14",
+    "end": "2026-11-23",
     "missing": false,
     "src": "https://www.fec.gov/data/committee/C00932582/?cycle=2026",
-    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14.",
+    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-11-23.",
     "other": 19327.11,
     "loansKnown": true,
     "self": 63791.8,
-    "selfShare": 4.4
+    "selfShare": 3.9
    },
-   "cycleLabel": "Jan 2026 – Oct 2026",
+   "cycleLabel": "Jan 2026 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-11-30",
+    "end": "2026-12-17",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -10317,34 +10188,34 @@
    "fecCmte": "C00915637",
    "cmteName": "Mitchell Berman For Congress",
    "camp": {
-    "receipts": 1977699.66,
-    "indiv": 1785790.56,
-    "itemized": 1134300.08,
-    "unitemized": 651490.48,
+    "receipts": 2569607.1,
+    "indiv": 2178147.98,
+    "itemized": 1458183.03,
+    "unitemized": 719964.95,
     "party": 0,
-    "pac": 189500,
-    "transfers": 500,
+    "pac": 380650,
+    "transfers": 8900,
     "candidate": 0,
     "loans": 0,
-    "disbursements": 1626141.88,
-    "cash": 351557.78,
-    "debts": 12190.5,
+    "disbursements": 2494998.34,
+    "cash": 74608.76,
+    "debts": 0,
     "cmte": "Mitchell Berman For Congress",
     "cmteId": "C00915637",
     "start": "2025-07-01",
-    "end": "2026-10-14",
+    "end": "2026-11-23",
     "missing": false,
     "src": "https://www.fec.gov/data/committee/C00915637/?cycle=2026",
-    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14.",
-    "other": 1909.1,
+    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-11-23.",
+    "other": 1909.12,
     "loansKnown": true,
     "self": 0,
     "selfShare": 0
    },
-   "cycleLabel": "Jul 2025 – Oct 2026",
+   "cycleLabel": "Jul 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-11-30",
+    "end": "2026-12-17",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -10354,10 +10225,10 @@
      "total": 7599475.6
     },
     "against": {
-     "super_pac": 6017092.16,
+     "super_pac": 6024592.16,
      "other": 100000,
      "party": 0,
-     "total": 6117092.16
+     "total": 6124592.16
     },
     "parts": {
      "S": {
@@ -10376,7 +10247,7 @@
       "party": 0
      },
      "SO": {
-      "super_pac": 3927147.08,
+      "super_pac": 3934647.08,
       "other": 100000,
       "party": 0
      },
@@ -10392,7 +10263,7 @@
      "n": 0,
      "amount": 0
     },
-    "n": 223,
+    "n": 224,
     "uncertain": 0,
     "cms": [],
     "same": null,
@@ -10432,34 +10303,34 @@
    "fecCmte": "C00924902",
    "cmteName": "Alfonso For Congress",
    "camp": {
-    "receipts": 1770041.24,
-    "indiv": 1262143.7,
-    "itemized": 1192303.59,
-    "unitemized": 69840.11,
-    "party": 0,
-    "pac": 414500,
-    "transfers": 83361.96,
+    "receipts": 1835077.16,
+    "indiv": 1274874.33,
+    "itemized": 1204395.19,
+    "unitemized": 70479.14,
+    "party": 2500,
+    "pac": 461000,
+    "transfers": 86667.25,
     "candidate": 0,
     "loans": 0,
-    "disbursements": 1343102.67,
-    "cash": 426938.57,
-    "debts": 222621.43,
+    "disbursements": 1690455.56,
+    "cash": 144621.6,
+    "debts": 207621.43,
     "cmte": "Alfonso For Congress",
     "cmteId": "C00924902",
     "start": "2025-10-01",
-    "end": "2026-10-14",
+    "end": "2026-11-23",
     "missing": false,
     "src": "https://www.fec.gov/data/committee/C00924902/?cycle=2026",
-    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14.",
+    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-11-23.",
     "other": 10035.58,
     "loansKnown": true,
     "self": 0,
     "selfShare": 0
    },
-   "cycleLabel": "Oct 2025 – Oct 2026",
+   "cycleLabel": "Oct 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-11-30",
+    "end": "2026-12-17",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -10541,40 +10412,40 @@
    "takesOffice": "2027-01-03",
    "how": "Open seat; replacing Harriet Hageman (R)",
    "switched": false,
-   "background": "Secretary of State of Wyoming",
+   "background": "Secretary of State of Wyoming ; Wyoming House of Representatives",
    "born": "1990",
    "fecCand": "H6WY00217",
    "fecCmte": "C00932244",
    "cmteName": "Citizens For Chuck Gray",
    "camp": {
-    "receipts": 2011264,
-    "indiv": 280758,
-    "itemized": 268393,
-    "unitemized": 12365,
+    "receipts": 2460783.69,
+    "indiv": 300613,
+    "itemized": 287963,
+    "unitemized": 12650,
     "party": 2500,
-    "pac": 92500,
-    "transfers": 0,
+    "pac": 136000,
+    "transfers": 10164.69,
     "candidate": 0,
-    "loans": 1634600,
-    "disbursements": 1850089.42,
-    "cash": 161174.58,
-    "debts": 1634600,
+    "loans": 2010600,
+    "disbursements": 2304037.9,
+    "cash": 156745.79,
+    "debts": 2010600,
     "cmte": "Citizens For Chuck Gray",
     "cmteId": "C00932244",
     "start": "2025-12-29",
-    "end": "2026-10-14",
+    "end": "2026-11-23",
     "missing": false,
     "src": "https://www.fec.gov/data/committee/C00932244/?cycle=2026",
-    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14.",
+    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-11-23.",
     "other": 906,
     "loansKnown": true,
-    "self": 1634600,
-    "selfShare": 81.3
+    "self": 2010600,
+    "selfShare": 81.7
    },
-   "cycleLabel": "Dec 2025 – Oct 2026",
+   "cycleLabel": "Dec 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-11-30",
+    "end": "2026-12-17",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -10641,7 +10512,144 @@
     "t": "Wikipedia: List of new members of the 120th United States Congress",
     "u": "https://en.wikipedia.org/wiki/List_of_new_members_of_the_120th_United_States_Congress"
    },
-   "race": "H-WY-AL"
+   "race": "H-WY-AL",
+   "stateLeg": [
+    "Wyoming House of Representatives, 2017–2023"
+   ],
+   "stateLegYears": [
+    2017,
+    2023
+   ],
+   "stateLegSrc": {
+    "t": "Wikipedia: Chuck Gray (Wyoming politician)",
+    "u": "https://en.wikipedia.org/wiki/Chuck_Gray_(Wyoming_politician)"
+   }
+  },
+  {
+   "id": "tedford",
+   "name": "Mark Tedford",
+   "short": "Tedford",
+   "party": "R",
+   "state": "OK",
+   "stateName": "Oklahoma",
+   "district": 1,
+   "seat": "OK-1",
+   "elect": true,
+   "takesOffice": "2027-01-03",
+   "how": "Open seat; replacing Kevin Hern (R)",
+   "switched": false,
+   "background": "Oklahoma House of Representatives",
+   "born": "1969",
+   "fecCand": "H6OK01235",
+   "fecCmte": "C00943175",
+   "cmteName": "Tedford For U.S. Congress",
+   "camp": {
+    "receipts": 2490273.7,
+    "indiv": 594882.82,
+    "itemized": 587357.82,
+    "unitemized": 7525,
+    "party": 0,
+    "pac": 290500,
+    "transfers": 54522.2,
+    "candidate": 0,
+    "loans": 1550368.68,
+    "disbursements": 2332928.63,
+    "cash": 157345.07,
+    "debts": 1200368.68,
+    "cmte": "Tedford For U.S. Congress",
+    "cmteId": "C00943175",
+    "start": "2026-01-01",
+    "end": "2026-10-14",
+    "missing": false,
+    "src": "https://www.fec.gov/data/committee/C00943175/?cycle=2026",
+    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14.",
+    "other": 0,
+    "loansKnown": true,
+    "self": 1550368.68,
+    "selfShare": 62.3
+   },
+   "cycleLabel": "Jan 2026 – Oct 2026",
+   "out": {
+    "start": "2025-01-01",
+    "end": "2026-12-17",
+    "multi": false,
+    "incomplete": [],
+    "for": {
+     "super_pac": 34112,
+     "other": 0,
+     "party": 0,
+     "total": 34112
+    },
+    "against": {
+     "super_pac": 0,
+     "other": 0,
+     "party": 0,
+     "total": 0
+    },
+    "parts": {
+     "S": {
+      "super_pac": 34112,
+      "other": 0,
+      "party": 0
+     },
+     "O": {
+      "super_pac": 0,
+      "other": 0,
+      "party": 0
+     },
+     "OO": {
+      "super_pac": 0,
+      "other": 0,
+      "party": 0
+     },
+     "SO": {
+      "super_pac": 0,
+      "other": 0,
+      "party": 0
+     },
+     "X": {
+      "super_pac": 0,
+      "other": 0,
+      "party": 0
+     }
+    },
+    "rivals": [],
+    "others": [],
+    "excludedPre": {
+     "n": 0,
+     "amount": 0
+    },
+    "n": 1,
+    "uncertain": 0,
+    "cms": [],
+    "same": null,
+    "dupRemoved": {
+     "n": 0,
+     "amount": 0
+    },
+    "possibleRepeat": 0,
+    "pinned": 0
+   },
+   "call": {
+    "t": "Tedford wins Oklahoma election to replace House's Hern, The Hill (newspaper), November 3, 2026",
+    "u": "https://thehill.com/homenews/campaign/6146027-mark-tedford-oklahoma-1st-congressional-district/"
+   },
+   "list": {
+    "t": "Wikipedia: List of new members of the 120th United States Congress",
+    "u": "https://en.wikipedia.org/wiki/List_of_new_members_of_the_120th_United_States_Congress"
+   },
+   "race": "H-OK-01",
+   "stateLeg": [
+    "Oklahoma House of Representatives, 2022–2026"
+   ],
+   "stateLegYears": [
+    2022,
+    2026
+   ],
+   "stateLegSrc": {
+    "t": "Wikipedia: Mark Tedford",
+    "u": "https://en.wikipedia.org/wiki/Mark_Tedford"
+   }
   }
  ],
  "races": [
@@ -10675,15 +10683,15 @@
     },
     "tally": {
      "shares": {
-      "carl": 59.1,
-      "H6AL01094": 40.9
+      "carl": 58.9,
+      "H6AL01094": 41.02
      },
      "votes": {
-      "carl": 137025,
-      "H6AL01094": 94940
+      "carl": 137578,
+      "H6AL01094": 95812
      },
      "others": [],
-     "counted": "99% of the expected vote counted (as of Nov 5 at 4:29 PM)",
+     "counted": "",
      "src": {
       "t": "Wikipedia: 2026 United States House of Representatives elections in Alabama, Alabama AL-01",
       "u": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Alabama#District_1"
@@ -10726,15 +10734,15 @@
     },
     "tally": {
      "shares": {
-      "shah": 52.4,
-      "H6AZ05190": 45.5
+      "shah": 52.39,
+      "H6AZ05190": 45.43
      },
      "votes": {
-      "shah": 184770,
-      "H6AZ05190": 160408
+      "shah": 185513,
+      "H6AZ05190": 161118
      },
      "others": [],
-     "counted": "99% of the expected vote counted (as of Nov 10 at 7:28 AM)",
+     "counted": "",
      "src": {
       "t": "Wikipedia: 2026 United States House of Representatives elections in Arizona, Arizona AZ-01",
       "u": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Arizona#District_1"
@@ -10777,15 +10785,15 @@
     },
     "tally": {
      "shares": {
-      "lamb": 51.7,
-      "H6AZ05240": 48.3
+      "lamb": 51.68,
+      "H6AZ05240": 48.32
      },
      "votes": {
-      "lamb": 167205,
-      "H6AZ05240": 156223
+      "lamb": 167969,
+      "H6AZ05240": 157036
      },
      "others": [],
-     "counted": "99% of the expected vote counted (as of Nov 10 at 7:28 AM)",
+     "counted": "",
      "src": {
       "t": "Wikipedia: 2026 United States House of Representatives elections in Arizona, Arizona AZ-05",
       "u": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Arizona#District_5"
@@ -10828,15 +10836,15 @@
     },
     "tally": {
      "shares": {
-      "mcguireca": 56.4,
-      "H6CA01285": 43.6
+      "mcguireca": 58.98,
+      "H6CA01285": 41.02
      },
      "votes": {
-      "mcguireca": 114640,
-      "H6CA01285": 88475
+      "mcguireca": 171254,
+      "H6CA01285": 119107
      },
      "others": [],
-     "counted": "69% of the expected vote counted (as of Nov 10 at 10:12 AM)",
+     "counted": "",
      "src": {
       "t": "Wikipedia: 2026 United States House of Representatives elections in California (districts 1–26), California CA-01",
       "u": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California_(districts_1–26)#District_1"
@@ -10864,9 +10872,6 @@
      "fecCand": "H6CA04222"
     },
     {
-     "id": "mthompson",
-     "bioguide": "T000460",
-     "incumbent": true,
      "name": "Mike Thompson",
      "party": "D",
      "fecCand": "H8CA01109"
@@ -10882,15 +10887,15 @@
     },
     "tally": {
      "shares": {
-      "jones": 52.5,
-      "mthompson": 47.5
+      "jones": 52.51,
+      "H8CA01109": 47.49
      },
      "votes": {
-      "jones": 133179,
-      "mthompson": 120361
+      "jones": 136450,
+      "H8CA01109": 123386
      },
      "others": [],
-     "counted": "98% of the expected vote counted (as of Nov 16 at 7:54 PM)",
+     "counted": "",
      "src": {
       "t": "Wikipedia: 2026 United States House of Representatives elections in California (districts 1–26), California CA-04",
       "u": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California_(districts_1–26)#District_4"
@@ -10933,15 +10938,15 @@
     },
     "tally": {
      "shares": {
-      "pan": 58.6,
-      "H2CA03157": 41.4
+      "pan": 58.88,
+      "H2CA03157": 41.12
      },
      "votes": {
-      "pan": 108065,
-      "H2CA03157": 76313
+      "pan": 164078,
+      "H2CA03157": 114581
      },
      "others": [],
-     "counted": "63% of the expected vote counted (as of Nov 9 at 2:44 PM)",
+     "counted": "",
      "src": {
       "t": "Wikipedia: 2026 United States House of Representatives elections in California (districts 1–26), California CA-06",
       "u": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California_(districts_1–26)#District_6"
@@ -10984,15 +10989,15 @@
     },
     "tally": {
      "shares": {
-      "wiener": 53.4,
-      "H6CA11268": 46.6
+      "wiener": 53.3,
+      "H6CA11268": 46.7
      },
      "votes": {
-      "wiener": 159265,
-      "H6CA11268": 138829
+      "wiener": 161057,
+      "H6CA11268": 141136
      },
      "others": [],
-     "counted": "99% of the expected vote counted (as of Nov 10 at 10:12 AM)",
+     "counted": "",
      "src": {
       "t": "Wikipedia: 2026 United States House of Representatives elections in California (districts 1–26), California CA-11",
       "u": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California_(districts_1–26)#District_11"
@@ -11035,15 +11040,15 @@
     },
     "tally": {
      "shares": {
-      "irwin": 62.1,
-      "H6CA26241": 37.9
+      "irwin": 63.49,
+      "H6CA26241": 36.51
      },
      "votes": {
-      "irwin": 137313,
-      "H6CA26241": 83793
+      "irwin": 178908,
+      "H6CA26241": 102880
      },
      "others": [],
-     "counted": "77% of the expected vote counted (as of Nov 10 at 10:12 AM)",
+     "counted": "",
      "src": {
       "t": "Wikipedia: 2026 United States House of Representatives elections in California (districts 1–26), California CA-26",
       "u": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California_(districts_1–26)#District_26"
@@ -11086,15 +11091,15 @@
     },
     "tally": {
      "shares": {
-      "gonzalestorres": 62,
-      "H8CA34266": 38
+      "gonzalestorres": 62.2,
+      "H8CA34266": 37.8
      },
      "votes": {
-      "gonzalestorres": 106298,
-      "H8CA34266": 65061
+      "gonzalestorres": 108818,
+      "H8CA34266": 66121
      },
      "others": [],
-     "counted": "98% of the expected vote counted (as of Nov 10 at 10:12 AM)",
+     "counted": "",
      "src": {
       "t": "Wikipedia: 2026 United States House of Representatives elections in California (districts 27–52), California CA-34",
       "u": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California_(districts_27–52)#District_34"
@@ -11131,22 +11136,22 @@
    "result": {
     "winner": "solis",
     "date": "2026-11-03",
-    "how": "New seat",
+    "how": "Open seat; replacing Linda Sánchez (D), who was redistricted",
     "src": {
      "t": "LA County Supervisor Hilda Solis wins open California House seat, The Hill (newspaper), November 3, 2026",
      "u": "https://thehill.com/homenews/campaign/6158993-hilda-solis-california-38th-congressional-district/"
     },
     "tally": {
      "shares": {
-      "solis": 67.5,
-      "ca38-casas": 32.5
+      "solis": 67.46,
+      "ca38-casas": 32.54
      },
      "votes": {
-      "solis": 141180,
-      "ca38-casas": 67991
+      "solis": 145577,
+      "ca38-casas": 70233
      },
      "others": [],
-     "counted": "96% of the expected vote counted (as of Nov 10 at 10:12 AM)",
+     "counted": "",
      "src": {
       "t": "Wikipedia: 2026 United States House of Representatives elections in California (districts 27–52), California CA-38",
       "u": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California_(districts_27–52)#District_38"
@@ -11154,7 +11159,10 @@
      "asof": null
     }
    },
-   "held": null
+   "held": {
+    "party": "D",
+    "by": "Linda Sánchez"
+   }
   },
   {
    "id": "H-CA-48",
@@ -11190,11 +11198,11 @@
       "H6CA49128": 40.1
      },
      "votes": {
-      "vonwilpert": 130516,
-      "H6CA49128": 87304
+      "vonwilpert": 168837,
+      "H6CA49128": 113040
      },
      "others": [],
-     "counted": "70% of the expected vote counted (as of Nov 9 at 5:58 PM)",
+     "counted": "",
      "src": {
       "t": "Wikipedia: 2026 United States House of Representatives elections in California (districts 27–52), California CA-48",
       "u": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California_(districts_27–52)#District_48"
@@ -11237,8 +11245,8 @@
     },
     "tally": {
      "shares": {
-      "kiros": 78.4,
-      "H6CO01331": 14.1
+      "kiros": 78.35,
+      "H6CO01331": 14.12
      },
      "votes": {
       "kiros": 239082,
@@ -11248,11 +11256,11 @@
       {
        "name": "Shimon Blau",
        "party": "I",
-       "pct": 5.5,
+       "pct": 5.46,
        "votes": 16650
       }
      ],
-     "counted": "99% of the expected vote counted (as of Nov 16 at 1:00 AM)",
+     "counted": "",
      "src": {
       "t": "Wikipedia: 2026 United States House of Representatives elections in Colorado, Colorado CO-01",
       "u": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Colorado#District_1"
@@ -11280,9 +11288,6 @@
      "fecCand": "H6CO04202"
     },
     {
-     "id": "boebert",
-     "bioguide": "B000825",
-     "incumbent": true,
      "name": "Lauren Boebert",
      "party": "R",
      "fecCand": "H0CO03165"
@@ -11298,15 +11303,15 @@
     },
     "tally": {
      "shares": {
-      "laubacher": 48.8,
-      "boebert": 47.9
+      "laubacher": 48.79,
+      "H0CO03165": 47.87
      },
      "votes": {
-      "laubacher": 185923,
-      "boebert": 182686
+      "laubacher": 187752,
+      "H0CO03165": 184226
      },
      "others": [],
-     "counted": "98% of the expected vote counted (as of Nov 9 at 11:03 AM)",
+     "counted": "",
      "src": {
       "t": "Wikipedia: 2026 United States House of Representatives elections in Colorado, Colorado CO-04",
       "u": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Colorado#District_4"
@@ -11349,15 +11354,15 @@
     },
     "tally": {
      "shares": {
-      "killin": 50.5,
-      "H6CO05142": 45.8
+      "killin": 50.66,
+      "H6CO05142": 45.58
      },
      "votes": {
-      "killin": 155598,
-      "H6CO05142": 141074
+      "killin": 157803,
+      "H6CO05142": 141986
      },
      "others": [],
-     "counted": "95% of the expected vote counted (as of Nov 9 at 7:37 AM)",
+     "counted": "",
      "src": {
       "t": "Wikipedia: 2026 United States House of Representatives elections in Colorado, Colorado CO-05",
       "u": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Colorado#District_5"
@@ -11404,7 +11409,7 @@
       "H2CT03102": 30.96
      },
      "votes": {
-      "bronin": 170479,
+      "bronin": 170477,
       "H2CT03102": 78461
      },
      "others": [],
@@ -11455,8 +11460,8 @@
       "H6FL02299": 47.92
      },
      "votes": {
-      "rogersfl": 161199,
-      "H6FL02299": 148306
+      "rogersfl": 161191,
+      "H6FL02299": 148322
      },
      "others": [],
      "counted": "",
@@ -11502,15 +11507,15 @@
     },
     "tally": {
      "shares": {
-      "elijah": 49.7,
-      "H6FL07215": 49.2
+      "elijah": 49.71,
+      "H6FL07215": 49.21
      },
      "votes": {
-      "elijah": 161300,
-      "H6FL07215": 159669
+      "elijah": 161303,
+      "H6FL07215": 159689
      },
      "others": [],
-     "counted": "99% of the expected vote counted (as of Nov 9 at 5:48 PM)",
+     "counted": "",
      "src": {
       "t": "Wikipedia: 2026 United States House of Representatives elections in Florida, Florida FL-07",
       "u": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida#District_7"
@@ -11553,15 +11558,15 @@
     },
     "tally": {
      "shares": {
-      "strada": 52.9,
-      "H6FL11357": 46
+      "strada": 52.92,
+      "H6FL11357": 45.99
      },
      "votes": {
-      "strada": 193588,
-      "H6FL11357": 168207
+      "strada": 193595,
+      "H6FL11357": 168246
      },
      "others": [],
-     "counted": "99% of the expected vote counted (as of Nov 9 at 5:51 PM)",
+     "counted": "",
      "src": {
       "t": "Wikipedia: 2026 United States House of Representatives elections in Florida, Florida FL-11",
       "u": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida#District_11"
@@ -11605,14 +11610,14 @@
     "tally": {
      "shares": {
       "gruters": 51.2,
-      "H6FL16158": 47
+      "H6FL16158": 46.97
      },
      "votes": {
-      "gruters": 175650,
-      "H6FL16158": 161113
+      "gruters": 175656,
+      "H6FL16158": 161159
      },
      "others": [],
-     "counted": "99% of the expected vote counted (as of Nov 9 at 5:52 PM)",
+     "counted": "",
      "src": {
       "t": "Wikipedia: 2026 United States House of Representatives elections in Florida, Florida FL-16",
       "u": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida#District_16"
@@ -11655,15 +11660,15 @@
     },
     "tally": {
      "shares": {
-      "schwartzel": 61.1,
-      "H6FL19277": 37.6
+      "schwartzel": 61.11,
+      "H6FL19277": 37.65
      },
      "votes": {
-      "schwartzel": 198765,
-      "H6FL19277": 122425
+      "schwartzel": 198768,
+      "H6FL19277": 122468
      },
      "others": [],
-     "counted": "99% of the expected vote counted (as of Nov 9 at 5:51 PM)",
+     "counted": "",
      "src": {
       "t": "Wikipedia: 2026 United States House of Representatives elections in Florida, Florida FL-19",
       "u": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida#District_19"
@@ -11706,15 +11711,15 @@
     },
     "tally": {
      "shares": {
-      "gilbert": 80.7,
-      "H6FL14203": 19.3
+      "gilbert": 80.65,
+      "H6FL14203": 19.34
      },
      "votes": {
-      "gilbert": 164890,
-      "H6FL14203": 39545
+      "gilbert": 164899,
+      "H6FL14203": 39548
      },
      "others": [],
-     "counted": "99% of the expected vote counted (as of Nov 9 at 6:09 PM)",
+     "counted": "",
      "src": {
       "t": "Wikipedia: 2026 United States House of Representatives elections in Florida, Florida FL-24",
       "u": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida#District_24"
@@ -11752,7 +11757,7 @@
     "date": "2026-11-03",
     "how": "Open seat; replacing Buddy Carter (R)",
     "src": {
-     "t": "Jim Kingston avoids upset in Coastal Georgia U.S. House raceJim Kingston avoids upset in Coastal Georgia U.S. House race, The Atlanta Journal-Constitution, November 3, 2026",
+     "t": "Jim Kingston avoids upset in Coastal Georgia U.S. House race, The Atlanta Journal-Constitution, November 3, 2026",
      "u": "https://www.ajc.com/news/2026/11/georgia-1st-congressional-district-jim-kingston-wins/"
     },
     "tally": {
@@ -11761,8 +11766,8 @@
       "H6GA01158": 48.6
      },
      "votes": {
-      "kingston": 140222,
-      "H6GA01158": 132498
+      "kingston": 140266,
+      "H6GA01158": 132611
      },
      "others": [],
      "counted": "",
@@ -11808,12 +11813,12 @@
     },
     "tally": {
      "shares": {
-      "gaines": 53.6,
-      "H6GA10183": 46.4
+      "gaines": 53.63,
+      "H6GA10183": 46.36
      },
      "votes": {
-      "gaines": 174274,
-      "H6GA10183": 150907
+      "gaines": 174845,
+      "H6GA10183": 151125
      },
      "others": [],
      "counted": "",
@@ -11859,12 +11864,12 @@
     },
     "tally": {
      "shares": {
-      "cowan": 55.4,
-      "H6GA11116": 44.6
+      "cowan": 55.32,
+      "H6GA11116": 44.62
      },
      "votes": {
-      "cowan": 182160,
-      "H6GA11116": 146861
+      "cowan": 182230,
+      "H6GA11116": 146967
      },
      "others": [],
      "counted": "",
@@ -11905,10 +11910,10 @@
     },
     "tally": {
      "shares": {
-      "clarkga": 79.8
+      "clarkga": 79.81
      },
      "votes": {
-      "clarkga": 247937
+      "clarkga": 248094
      },
      "others": [],
      "counted": "",
@@ -11953,7 +11958,23 @@
      "t": "In Illinois 2nd Congressional District, Cook County Board Commissioner Donna Miller wins seat, Chicago Tribune, November 3, 2026",
      "u": "https://www.chicagotribune.com/2026/11/03/illinois-election-2nd-district-results/"
     },
-    "tally": null
+    "tally": {
+     "shares": {
+      "miller": 73.13,
+      "il02-noack": 26.86
+     },
+     "votes": {
+      "miller": 164725,
+      "il02-noack": 60503
+     },
+     "others": [],
+     "counted": "",
+     "src": {
+      "t": "Wikipedia: 2026 United States House of Representatives elections in Illinois, Illinois IL-02",
+      "u": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Illinois#District_2"
+     },
+     "asof": null
+    }
    },
    "held": {
     "party": "D",
@@ -11991,19 +12012,19 @@
     },
     "tally": {
      "shares": {
-      "garcia": 71.1,
-      "il04-castillo": 16.1
+      "garcia": 71.39,
+      "il04-castillo": 15.79
      },
      "votes": {
-      "garcia": 113041,
-      "il04-castillo": 25531
+      "garcia": 117293,
+      "il04-castillo": 25940
      },
      "others": [
       {
        "name": "Chris Getty",
        "party": "I",
-       "pct": 9.3,
-       "votes": 14718
+       "pct": 9.14,
+       "votes": 15023
       }
      ],
      "counted": "",
@@ -12047,7 +12068,23 @@
      "t": "Voters usher in new era with state Rep. La Shawn Ford for 7th Congressional District, Chicago Tribune, November 3, 2026",
      "u": "https://www.chicagotribune.com/2026/11/03/illinois-7th-district-results/"
     },
-    "tally": null
+    "tally": {
+     "shares": {
+      "ford": 89.32,
+      "H2IL08203": 10.64
+     },
+     "votes": {
+      "ford": 187874,
+      "H2IL08203": 22380
+     },
+     "others": [],
+     "counted": "",
+     "src": {
+      "t": "Wikipedia: 2026 United States House of Representatives elections in Illinois, Illinois IL-07",
+      "u": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Illinois#District_7"
+     },
+     "asof": null
+    }
    },
    "held": {
     "party": "D",
@@ -12082,7 +12119,23 @@
      "t": "Bean set to return to Capitol Hill after Illinois House victory, The Hill (newspaper), November 3, 2026",
      "u": "https://thehill.com/homenews/house/6123751-melissa-bean-wins-house-seat/"
     },
-    "tally": null
+    "tally": {
+     "shares": {
+      "beanil": 64.41,
+      "H6IL08311": 35.56
+     },
+     "votes": {
+      "beanil": 140071,
+      "H6IL08311": 77335
+     },
+     "others": [],
+     "counted": "",
+     "src": {
+      "t": "Wikipedia: 2026 United States House of Representatives elections in Illinois, Illinois IL-08",
+      "u": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Illinois#District_8"
+     },
+     "asof": null
+    }
    },
    "held": {
     "party": "D",
@@ -12118,7 +12171,23 @@
      "t": "Biss wins Illinois election to succeed Schakowsky in House, The Hill (newspaper), November 3, 2026",
      "u": "https://thehill.com/homenews/house/6123874-biss-wins-illinois-house-election/"
     },
-    "tally": null
+    "tally": {
+     "shares": {
+      "biss": 76.95,
+      "il09-elleson": 23.05
+     },
+     "votes": {
+      "biss": 204450,
+      "il09-elleson": 61256
+     },
+     "others": [],
+     "counted": "",
+     "src": {
+      "t": "Wikipedia: 2026 United States House of Representatives elections in Illinois, Illinois IL-09",
+      "u": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Illinois#District_9"
+     },
+     "asof": null
+    }
    },
    "held": {
     "party": "D",
@@ -12155,12 +12224,12 @@
     },
     "tally": {
      "shares": {
-      "fordin": 51.7,
-      "H0IN05326": 48.3
+      "fordin": 51.66,
+      "H0IN05326": 48.34
      },
      "votes": {
-      "fordin": 134476,
-      "H0IN05326": 125851
+      "fordin": 134511,
+      "H0IN05326": 125884
      },
      "others": [],
      "counted": "",
@@ -12206,12 +12275,12 @@
     },
     "tally": {
      "shares": {
-      "jamesia": 49.5,
-      "H6IA02237": 45.6
+      "jamesia": 49.51,
+      "H6IA02237": 45.53
      },
      "votes": {
-      "jamesia": 171604,
-      "H6IA02237": 157773
+      "jamesia": 171577,
+      "H6IA02237": 157775
      },
      "others": [],
      "counted": "",
@@ -12257,15 +12326,15 @@
     },
     "tally": {
      "shares": {
-      "mcgowan": 59.1,
+      "mcgowan": 58.97,
       "H6IA04217": 40.9
      },
      "votes": {
-      "mcgowan": 178845,
-      "H6IA04217": 123940
+      "mcgowan": 178960,
+      "H6IA04217": 124128
      },
      "others": [],
-     "counted": "98.7% of the expected vote counted (as of 3:14 PM)",
+     "counted": "",
      "src": {
       "t": "Wikipedia: 2026 United States House of Representatives elections in Iowa, Iowa IA-04",
       "u": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Iowa#District_4"
@@ -12308,11 +12377,11 @@
     },
     "tally": {
      "shares": {
-      "gallrein": 54.22,
-      "H6KY04189": 40.86
+      "gallrein": 54.17,
+      "H6KY04189": 40.82
      },
      "votes": {
-      "gallrein": 137623,
+      "gallrein": 137624,
       "H6KY04189": 103713
      },
      "others": [],
@@ -12360,7 +12429,7 @@
     "tally": {
      "shares": {
       "dembo": 52.65,
-      "H6KY06192": 43.27
+      "H6KY06192": 43.26
      },
      "votes": {
       "dembo": 138777,
@@ -12446,12 +12515,12 @@
     },
     "tally": {
      "shares": {
-      "boafo": 70.3,
-      "md05-chaffee": 28.9
+      "boafo": 70.72,
+      "md05-chaffee": 28.56
      },
      "votes": {
-      "boafo": 224047,
-      "md05-chaffee": 92154
+      "boafo": 229408,
+      "md05-chaffee": 92643
      },
      "others": [],
      "counted": "",
@@ -12495,7 +12564,23 @@
      "t": "It's Koh on the North Shore: Former Biden staffer wins battle for the 6th Congressional District, www.wbur.org, 2026-11-03",
      "u": "https://www.wbur.org/news/2026/11/03/dan-koh-elected-congress-massachusetts"
     },
-    "tally": null
+    "tally": {
+     "shares": {
+      "koh": 63.39,
+      "H6MA06202": 36.47
+     },
+     "votes": {
+      "koh": 211483,
+      "H6MA06202": 121683
+     },
+     "others": [],
+     "counted": "",
+     "src": {
+      "t": "Wikipedia: 2026 United States House of Representatives elections in Massachusetts, Massachusetts MA-06",
+      "u": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Massachusetts#District_6"
+     },
+     "asof": null
+    }
    },
    "held": {
     "party": "D",
@@ -12527,17 +12612,17 @@
     "date": "2026-11-04",
     "how": "Defeated Bill Huizenga (R)",
     "src": {
-     "t": "Rep. John James announces run for Michigan governor, Kalamazoo Gazette, 2026-11-04",
+     "t": "After flipping district blue, Sean McCann aims to follow Fred Upton’s approach, Kalamazoo Gazette, 2026-11-04",
      "u": "https://www.mlive.com/news/kalamazoo/2026/11/after-flipping-district-blue-sean-mccann-aims-to-follow-fred-uptons-approach.html"
     },
     "tally": {
      "shares": {
-      "mccann": 50.1,
-      "H0MI02094": 48.3
+      "mccann": 50.12,
+      "H0MI02094": 48.34
      },
      "votes": {
-      "mccann": 185440,
-      "H0MI02094": 178741
+      "mccann": 184338,
+      "H0MI02094": 177785
      },
      "others": [],
      "counted": "",
@@ -12583,12 +12668,12 @@
     },
     "tally": {
      "shares": {
-      "moss": 60.86,
-      "H6MI11290": 36.84
+      "moss": 60.87,
+      "H6MI11290": 36.83
      },
      "votes": {
-      "moss": 238750,
-      "H6MI11290": 144529
+      "moss": 238953,
+      "H6MI11290": 144570
      },
      "others": [],
      "counted": "",
@@ -12635,12 +12720,12 @@
     },
     "tally": {
      "shares": {
-      "mckinney": 76.51,
-      "mi13-nykoriak": 19.86
+      "mckinney": 76.52,
+      "mi13-nykoriak": 19.83
      },
      "votes": {
-      "mckinney": 209882,
-      "mi13-nykoriak": 54484
+      "mckinney": 210380,
+      "mi13-nykoriak": 54516
      },
      "others": [],
      "counted": "",
@@ -12679,7 +12764,7 @@
    "result": {
     "winner": "little",
     "date": "2026-11-03",
-    "how": "Open seat; replacing Angie Craig (DFL)",
+    "how": "| No; Open seat; replacing Angie Craig (DFL)",
     "src": {
      "t": "Democrat Matt Little wins Minnesota House race to succeed Craig, The Hill (newspaper), 2026-11-03",
      "u": "https://thehill.com/homenews/campaign/6182006-matt-little-wins-minnesota-congressional/"
@@ -12687,11 +12772,11 @@
     "tally": {
      "shares": {
       "little": 57.1,
-      "H6MN02263": 42.8
+      "H6MN02263": 42.81
      },
      "votes": {
-      "little": 214255,
-      "H6MN02263": 160636
+      "little": 214282,
+      "H6MN02263": 160646
      },
      "others": [],
      "counted": "",
@@ -12737,12 +12822,12 @@
     },
     "tally": {
      "shares": {
-      "wellman": 51.14,
-      "H2MO02102": 46.21
+      "wellman": 51.16,
+      "H2MO02102": 46.19
      },
      "votes": {
-      "wellman": 169477,
-      "H2MO02102": 153132
+      "wellman": 169791,
+      "H2MO02102": 153285
      },
      "others": [],
      "counted": "",
@@ -12788,12 +12873,12 @@
     },
     "tally": {
      "shares": {
-      "stigall": 58.7,
-      "H6MO06260": 38.96
+      "stigall": 58.65,
+      "H6MO06260": 39
      },
      "votes": {
-      "stigall": 151360,
-      "H6MO06260": 100450
+      "stigall": 151461,
+      "H6MO06260": 100731
      },
      "others": [],
      "counted": "",
@@ -12839,8 +12924,8 @@
     },
     "tally": {
      "shares": {
-      "forstag": 50.5,
-      "H6MT01152": 46.6
+      "forstag": 50.48,
+      "H6MT01152": 46.64
      },
      "votes": {
       "forstag": 135132,
@@ -12890,12 +12975,12 @@
     },
     "tally": {
      "shares": {
-      "powell": 56.64,
-      "H6NE02208": 40.77
+      "powell": 56.82,
+      "H6NE02208": 40.56
      },
      "votes": {
-      "powell": 145402,
-      "H6NE02208": 104498
+      "powell": 147699,
+      "H6NE02208": 105417
      },
      "others": [],
      "counted": "",
@@ -12941,22 +13026,22 @@
     },
     "tally": {
      "shares": {
-      "benitezthompson": 50.2,
-      "H4NV04108": 44.3
+      "benitezthompson": 50.41,
+      "H4NV04108": 44.12
      },
      "votes": {
-      "benitezthompson": 161066,
-      "H4NV04108": 142066
+      "benitezthompson": 163773,
+      "H4NV04108": 143336
      },
      "others": [
       {
        "name": "Lynn Chapman",
        "party": "I",
-       "pct": 5.5,
-       "votes": 17546
+       "pct": 5.47,
+       "votes": 17757
       }
      ],
-     "counted": "99% of the expected vote counted (as of November 8, 4:23 PM)",
+     "counted": "",
      "src": {
       "t": "Wikipedia: 2026 United States House of Representatives elections in Nevada, Nevada NV-02",
       "u": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Nevada#District_2"
@@ -12997,7 +13082,23 @@
      "t": "Stefany Shaheen wins open House seat in New Hampshire, The Boston Globe, 2026-11-04",
      "u": "https://www.bostonglobe.com/2026/11/03/metro/nh-house-election-stefany-shaheen-anthony-dilorenzo-cd1/"
     },
-    "tally": null
+    "tally": {
+     "shares": {
+      "shaheennh": 56.95,
+      "H6NH01420": 42.88
+     },
+     "votes": {
+      "shaheennh": 180763,
+      "H6NH01420": 136115
+     },
+     "others": [],
+     "counted": "",
+     "src": {
+      "t": "Wikipedia: 2026 United States House of Representatives elections in New Hampshire, New Hampshire NH-01",
+      "u": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_New_Hampshire#District_1"
+     },
+     "asof": null
+    }
    },
    "held": {
     "party": "D",
@@ -13034,12 +13135,12 @@
     },
     "tally": {
      "shares": {
-      "mullock": 50.87,
-      "H8NJ02166": 48.08
+      "mullock": 51.12,
+      "H8NJ02166": 47.82
      },
      "votes": {
-      "mullock": 138683,
-      "H8NJ02166": 131086
+      "mullock": 141141,
+      "H8NJ02166": 132030
      },
      "others": [],
      "counted": "",
@@ -13085,12 +13186,12 @@
     },
     "tally": {
      "shares": {
-      "bennett": 57.54,
-      "H0NJ07261": 40.91
+      "bennett": 57.57,
+      "H0NJ07261": 40.86
      },
      "votes": {
-      "bennett": 193473,
-      "H0NJ07261": 137562
+      "bennett": 194292,
+      "H0NJ07261": 137903
      },
      "others": [],
      "counted": "",
@@ -13136,12 +13237,12 @@
     },
     "tally": {
      "shares": {
-      "hamawy": 70.55,
-      "H2NJ06210": 27.94
+      "hamawy": 70.65,
+      "H2NJ06210": 27.82
      },
      "votes": {
-      "hamawy": 167263,
-      "H2NJ06210": 66247
+      "hamawy": 171346,
+      "H2NJ06210": 67470
      },
      "others": [],
      "counted": "",
@@ -13188,15 +13289,15 @@
     },
     "tally": {
      "shares": {
-      "valdez": 83.3,
-      "ny07-rivera": 15
+      "valdez": 83.72,
+      "ny07-rivera": 14.63
      },
      "votes": {
-      "valdez": 135179,
-      "ny07-rivera": 24370
+      "valdez": 151437,
+      "ny07-rivera": 26452
      },
      "others": [],
-     "counted": "88% of the expected vote counted (as of Nov 5 at 4:32 PM)",
+     "counted": "",
      "src": {
       "t": "Wikipedia: 2026 United States House of Representatives elections in New York, New York NY-07",
       "u": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_New_York#District_7"
@@ -13239,15 +13340,15 @@
     },
     "tally": {
      "shares": {
-      "lander": 83.2,
-      "H6NY10218": 15.9
+      "lander": 83.42,
+      "H6NY10218": 15.67
      },
      "votes": {
-      "lander": 167343,
-      "H6NY10218": 31912
+      "lander": 180857,
+      "H6NY10218": 33969
      },
      "others": [],
-     "counted": "88% of the expected vote counted (as of Nov 5 at 4:32 PM)",
+     "counted": "",
      "src": {
       "t": "Wikipedia: 2026 United States House of Representatives elections in New York, New York NY-10",
       "u": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_New_York#District_10"
@@ -13290,15 +13391,15 @@
     },
     "tally": {
      "shares": {
-      "lasher": 77.2,
-      "H6NY12404": 20
+      "lasher": 77.14,
+      "H6NY12404": 20.04
      },
      "votes": {
-      "lasher": 193614,
-      "H6NY12404": 50212
+      "lasher": 209715,
+      "H6NY12404": 54495
      },
      "others": [],
-     "counted": "86% of the expected vote counted (as of Nov 5 at 4:32 PM)",
+     "counted": "",
      "src": {
       "t": "Wikipedia: 2026 United States House of Representatives elections in New York, New York NY-12",
       "u": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_New_York#District_12"
@@ -13342,15 +13443,15 @@
     },
     "tally": {
      "shares": {
-      "avilachevalier": 87.5,
-      "ny13-williams": 11.4
+      "avilachevalier": 87.58,
+      "ny13-williams": 11.32
      },
      "votes": {
-      "avilachevalier": 141014,
-      "ny13-williams": 18308
+      "avilachevalier": 148428,
+      "ny13-williams": 19181
      },
      "others": [],
-     "counted": "90% of the expected vote counted (as of Nov 5 at 4:32 PM)",
+     "counted": "",
      "src": {
       "t": "Wikipedia: 2026 United States House of Representatives elections in New York, New York NY-13",
       "u": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_New_York#District_13"
@@ -13393,15 +13494,15 @@
     },
     "tally": {
      "shares": {
-      "constantino": 50.8,
-      "H6NY21199": 48.9
+      "constantino": 50.56,
+      "H6NY21199": 49.19
      },
      "votes": {
-      "constantino": 140428,
-      "H6NY21199": 135187
+      "constantino": 142858,
+      "H6NY21199": 139002
      },
      "others": [],
-     "counted": "97% of the expected vote counted (as of Nov 6 at 9:34 PM)",
+     "counted": "",
      "src": {
       "t": "Wikipedia: 2026 United States House of Representatives elections in New York, New York NY-21",
       "u": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_New_York#District_21"
@@ -13429,9 +13530,6 @@
      "fecCand": "H6NC03229"
     },
     {
-     "id": "gmurphy",
-     "bioguide": "M001210",
-     "incumbent": true,
      "name": "Greg Murphy",
      "party": "R",
      "fecCand": "H0NC03172"
@@ -13447,12 +13545,12 @@
     },
     "tally": {
      "shares": {
-      "smithjr": 49.4,
-      "gmurphy": 49.3
+      "smithjr": 49.43,
+      "H0NC03172": 49.32
      },
      "votes": {
       "smithjr": 118434,
-      "gmurphy": 118176
+      "H0NC03172": 118176
      },
      "others": [],
      "counted": "",
@@ -13549,12 +13647,12 @@
     },
     "tally": {
      "shares": {
-      "H6NC09218": 51.1,
-      "H2NC08185": 48.8
+      "H6NC09218": 51.15,
+      "H2NC08185": 48.85
      },
      "votes": {
-      "H6NC09218": 139456,
-      "H2NC08185": 133196
+      "H6NC09218": 139457,
+      "H2NC08185": 133199
      },
      "others": [],
      "counted": "",
@@ -13600,12 +13698,12 @@
     },
     "tally": {
      "shares": {
-      "barringer": 50.5,
-      "H4NC13116": 48
+      "barringer": 50.55,
+      "H4NC13116": 48.04
      },
      "votes": {
       "barringer": 160860,
-      "H4NC13116": 152864
+      "H4NC13116": 152865
      },
      "others": [],
      "counted": "",
@@ -13651,8 +13749,8 @@
     },
     "tally": {
      "shares": {
-      "womacknc": 51.1,
-      "H4NC14015": 48.8
+      "womacknc": 51.14,
+      "H4NC14015": 48.86
      },
      "votes": {
       "womacknc": 147920,
@@ -13702,12 +13800,12 @@
     },
     "tally": {
      "shares": {
-      "knickerbocker": 49.3,
-      "H2OH03067": 47.7
+      "knickerbocker": 49.61,
+      "H2OH03067": 47.43
      },
      "votes": {
-      "knickerbocker": 149024,
-      "H2OH03067": 144086
+      "knickerbocker": 153660,
+      "H2OH03067": 146906
      },
      "others": [],
      "counted": "",
@@ -13753,12 +13851,12 @@
     },
     "tally": {
      "shares": {
-      "leonard": 51.9,
-      "H2OH15228": 45.3
+      "leonard": 52.2,
+      "H2OH15228": 44.91
      },
      "votes": {
-      "leonard": 149287,
-      "H2OH15228": 130225
+      "leonard": 153303,
+      "H2OH15228": 131908
      },
      "others": [],
      "counted": "",
@@ -13772,57 +13870,6 @@
    "held": {
     "party": "R",
     "by": "Mike Carey"
-   }
-  },
-  {
-   "id": "H-OK-01",
-   "chamber": "H",
-   "state": "Oklahoma",
-   "district": "OK-01",
-   "label": "Oklahoma OK-01",
-   "elect": true,
-   "nominees": [
-    {
-     "id": "tedford",
-     "name": "Mark Tedford",
-     "party": "R",
-     "fecCand": "H6OK01235"
-    },
-    {
-     "name": "John Croisant",
-     "party": "D",
-     "fecCand": "H6OK01201"
-    }
-   ],
-   "result": {
-    "winner": "tedford",
-    "date": "2026-11-03",
-    "how": "Open seat; replacing Kevin Hern (R)",
-    "src": {
-     "t": "Tedford wins Oklahoma election to replace House's Hern, The Hill (newspaper), November 3, 2026",
-     "u": "https://thehill.com/homenews/campaign/6146027-mark-tedford-oklahoma-1st-congressional-district/"
-    },
-    "tally": {
-     "shares": {
-      "tedford": 52.3,
-      "H6OK01201": 47.7
-     },
-     "votes": {
-      "tedford": 121397,
-      "H6OK01201": 110707
-     },
-     "others": [],
-     "counted": "",
-     "src": {
-      "t": "Wikipedia: 2026 United States House of Representatives elections in Oklahoma, Oklahoma OK-01",
-      "u": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Oklahoma#District_1"
-     },
-     "asof": null
-    }
-   },
-   "held": {
-    "party": "R",
-    "by": "Kevin Hern"
    }
   },
   {
@@ -13855,12 +13902,12 @@
     },
     "tally": {
      "shares": {
-      "harvie": 52.7,
-      "H6PA08277": 47.3
+      "harvie": 52.88,
+      "H6PA08277": 47.12
      },
      "votes": {
-      "harvie": 188087,
-      "H6PA08277": 168531
+      "harvie": 189926,
+      "H6PA08277": 169255
      },
      "others": [],
      "counted": "",
@@ -13906,12 +13953,12 @@
     },
     "tally": {
      "shares": {
-      "rabb": 93.6,
-      "H6PA03369": 6.4
+      "rabb": 93.61,
+      "H6PA03369": 6.39
      },
      "votes": {
-      "rabb": 255105,
-      "H6PA03369": 17424
+      "rabb": 258437,
+      "H6PA03369": 17628
      },
      "others": [],
      "counted": "",
@@ -14095,9 +14142,6 @@
      "fecCand": "H4TN04270"
     },
     {
-     "id": "desjarlais",
-     "bioguide": "D000616",
-     "incumbent": true,
      "name": "Scott DesJarlais",
      "party": "R",
      "fecCand": "H0TN04195"
@@ -14113,12 +14157,12 @@
     },
     "tally": {
      "shares": {
-      "broderick": 48.87,
-      "desjarlais": 48.73
+      "broderick": 48.89,
+      "H0TN04195": 48.71
      },
      "votes": {
-      "broderick": 95585,
-      "desjarlais": 95308
+      "broderick": 95722,
+      "H0TN04195": 95363
      },
      "others": [],
      "counted": "",
@@ -14168,8 +14212,8 @@
       "H6TN05397": 46.72
      },
      "votes": {
-      "hatcher": 110408,
-      "H6TN05397": 99841
+      "hatcher": 110440,
+      "H6TN05397": 99880
      },
      "others": [],
      "counted": "",
@@ -14215,12 +14259,12 @@
     },
     "tally": {
      "shares": {
-      "garrett": 50.77,
-      "H6TN06171": 47.51
+      "garrett": 50.76,
+      "H6TN06171": 47.52
      },
      "votes": {
-      "garrett": 120950,
-      "H6TN06171": 113177
+      "garrett": 121056,
+      "H6TN06171": 113345
      },
      "others": [],
      "counted": "",
@@ -14266,12 +14310,12 @@
     },
     "tally": {
      "shares": {
-      "taylortn": 49.63,
-      "H6TN09449": 48.5
+      "taylortn": 49.62,
+      "H6TN09449": 48.51
      },
      "votes": {
-      "taylortn": 111968,
-      "H6TN09449": 109429
+      "taylortn": 111982,
+      "H6TN09449": 109472
      },
      "others": [],
      "counted": "",
@@ -14317,12 +14361,12 @@
     },
     "tally": {
      "shares": {
-      "toth": 51,
-      "H6TX02251": 49
+      "toth": 50.95,
+      "H6TX02251": 49.05
      },
      "votes": {
-      "toth": 144748,
-      "H6TX02251": 139167
+      "toth": 145012,
+      "H6TX02251": 139590
      },
      "others": [],
      "counted": "",
@@ -14368,12 +14412,12 @@
     },
     "tally": {
      "shares": {
-      "steinmann": 53.2,
-      "H0TX08145": 46.8
+      "steinmann": 53.17,
+      "H0TX08145": 46.83
      },
      "votes": {
-      "steinmann": 141786,
-      "H0TX08145": 124680
+      "steinmann": 142109,
+      "H0TX08145": 125149
      },
      "others": [],
      "counted": "",
@@ -14412,19 +14456,19 @@
    "result": {
     "winner": "gutierrez",
     "date": null,
-    "how": "New seat",
+    "how": "Open seat; replacing Al Green (D), who was redistricted",
     "src": {
      "t": "Wikipedia: 2026 United States House of Representatives elections in Texas",
      "u": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Texas#District_9"
     },
     "tally": {
      "shares": {
-      "gutierrez": 57.6,
-      "H6TX09140": 42.4
+      "gutierrez": 57.55,
+      "H6TX09140": 42.45
      },
      "votes": {
-      "gutierrez": 98079,
-      "H6TX09140": 72340
+      "gutierrez": 98283,
+      "H6TX09140": 72489
      },
      "others": [],
      "counted": "",
@@ -14435,7 +14479,10 @@
      "asof": null
     }
    },
-   "held": null
+   "held": {
+    "party": "D",
+    "by": "Al Green"
+   }
   },
   {
    "id": "H-TX-10",
@@ -14467,12 +14514,12 @@
     },
     "tally": {
      "shares": {
-      "gober": 53.8,
-      "H6TX31102": 46.2
+      "gober": 53.7,
+      "H6TX31102": 46.3
      },
      "votes": {
-      "gober": 161425,
-      "H6TX31102": 138832
+      "gober": 161776,
+      "H6TX31102": 139457
      },
      "others": [],
      "counted": "",
@@ -14518,12 +14565,12 @@
     },
     "tally": {
      "shares": {
-      "sell": 69.4,
-      "H6TX19198": 30.5
+      "sell": 69.44,
+      "H6TX19198": 30.56
      },
      "votes": {
-      "sell": 154079,
-      "H6TX19198": 67674
+      "sell": 154464,
+      "H6TX19198": 67977
      },
      "others": [],
      "counted": "",
@@ -14569,12 +14616,12 @@
     },
     "tally": {
      "shares": {
-      "teixeira": 54.5,
-      "H4TX21108": 45.5
+      "teixeira": 54.51,
+      "H4TX21108": 45.49
      },
      "votes": {
-      "teixeira": 194394,
-      "H4TX21108": 162119
+      "teixeira": 196330,
+      "H4TX21108": 163814
      },
      "others": [],
      "counted": "",
@@ -14620,12 +14667,12 @@
     },
     "tally": {
      "shares": {
-      "nehlstx": 51.8,
-      "H4TX22197": 48.2
+      "nehlstx": 51.79,
+      "H4TX22197": 48.21
      },
      "votes": {
-      "nehlstx": 150166,
-      "H4TX22197": 139611
+      "nehlstx": 150579,
+      "H4TX22197": 140154
      },
      "others": [],
      "counted": "",
@@ -14671,12 +14718,12 @@
     },
     "tally": {
      "shares": {
-      "padillastout": 52.1,
-      "H4TX23120": 44
+      "padillastout": 52.19,
+      "H4TX23120": 43.93
      },
      "votes": {
-      "padillastout": 142116,
-      "H4TX23120": 119822
+      "padillastout": 143381,
+      "H4TX23120": 120691
      },
      "others": [],
      "counted": "",
@@ -14715,19 +14762,19 @@
    "result": {
     "winner": "haynesiii",
     "date": "2026-11-03",
-    "how": "New seat",
+    "how": "Open seat; replacing Jasmine Crockett (D), who was redistricted",
     "src": {
      "t": "Frederick Haynes III will succeed Jasmine Crockett in the U.S. House, The Dallas Morning News, November 3, 2026",
      "u": "https://www.dallasnews.com/news/elections/article/us-house-30th-district-early-voting-results-22506658.php"
     },
     "tally": {
      "shares": {
-      "haynesiii": 82.6,
-      "H6TX30211": 17.4
+      "haynesiii": 82.64,
+      "H6TX30211": 17.56
      },
      "votes": {
-      "haynesiii": 186871,
-      "H6TX30211": 39247
+      "haynesiii": 187119,
+      "H6TX30211": 39306
      },
      "others": [],
      "counted": "",
@@ -14738,7 +14785,10 @@
      "asof": null
     }
    },
-   "held": null
+   "held": {
+    "party": "D",
+    "by": "Jasmine Crockett"
+   }
   },
   {
    "id": "H-TX-32",
@@ -14763,19 +14813,19 @@
    "result": {
     "winner": "yarbrough",
     "date": "2026-11-04",
-    "how": "New seat",
+    "how": "Open seat; replacing Julie Johnson (D), who was redistricted",
     "src": {
      "t": "Yarbrough wins Texas House election for redistricted Julie Johnson seat, The Hill (newspaper), November 4, 2026",
      "u": "https://thehill.com/homenews/campaign/6134970-yarbrough-wins-texas-house-election/"
     },
     "tally": {
      "shares": {
-      "yarbrough": 51.5,
-      "H6TX32217": 48.5
+      "yarbrough": 51.44,
+      "H6TX32217": 48.56
      },
      "votes": {
-      "yarbrough": 142877,
-      "H6TX32217": 134792
+      "yarbrough": 143098,
+      "H6TX32217": 135099
      },
      "others": [],
      "counted": "",
@@ -14786,7 +14836,10 @@
      "asof": null
     }
    },
-   "held": null
+   "held": {
+    "party": "D",
+    "by": "Julie Johnson"
+   }
   },
   {
    "id": "H-TX-33",
@@ -14819,12 +14872,12 @@
     },
     "tally": {
      "shares": {
-      "allred": 78.6,
-      "tx33-gillespie": 21.4
+      "allred": 78.56,
+      "tx33-gillespie": 21.42
      },
      "votes": {
-      "allred": 150891,
-      "tx33-gillespie": 41157
+      "allred": 151104,
+      "tx33-gillespie": 41198
      },
      "others": [],
      "counted": "",
@@ -14863,19 +14916,19 @@
    "result": {
     "winner": "garciatx",
     "date": "2026-11-03",
-    "how": "New seat",
+    "how": "Open seat; replacing Greg Casar (D), who was redistricted",
     "src": {
      "t": "Bexar County Sheriff's Deputy Johnny Garcia captures San Antonio's new 'whole enchilada' district, San Antonio Report, November 3, 2026",
      "u": "https://sanantonioreport.org/election-results-texas-35th-congressional-district-johnny-garcia/"
     },
     "tally": {
      "shares": {
-      "garciatx": 55.4,
-      "H6TX35087": 44.6
+      "garciatx": 55.49,
+      "H6TX35087": 44.51
      },
      "votes": {
-      "garciatx": 139984,
-      "H6TX35087": 112574
+      "garciatx": 141356,
+      "H6TX35087": 113381
      },
      "others": [],
      "counted": "",
@@ -14886,7 +14939,10 @@
      "asof": null
     }
    },
-   "held": null
+   "held": {
+    "party": "D",
+    "by": "Greg Casar"
+   }
   },
   {
    "id": "H-UT-01",
@@ -14911,19 +14967,19 @@
    "result": {
     "winner": "mcadams",
     "date": "2026-11-05",
-    "how": "New seat",
+    "how": "Open seat; replacing Blake Moore (R), who was redistricted",
     "src": {
      "t": "Utah—Yes, Utah—Sends a Democrat to Congress, Mother Jones (magazine), November 5, 2026",
      "u": "https://www.motherjones.com/politics/2026/11/ben-mcadams-utah-sends-a-democrat-to-congress/"
     },
     "tally": {
      "shares": {
-      "mcadams": 70.31,
-      "H6UT01244": 26.02
+      "mcadams": 70.45,
+      "H6UT01244": 25.74
      },
      "votes": {
-      "mcadams": 165422,
-      "H6UT01244": 61230
+      "mcadams": 181258,
+      "H6UT01244": 66222
      },
      "others": [],
      "counted": "",
@@ -14934,7 +14990,10 @@
      "asof": null
     }
    },
-   "held": null
+   "held": {
+    "party": "R",
+    "by": "Blake Moore"
+   }
   },
   {
    "id": "H-VA-01",
@@ -14966,12 +15025,12 @@
     },
     "tally": {
      "shares": {
-      "taylorva": 51.31,
-      "H8VA01147": 48.44
+      "taylorva": 51.34,
+      "H8VA01147": 48.41
      },
      "votes": {
-      "taylorva": 211717,
-      "H8VA01147": 199871
+      "taylorva": 212154,
+      "H8VA01147": 200047
      },
      "others": [],
      "counted": "",
@@ -15017,12 +15076,12 @@
     },
     "tally": {
      "shares": {
-      "mckinneywa": 53.9,
-      "H6WA04190": 45.9
+      "mckinneywa": 53.51,
+      "H6WA04190": 46.26
      },
      "votes": {
-      "mckinneywa": 128950,
-      "H6WA04190": 109679
+      "mckinneywa": 131334,
+      "H6WA04190": 113521
      },
      "others": [],
      "counted": "",
@@ -15068,12 +15127,12 @@
     },
     "tally": {
      "shares": {
-      "berman": 52,
-      "H8WI01156": 48
+      "berman": 51.89,
+      "H8WI01156": 47.99
      },
      "votes": {
-      "berman": 158839,
-      "H8WI01156": 146885
+      "berman": 158860,
+      "H8WI01156": 146897
      },
      "others": [],
      "counted": "",
@@ -15119,12 +15178,12 @@
     },
     "tally": {
      "shares": {
-      "alfonso": 56.4,
-      "H6WI07207": 43.6
+      "alfonso": 56.29,
+      "H6WI07207": 43.62
      },
      "votes": {
-      "alfonso": 191822,
-      "H6WI07207": 148172
+      "alfonso": 191846,
+      "H6WI07207": 148645
      },
      "others": [],
      "counted": "",
@@ -15153,11 +15212,6 @@
      "name": "Chuck Gray",
      "party": "R",
      "fecCand": "H6WY00217"
-    },
-    {
-     "name": "Lisa Kinney",
-     "party": "D",
-     "fecCand": "H6WY01173"
     }
    ],
    "result": {
@@ -15168,34 +15222,62 @@
      "t": "Gray wins open Wyoming House seat, The Hill (newspaper), November 3, 2026",
      "u": "https://thehill.com/homenews/campaign/6181955-wyoming-chuck-gray-wins-congress/"
     },
+    "tally": null
+   },
+   "held": {
+    "party": "R",
+    "by": "Harriet Hageman"
+   }
+  },
+  {
+   "id": "H-OK-01",
+   "chamber": "H",
+   "state": "Oklahoma",
+   "district": "OK-01",
+   "label": "Oklahoma OK-01",
+   "elect": true,
+   "nominees": [
+    {
+     "id": "tedford",
+     "name": "Mark Tedford",
+     "party": "R",
+     "fecCand": "H6OK01235"
+    },
+    {
+     "name": "John Croisant",
+     "party": "D",
+     "fecCand": "H6OK01201"
+    }
+   ],
+   "result": {
+    "winner": "tedford",
+    "date": "2026-11-03",
+    "how": "Open seat; replacing Kevin Hern (R)",
+    "src": {
+     "t": "Tedford wins Oklahoma election to replace House's Hern, The Hill (newspaper), November 3, 2026",
+     "u": "https://thehill.com/homenews/campaign/6146027-mark-tedford-oklahoma-1st-congressional-district/"
+    },
     "tally": {
      "shares": {
-      "graywy": 54.22,
-      "H6WY01173": 33.48
+      "tedford": 52.3,
+      "H6OK01201": 47.7
      },
      "votes": {
-      "graywy": 99906,
-      "H6WY01173": 61689
+      "tedford": 121397,
+      "H6OK01201": 110707
      },
-     "others": [
-      {
-       "name": "Shawn Johnson",
-       "party": "L",
-       "pct": 7.42,
-       "votes": 13667
-      }
-     ],
+     "others": [],
      "counted": "",
      "src": {
-      "t": "Wikipedia: 2026 United States House of Representatives elections in Wyoming, Wyoming at-large",
-      "u": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Wyoming"
+      "t": "Wikipedia: 2026 United States House of Representatives elections in Oklahoma, Oklahoma OK-01",
+      "u": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Oklahoma#District_1"
      },
      "asof": null
     }
    },
    "held": {
     "party": "R",
-    "by": "Harriet Hageman"
+    "by": "Kevin Hern"
    }
   }
  ]

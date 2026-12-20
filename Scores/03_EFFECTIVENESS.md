@@ -36,6 +36,8 @@ Working Across the Aisle = ½ × 100% × min(1, their share of bills with an oth
 - **Minimums:** 50 roll-call votes for Attendance, 10 sponsored bills for Get It Done.
 - **Not graded:** delegates (D.C., Guam, the Virgin Islands, American Samoa, the Northern Mariana Islands) and Puerto Rico's Resident Commissioner, who can't vote on most House roll calls, such as final passage.
 
+**How often it refreshes:** since Dec. 6, 2026 the upkeep (`scripts/autopilot.mjs`) re-reads missed votes, bills advanced and working across the aisle every day (since Dec. 10, 2026; every 7 days from Dec. 6, monthly before), so a vote shows in the score within about a day. No rule or minimum changed.
+
 **Rebuilding it:** `npm run attendance:build`, `npm run getitdone:build`, and `npm run bills:index -- --from 119 --to 119` then `npm run across:build` (writes `public/across.json`). The autopilot in `npm start` runs all of these monthly.
 
 ## THINGS STILL NOT ADDED, UPDATED, OR CALCULATED YET
@@ -45,5 +47,11 @@ Working Across the Aisle = ½ × 100% × min(1, their share of bills with an oth
 - **Get It Done for everyone:** read for all 497 members on Nov. 19, 2026, with typical rates for both parties in every Congress since 2017. Someone with fewer than 10 sponsored bills has no Lawmaking part. Rerun `npm run getitdone:build` now and then to keep it current.
 - **Working Across the Aisle is this Congress only:** earlier Congresses' cross-party work isn't counted yet.
 - **Attendance is as of its last build:** `public/attendance.json` was built Nov. 8, 2026, so later roll calls aren't counted until `npm run attendance:build` runs again.
+- **Former members running again (Dec. 18, 2026):** a candidate or member-elect who served in Congress before has their old roll calls read too, through `data/former-members.json` (site id to Bioguide ID): Luria, Carl, Allred and McAdams. No rule or minimum changed; they just have votes to count now.
 - **Older votes:** roll calls are read from 2018 on. Earlier years can be added with `npm run attendance:build -- --from 2016`.
 - **Committee hearing attendance** isn't counted: there's no complete public record of it. Neither is help for people back home.
+
+## A president: Agenda Enacted (approved Dec. 15, 2026)
+
+- 100% × min(1, the share of White House-supported bills that became law in the term ÷ the median share of the 3 completed terms: Obama 2013–2017, Trump 2017–2021, Biden 2021–2025). Minimum 10 supported bills.
+- Waits (never zero) until every Congress in each term and the statements are read. Days at personal properties are not scored.

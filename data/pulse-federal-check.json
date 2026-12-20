@@ -1,0 +1,7467 @@
+{
+ "about": "For everyone whose Top 3 Issues card says not enough yet: what America's Political Pulse would add (read only; counts, no text). Written by npm run pulse:governors -- --federal.",
+ "checked": "2026-12-08",
+ "since": "2025-01-03",
+ "min": 15,
+ "limits": {
+  "x-ratelimit-limit-minute": "60",
+  "x-ratelimit-remaining-minute": "59",
+  "x-ratelimit-limit-day": "10000",
+  "x-ratelimit-remaining-day": "6853"
+ },
+ "officials": {
+  "federal": 539,
+  "fields": [
+   "id",
+   "level",
+   "name",
+   "party",
+   "state",
+   "chamber",
+   "district",
+   "photo",
+   "csip",
+   "statements",
+   "extremeRate"
+  ]
+ },
+ "people": [
+  {
+   "id": "adams",
+   "name": "Alma S. Adams",
+   "kind": "profile",
+   "siteN": 8,
+   "match": "bioguide",
+   "pulse": {
+    "id": "A000370",
+    "name": "Alma Adams",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "A000370"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 10,
+   "newWithText": 174,
+   "newWithIssue": 162,
+   "truncated": 0,
+   "bySource": {
+    "newsletters": 40,
+    "statements": 122
+   },
+   "newN": 170,
+   "reaches": true
+  },
+  {
+   "id": "aderholt",
+   "name": "Robert B. Aderholt",
+   "kind": "profile",
+   "siteN": 4,
+   "match": "bioguide",
+   "pulse": {
+    "id": "A000055",
+    "name": "Robert Aderholt",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "A000055"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 30,
+   "newWithText": 110,
+   "newWithIssue": 102,
+   "truncated": 0,
+   "bySource": {
+    "statements": 86,
+    "newsletters": 16
+   },
+   "newN": 106,
+   "reaches": true
+  },
+  {
+   "id": "aguilar",
+   "name": "Pete Aguilar",
+   "kind": "profile",
+   "siteN": 4,
+   "match": "bioguide",
+   "pulse": {
+    "id": "A000371",
+    "name": "Pete Aguilar",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "A000371"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 4,
+   "newWithText": 82,
+   "newWithIssue": 75,
+   "truncated": 0,
+   "bySource": {
+    "statements": 56,
+    "newsletters": 19
+   },
+   "newN": 79,
+   "reaches": true
+  },
+  {
+   "id": "aharris",
+   "name": "Andy Harris",
+   "kind": "profile",
+   "siteN": 10,
+   "match": "bioguide",
+   "pulse": {
+    "id": "H001052",
+    "name": "Andy Harris",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "H001052"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 22,
+   "newWithText": 86,
+   "newWithIssue": 80,
+   "truncated": 0,
+   "bySource": {
+    "statements": 58,
+    "newsletters": 22
+   },
+   "newN": 90,
+   "reaches": true
+  },
+  {
+   "id": "alfonso",
+   "name": "Michael Alfonso",
+   "kind": "member-elect",
+   "siteN": 2,
+   "match": "none"
+  },
+  {
+   "id": "allred",
+   "name": "Colin Allred",
+   "kind": "member-elect",
+   "siteN": 1,
+   "match": "none"
+  },
+  {
+   "id": "alme",
+   "name": "Kurt Alme",
+   "kind": "profile",
+   "siteN": 0,
+   "match": "none"
+  },
+  {
+   "id": "amodei",
+   "name": "Mark E. Amodei",
+   "kind": "profile",
+   "siteN": 5,
+   "match": "bioguide",
+   "pulse": {
+    "id": "A000369",
+    "name": "Mark Amodei",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "A000369"
+   ],
+   "pulseRows": 246,
+   "more": false,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 19,
+   "newWithText": 67,
+   "newWithIssue": 55,
+   "truncated": 0,
+   "bySource": {
+    "newsletters": 41,
+    "statements": 14
+   },
+   "newN": 60,
+   "reaches": true
+  },
+  {
+   "id": "armstrong",
+   "name": "Alan Armstrong",
+   "kind": "profile",
+   "siteN": 4,
+   "match": "none"
+  },
+  {
+   "id": "asmith",
+   "name": "Adrian Smith",
+   "kind": "profile",
+   "siteN": 11,
+   "match": "bioguide",
+   "pulse": {
+    "id": "S001172",
+    "name": "Adrian Smith",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "S001172"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 17,
+   "newWithText": 102,
+   "newWithIssue": 62,
+   "truncated": 0,
+   "bySource": {
+    "statements": 60,
+    "newsletters": 2
+   },
+   "newN": 73,
+   "reaches": true
+  },
+  {
+   "id": "auchincloss",
+   "name": "Jake Auchincloss",
+   "kind": "profile",
+   "siteN": 14,
+   "match": "bioguide",
+   "pulse": {
+    "id": "A000148",
+    "name": "Jake Auchincloss",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "A000148"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 20,
+   "newWithText": 66,
+   "newWithIssue": 49,
+   "truncated": 0,
+   "bySource": {
+    "statements": 26,
+    "newsletters": 23
+   },
+   "newN": 63,
+   "reaches": true
+  },
+  {
+   "id": "avilachevalier",
+   "name": "Darializa Avila Chevalier",
+   "kind": "member-elect",
+   "siteN": 7,
+   "match": "none"
+  },
+  {
+   "id": "baird",
+   "name": "James R. Baird",
+   "kind": "profile",
+   "siteN": 6,
+   "match": "bioguide",
+   "pulse": {
+    "id": "B001307",
+    "name": "James Baird",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "B001307"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 43,
+   "newWithText": 57,
+   "newWithIssue": 40,
+   "truncated": 0,
+   "bySource": {
+    "statements": 33,
+    "newsletters": 7
+   },
+   "newN": 46,
+   "reaches": true
+  },
+  {
+   "id": "balderson",
+   "name": "Troy Balderson",
+   "kind": "profile",
+   "siteN": 9,
+   "match": "bioguide",
+   "pulse": {
+    "id": "B001306",
+    "name": "Troy Balderson",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "B001306"
+   ],
+   "pulseRows": 467,
+   "more": false,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 19,
+   "newWithText": 73,
+   "newWithIssue": 56,
+   "truncated": 0,
+   "bySource": {
+    "statements": 19,
+    "newsletters": 37
+   },
+   "newN": 65,
+   "reaches": true
+  },
+  {
+   "id": "banks",
+   "name": "Jim Banks",
+   "kind": "profile",
+   "siteN": 14,
+   "match": "bioguide",
+   "pulse": {
+    "id": "B001299",
+    "name": "Jim Banks",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "B001299"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 12,
+   "newWithText": 81,
+   "newWithIssue": 76,
+   "truncated": 0,
+   "bySource": {
+    "statements": 72,
+    "newsletters": 4
+   },
+   "newN": 90,
+   "reaches": true
+  },
+  {
+   "id": "barringer",
+   "name": "Paul Barringer",
+   "kind": "member-elect",
+   "siteN": 2,
+   "match": "none"
+  },
+  {
+   "id": "beatty",
+   "name": "Joyce Beatty",
+   "kind": "profile",
+   "siteN": 10,
+   "match": "bioguide",
+   "pulse": {
+    "id": "B001281",
+    "name": "Joyce Beatty",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "B001281"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 32,
+   "newWithText": 69,
+   "newWithIssue": 61,
+   "truncated": 0,
+   "bySource": {
+    "statements": 51,
+    "newsletters": 10
+   },
+   "newN": 71,
+   "reaches": true
+  },
+  {
+   "id": "begich",
+   "name": "Nicholas J. Begich III",
+   "kind": "profile",
+   "siteN": 13,
+   "match": "bioguide",
+   "pulse": {
+    "id": "B001323",
+    "name": "Nicholas Begich",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "B001323"
+   ],
+   "pulseRows": 442,
+   "more": false,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 30,
+   "newWithText": 42,
+   "newWithIssue": 39,
+   "truncated": 0,
+   "bySource": {
+    "statements": 30,
+    "newsletters": 9
+   },
+   "newN": 52,
+   "reaches": true
+  },
+  {
+   "id": "benitezthompson",
+   "name": "Teresa Benitez-Thompson",
+   "kind": "profile",
+   "siteN": 2,
+   "match": "none"
+  },
+  {
+   "id": "bennett",
+   "name": "Rebecca Bennett",
+   "kind": "member-elect",
+   "siteN": 13,
+   "match": "none"
+  },
+  {
+   "id": "bentz",
+   "name": "Cliff Bentz",
+   "kind": "profile",
+   "siteN": 5,
+   "match": "bioguide",
+   "pulse": {
+    "id": "B000668",
+    "name": "Cliff Bentz",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "B000668"
+   ],
+   "pulseRows": 426,
+   "more": false,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 16,
+   "newWithText": 67,
+   "newWithIssue": 64,
+   "truncated": 0,
+   "bySource": {
+    "statements": 54,
+    "newsletters": 10
+   },
+   "newN": 69,
+   "reaches": true
+  },
+  {
+   "id": "bergman",
+   "name": "Jack Bergman",
+   "kind": "profile",
+   "siteN": 11,
+   "match": "bioguide",
+   "pulse": {
+    "id": "B001301",
+    "name": "Jack Bergman",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "B001301"
+   ],
+   "pulseRows": 373,
+   "more": false,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 108,
+   "newWithText": 207,
+   "newWithIssue": 199,
+   "truncated": 0,
+   "bySource": {
+    "newsletters": 119,
+    "statements": 80
+   },
+   "newN": 210,
+   "reaches": true
+  },
+  {
+   "id": "berman",
+   "name": "Mitchell Berman",
+   "kind": "member-elect",
+   "siteN": 1,
+   "match": "none"
+  },
+  {
+   "id": "bice",
+   "name": "Stephanie I. Bice",
+   "kind": "profile",
+   "siteN": 11,
+   "match": "bioguide",
+   "pulse": {
+    "id": "B000740",
+    "name": "Stephanie Bice",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "B000740"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 24,
+   "newWithText": 95,
+   "newWithIssue": 86,
+   "truncated": 0,
+   "bySource": {
+    "newsletters": 58,
+    "statements": 28
+   },
+   "newN": 97,
+   "reaches": true
+  },
+  {
+   "id": "bishop",
+   "name": "Sanford D. Bishop, Jr.",
+   "kind": "profile",
+   "siteN": 5,
+   "match": "bioguide",
+   "pulse": {
+    "id": "B000490",
+    "name": "Sanford Bishop Jr.",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "B000490"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 118,
+   "newWithText": 66,
+   "newWithIssue": 63,
+   "truncated": 0,
+   "bySource": {
+    "statements": 63
+   },
+   "newN": 68,
+   "reaches": true
+  },
+  {
+   "id": "biss",
+   "name": "Daniel Biss",
+   "kind": "profile",
+   "siteN": 8,
+   "match": "none"
+  },
+  {
+   "id": "boafo",
+   "name": "Adrian Boafo",
+   "kind": "profile",
+   "siteN": 2,
+   "match": "name",
+   "pulse": {
+    "id": "a1a2b050-266e-4d44-9463-be3a02e16e41",
+    "name": "Adrian Boafo",
+    "level": "state"
+   },
+   "personValues": 1,
+   "personSample": [
+    "a1a2b050-266e-4d44-9463-be3a02e16e41"
+   ],
+   "pulseRows": 136,
+   "more": false,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 0,
+   "newWithText": 0,
+   "newWithIssue": 0,
+   "truncated": 0,
+   "bySource": {},
+   "newN": 2,
+   "reaches": false
+  },
+  {
+   "id": "bohannan",
+   "name": "Christina Bohannan",
+   "kind": "profile",
+   "siteN": 8,
+   "match": "none"
+  },
+  {
+   "id": "boozman",
+   "name": "John Boozman",
+   "kind": "profile",
+   "siteN": 9,
+   "match": "bioguide",
+   "pulse": {
+    "id": "B001236",
+    "name": "John Boozman",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "B001236"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 37,
+   "newWithText": 68,
+   "newWithIssue": 62,
+   "truncated": 0,
+   "bySource": {
+    "statements": 62
+   },
+   "newN": 71,
+   "reaches": true
+  },
+  {
+   "id": "boyle",
+   "name": "Brendan F. Boyle",
+   "kind": "profile",
+   "siteN": 14,
+   "match": "bioguide",
+   "pulse": {
+    "id": "B001296",
+    "name": "Brendan Boyle",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "B001296"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 72,
+   "newWithText": 44,
+   "newWithIssue": 35,
+   "truncated": 0,
+   "bySource": {
+    "statements": 34,
+    "newsletters": 1
+   },
+   "newN": 49,
+   "reaches": true
+  },
+  {
+   "id": "brecheen",
+   "name": "Josh Brecheen",
+   "kind": "profile",
+   "siteN": 2,
+   "match": "bioguide",
+   "pulse": {
+    "id": "B001317",
+    "name": "Josh Brecheen",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "B001317"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 20,
+   "newWithText": 37,
+   "newWithIssue": 28,
+   "truncated": 0,
+   "bySource": {
+    "statements": 6,
+    "newsletters": 22
+   },
+   "newN": 30,
+   "reaches": true
+  },
+  {
+   "id": "bronin",
+   "name": "Luke Bronin",
+   "kind": "member-elect",
+   "siteN": 7,
+   "match": "none"
+  },
+  {
+   "id": "brooks",
+   "name": "Bob Brooks",
+   "kind": "profile",
+   "siteN": 3,
+   "match": "none"
+  },
+  {
+   "id": "brownley",
+   "name": "Julia Brownley",
+   "kind": "profile",
+   "siteN": 5,
+   "match": "bioguide",
+   "pulse": {
+    "id": "B001285",
+    "name": "Julia Brownley",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "B001285"
+   ],
+   "pulseRows": 343,
+   "more": false,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 13,
+   "newWithText": 180,
+   "newWithIssue": 174,
+   "truncated": 0,
+   "bySource": {
+    "statements": 162,
+    "newsletters": 12
+   },
+   "newN": 179,
+   "reaches": true
+  },
+  {
+   "id": "bthompson",
+   "name": "Bennie G. Thompson",
+   "kind": "profile",
+   "siteN": 10,
+   "match": "bioguide",
+   "pulse": {
+    "id": "T000193",
+    "name": "Bennie Thompson",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "T000193"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 107,
+   "newWithText": 56,
+   "newWithIssue": 47,
+   "truncated": 0,
+   "bySource": {
+    "statements": 47
+   },
+   "newN": 57,
+   "reaches": true
+  },
+  {
+   "id": "buchanan",
+   "name": "Vern Buchanan",
+   "kind": "profile",
+   "siteN": 4,
+   "match": "bioguide",
+   "pulse": {
+    "id": "B001260",
+    "name": "Vern Buchanan",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "B001260"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 6,
+   "newWithText": 90,
+   "newWithIssue": 83,
+   "truncated": 0,
+   "bySource": {
+    "statements": 73,
+    "newsletters": 10
+   },
+   "newN": 87,
+   "reaches": true
+  },
+  {
+   "id": "burlison",
+   "name": "Eric Burlison",
+   "kind": "profile",
+   "siteN": 8,
+   "match": "bioguide",
+   "pulse": {
+    "id": "B001316",
+    "name": "Eric Burlison",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "B001316"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 2,
+   "newWithText": 9,
+   "newWithIssue": 9,
+   "truncated": 0,
+   "bySource": {
+    "newsletters": 5,
+    "statements": 4
+   },
+   "newN": 17,
+   "reaches": true
+  },
+  {
+   "id": "calvert",
+   "name": "Ken Calvert",
+   "kind": "profile",
+   "siteN": 10,
+   "match": "bioguide",
+   "pulse": {
+    "id": "C000059",
+    "name": "Ken Calvert",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "C000059"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 12,
+   "newWithText": 37,
+   "newWithIssue": 34,
+   "truncated": 0,
+   "bySource": {
+    "statements": 25,
+    "newsletters": 9
+   },
+   "newN": 44,
+   "reaches": true
+  },
+  {
+   "id": "cammack",
+   "name": "Kat Cammack",
+   "kind": "profile",
+   "siteN": 11,
+   "match": "bioguide",
+   "pulse": {
+    "id": "C001039",
+    "name": "Kat Cammack",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "C001039"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 15,
+   "newWithText": 22,
+   "newWithIssue": 22,
+   "truncated": 0,
+   "bySource": {
+    "statements": 22
+   },
+   "newN": 33,
+   "reaches": true
+  },
+  {
+   "id": "carbajal",
+   "name": "Salud O. Carbajal",
+   "kind": "profile",
+   "siteN": 13,
+   "match": "bioguide",
+   "pulse": {
+    "id": "C001112",
+    "name": "Salud Carbajal",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "C001112"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 45,
+   "newWithText": 97,
+   "newWithIssue": 85,
+   "truncated": 0,
+   "bySource": {
+    "statements": 67,
+    "newsletters": 18
+   },
+   "newN": 98,
+   "reaches": true
+  },
+  {
+   "id": "carl",
+   "name": "Jerry Carl",
+   "kind": "member-elect",
+   "siteN": 1,
+   "match": "none"
+  },
+  {
+   "id": "carson",
+   "name": "André Carson",
+   "kind": "profile",
+   "siteN": 12,
+   "match": "bioguide",
+   "pulse": {
+    "id": "C001072",
+    "name": "André Carson",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "C001072"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 24,
+   "newWithText": 67,
+   "newWithIssue": 63,
+   "truncated": 0,
+   "bySource": {
+    "statements": 51,
+    "newsletters": 12
+   },
+   "newN": 75,
+   "reaches": true
+  },
+  {
+   "id": "casar",
+   "name": "Greg Casar",
+   "kind": "profile",
+   "siteN": 5,
+   "match": "bioguide",
+   "pulse": {
+    "id": "C001131",
+    "name": "Gregorio Casar",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "C001131"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 3,
+   "newWithText": 30,
+   "newWithIssue": 27,
+   "truncated": 0,
+   "bySource": {
+    "statements": 21,
+    "newsletters": 6
+   },
+   "newN": 32,
+   "reaches": true
+  },
+  {
+   "id": "castro",
+   "name": "Joaquin Castro",
+   "kind": "profile",
+   "siteN": 11,
+   "match": "bioguide",
+   "pulse": {
+    "id": "C001091",
+    "name": "Joaquin Castro",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "C001091"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 21,
+   "newWithText": 87,
+   "newWithIssue": 82,
+   "truncated": 0,
+   "bySource": {
+    "statements": 80,
+    "newsletters": 2
+   },
+   "newN": 93,
+   "reaches": true
+  },
+  {
+   "id": "cgoldman",
+   "name": "Craig A. Goldman",
+   "kind": "profile",
+   "siteN": 7,
+   "match": "bioguide",
+   "pulse": {
+    "id": "G000601",
+    "name": "Craig Goldman",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "G000601"
+   ],
+   "pulseRows": 349,
+   "more": false,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 56,
+   "newWithText": 27,
+   "newWithIssue": 24,
+   "truncated": 0,
+   "bySource": {
+    "statements": 16,
+    "newsletters": 8
+   },
+   "newN": 31,
+   "reaches": true
+  },
+  {
+   "id": "cleaver",
+   "name": "Emanuel Cleaver",
+   "kind": "profile",
+   "siteN": 7,
+   "match": "bioguide",
+   "pulse": {
+    "id": "C001061",
+    "name": "Emanuel Cleaver II",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "C001061"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 10,
+   "newWithText": 28,
+   "newWithIssue": 27,
+   "truncated": 0,
+   "bySource": {
+    "statements": 27
+   },
+   "newN": 34,
+   "reaches": true
+  },
+  {
+   "id": "climer",
+   "name": "Wes Climer",
+   "kind": "profile",
+   "siteN": 2,
+   "match": "name",
+   "pulse": {
+    "id": "cccdb27c-0ed3-4d26-b2e1-5dd7c94e79ab",
+    "name": "Wes Climer",
+    "level": "state"
+   },
+   "personValues": 1,
+   "personSample": [
+    "cccdb27c-0ed3-4d26-b2e1-5dd7c94e79ab"
+   ],
+   "pulseRows": 140,
+   "more": false,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 0,
+   "newWithText": 0,
+   "newWithIssue": 0,
+   "truncated": 0,
+   "bySource": {},
+   "newN": 2,
+   "reaches": false
+  },
+  {
+   "id": "cloud",
+   "name": "Michael Cloud",
+   "kind": "profile",
+   "siteN": 14,
+   "match": "bioguide",
+   "pulse": {
+    "id": "C001115",
+    "name": "Michael Cloud",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "C001115"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 16,
+   "newWithText": 62,
+   "newWithIssue": 58,
+   "truncated": 0,
+   "bySource": {
+    "statements": 22,
+    "newsletters": 36
+   },
+   "newN": 72,
+   "reaches": true
+  },
+  {
+   "id": "clyburn",
+   "name": "James E. Clyburn",
+   "kind": "profile",
+   "siteN": 11,
+   "match": "bioguide",
+   "pulse": {
+    "id": "C000537",
+    "name": "Jim Clyburn",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "C000537"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 35,
+   "newWithText": 27,
+   "newWithIssue": 23,
+   "truncated": 0,
+   "bySource": {
+    "statements": 18,
+    "newsletters": 5
+   },
+   "newN": 34,
+   "reaches": true
+  },
+  {
+   "id": "cmiller",
+   "name": "Carol D. Miller",
+   "kind": "profile",
+   "siteN": 3,
+   "match": "bioguide",
+   "pulse": {
+    "id": "M001205",
+    "name": "Carol Miller",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "M001205"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 10,
+   "newWithText": 115,
+   "newWithIssue": 113,
+   "truncated": 0,
+   "bySource": {
+    "statements": 82,
+    "newsletters": 31
+   },
+   "newN": 116,
+   "reaches": true
+  },
+  {
+   "id": "cognetti",
+   "name": "Paige Cognetti",
+   "kind": "profile",
+   "siteN": 8,
+   "match": "none"
+  },
+  {
+   "id": "colom",
+   "name": "Scott Colom",
+   "kind": "profile",
+   "siteN": 6,
+   "match": "none"
+  },
+  {
+   "id": "conaway",
+   "name": "Herbert C. Conaway, Jr.",
+   "kind": "profile",
+   "siteN": 12,
+   "match": "bioguide",
+   "pulse": {
+    "id": "C001136",
+    "name": "Herbert Conaway",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "C001136"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 43,
+   "newWithText": 31,
+   "newWithIssue": 19,
+   "truncated": 0,
+   "bySource": {
+    "statements": 17,
+    "newsletters": 2
+   },
+   "newN": 31,
+   "reaches": true
+  },
+  {
+   "id": "conley",
+   "name": "Cait Conley",
+   "kind": "profile",
+   "siteN": 8,
+   "match": "none"
+  },
+  {
+   "id": "constantino",
+   "name": "Anthony Constantino",
+   "kind": "member-elect",
+   "siteN": 6,
+   "match": "none"
+  },
+  {
+   "id": "cooke",
+   "name": "Rebecca Cooke",
+   "kind": "profile",
+   "siteN": 4,
+   "match": "none"
+  },
+  {
+   "id": "cooper",
+   "name": "Roy Cooper",
+   "kind": "profile",
+   "siteN": 0,
+   "match": "none"
+  },
+  {
+   "id": "cowan",
+   "name": "John Cowan",
+   "kind": "member-elect",
+   "siteN": 1,
+   "match": "none"
+  },
+  {
+   "id": "cramer",
+   "name": "Kevin Cramer",
+   "kind": "profile",
+   "siteN": 12,
+   "match": "bioguide",
+   "pulse": {
+    "id": "C001096",
+    "name": "Kevin Cramer",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "C001096"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 6,
+   "newWithText": 130,
+   "newWithIssue": 119,
+   "truncated": 0,
+   "bySource": {
+    "statements": 106,
+    "newsletters": 13
+   },
+   "newN": 131,
+   "reaches": true
+  },
+  {
+   "id": "crane",
+   "name": "Elijah Crane",
+   "kind": "profile",
+   "siteN": 5,
+   "match": "bioguide",
+   "pulse": {
+    "id": "C001132",
+    "name": "Eli Crane",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "C001132"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 1,
+   "newWithText": 56,
+   "newWithIssue": 54,
+   "truncated": 0,
+   "bySource": {
+    "newsletters": 33,
+    "statements": 21
+   },
+   "newN": 59,
+   "reaches": true
+  },
+  {
+   "id": "crawford",
+   "name": "Eric A. \"Rick\" Crawford",
+   "kind": "profile",
+   "siteN": 10,
+   "match": "bioguide",
+   "pulse": {
+    "id": "C001087",
+    "name": "Rick Crawford",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "C001087"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 52,
+   "newWithText": 46,
+   "newWithIssue": 31,
+   "truncated": 0,
+   "bySource": {
+    "statements": 30,
+    "newsletters": 1
+   },
+   "newN": 41,
+   "reaches": true
+  },
+  {
+   "id": "crenshaw",
+   "name": "Dan Crenshaw",
+   "kind": "profile",
+   "siteN": 6,
+   "match": "bioguide",
+   "pulse": {
+    "id": "C001120",
+    "name": "Dan Crenshaw",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "C001120"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 11,
+   "newWithText": 35,
+   "newWithIssue": 25,
+   "truncated": 0,
+   "bySource": {
+    "newsletters": 19,
+    "statements": 6
+   },
+   "newN": 31,
+   "reaches": true
+  },
+  {
+   "id": "crockett",
+   "name": "Jasmine Crockett",
+   "kind": "profile",
+   "siteN": 12,
+   "match": "bioguide",
+   "pulse": {
+    "id": "C001130",
+    "name": "Jasmine Crockett",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "C001130"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 22,
+   "newWithText": 75,
+   "newWithIssue": 51,
+   "truncated": 0,
+   "bySource": {
+    "statements": 44,
+    "newsletters": 7
+   },
+   "newN": 63,
+   "reaches": true
+  },
+  {
+   "id": "crow",
+   "name": "Jason Crow",
+   "kind": "profile",
+   "siteN": 11,
+   "match": "bioguide",
+   "pulse": {
+    "id": "C001121",
+    "name": "Jason Crow",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "C001121"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 3,
+   "newWithText": 45,
+   "newWithIssue": 44,
+   "truncated": 0,
+   "bySource": {
+    "statements": 28,
+    "newsletters": 16
+   },
+   "newN": 55,
+   "reaches": true
+  },
+  {
+   "id": "cuellar",
+   "name": "Henry Cuellar",
+   "kind": "profile",
+   "siteN": 1,
+   "match": "bioguide",
+   "pulse": {
+    "id": "C001063",
+    "name": "Henry Cuellar",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "C001063"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 6,
+   "newWithText": 29,
+   "newWithIssue": 29,
+   "truncated": 0,
+   "bySource": {
+    "statements": 29
+   },
+   "newN": 30,
+   "reaches": true
+  },
+  {
+   "id": "curtis",
+   "name": "John R. Curtis",
+   "kind": "profile",
+   "siteN": 14,
+   "match": "bioguide",
+   "pulse": {
+    "id": "C001114",
+    "name": "John Curtis",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "C001114"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 17,
+   "newWithText": 145,
+   "newWithIssue": 136,
+   "truncated": 0,
+   "bySource": {
+    "newsletters": 36,
+    "statements": 100
+   },
+   "newN": 150,
+   "reaches": true
+  },
+  {
+   "id": "daines",
+   "name": "Steve Daines",
+   "kind": "profile",
+   "siteN": 13,
+   "match": "bioguide",
+   "pulse": {
+    "id": "D000618",
+    "name": "Steve Daines",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "D000618"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 23,
+   "newWithText": 80,
+   "newWithIssue": 71,
+   "truncated": 0,
+   "bySource": {
+    "statements": 71
+   },
+   "newN": 84,
+   "reaches": true
+  },
+  {
+   "id": "dandiya",
+   "name": "Pia Dandiya",
+   "kind": "profile",
+   "siteN": 3,
+   "match": "none"
+  },
+  {
+   "id": "degette",
+   "name": "Diana DeGette",
+   "kind": "profile",
+   "siteN": 13,
+   "match": "bioguide",
+   "pulse": {
+    "id": "D000197",
+    "name": "Diana DeGette",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "D000197"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 25,
+   "newWithText": 81,
+   "newWithIssue": 71,
+   "truncated": 0,
+   "bySource": {
+    "statements": 42,
+    "newsletters": 29
+   },
+   "newN": 84,
+   "reaches": true
+  },
+  {
+   "id": "deluzio",
+   "name": "Christopher R. Deluzio",
+   "kind": "profile",
+   "siteN": 14,
+   "match": "bioguide",
+   "pulse": {
+    "id": "D000530",
+    "name": "Chris Deluzio",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "D000530"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 2,
+   "newWithText": 46,
+   "newWithIssue": 42,
+   "truncated": 0,
+   "bySource": {
+    "statements": 42
+   },
+   "newN": 56,
+   "reaches": true
+  },
+  {
+   "id": "dembo",
+   "name": "Zach Dembo",
+   "kind": "member-elect",
+   "siteN": 9,
+   "match": "none"
+  },
+  {
+   "id": "devans",
+   "name": "Dwight Evans",
+   "kind": "profile",
+   "siteN": 1,
+   "match": "bioguide",
+   "pulse": {
+    "id": "E000296",
+    "name": "Dwight Evans",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "E000296"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 0,
+   "newWithText": 15,
+   "newWithIssue": 15,
+   "truncated": 0,
+   "bySource": {
+    "statements": 7,
+    "newsletters": 8
+   },
+   "newN": 16,
+   "reaches": true
+  },
+  {
+   "id": "diazbalart",
+   "name": "Mario Diaz-Balart",
+   "kind": "profile",
+   "siteN": 5,
+   "match": "bioguide",
+   "pulse": {
+    "id": "D000600",
+    "name": "Mario Diaz-Balart",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "D000600"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 30,
+   "newWithText": 47,
+   "newWithIssue": 38,
+   "truncated": 0,
+   "bySource": {
+    "statements": 34,
+    "newsletters": 4
+   },
+   "newN": 43,
+   "reaches": true
+  },
+  {
+   "id": "djohnson",
+   "name": "Dusty Johnson",
+   "kind": "profile",
+   "siteN": 8,
+   "match": "bioguide",
+   "pulse": {
+    "id": "J000301",
+    "name": "Dusty Johnson",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "J000301"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 49,
+   "newWithText": 95,
+   "newWithIssue": 90,
+   "truncated": 0,
+   "bySource": {
+    "statements": 50,
+    "newsletters": 40
+   },
+   "newN": 98,
+   "reaches": true
+  },
+  {
+   "id": "djoyce",
+   "name": "David P. Joyce",
+   "kind": "profile",
+   "siteN": 7,
+   "match": "bioguide",
+   "pulse": {
+    "id": "J000295",
+    "name": "David Joyce",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "J000295"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 5,
+   "newWithText": 89,
+   "newWithIssue": 82,
+   "truncated": 0,
+   "bySource": {
+    "statements": 24,
+    "newsletters": 58
+   },
+   "newN": 89,
+   "reaches": true
+  },
+  {
+   "id": "donalds",
+   "name": "Byron Donalds",
+   "kind": "profile",
+   "siteN": 12,
+   "match": "bioguide",
+   "pulse": {
+    "id": "D000032",
+    "name": "Byron Donalds",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "D000032"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 1,
+   "newWithText": 134,
+   "newWithIssue": 116,
+   "truncated": 0,
+   "bySource": {
+    "newsletters": 90,
+    "statements": 26
+   },
+   "newN": 128,
+   "reaches": true
+  },
+  {
+   "id": "downing",
+   "name": "Troy Downing",
+   "kind": "profile",
+   "siteN": 12,
+   "match": "bioguide",
+   "pulse": {
+    "id": "D000634",
+    "name": "Troy Downing",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "D000634"
+   ],
+   "pulseRows": 215,
+   "more": false,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 43,
+   "newWithText": 60,
+   "newWithIssue": 48,
+   "truncated": 0,
+   "bySource": {
+    "statements": 40,
+    "newsletters": 8
+   },
+   "newN": 60,
+   "reaches": true
+  },
+  {
+   "id": "dunn",
+   "name": "Neal P. Dunn",
+   "kind": "profile",
+   "siteN": 3,
+   "match": "bioguide",
+   "pulse": {
+    "id": "D000628",
+    "name": "Neal Dunn",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "D000628"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 28,
+   "newWithText": 112,
+   "newWithIssue": 102,
+   "truncated": 0,
+   "bySource": {
+    "statements": 27,
+    "newsletters": 75
+   },
+   "newN": 105,
+   "reaches": true
+  },
+  {
+   "id": "edwards",
+   "name": "Chuck Edwards",
+   "kind": "profile",
+   "siteN": 14,
+   "match": "bioguide",
+   "pulse": {
+    "id": "E000246",
+    "name": "Charles (Chuck) Edwards",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "E000246"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 35,
+   "newWithText": 29,
+   "newWithIssue": 28,
+   "truncated": 0,
+   "bySource": {
+    "statements": 26,
+    "newsletters": 2
+   },
+   "newN": 42,
+   "reaches": true
+  },
+  {
+   "id": "elijah",
+   "name": "Ryan Elijah",
+   "kind": "member-elect",
+   "siteN": 2,
+   "match": "none"
+  },
+  {
+   "id": "ellzey",
+   "name": "Jake Ellzey",
+   "kind": "profile",
+   "siteN": 4,
+   "match": "bioguide",
+   "pulse": {
+    "id": "E000071",
+    "name": "Jake Ellzey",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "E000071"
+   ],
+   "pulseRows": 276,
+   "more": false,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 31,
+   "newWithText": 42,
+   "newWithIssue": 33,
+   "truncated": 0,
+   "bySource": {
+    "newsletters": 16,
+    "statements": 17
+   },
+   "newN": 37,
+   "reaches": true
+  },
+  {
+   "id": "elsayed",
+   "name": "Abdul El-Sayed",
+   "kind": "profile",
+   "siteN": 11,
+   "match": "none"
+  },
+  {
+   "id": "emmer",
+   "name": "Tom Emmer",
+   "kind": "profile",
+   "siteN": 11,
+   "match": "bioguide",
+   "pulse": {
+    "id": "E000294",
+    "name": "Tom Emmer",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "E000294"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 0,
+   "newWithText": 11,
+   "newWithIssue": 9,
+   "truncated": 0,
+   "bySource": {
+    "statements": 9
+   },
+   "newN": 20,
+   "reaches": true
+  },
+  {
+   "id": "escobar",
+   "name": "Veronica Escobar",
+   "kind": "profile",
+   "siteN": 11,
+   "match": "bioguide",
+   "pulse": {
+    "id": "E000299",
+    "name": "Veronica Escobar",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "E000299"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 5,
+   "newWithText": 116,
+   "newWithIssue": 105,
+   "truncated": 0,
+   "bySource": {
+    "newsletters": 33,
+    "statements": 72
+   },
+   "newN": 116,
+   "reaches": true
+  },
+  {
+   "id": "estes",
+   "name": "Ron Estes",
+   "kind": "profile",
+   "siteN": 9,
+   "match": "bioguide",
+   "pulse": {
+    "id": "E000298",
+    "name": "Ron Estes",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "E000298"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 20,
+   "newWithText": 105,
+   "newWithIssue": 86,
+   "truncated": 0,
+   "bySource": {
+    "newsletters": 37,
+    "statements": 49
+   },
+   "newN": 95,
+   "reaches": true
+  },
+  {
+   "id": "fallon",
+   "name": "Pat Fallon",
+   "kind": "profile",
+   "siteN": 10,
+   "match": "bioguide",
+   "pulse": {
+    "id": "F000246",
+    "name": "Pat Fallon",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "F000246"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 0,
+   "newWithText": 4,
+   "newWithIssue": 1,
+   "truncated": 0,
+   "bySource": {
+    "newsletters": 1
+   },
+   "newN": 11,
+   "reaches": false
+  },
+  {
+   "id": "feenstra",
+   "name": "Randy Feenstra",
+   "kind": "profile",
+   "siteN": 7,
+   "match": "bioguide",
+   "pulse": {
+    "id": "F000446",
+    "name": "Randy Feenstra",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "F000446"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 5,
+   "newWithText": 58,
+   "newWithIssue": 54,
+   "truncated": 0,
+   "bySource": {
+    "statements": 37,
+    "newsletters": 17
+   },
+   "newN": 61,
+   "reaches": true
+  },
+  {
+   "id": "fetterman",
+   "name": "John Fetterman",
+   "kind": "profile",
+   "siteN": 0,
+   "match": "bioguide",
+   "pulse": {
+    "id": "F000479",
+    "name": "John Fetterman",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "F000479"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 2,
+   "newWithText": 122,
+   "newWithIssue": 105,
+   "truncated": 0,
+   "bySource": {
+    "statements": 105
+   },
+   "newN": 105,
+   "reaches": true
+  },
+  {
+   "id": "fields",
+   "name": "Cleo Fields",
+   "kind": "profile",
+   "siteN": 5,
+   "match": "bioguide",
+   "pulse": {
+    "id": "F000110",
+    "name": "Cleo Fields",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "F000110"
+   ],
+   "pulseRows": 330,
+   "more": false,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 149,
+   "newWithText": 30,
+   "newWithIssue": 28,
+   "truncated": 0,
+   "bySource": {
+    "statements": 24,
+    "newsletters": 4
+   },
+   "newN": 33,
+   "reaches": true
+  },
+  {
+   "id": "finstad",
+   "name": "Brad Finstad",
+   "kind": "profile",
+   "siteN": 8,
+   "match": "bioguide",
+   "pulse": {
+    "id": "F000475",
+    "name": "Brad Finstad",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "F000475"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 12,
+   "newWithText": 65,
+   "newWithIssue": 62,
+   "truncated": 0,
+   "bySource": {
+    "statements": 62
+   },
+   "newN": 70,
+   "reaches": true
+  },
+  {
+   "id": "fitzgerald",
+   "name": "Scott Fitzgerald",
+   "kind": "profile",
+   "siteN": 6,
+   "match": "bioguide",
+   "pulse": {
+    "id": "F000471",
+    "name": "Scott Fitzgerald",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "F000471"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 37,
+   "newWithText": 128,
+   "newWithIssue": 114,
+   "truncated": 0,
+   "bySource": {
+    "statements": 78,
+    "newsletters": 36
+   },
+   "newN": 120,
+   "reaches": true
+  },
+  {
+   "id": "flanagan",
+   "name": "Peggy Flanagan",
+   "kind": "profile",
+   "siteN": 2,
+   "match": "none"
+  },
+  {
+   "id": "fleischmann",
+   "name": "Charles J. \"Chuck\" Fleischmann",
+   "kind": "profile",
+   "siteN": 3,
+   "match": "bioguide",
+   "pulse": {
+    "id": "F000459",
+    "name": "Chuck Fleischmann",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "F000459"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 4,
+   "newWithText": 11,
+   "newWithIssue": 10,
+   "truncated": 0,
+   "bySource": {
+    "statements": 10
+   },
+   "newN": 13,
+   "reaches": false
+  },
+  {
+   "id": "flood",
+   "name": "Mike Flood",
+   "kind": "profile",
+   "siteN": 9,
+   "match": "bioguide",
+   "pulse": {
+    "id": "F000474",
+    "name": "Mike Flood",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "F000474"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 33,
+   "newWithText": 67,
+   "newWithIssue": 66,
+   "truncated": 0,
+   "bySource": {
+    "statements": 64,
+    "newsletters": 2
+   },
+   "newN": 75,
+   "reaches": true
+  },
+  {
+   "id": "forstag",
+   "name": "Sam Forstag",
+   "kind": "member-elect",
+   "siteN": 2,
+   "match": "none"
+  },
+  {
+   "id": "foushee",
+   "name": "Valerie P. Foushee",
+   "kind": "profile",
+   "siteN": 12,
+   "match": "bioguide",
+   "pulse": {
+    "id": "F000477",
+    "name": "Valerie Foushee",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "F000477"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 4,
+   "newWithText": 45,
+   "newWithIssue": 42,
+   "truncated": 0,
+   "bySource": {
+    "statements": 42
+   },
+   "newN": 54,
+   "reaches": true
+  },
+  {
+   "id": "frankel",
+   "name": "Lois Frankel",
+   "kind": "profile",
+   "siteN": 14,
+   "match": "bioguide",
+   "pulse": {
+    "id": "F000462",
+    "name": "Lois Frankel",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "F000462"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 57,
+   "newWithText": 58,
+   "newWithIssue": 37,
+   "truncated": 0,
+   "bySource": {
+    "statements": 33,
+    "newsletters": 4
+   },
+   "newN": 51,
+   "reaches": true
+  },
+  {
+   "id": "franklin",
+   "name": "Scott Franklin",
+   "kind": "profile",
+   "siteN": 6,
+   "match": "bioguide",
+   "pulse": {
+    "id": "F000472",
+    "name": "C. Franklin",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "F000472"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 12,
+   "newWithText": 59,
+   "newWithIssue": 53,
+   "truncated": 0,
+   "bySource": {
+    "statements": 32,
+    "newsletters": 21
+   },
+   "newN": 59,
+   "reaches": true
+  },
+  {
+   "id": "friedman",
+   "name": "Laura Friedman",
+   "kind": "profile",
+   "siteN": 4,
+   "match": "bioguide",
+   "pulse": {
+    "id": "F000483",
+    "name": "Laura Friedman",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "F000483"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 2,
+   "newWithText": 60,
+   "newWithIssue": 57,
+   "truncated": 0,
+   "bySource": {
+    "statements": 42,
+    "newsletters": 15
+   },
+   "newN": 61,
+   "reaches": true
+  },
+  {
+   "id": "fry",
+   "name": "Russell Fry",
+   "kind": "profile",
+   "siteN": 12,
+   "match": "bioguide",
+   "pulse": {
+    "id": "F000478",
+    "name": "Russell Fry",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "F000478"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 21,
+   "newWithText": 21,
+   "newWithIssue": 20,
+   "truncated": 0,
+   "bySource": {
+    "statements": 10,
+    "newsletters": 10
+   },
+   "newN": 32,
+   "reaches": true
+  },
+  {
+   "id": "fulcher",
+   "name": "Russ Fulcher",
+   "kind": "profile",
+   "siteN": 4,
+   "match": "bioguide",
+   "pulse": {
+    "id": "F000469",
+    "name": "Russ Fulcher",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "F000469"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 13,
+   "newWithText": 77,
+   "newWithIssue": 55,
+   "truncated": 0,
+   "bySource": {
+    "statements": 31,
+    "newsletters": 24
+   },
+   "newN": 59,
+   "reaches": true
+  },
+  {
+   "id": "fuller",
+   "name": "Clay Fuller",
+   "kind": "profile",
+   "siteN": 4,
+   "match": "bioguide",
+   "pulse": {
+    "id": "F000485",
+    "name": "Clay Fuller",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "F000485"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 4,
+   "newWithText": 11,
+   "newWithIssue": 11,
+   "truncated": 0,
+   "bySource": {
+    "statements": 9,
+    "newsletters": 2
+   },
+   "newN": 15,
+   "reaches": true
+  },
+  {
+   "id": "fwilson",
+   "name": "Frederica S. Wilson",
+   "kind": "profile",
+   "siteN": 1,
+   "match": "bioguide",
+   "pulse": {
+    "id": "W000808",
+    "name": "Frederica Wilson",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "W000808"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 197,
+   "newWithText": 22,
+   "newWithIssue": 18,
+   "truncated": 0,
+   "bySource": {
+    "statements": 18
+   },
+   "newN": 19,
+   "reaches": true
+  },
+  {
+   "id": "gaines",
+   "name": "Houston Gaines",
+   "kind": "profile",
+   "siteN": 2,
+   "match": "name",
+   "pulse": {
+    "id": "e73cb2a6-bf3e-4211-a386-142c18a4f607",
+    "name": "Houston Gaines",
+    "level": "state"
+   },
+   "personValues": 1,
+   "personSample": [
+    "e73cb2a6-bf3e-4211-a386-142c18a4f607"
+   ],
+   "pulseRows": 377,
+   "more": false,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 0,
+   "newWithText": 0,
+   "newWithIssue": 0,
+   "truncated": 0,
+   "bySource": {},
+   "newN": 2,
+   "reaches": false
+  },
+  {
+   "id": "gallrein",
+   "name": "Ed Gallrein",
+   "kind": "member-elect",
+   "siteN": 2,
+   "match": "none"
+  },
+  {
+   "id": "garamendi",
+   "name": "John Garamendi",
+   "kind": "profile",
+   "siteN": 12,
+   "match": "bioguide",
+   "pulse": {
+    "id": "G000559",
+    "name": "John Garamendi",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "G000559"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 80,
+   "newWithText": 149,
+   "newWithIssue": 145,
+   "truncated": 0,
+   "bySource": {
+    "statements": 122,
+    "newsletters": 23
+   },
+   "newN": 157,
+   "reaches": true
+  },
+  {
+   "id": "garcia",
+   "name": "Patty García",
+   "kind": "member-elect",
+   "siteN": 1,
+   "match": "none"
+  },
+  {
+   "id": "garciatx",
+   "name": "Johnny Garcia",
+   "kind": "member-elect",
+   "siteN": 2,
+   "match": "none"
+  },
+  {
+   "id": "garrett",
+   "name": "Johnny Garrett",
+   "kind": "profile",
+   "siteN": 2,
+   "match": "name",
+   "pulse": {
+    "id": "8aeb3cc6-b0ca-4af6-ae9d-06aca0c6ae14",
+    "name": "Johnny Garrett",
+    "level": "state"
+   },
+   "personValues": 1,
+   "personSample": [
+    "8aeb3cc6-b0ca-4af6-ae9d-06aca0c6ae14"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 0,
+   "newWithText": 0,
+   "newWithIssue": 0,
+   "truncated": 0,
+   "bySource": {},
+   "newN": 2,
+   "reaches": false
+  },
+  {
+   "id": "gilbert",
+   "name": "Oliver Gilbert",
+   "kind": "member-elect",
+   "siteN": 4,
+   "match": "none"
+  },
+  {
+   "id": "gillen",
+   "name": "Laura Gillen",
+   "kind": "profile",
+   "siteN": 14,
+   "match": "bioguide",
+   "pulse": {
+    "id": "G000602",
+    "name": "Laura Gillen",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "G000602"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 8,
+   "newWithText": 77,
+   "newWithIssue": 76,
+   "truncated": 0,
+   "bySource": {
+    "statements": 74,
+    "newsletters": 2
+   },
+   "newN": 90,
+   "reaches": true
+  },
+  {
+   "id": "gillibrand",
+   "name": "Kirsten E. Gillibrand",
+   "kind": "profile",
+   "siteN": 10,
+   "match": "bioguide",
+   "pulse": {
+    "id": "G000555",
+    "name": "Kirsten Gillibrand",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "G000555"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 9,
+   "newWithText": 177,
+   "newWithIssue": 160,
+   "truncated": 0,
+   "bySource": {
+    "newsletters": 20,
+    "statements": 140
+   },
+   "newN": 170,
+   "reaches": true
+  },
+  {
+   "id": "gimenez",
+   "name": "Carlos A. Gimenez",
+   "kind": "profile",
+   "siteN": 4,
+   "match": "bioguide",
+   "pulse": {
+    "id": "G000593",
+    "name": "Carlos Gimenez",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "G000593"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 8,
+   "newWithText": 10,
+   "newWithIssue": 9,
+   "truncated": 0,
+   "bySource": {
+    "statements": 9
+   },
+   "newN": 13,
+   "reaches": false
+  },
+  {
+   "id": "gober",
+   "name": "Chris Gober",
+   "kind": "member-elect",
+   "siteN": 2,
+   "match": "none"
+  },
+  {
+   "id": "golden",
+   "name": "Jared F. Golden",
+   "kind": "profile",
+   "siteN": 1,
+   "match": "bioguide",
+   "pulse": {
+    "id": "G000592",
+    "name": "Jared Golden",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "G000592"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 16,
+   "newWithText": 169,
+   "newWithIssue": 155,
+   "truncated": 0,
+   "bySource": {
+    "statements": 109,
+    "newsletters": 46
+   },
+   "newN": 156,
+   "reaches": true
+  },
+  {
+   "id": "gonzalestorres",
+   "name": "Angela Gonzales-Torres",
+   "kind": "member-elect",
+   "siteN": 13,
+   "match": "none"
+  },
+  {
+   "id": "gonzalez",
+   "name": "Vicente Gonzalez",
+   "kind": "profile",
+   "siteN": 9,
+   "match": "bioguide",
+   "pulse": {
+    "id": "G000581",
+    "name": "Vicente Gonzalez",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "G000581"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 25,
+   "newWithText": 59,
+   "newWithIssue": 56,
+   "truncated": 0,
+   "bySource": {
+    "statements": 49,
+    "newsletters": 7
+   },
+   "newN": 65,
+   "reaches": true
+  },
+  {
+   "id": "gooden",
+   "name": "Lance Gooden",
+   "kind": "profile",
+   "siteN": 8,
+   "match": "bioguide",
+   "pulse": {
+    "id": "G000589",
+    "name": "Lance Gooden",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "G000589"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 2,
+   "newWithText": 5,
+   "newWithIssue": 5,
+   "truncated": 0,
+   "bySource": {
+    "statements": 5
+   },
+   "newN": 13,
+   "reaches": false
+  },
+  {
+   "id": "goodlander",
+   "name": "Maggie Goodlander",
+   "kind": "profile",
+   "siteN": 8,
+   "match": "bioguide",
+   "pulse": {
+    "id": "G000604",
+    "name": "Maggie Goodlander",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "G000604"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 1,
+   "newWithText": 39,
+   "newWithIssue": 38,
+   "truncated": 0,
+   "bySource": {
+    "statements": 38
+   },
+   "newN": 46,
+   "reaches": true
+  },
+  {
+   "id": "gosar",
+   "name": "Paul A. Gosar",
+   "kind": "profile",
+   "siteN": 8,
+   "match": "bioguide",
+   "pulse": {
+    "id": "G000565",
+    "name": "Paul Gosar",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "G000565"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 33,
+   "newWithText": 121,
+   "newWithIssue": 117,
+   "truncated": 0,
+   "bySource": {
+    "newsletters": 100,
+    "statements": 17
+   },
+   "newN": 125,
+   "reaches": true
+  },
+  {
+   "id": "graves",
+   "name": "Sam Graves",
+   "kind": "profile",
+   "siteN": 12,
+   "match": "bioguide",
+   "pulse": {
+    "id": "G000546",
+    "name": "Sam Graves",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "G000546"
+   ],
+   "pulseRows": 400,
+   "more": false,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 128,
+   "newWithText": 111,
+   "newWithIssue": 101,
+   "truncated": 0,
+   "bySource": {
+    "statements": 39,
+    "newsletters": 62
+   },
+   "newN": 113,
+   "reaches": true
+  },
+  {
+   "id": "gray",
+   "name": "Adam Gray",
+   "kind": "profile",
+   "siteN": 5,
+   "match": "bioguide",
+   "pulse": {
+    "id": "G000605",
+    "name": "Adam Gray",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "G000605"
+   ],
+   "pulseRows": 326,
+   "more": false,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 15,
+   "newWithText": 57,
+   "newWithIssue": 56,
+   "truncated": 0,
+   "bySource": {
+    "statements": 28,
+    "newsletters": 28
+   },
+   "newN": 61,
+   "reaches": true
+  },
+  {
+   "id": "graywy",
+   "name": "Chuck Gray",
+   "kind": "member-elect",
+   "siteN": 0,
+   "match": "none"
+  },
+  {
+   "id": "gruters",
+   "name": "Sydney Gruters",
+   "kind": "member-elect",
+   "siteN": 1,
+   "match": "none"
+  },
+  {
+   "id": "guest",
+   "name": "Michael Guest",
+   "kind": "profile",
+   "siteN": 14,
+   "match": "bioguide",
+   "pulse": {
+    "id": "G000591",
+    "name": "Michael Guest",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "G000591"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 40,
+   "newWithText": 15,
+   "newWithIssue": 15,
+   "truncated": 0,
+   "bySource": {
+    "statements": 11,
+    "newsletters": 4
+   },
+   "newN": 29,
+   "reaches": true
+  },
+  {
+   "id": "gutierrez",
+   "name": "Leticia Gutierrez",
+   "kind": "member-elect",
+   "siteN": 2,
+   "match": "none"
+  },
+  {
+   "id": "hagerty",
+   "name": "Bill Hagerty",
+   "kind": "profile",
+   "siteN": 8,
+   "match": "bioguide",
+   "pulse": {
+    "id": "H000601",
+    "name": "Bill Hagerty",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "H000601"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 10,
+   "newWithText": 38,
+   "newWithIssue": 38,
+   "truncated": 0,
+   "bySource": {
+    "statements": 38
+   },
+   "newN": 46,
+   "reaches": true
+  },
+  {
+   "id": "hamadeh",
+   "name": "Abraham J. Hamadeh",
+   "kind": "profile",
+   "siteN": 5,
+   "match": "bioguide",
+   "pulse": {
+    "id": "H001098",
+    "name": "Abraham Hamadeh",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "H001098"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 9,
+   "newWithText": 31,
+   "newWithIssue": 27,
+   "truncated": 0,
+   "bySource": {
+    "newsletters": 6,
+    "statements": 21
+   },
+   "newN": 32,
+   "reaches": true
+  },
+  {
+   "id": "hamilton",
+   "name": "Adam Hamilton",
+   "kind": "profile",
+   "siteN": 1,
+   "match": "none"
+  },
+  {
+   "id": "harder",
+   "name": "Josh Harder",
+   "kind": "profile",
+   "siteN": 10,
+   "match": "bioguide",
+   "pulse": {
+    "id": "H001090",
+    "name": "Josh Harder",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "H001090"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 16,
+   "newWithText": 85,
+   "newWithIssue": 84,
+   "truncated": 0,
+   "bySource": {
+    "statements": 81,
+    "newsletters": 3
+   },
+   "newN": 94,
+   "reaches": true
+  },
+  {
+   "id": "harrigan",
+   "name": "Pat Harrigan",
+   "kind": "profile",
+   "siteN": 3,
+   "match": "bioguide",
+   "pulse": {
+    "id": "H001101",
+    "name": "Pat Harrigan",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "H001101"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 11,
+   "newWithText": 53,
+   "newWithIssue": 51,
+   "truncated": 0,
+   "bySource": {
+    "statements": 36,
+    "newsletters": 15
+   },
+   "newN": 54,
+   "reaches": true
+  },
+  {
+   "id": "harshbarger",
+   "name": "Diana Harshbarger",
+   "kind": "profile",
+   "siteN": 7,
+   "match": "bioguide",
+   "pulse": {
+    "id": "H001086",
+    "name": "Diana Harshbarger",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "H001086"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 33,
+   "newWithText": 109,
+   "newWithIssue": 103,
+   "truncated": 0,
+   "bySource": {
+    "newsletters": 38,
+    "statements": 65
+   },
+   "newN": 110,
+   "reaches": true
+  },
+  {
+   "id": "harvie",
+   "name": "Bob Harvie",
+   "kind": "member-elect",
+   "siteN": 1,
+   "match": "none"
+  },
+  {
+   "id": "hatcher",
+   "name": "Charlie Hatcher",
+   "kind": "member-elect",
+   "siteN": 2,
+   "match": "none"
+  },
+  {
+   "id": "hawley",
+   "name": "Josh Hawley",
+   "kind": "profile",
+   "siteN": 5,
+   "match": "bioguide",
+   "pulse": {
+    "id": "H001089",
+    "name": "Josh Hawley",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "H001089"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 15,
+   "newWithText": 204,
+   "newWithIssue": 172,
+   "truncated": 0,
+   "bySource": {
+    "statements": 172
+   },
+   "newN": 177,
+   "reaches": true
+  },
+  {
+   "id": "higgins",
+   "name": "Clay Higgins",
+   "kind": "profile",
+   "siteN": 7,
+   "match": "bioguide",
+   "pulse": {
+    "id": "H001077",
+    "name": "Clay Higgins",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "H001077"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 28,
+   "newWithText": 113,
+   "newWithIssue": 97,
+   "truncated": 0,
+   "bySource": {
+    "statements": 82,
+    "newsletters": 15
+   },
+   "newN": 104,
+   "reaches": true
+  },
+  {
+   "id": "himes",
+   "name": "James A. Himes",
+   "kind": "profile",
+   "siteN": 14,
+   "match": "bioguide",
+   "pulse": {
+    "id": "H001047",
+    "name": "Jim Himes",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "H001047"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 42,
+   "newWithText": 94,
+   "newWithIssue": 78,
+   "truncated": 0,
+   "bySource": {
+    "statements": 56,
+    "newsletters": 22
+   },
+   "newN": 92,
+   "reaches": true
+  },
+  {
+   "id": "hines",
+   "name": "Christina Hines",
+   "kind": "profile",
+   "siteN": 1,
+   "match": "none"
+  },
+  {
+   "id": "hoeven",
+   "name": "John Hoeven",
+   "kind": "profile",
+   "siteN": 13,
+   "match": "bioguide",
+   "pulse": {
+    "id": "H001061",
+    "name": "John Hoeven",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "H001061"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 23,
+   "newWithText": 218,
+   "newWithIssue": 204,
+   "truncated": 0,
+   "bySource": {
+    "statements": 204
+   },
+   "newN": 217,
+   "reaches": true
+  },
+  {
+   "id": "horsford",
+   "name": "Steven Horsford",
+   "kind": "profile",
+   "siteN": 13,
+   "match": "bioguide",
+   "pulse": {
+    "id": "H001066",
+    "name": "Steven Horsford",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "H001066"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 4,
+   "newWithText": 21,
+   "newWithIssue": 20,
+   "truncated": 0,
+   "bySource": {
+    "statements": 20
+   },
+   "newN": 33,
+   "reaches": true
+  },
+  {
+   "id": "houchin",
+   "name": "Erin Houchin",
+   "kind": "profile",
+   "siteN": 13,
+   "match": "bioguide",
+   "pulse": {
+    "id": "H001093",
+    "name": "Erin Houchin",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "H001093"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 40,
+   "newWithText": 71,
+   "newWithIssue": 71,
+   "truncated": 0,
+   "bySource": {
+    "statements": 48,
+    "newsletters": 23
+   },
+   "newN": 84,
+   "reaches": true
+  },
+  {
+   "id": "hrogers",
+   "name": "Harold Rogers",
+   "kind": "profile",
+   "siteN": 2,
+   "match": "bioguide",
+   "pulse": {
+    "id": "R000395",
+    "name": "Hal Rogers",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "R000395"
+   ],
+   "pulseRows": 234,
+   "more": false,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 16,
+   "newWithText": 109,
+   "newWithIssue": 102,
+   "truncated": 0,
+   "bySource": {
+    "statements": 100,
+    "newsletters": 2
+   },
+   "newN": 104,
+   "reaches": true
+  },
+  {
+   "id": "hunt",
+   "name": "Wesley Hunt",
+   "kind": "profile",
+   "siteN": 8,
+   "match": "bioguide",
+   "pulse": {
+    "id": "H001095",
+    "name": "Wesley Hunt",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "H001095"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 12,
+   "newWithText": 35,
+   "newWithIssue": 30,
+   "truncated": 0,
+   "bySource": {
+    "newsletters": 22,
+    "statements": 8
+   },
+   "newN": 38,
+   "reaches": true
+  },
+  {
+   "id": "hurd",
+   "name": "Jeff Hurd",
+   "kind": "profile",
+   "siteN": 11,
+   "match": "bioguide",
+   "pulse": {
+    "id": "H001100",
+    "name": "Jeff Hurd",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "H001100"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 24,
+   "newWithText": 40,
+   "newWithIssue": 36,
+   "truncated": 0,
+   "bySource": {
+    "newsletters": 36
+   },
+   "newN": 47,
+   "reaches": true
+  },
+  {
+   "id": "irwin",
+   "name": "Jacqui Irwin",
+   "kind": "profile",
+   "siteN": 1,
+   "match": "name",
+   "pulse": {
+    "id": "e7ad99fd-fda5-4114-af3e-320f5be9be3c",
+    "name": "Jacqui Irwin",
+    "level": "state"
+   },
+   "personValues": 1,
+   "personSample": [
+    "e7ad99fd-fda5-4114-af3e-320f5be9be3c"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 43,
+   "newWithText": 0,
+   "newWithIssue": 0,
+   "truncated": 0,
+   "bySource": {},
+   "newN": 1,
+   "reaches": false
+  },
+  {
+   "id": "issa",
+   "name": "Darrell Issa",
+   "kind": "profile",
+   "siteN": 9,
+   "match": "bioguide",
+   "pulse": {
+    "id": "I000056",
+    "name": "Darrell Issa",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "I000056"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 36,
+   "newWithText": 55,
+   "newWithIssue": 48,
+   "truncated": 0,
+   "bySource": {
+    "statements": 39,
+    "newsletters": 9
+   },
+   "newN": 57,
+   "reaches": true
+  },
+  {
+   "id": "jack",
+   "name": "Brian Jack",
+   "kind": "profile",
+   "siteN": 10,
+   "match": "bioguide",
+   "pulse": {
+    "id": "J000311",
+    "name": "Brian Jack",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "J000311"
+   ],
+   "pulseRows": 275,
+   "more": false,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 76,
+   "newWithText": 36,
+   "newWithIssue": 32,
+   "truncated": 0,
+   "bySource": {
+    "statements": 31,
+    "newsletters": 1
+   },
+   "newN": 42,
+   "reaches": true
+  },
+  {
+   "id": "jackley",
+   "name": "Marty Jackley",
+   "kind": "member-elect",
+   "siteN": 1,
+   "match": "none"
+  },
+  {
+   "id": "jackson",
+   "name": "Troy Jackson",
+   "kind": "profile",
+   "siteN": 10,
+   "match": "none"
+  },
+  {
+   "id": "jacobs",
+   "name": "Sara Jacobs",
+   "kind": "profile",
+   "siteN": 9,
+   "match": "bioguide",
+   "pulse": {
+    "id": "J000305",
+    "name": "Sara Jacobs",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "J000305"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 11,
+   "newWithText": 38,
+   "newWithIssue": 35,
+   "truncated": 0,
+   "bySource": {
+    "statements": 30,
+    "newsletters": 5
+   },
+   "newN": 44,
+   "reaches": true
+  },
+  {
+   "id": "james",
+   "name": "John James",
+   "kind": "profile",
+   "siteN": 13,
+   "match": "bioguide",
+   "pulse": {
+    "id": "J000307",
+    "name": "John James",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "J000307"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 12,
+   "newWithText": 113,
+   "newWithIssue": 104,
+   "truncated": 0,
+   "bySource": {
+    "newsletters": 61,
+    "statements": 43
+   },
+   "newN": 117,
+   "reaches": true
+  },
+  {
+   "id": "jamesia",
+   "name": "Lindsay James",
+   "kind": "profile",
+   "siteN": 9,
+   "match": "name",
+   "pulse": {
+    "id": "2f43be90-4912-41fa-acf3-735e3a9ef557",
+    "name": "Lindsay James",
+    "level": "state"
+   },
+   "personValues": 1,
+   "personSample": [
+    "2f43be90-4912-41fa-acf3-735e3a9ef557"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 0,
+   "newWithText": 0,
+   "newWithIssue": 0,
+   "truncated": 0,
+   "bySource": {},
+   "newN": 9,
+   "reaches": false
+  },
+  {
+   "id": "jcarter",
+   "name": "John R. Carter",
+   "kind": "profile",
+   "siteN": 10,
+   "match": "bioguide",
+   "pulse": {
+    "id": "C001051",
+    "name": "John Carter",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "C001051"
+   ],
+   "pulseRows": 297,
+   "more": false,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 108,
+   "newWithText": 52,
+   "newWithIssue": 36,
+   "truncated": 0,
+   "bySource": {
+    "newsletters": 22,
+    "statements": 14
+   },
+   "newN": 46,
+   "reaches": true
+  },
+  {
+   "id": "jefferson",
+   "name": "Cyril Jefferson",
+   "kind": "member-elect",
+   "siteN": 9,
+   "match": "none"
+  },
+  {
+   "id": "jgarcia",
+   "name": "Jesús G. \"Chuy\" García",
+   "kind": "profile",
+   "siteN": 11,
+   "match": "bioguide",
+   "pulse": {
+    "id": "G000586",
+    "name": "Chuy García",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "G000586"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 50,
+   "newWithText": 97,
+   "newWithIssue": 79,
+   "truncated": 0,
+   "bySource": {
+    "statements": 79
+   },
+   "newN": 90,
+   "reaches": true
+  },
+  {
+   "id": "johnson",
+   "name": "Ron Johnson",
+   "kind": "profile",
+   "siteN": 10,
+   "match": "bioguide",
+   "pulse": {
+    "id": "J000293",
+    "name": "Ron Johnson",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "J000293"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 15,
+   "newWithText": 69,
+   "newWithIssue": 57,
+   "truncated": 0,
+   "bySource": {
+    "newsletters": 13,
+    "statements": 44
+   },
+   "newN": 67,
+   "reaches": true
+  },
+  {
+   "id": "jordan",
+   "name": "Jim Jordan",
+   "kind": "profile",
+   "siteN": 14,
+   "match": "bioguide",
+   "pulse": {
+    "id": "J000289",
+    "name": "Jim Jordan",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "J000289"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 47,
+   "newWithText": 0,
+   "newWithIssue": 0,
+   "truncated": 0,
+   "bySource": {},
+   "newN": 14,
+   "reaches": false
+  },
+  {
+   "id": "justice",
+   "name": "James C. Justice",
+   "kind": "profile",
+   "siteN": 10,
+   "match": "bioguide",
+   "pulse": {
+    "id": "J000312",
+    "name": "Jim Justice",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "J000312"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 14,
+   "newWithText": 78,
+   "newWithIssue": 68,
+   "truncated": 0,
+   "bySource": {
+    "statements": 68
+   },
+   "newN": 78,
+   "reaches": true
+  },
+  {
+   "id": "keating",
+   "name": "William R. Keating",
+   "kind": "profile",
+   "siteN": 2,
+   "match": "bioguide",
+   "pulse": {
+    "id": "K000375",
+    "name": "William Keating",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "K000375"
+   ],
+   "pulseRows": 370,
+   "more": false,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 21,
+   "newWithText": 25,
+   "newWithIssue": 20,
+   "truncated": 0,
+   "bySource": {
+    "statements": 19,
+    "newsletters": 1
+   },
+   "newN": 22,
+   "reaches": true
+  },
+  {
+   "id": "killin",
+   "name": "Jessica Killin",
+   "kind": "member-elect",
+   "siteN": 4,
+   "match": "none"
+  },
+  {
+   "id": "king",
+   "name": "Angus S. King, Jr.",
+   "kind": "profile",
+   "siteN": 8,
+   "match": "bioguide",
+   "pulse": {
+    "id": "K000383",
+    "name": "Angus King Jr.",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "K000383"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 26,
+   "newWithText": 280,
+   "newWithIssue": 275,
+   "truncated": 0,
+   "bySource": {
+    "statements": 262,
+    "newsletters": 13
+   },
+   "newN": 283,
+   "reaches": true
+  },
+  {
+   "id": "kinghinds",
+   "name": "Kimberlyn King-Hinds",
+   "kind": "profile",
+   "siteN": 7,
+   "match": "bioguide",
+   "pulse": {
+    "id": "K000404",
+    "name": "Kimberlyn King-Hinds",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "K000404"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 15,
+   "newWithText": 64,
+   "newWithIssue": 58,
+   "truncated": 0,
+   "bySource": {
+    "newsletters": 38,
+    "statements": 20
+   },
+   "newN": 65,
+   "reaches": true
+  },
+  {
+   "id": "kiros",
+   "name": "Melat Kiros",
+   "kind": "member-elect",
+   "siteN": 9,
+   "match": "none"
+  },
+  {
+   "id": "knickerbocker",
+   "name": "Kristina Knickerbocker",
+   "kind": "member-elect",
+   "siteN": 2,
+   "match": "none"
+  },
+  {
+   "id": "koh",
+   "name": "Dan Koh",
+   "kind": "member-elect",
+   "siteN": 8,
+   "match": "none"
+  },
+  {
+   "id": "krishnamoorthi",
+   "name": "Raja Krishnamoorthi",
+   "kind": "profile",
+   "siteN": 7,
+   "match": "bioguide",
+   "pulse": {
+    "id": "K000391",
+    "name": "Raja Krishnamoorthi",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "K000391"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 19,
+   "newWithText": 78,
+   "newWithIssue": 75,
+   "truncated": 0,
+   "bySource": {
+    "newsletters": 4,
+    "statements": 71
+   },
+   "newN": 82,
+   "reaches": true
+  },
+  {
+   "id": "kustoff",
+   "name": "David Kustoff",
+   "kind": "profile",
+   "siteN": 7,
+   "match": "bioguide",
+   "pulse": {
+    "id": "K000392",
+    "name": "David Kustoff",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "K000392"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 4,
+   "newWithText": 33,
+   "newWithIssue": 31,
+   "truncated": 0,
+   "bySource": {
+    "statements": 16,
+    "newsletters": 15
+   },
+   "newN": 38,
+   "reaches": true
+  },
+  {
+   "id": "lacore",
+   "name": "Nancy Lacore",
+   "kind": "member-elect",
+   "siteN": 3,
+   "match": "none"
+  },
+  {
+   "id": "lahood",
+   "name": "Darin LaHood",
+   "kind": "profile",
+   "siteN": 10,
+   "match": "bioguide",
+   "pulse": {
+    "id": "L000585",
+    "name": "Darin LaHood",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "L000585"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 31,
+   "newWithText": 44,
+   "newWithIssue": 41,
+   "truncated": 0,
+   "bySource": {
+    "statements": 33,
+    "newsletters": 8
+   },
+   "newN": 51,
+   "reaches": true
+  },
+  {
+   "id": "lalota",
+   "name": "Nick LaLota",
+   "kind": "profile",
+   "siteN": 3,
+   "match": "bioguide",
+   "pulse": {
+    "id": "L000598",
+    "name": "Nicolas LaLota",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "L000598"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 8,
+   "newWithText": 7,
+   "newWithIssue": 7,
+   "truncated": 0,
+   "bySource": {
+    "statements": 6,
+    "newsletters": 1
+   },
+   "newN": 10,
+   "reaches": false
+  },
+  {
+   "id": "lamb",
+   "name": "Mark Lamb",
+   "kind": "member-elect",
+   "siteN": 0,
+   "match": "none"
+  },
+  {
+   "id": "lander",
+   "name": "Brad Lander",
+   "kind": "member-elect",
+   "siteN": 0,
+   "match": "none"
+  },
+  {
+   "id": "larsen",
+   "name": "Rick Larsen",
+   "kind": "profile",
+   "siteN": 12,
+   "match": "bioguide",
+   "pulse": {
+    "id": "L000560",
+    "name": "Rick Larsen",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "L000560"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 48,
+   "newWithText": 237,
+   "newWithIssue": 220,
+   "truncated": 0,
+   "bySource": {
+    "statements": 204,
+    "newsletters": 16
+   },
+   "newN": 232,
+   "reaches": true
+  },
+  {
+   "id": "laubacher",
+   "name": "Eileen Laubacher",
+   "kind": "member-elect",
+   "siteN": 6,
+   "match": "none"
+  },
+  {
+   "id": "lawrence",
+   "name": "William Lawrence",
+   "kind": "profile",
+   "siteN": 2,
+   "match": "none"
+  },
+  {
+   "id": "leepa",
+   "name": "Summer L. Lee",
+   "kind": "profile",
+   "siteN": 4,
+   "match": "bioguide",
+   "pulse": {
+    "id": "L000602",
+    "name": "Summer Lee",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "L000602"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 2,
+   "newWithText": 68,
+   "newWithIssue": 67,
+   "truncated": 0,
+   "bySource": {
+    "statements": 55,
+    "newsletters": 12
+   },
+   "newN": 71,
+   "reaches": true
+  },
+  {
+   "id": "leonard",
+   "name": "Don Leonard",
+   "kind": "member-elect",
+   "siteN": 1,
+   "match": "none"
+  },
+  {
+   "id": "lepage",
+   "name": "Paul LePage",
+   "kind": "member-elect",
+   "siteN": 1,
+   "match": "none"
+  },
+  {
+   "id": "letlow",
+   "name": "Julia Letlow",
+   "kind": "profile",
+   "siteN": 5,
+   "match": "bioguide",
+   "pulse": {
+    "id": "L000595",
+    "name": "Julia Letlow",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "L000595"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 6,
+   "newWithText": 40,
+   "newWithIssue": 39,
+   "truncated": 0,
+   "bySource": {
+    "statements": 30,
+    "newsletters": 9
+   },
+   "newN": 44,
+   "reaches": true
+  },
+  {
+   "id": "lieu",
+   "name": "Ted Lieu",
+   "kind": "profile",
+   "siteN": 3,
+   "match": "bioguide",
+   "pulse": {
+    "id": "L000582",
+    "name": "Ted Lieu",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "L000582"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 6,
+   "newWithText": 65,
+   "newWithIssue": 63,
+   "truncated": 0,
+   "bySource": {
+    "statements": 48,
+    "newsletters": 15
+   },
+   "newN": 66,
+   "reaches": true
+  },
+  {
+   "id": "loudermilk",
+   "name": "Barry Loudermilk",
+   "kind": "profile",
+   "siteN": 1,
+   "match": "bioguide",
+   "pulse": {
+    "id": "L000583",
+    "name": "Barry Loudermilk",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "L000583"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 46,
+   "newWithText": 91,
+   "newWithIssue": 86,
+   "truncated": 0,
+   "bySource": {
+    "newsletters": 45,
+    "statements": 41
+   },
+   "newN": 87,
+   "reaches": true
+  },
+  {
+   "id": "luna",
+   "name": "Anna Paulina Luna",
+   "kind": "profile",
+   "siteN": 4,
+   "match": "bioguide",
+   "pulse": {
+    "id": "L000596",
+    "name": "Anna Luna",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "L000596"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 0,
+   "newWithText": 30,
+   "newWithIssue": 27,
+   "truncated": 0,
+   "bySource": {
+    "newsletters": 17,
+    "statements": 10
+   },
+   "newN": 31,
+   "reaches": true
+  },
+  {
+   "id": "luria",
+   "name": "Elaine Luria",
+   "kind": "profile",
+   "siteN": 9,
+   "match": "none"
+  },
+  {
+   "id": "luttrell",
+   "name": "Morgan Luttrell",
+   "kind": "profile",
+   "siteN": 8,
+   "match": "bioguide",
+   "pulse": {
+    "id": "L000603",
+    "name": "Morgan Luttrell",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "L000603"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 21,
+   "newWithText": 56,
+   "newWithIssue": 48,
+   "truncated": 0,
+   "bySource": {
+    "newsletters": 20,
+    "statements": 28
+   },
+   "newN": 56,
+   "reaches": true
+  },
+  {
+   "id": "mace",
+   "name": "Nancy Mace",
+   "kind": "profile",
+   "siteN": 9,
+   "match": "bioguide",
+   "pulse": {
+    "id": "M000194",
+    "name": "Nancy Mace",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "M000194"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 1,
+   "newWithText": 10,
+   "newWithIssue": 9,
+   "truncated": 0,
+   "bySource": {
+    "statements": 8,
+    "newsletters": 1
+   },
+   "newN": 18,
+   "reaches": true
+  },
+  {
+   "id": "maloy",
+   "name": "Celeste Maloy",
+   "kind": "profile",
+   "siteN": 8,
+   "match": "bioguide",
+   "pulse": {
+    "id": "M001228",
+    "name": "Celeste Maloy",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "M001228"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 21,
+   "newWithText": 134,
+   "newWithIssue": 99,
+   "truncated": 0,
+   "bySource": {
+    "newsletters": 71,
+    "statements": 28
+   },
+   "newN": 107,
+   "reaches": true
+  },
+  {
+   "id": "massie",
+   "name": "Thomas Massie",
+   "kind": "profile",
+   "siteN": 11,
+   "match": "bioguide",
+   "pulse": {
+    "id": "M001184",
+    "name": "Thomas Massie",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "M001184"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 18,
+   "newWithText": 3,
+   "newWithIssue": 3,
+   "truncated": 0,
+   "bySource": {
+    "statements": 3
+   },
+   "newN": 14,
+   "reaches": false
+  },
+  {
+   "id": "mcadams",
+   "name": "Ben McAdams",
+   "kind": "profile",
+   "siteN": 7,
+   "match": "none"
+  },
+  {
+   "id": "mccann",
+   "name": "Sean McCann",
+   "kind": "profile",
+   "siteN": 10,
+   "match": "name",
+   "pulse": {
+    "id": "c15f272e-73f2-410c-8afe-1cc91ad3603a",
+    "name": "Sean McCann",
+    "level": "state"
+   },
+   "personValues": 1,
+   "personSample": [
+    "c15f272e-73f2-410c-8afe-1cc91ad3603a"
+   ],
+   "pulseRows": 457,
+   "more": false,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 0,
+   "newWithText": 0,
+   "newWithIssue": 0,
+   "truncated": 0,
+   "bySource": {},
+   "newN": 10,
+   "reaches": false
+  },
+  {
+   "id": "mccaul",
+   "name": "Michael T. McCaul",
+   "kind": "profile",
+   "siteN": 3,
+   "match": "bioguide",
+   "pulse": {
+    "id": "M001157",
+    "name": "Michael McCaul",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "M001157"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 9,
+   "newWithText": 115,
+   "newWithIssue": 108,
+   "truncated": 0,
+   "bySource": {
+    "newsletters": 41,
+    "statements": 67
+   },
+   "newN": 111,
+   "reaches": true
+  },
+  {
+   "id": "mcclain",
+   "name": "Lisa C. McClain",
+   "kind": "profile",
+   "siteN": 5,
+   "match": "bioguide",
+   "pulse": {
+    "id": "M001136",
+    "name": "Lisa McClain",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "M001136"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 18,
+   "newWithText": 9,
+   "newWithIssue": 8,
+   "truncated": 0,
+   "bySource": {
+    "statements": 8
+   },
+   "newN": 13,
+   "reaches": false
+  },
+  {
+   "id": "mcclaindelaney",
+   "name": "April McClain Delaney",
+   "kind": "profile",
+   "siteN": 9,
+   "match": "bioguide",
+   "pulse": {
+    "id": "M001232",
+    "name": "April McClain Delaney",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "M001232"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 0,
+   "newWithText": 43,
+   "newWithIssue": 38,
+   "truncated": 0,
+   "bySource": {
+    "statements": 38
+   },
+   "newN": 47,
+   "reaches": true
+  },
+  {
+   "id": "mccormick",
+   "name": "David McCormick",
+   "kind": "profile",
+   "siteN": 8,
+   "match": "bioguide",
+   "pulse": {
+    "id": "M001243",
+    "name": "Dave McCormick",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "M001243"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 8,
+   "newWithText": 56,
+   "newWithIssue": 54,
+   "truncated": 0,
+   "bySource": {
+    "statements": 33,
+    "newsletters": 21
+   },
+   "newN": 62,
+   "reaches": true
+  },
+  {
+   "id": "mcdonaldrivet",
+   "name": "Kristen McDonald Rivet",
+   "kind": "profile",
+   "siteN": 7,
+   "match": "bioguide",
+   "pulse": {
+    "id": "M001237",
+    "name": "Kristen McDonald Rivet",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "M001237"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 0,
+   "newWithText": 50,
+   "newWithIssue": 45,
+   "truncated": 0,
+   "bySource": {
+    "statements": 37,
+    "newsletters": 8
+   },
+   "newN": 52,
+   "reaches": true
+  },
+  {
+   "id": "mcguire",
+   "name": "John J. McGuire III",
+   "kind": "profile",
+   "siteN": 11,
+   "match": "bioguide",
+   "pulse": {
+    "id": "M001239",
+    "name": "John McGuire",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "M001239"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 2,
+   "newWithText": 18,
+   "newWithIssue": 17,
+   "truncated": 0,
+   "bySource": {
+    "statements": 8,
+    "newsletters": 9
+   },
+   "newN": 28,
+   "reaches": true
+  },
+  {
+   "id": "mcguireca",
+   "name": "Mike McGuire",
+   "kind": "profile",
+   "siteN": 9,
+   "match": "name",
+   "pulse": {
+    "id": "a1394aeb-094a-4fc0-b4d5-005104ceddc0",
+    "name": "Mike McGuire",
+    "level": "state"
+   },
+   "personValues": 1,
+   "personSample": [
+    "a1394aeb-094a-4fc0-b4d5-005104ceddc0"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 24,
+   "newWithText": 0,
+   "newWithIssue": 0,
+   "truncated": 0,
+   "bySource": {},
+   "newN": 9,
+   "reaches": false
+  },
+  {
+   "id": "mciver",
+   "name": "LaMonica McIver",
+   "kind": "profile",
+   "siteN": 12,
+   "match": "bioguide",
+   "pulse": {
+    "id": "M001229",
+    "name": "LaMonica McIver",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "M001229"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 5,
+   "newWithText": 46,
+   "newWithIssue": 43,
+   "truncated": 0,
+   "bySource": {
+    "newsletters": 25,
+    "statements": 18
+   },
+   "newN": 55,
+   "reaches": true
+  },
+  {
+   "id": "mckinney",
+   "name": "Donavan McKinney",
+   "kind": "profile",
+   "siteN": 1,
+   "match": "name",
+   "pulse": {
+    "id": "36e87b55-c5db-4331-8088-8fe1dbc544f9",
+    "name": "Donavan McKinney",
+    "level": "state"
+   },
+   "personValues": 0,
+   "personSample": [],
+   "pulseRows": 0,
+   "more": false,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 0,
+   "newWithText": 0,
+   "newWithIssue": 0,
+   "truncated": 0,
+   "bySource": {},
+   "newN": 1,
+   "reaches": false
+  },
+  {
+   "id": "mckinneywa",
+   "name": "Amanda McKinney",
+   "kind": "member-elect",
+   "siteN": 1,
+   "match": "none"
+  },
+  {
+   "id": "mejia",
+   "name": "Analilia Mejia",
+   "kind": "profile",
+   "siteN": 11,
+   "match": "bioguide",
+   "pulse": {
+    "id": "M001246",
+    "name": "Analilia Mejia",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "M001246"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 12,
+   "newWithText": 15,
+   "newWithIssue": 15,
+   "truncated": 0,
+   "bySource": {
+    "statements": 15
+   },
+   "newN": 26,
+   "reaches": true
+  },
+  {
+   "id": "meng",
+   "name": "Grace Meng",
+   "kind": "profile",
+   "siteN": 7,
+   "match": "bioguide",
+   "pulse": {
+    "id": "M001188",
+    "name": "Grace Meng",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "M001188"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 5,
+   "newWithText": 22,
+   "newWithIssue": 22,
+   "truncated": 0,
+   "bySource": {
+    "statements": 21,
+    "newsletters": 1
+   },
+   "newN": 29,
+   "reaches": true
+  },
+  {
+   "id": "messmer",
+   "name": "Mark B. Messmer",
+   "kind": "profile",
+   "siteN": 7,
+   "match": "bioguide",
+   "pulse": {
+    "id": "M001233",
+    "name": "Mark Messmer",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "M001233"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 17,
+   "newWithText": 26,
+   "newWithIssue": 25,
+   "truncated": 0,
+   "bySource": {
+    "statements": 25
+   },
+   "newN": 32,
+   "reaches": true
+  },
+  {
+   "id": "mfume",
+   "name": "Kweisi Mfume",
+   "kind": "profile",
+   "siteN": 5,
+   "match": "bioguide",
+   "pulse": {
+    "id": "M000687",
+    "name": "Kweisi Mfume",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "M000687"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 26,
+   "newWithText": 114,
+   "newWithIssue": 107,
+   "truncated": 0,
+   "bySource": {
+    "statements": 94,
+    "newsletters": 13
+   },
+   "newN": 112,
+   "reaches": true
+  },
+  {
+   "id": "mgp",
+   "name": "Marie Gluesenkamp Perez",
+   "kind": "profile",
+   "siteN": 13,
+   "match": "bioguide",
+   "pulse": {
+    "id": "G000600",
+    "name": "Marie Gluesenkamp Perez",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "G000600"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 30,
+   "newWithText": 67,
+   "newWithIssue": 60,
+   "truncated": 0,
+   "bySource": {
+    "newsletters": 15,
+    "statements": 45
+   },
+   "newN": 73,
+   "reaches": true
+  },
+  {
+   "id": "miller",
+   "name": "Donna Miller",
+   "kind": "member-elect",
+   "siteN": 3,
+   "match": "none"
+  },
+  {
+   "id": "mills",
+   "name": "Cory Mills",
+   "kind": "profile",
+   "siteN": 13,
+   "match": "bioguide",
+   "pulse": {
+    "id": "M001216",
+    "name": "Cory Mills",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "M001216"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 31,
+   "newWithText": 93,
+   "newWithIssue": 88,
+   "truncated": 0,
+   "bySource": {
+    "newsletters": 80,
+    "statements": 8
+   },
+   "newN": 101,
+   "reaches": true
+  },
+  {
+   "id": "mjohnson",
+   "name": "Mike Johnson",
+   "kind": "profile",
+   "siteN": 5,
+   "match": "bioguide",
+   "pulse": {
+    "id": "J000299",
+    "name": "Mike Johnson",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "J000299"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 0,
+   "newWithText": 46,
+   "newWithIssue": 41,
+   "truncated": 0,
+   "bySource": {
+    "newsletters": 14,
+    "statements": 27
+   },
+   "newN": 46,
+   "reaches": true
+  },
+  {
+   "id": "mkelly",
+   "name": "Mike Kelly",
+   "kind": "profile",
+   "siteN": 8,
+   "match": "bioguide",
+   "pulse": {
+    "id": "K000376",
+    "name": "Mike Kelly",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "K000376"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 8,
+   "newWithText": 151,
+   "newWithIssue": 140,
+   "truncated": 0,
+   "bySource": {
+    "statements": 124,
+    "newsletters": 16
+   },
+   "newN": 148,
+   "reaches": true
+  },
+  {
+   "id": "mmiller",
+   "name": "Mary E. Miller",
+   "kind": "profile",
+   "siteN": 14,
+   "match": "bioguide",
+   "pulse": {
+    "id": "M001211",
+    "name": "Mary Miller",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "M001211"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 6,
+   "newWithText": 7,
+   "newWithIssue": 7,
+   "truncated": 0,
+   "bySource": {
+    "statements": 7
+   },
+   "newN": 21,
+   "reaches": true
+  },
+  {
+   "id": "moolenaar",
+   "name": "John R. Moolenaar",
+   "kind": "profile",
+   "siteN": 2,
+   "match": "bioguide",
+   "pulse": {
+    "id": "M001194",
+    "name": "John Moolenaar",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "M001194"
+   ],
+   "pulseRows": 241,
+   "more": false,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 9,
+   "newWithText": 174,
+   "newWithIssue": 158,
+   "truncated": 0,
+   "bySource": {
+    "statements": 92,
+    "newsletters": 66
+   },
+   "newN": 160,
+   "reaches": true
+  },
+  {
+   "id": "moore",
+   "name": "Barry Moore",
+   "kind": "profile",
+   "siteN": 6,
+   "match": "bioguide",
+   "pulse": {
+    "id": "M001212",
+    "name": "Barry Moore",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "M001212"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 24,
+   "newWithText": 36,
+   "newWithIssue": 33,
+   "truncated": 0,
+   "bySource": {
+    "newsletters": 11,
+    "statements": 22
+   },
+   "newN": 39,
+   "reaches": true
+  },
+  {
+   "id": "moskowitz",
+   "name": "Jared Moskowitz",
+   "kind": "profile",
+   "siteN": 6,
+   "match": "bioguide",
+   "pulse": {
+    "id": "M001217",
+    "name": "Jared Moskowitz",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "M001217"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 15,
+   "newWithText": 30,
+   "newWithIssue": 29,
+   "truncated": 0,
+   "bySource": {
+    "statements": 17,
+    "newsletters": 12
+   },
+   "newN": 35,
+   "reaches": true
+  },
+  {
+   "id": "moss",
+   "name": "Jeremy Moss",
+   "kind": "profile",
+   "siteN": 3,
+   "match": "name",
+   "pulse": {
+    "id": "d1c4631b-145d-4418-8a29-24683b83ae44",
+    "name": "Jeremy Moss",
+    "level": "state"
+   },
+   "personValues": 0,
+   "personSample": [],
+   "pulseRows": 0,
+   "more": false,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 0,
+   "newWithText": 0,
+   "newWithIssue": 0,
+   "truncated": 0,
+   "bySource": {},
+   "newN": 3,
+   "reaches": false
+  },
+  {
+   "id": "moulton",
+   "name": "Seth Moulton",
+   "kind": "profile",
+   "siteN": 11,
+   "match": "bioguide",
+   "pulse": {
+    "id": "M001196",
+    "name": "Seth Moulton",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "M001196"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 11,
+   "newWithText": 149,
+   "newWithIssue": 128,
+   "truncated": 0,
+   "bySource": {
+    "statements": 84,
+    "newsletters": 44
+   },
+   "newN": 139,
+   "reaches": true
+  },
+  {
+   "id": "moylan",
+   "name": "James C. Moylan",
+   "kind": "profile",
+   "siteN": 11,
+   "match": "bioguide",
+   "pulse": {
+    "id": "M001219",
+    "name": "James (Jim) Moylan",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "M001219"
+   ],
+   "pulseRows": 170,
+   "more": false,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 75,
+   "newWithText": 47,
+   "newWithIssue": 41,
+   "truncated": 0,
+   "bySource": {
+    "statements": 38,
+    "newsletters": 3
+   },
+   "newN": 52,
+   "reaches": true
+  },
+  {
+   "id": "mrogers",
+   "name": "Mike Rogers",
+   "kind": "profile",
+   "siteN": 14,
+   "match": "bioguide",
+   "pulse": {
+    "id": "R000575",
+    "name": "Mike Rogers",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "R000575"
+   ],
+   "pulseRows": 425,
+   "more": false,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 167,
+   "newWithText": 33,
+   "newWithIssue": 32,
+   "truncated": 0,
+   "bySource": {
+    "statements": 32
+   },
+   "newN": 46,
+   "reaches": true
+  },
+  {
+   "id": "neal",
+   "name": "Richard E. Neal",
+   "kind": "profile",
+   "siteN": 13,
+   "match": "bioguide",
+   "pulse": {
+    "id": "N000015",
+    "name": "Richard Neal",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "N000015"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 10,
+   "newWithText": 89,
+   "newWithIssue": 84,
+   "truncated": 0,
+   "bySource": {
+    "statements": 84
+   },
+   "newN": 97,
+   "reaches": true
+  },
+  {
+   "id": "nehls",
+   "name": "Troy E. Nehls",
+   "kind": "profile",
+   "siteN": 4,
+   "match": "bioguide",
+   "pulse": {
+    "id": "N000026",
+    "name": "Troy Nehls",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "N000026"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 9,
+   "newWithText": 80,
+   "newWithIssue": 77,
+   "truncated": 0,
+   "bySource": {
+    "newsletters": 40,
+    "statements": 37
+   },
+   "newN": 81,
+   "reaches": true
+  },
+  {
+   "id": "nehlstx",
+   "name": "Trever Nehls",
+   "kind": "member-elect",
+   "siteN": 2,
+   "match": "none"
+  },
+  {
+   "id": "newhouse",
+   "name": "Dan Newhouse",
+   "kind": "profile",
+   "siteN": 5,
+   "match": "bioguide",
+   "pulse": {
+    "id": "N000189",
+    "name": "Dan Newhouse",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "N000189"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 32,
+   "newWithText": 171,
+   "newWithIssue": 156,
+   "truncated": 0,
+   "bySource": {
+    "statements": 112,
+    "newsletters": 44
+   },
+   "newN": 161,
+   "reaches": true
+  },
+  {
+   "id": "nmoran",
+   "name": "Nathaniel Moran",
+   "kind": "profile",
+   "siteN": 9,
+   "match": "bioguide",
+   "pulse": {
+    "id": "M001224",
+    "name": "Nathaniel Moran",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "M001224"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 16,
+   "newWithText": 104,
+   "newWithIssue": 91,
+   "truncated": 0,
+   "bySource": {
+    "newsletters": 51,
+    "statements": 40
+   },
+   "newN": 100,
+   "reaches": true
+  },
+  {
+   "id": "norman",
+   "name": "Ralph Norman",
+   "kind": "profile",
+   "siteN": 7,
+   "match": "bioguide",
+   "pulse": {
+    "id": "N000190",
+    "name": "Ralph Norman",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "N000190"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 23,
+   "newWithText": 56,
+   "newWithIssue": 40,
+   "truncated": 0,
+   "bySource": {
+    "newsletters": 25,
+    "statements": 15
+   },
+   "newN": 47,
+   "reaches": true
+  },
+  {
+   "id": "nwilliams",
+   "name": "Nikema Williams",
+   "kind": "profile",
+   "siteN": 7,
+   "match": "bioguide",
+   "pulse": {
+    "id": "W000788",
+    "name": "Nikema Williams",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "W000788"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 2,
+   "newWithText": 51,
+   "newWithIssue": 51,
+   "truncated": 0,
+   "bySource": {
+    "statements": 44,
+    "newsletters": 7
+   },
+   "newN": 58,
+   "reaches": true
+  },
+  {
+   "id": "obernolte",
+   "name": "Jay Obernolte",
+   "kind": "profile",
+   "siteN": 11,
+   "match": "bioguide",
+   "pulse": {
+    "id": "O000019",
+    "name": "Jay Obernolte",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "O000019"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 9,
+   "newWithText": 73,
+   "newWithIssue": 63,
+   "truncated": 0,
+   "bySource": {
+    "statements": 15,
+    "newsletters": 48
+   },
+   "newN": 74,
+   "reaches": true
+  },
+  {
+   "id": "ocasiocortez",
+   "name": "Alexandria Ocasio-Cortez",
+   "kind": "profile",
+   "siteN": 9,
+   "match": "bioguide",
+   "pulse": {
+    "id": "O000172",
+    "name": "Alexandria Ocasio-Cortez",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "O000172"
+   ],
+   "pulseRows": 430,
+   "more": false,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 10,
+   "newWithText": 121,
+   "newWithIssue": 112,
+   "truncated": 0,
+   "bySource": {
+    "statements": 106,
+    "newsletters": 6
+   },
+   "newN": 121,
+   "reaches": true
+  },
+  {
+   "id": "ogles",
+   "name": "Andrew Ogles",
+   "kind": "profile",
+   "siteN": 4,
+   "match": "bioguide",
+   "pulse": {
+    "id": "O000175",
+    "name": "Andrew Ogles IV",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "O000175"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 2,
+   "newWithText": 15,
+   "newWithIssue": 15,
+   "truncated": 0,
+   "bySource": {
+    "statements": 9,
+    "newsletters": 6
+   },
+   "newN": 19,
+   "reaches": true
+  },
+  {
+   "id": "ojeda",
+   "name": "Richard Ojeda",
+   "kind": "profile",
+   "siteN": 3,
+   "match": "none"
+  },
+  {
+   "id": "padillastout",
+   "name": "Katy Padilla Stout",
+   "kind": "member-elect",
+   "siteN": 2,
+   "match": "none"
+  },
+  {
+   "id": "pan",
+   "name": "Richard Pan",
+   "kind": "profile",
+   "siteN": 1,
+   "match": "none"
+  },
+  {
+   "id": "patronis",
+   "name": "Jimmy Patronis",
+   "kind": "profile",
+   "siteN": 4,
+   "match": "bioguide",
+   "pulse": {
+    "id": "P000622",
+    "name": "Jimmy Patronis",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "P000622"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 3,
+   "newWithText": 9,
+   "newWithIssue": 9,
+   "truncated": 0,
+   "bySource": {
+    "statements": 9
+   },
+   "newN": 13,
+   "reaches": false
+  },
+  {
+   "id": "pettersen",
+   "name": "Brittany Pettersen",
+   "kind": "profile",
+   "siteN": 7,
+   "match": "bioguide",
+   "pulse": {
+    "id": "P000620",
+    "name": "Brittany Pettersen",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "P000620"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 132,
+   "newWithText": 49,
+   "newWithIssue": 44,
+   "truncated": 0,
+   "bySource": {
+    "statements": 23,
+    "newsletters": 21
+   },
+   "newN": 51,
+   "reaches": true
+  },
+  {
+   "id": "pingree",
+   "name": "Chellie Pingree",
+   "kind": "profile",
+   "siteN": 7,
+   "match": "bioguide",
+   "pulse": {
+    "id": "P000597",
+    "name": "Chellie Pingree",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "P000597"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 19,
+   "newWithText": 221,
+   "newWithIssue": 202,
+   "truncated": 0,
+   "bySource": {
+    "statements": 179,
+    "newsletters": 23
+   },
+   "newN": 209,
+   "reaches": true
+  },
+  {
+   "id": "pocan",
+   "name": "Mark Pocan",
+   "kind": "profile",
+   "siteN": 9,
+   "match": "bioguide",
+   "pulse": {
+    "id": "P000607",
+    "name": "Mark Pocan",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "P000607"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 0,
+   "newWithText": 7,
+   "newWithIssue": 6,
+   "truncated": 0,
+   "bySource": {
+    "statements": 6
+   },
+   "newN": 15,
+   "reaches": true
+  },
+  {
+   "id": "pou",
+   "name": "Nellie Pou",
+   "kind": "profile",
+   "siteN": 9,
+   "match": "bioguide",
+   "pulse": {
+    "id": "P000621",
+    "name": "Nellie Pou",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "P000621"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 4,
+   "newWithText": 36,
+   "newWithIssue": 35,
+   "truncated": 0,
+   "bySource": {
+    "statements": 35
+   },
+   "newN": 44,
+   "reaches": true
+  },
+  {
+   "id": "powell",
+   "name": "Denise Powell",
+   "kind": "member-elect",
+   "siteN": 7,
+   "match": "none"
+  },
+  {
+   "id": "pulido",
+   "name": "Bobby Pulido",
+   "kind": "profile",
+   "siteN": 2,
+   "match": "none"
+  },
+  {
+   "id": "quigley",
+   "name": "Mike Quigley",
+   "kind": "profile",
+   "siteN": 14,
+   "match": "bioguide",
+   "pulse": {
+    "id": "Q000023",
+    "name": "Mike Quigley",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "Q000023"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 11,
+   "newWithText": 55,
+   "newWithIssue": 52,
+   "truncated": 0,
+   "bySource": {
+    "newsletters": 32,
+    "statements": 20
+   },
+   "newN": 66,
+   "reaches": true
+  },
+  {
+   "id": "rabb",
+   "name": "Chris Rabb",
+   "kind": "profile",
+   "siteN": 2,
+   "match": "name",
+   "pulse": {
+    "id": "e6a8e555-0d65-4a1f-9673-56ad1e3c7855",
+    "name": "Chris Rabb",
+    "level": "state"
+   },
+   "personValues": 1,
+   "personSample": [
+    "e6a8e555-0d65-4a1f-9673-56ad1e3c7855"
+   ],
+   "pulseRows": 258,
+   "more": false,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 8,
+   "newWithText": 0,
+   "newWithIssue": 0,
+   "truncated": 0,
+   "bySource": {},
+   "newN": 2,
+   "reaches": false
+  },
+  {
+   "id": "radewagen",
+   "name": "Aumua Amata Coleman Radewagen",
+   "kind": "profile",
+   "siteN": 0,
+   "match": "bioguide",
+   "pulse": {
+    "id": "R000600",
+    "name": "Aumua Amata Radewagen",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "R000600"
+   ],
+   "pulseRows": 251,
+   "more": false,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 5,
+   "newWithText": 159,
+   "newWithIssue": 129,
+   "truncated": 0,
+   "bySource": {
+    "statements": 119,
+    "newsletters": 10
+   },
+   "newN": 129,
+   "reaches": true
+  },
+  {
+   "id": "reschenthaler",
+   "name": "Guy Reschenthaler",
+   "kind": "profile",
+   "siteN": 2,
+   "match": "bioguide",
+   "pulse": {
+    "id": "R000610",
+    "name": "Guy Reschenthaler",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "R000610"
+   ],
+   "pulseRows": 351,
+   "more": false,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 15,
+   "newWithText": 107,
+   "newWithIssue": 76,
+   "truncated": 0,
+   "bySource": {
+    "statements": 24,
+    "newsletters": 52
+   },
+   "newN": 78,
+   "reaches": true
+  },
+  {
+   "id": "rgarcia",
+   "name": "Robert Garcia",
+   "kind": "profile",
+   "siteN": 14,
+   "match": "bioguide",
+   "pulse": {
+    "id": "G000598",
+    "name": "Robert Garcia",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "G000598"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 18,
+   "newWithText": 30,
+   "newWithIssue": 27,
+   "truncated": 0,
+   "bySource": {
+    "newsletters": 16,
+    "statements": 11
+   },
+   "newN": 41,
+   "reaches": true
+  },
+  {
+   "id": "riley",
+   "name": "Josh Riley",
+   "kind": "profile",
+   "siteN": 5,
+   "match": "bioguide",
+   "pulse": {
+    "id": "R000622",
+    "name": "Josh Riley",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "R000622"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 4,
+   "newWithText": 45,
+   "newWithIssue": 35,
+   "truncated": 0,
+   "bySource": {
+    "statements": 28,
+    "newsletters": 7
+   },
+   "newN": 40,
+   "reaches": true
+  },
+  {
+   "id": "rjackson",
+   "name": "Ronny Jackson",
+   "kind": "profile",
+   "siteN": 5,
+   "match": "bioguide",
+   "pulse": {
+    "id": "J000304",
+    "name": "Ronny Jackson",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "J000304"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 12,
+   "newWithText": 64,
+   "newWithIssue": 59,
+   "truncated": 0,
+   "bySource": {
+    "statements": 55,
+    "newsletters": 4
+   },
+   "newN": 64,
+   "reaches": true
+  },
+  {
+   "id": "rmoore",
+   "name": "Riley M. Moore",
+   "kind": "profile",
+   "siteN": 10,
+   "match": "bioguide",
+   "pulse": {
+    "id": "M001235",
+    "name": "Riley Moore",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "M001235"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 1,
+   "newWithText": 17,
+   "newWithIssue": 16,
+   "truncated": 0,
+   "bySource": {
+    "statements": 16
+   },
+   "newN": 26,
+   "reaches": true
+  },
+  {
+   "id": "rogersfl",
+   "name": "Austin Rogers",
+   "kind": "member-elect",
+   "siteN": 5,
+   "match": "none"
+  },
+  {
+   "id": "rounds",
+   "name": "Mike Rounds",
+   "kind": "profile",
+   "siteN": 9,
+   "match": "bioguide",
+   "pulse": {
+    "id": "R000605",
+    "name": "Mike Rounds",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "R000605"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 21,
+   "newWithText": 68,
+   "newWithIssue": 56,
+   "truncated": 0,
+   "bySource": {
+    "statements": 31,
+    "newsletters": 25
+   },
+   "newN": 65,
+   "reaches": true
+  },
+  {
+   "id": "rouzer",
+   "name": "David Rouzer",
+   "kind": "profile",
+   "siteN": 8,
+   "match": "bioguide",
+   "pulse": {
+    "id": "R000603",
+    "name": "David Rouzer",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "R000603"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 20,
+   "newWithText": 162,
+   "newWithIssue": 140,
+   "truncated": 0,
+   "bySource": {
+    "newsletters": 85,
+    "statements": 55
+   },
+   "newN": 148,
+   "reaches": true
+  },
+  {
+   "id": "rtorres",
+   "name": "Ritchie Torres",
+   "kind": "profile",
+   "siteN": 8,
+   "match": "bioguide",
+   "pulse": {
+    "id": "T000486",
+    "name": "Ritchie Torres",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "T000486"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 66,
+   "newWithText": 48,
+   "newWithIssue": 40,
+   "truncated": 0,
+   "bySource": {
+    "newsletters": 32,
+    "statements": 8
+   },
+   "newN": 48,
+   "reaches": true
+  },
+  {
+   "id": "ruiz",
+   "name": "Raul Ruiz",
+   "kind": "profile",
+   "siteN": 13,
+   "match": "bioguide",
+   "pulse": {
+    "id": "R000599",
+    "name": "Raul Ruiz",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "R000599"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 18,
+   "newWithText": 83,
+   "newWithIssue": 79,
+   "truncated": 0,
+   "bySource": {
+    "newsletters": 41,
+    "statements": 38
+   },
+   "newN": 92,
+   "reaches": true
+  },
+  {
+   "id": "rulli",
+   "name": "Michael A. Rulli",
+   "kind": "profile",
+   "siteN": 4,
+   "match": "bioguide",
+   "pulse": {
+    "id": "R000619",
+    "name": "Michael Rulli",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "R000619"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 24,
+   "newWithText": 37,
+   "newWithIssue": 36,
+   "truncated": 0,
+   "bySource": {
+    "statements": 19,
+    "newsletters": 17
+   },
+   "newN": 40,
+   "reaches": true
+  },
+  {
+   "id": "rutherford",
+   "name": "John H. Rutherford",
+   "kind": "profile",
+   "siteN": 3,
+   "match": "bioguide",
+   "pulse": {
+    "id": "R000609",
+    "name": "John Rutherford",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "R000609"
+   ],
+   "pulseRows": 499,
+   "more": false,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 38,
+   "newWithText": 112,
+   "newWithIssue": 107,
+   "truncated": 0,
+   "bySource": {
+    "statements": 35,
+    "newsletters": 72
+   },
+   "newN": 110,
+   "reaches": true
+  },
+  {
+   "id": "rutinel",
+   "name": "Manny Rutinel",
+   "kind": "profile",
+   "siteN": 2,
+   "match": "none"
+  },
+  {
+   "id": "ryan",
+   "name": "Patrick Ryan",
+   "kind": "profile",
+   "siteN": 6,
+   "match": "bioguide",
+   "pulse": {
+    "id": "R000579",
+    "name": "Patrick Ryan",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "R000579"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 4,
+   "newWithText": 109,
+   "newWithIssue": 103,
+   "truncated": 0,
+   "bySource": {
+    "statements": 92,
+    "newsletters": 11
+   },
+   "newN": 109,
+   "reaches": true
+  },
+  {
+   "id": "salazar",
+   "name": "Maria Elvira Salazar",
+   "kind": "profile",
+   "siteN": 10,
+   "match": "bioguide",
+   "pulse": {
+    "id": "S000168",
+    "name": "Maria Salazar",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "S000168"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 1,
+   "newWithText": 62,
+   "newWithIssue": 58,
+   "truncated": 0,
+   "bySource": {
+    "newsletters": 14,
+    "statements": 44
+   },
+   "newN": 68,
+   "reaches": true
+  },
+  {
+   "id": "sanchez",
+   "name": "Linda T. Sánchez",
+   "kind": "profile",
+   "siteN": 8,
+   "match": "bioguide",
+   "pulse": {
+    "id": "S001156",
+    "name": "Linda Sánchez",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "S001156"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 7,
+   "newWithText": 83,
+   "newWithIssue": 72,
+   "truncated": 0,
+   "bySource": {
+    "statements": 61,
+    "newsletters": 11
+   },
+   "newN": 80,
+   "reaches": true
+  },
+  {
+   "id": "sbiggs",
+   "name": "Sheri Biggs",
+   "kind": "profile",
+   "siteN": 14,
+   "match": "bioguide",
+   "pulse": {
+    "id": "B001325",
+    "name": "Sheri Biggs",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "B001325"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 30,
+   "newWithText": 21,
+   "newWithIssue": 18,
+   "truncated": 0,
+   "bySource": {
+    "statements": 16,
+    "newsletters": 2
+   },
+   "newN": 32,
+   "reaches": true
+  },
+  {
+   "id": "schakowsky",
+   "name": "Janice D. Schakowsky",
+   "kind": "profile",
+   "siteN": 2,
+   "match": "bioguide",
+   "pulse": {
+    "id": "S001145",
+    "name": "Jan Schakowsky",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "S001145"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 16,
+   "newWithText": 84,
+   "newWithIssue": 81,
+   "truncated": 0,
+   "bySource": {
+    "statements": 72,
+    "newsletters": 9
+   },
+   "newN": 83,
+   "reaches": true
+  },
+  {
+   "id": "scholten",
+   "name": "Hillary J. Scholten",
+   "kind": "profile",
+   "siteN": 10,
+   "match": "bioguide",
+   "pulse": {
+    "id": "S001221",
+    "name": "Hillary Scholten",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "S001221"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 1,
+   "newWithText": 43,
+   "newWithIssue": 42,
+   "truncated": 0,
+   "bySource": {
+    "statements": 27,
+    "newsletters": 15
+   },
+   "newN": 52,
+   "reaches": true
+  },
+  {
+   "id": "schrier",
+   "name": "Kim Schrier",
+   "kind": "profile",
+   "siteN": 13,
+   "match": "bioguide",
+   "pulse": {
+    "id": "S001216",
+    "name": "Kim Schrier",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "S001216"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 8,
+   "newWithText": 58,
+   "newWithIssue": 57,
+   "truncated": 0,
+   "bySource": {
+    "statements": 55,
+    "newsletters": 2
+   },
+   "newN": 70,
+   "reaches": true
+  },
+  {
+   "id": "sessions",
+   "name": "Pete Sessions",
+   "kind": "profile",
+   "siteN": 5,
+   "match": "bioguide",
+   "pulse": {
+    "id": "S000250",
+    "name": "Pete Sessions",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "S000250"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 60,
+   "newWithText": 67,
+   "newWithIssue": 60,
+   "truncated": 0,
+   "bySource": {
+    "statements": 22,
+    "newsletters": 38
+   },
+   "newN": 65,
+   "reaches": true
+  },
+  {
+   "id": "sgarcia",
+   "name": "Sylvia R. Garcia",
+   "kind": "profile",
+   "siteN": 13,
+   "match": "bioguide",
+   "pulse": {
+    "id": "G000587",
+    "name": "Sylvia Garcia",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "G000587"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 11,
+   "newWithText": 9,
+   "newWithIssue": 9,
+   "truncated": 0,
+   "bySource": {
+    "statements": 9
+   },
+   "newN": 22,
+   "reaches": true
+  },
+  {
+   "id": "shah",
+   "name": "Amish Shah",
+   "kind": "profile",
+   "siteN": 2,
+   "match": "none"
+  },
+  {
+   "id": "shaheennh",
+   "name": "Stefany Shaheen",
+   "kind": "member-elect",
+   "siteN": 2,
+   "match": "none"
+  },
+  {
+   "id": "sheehy",
+   "name": "Tim Sheehy",
+   "kind": "profile",
+   "siteN": 7,
+   "match": "bioguide",
+   "pulse": {
+    "id": "S001232",
+    "name": "Tim Sheehy",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "S001232"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 30,
+   "newWithText": 32,
+   "newWithIssue": 31,
+   "truncated": 0,
+   "bySource": {
+    "statements": 31
+   },
+   "newN": 38,
+   "reaches": true
+  },
+  {
+   "id": "shreve",
+   "name": "Jefferson Shreve",
+   "kind": "profile",
+   "siteN": 11,
+   "match": "bioguide",
+   "pulse": {
+    "id": "S001229",
+    "name": "Jefferson Shreve",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "S001229"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 10,
+   "newWithText": 42,
+   "newWithIssue": 37,
+   "truncated": 0,
+   "bySource": {
+    "newsletters": 11,
+    "statements": 26
+   },
+   "newN": 48,
+   "reaches": true
+  },
+  {
+   "id": "slee",
+   "name": "Susie Lee",
+   "kind": "profile",
+   "siteN": 9,
+   "match": "bioguide",
+   "pulse": {
+    "id": "L000590",
+    "name": "Susie Lee",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "L000590"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 3,
+   "newWithText": 42,
+   "newWithIssue": 39,
+   "truncated": 0,
+   "bySource": {
+    "statements": 39
+   },
+   "newN": 48,
+   "reaches": true
+  },
+  {
+   "id": "smithjr",
+   "name": "Raymond Smith Jr.",
+   "kind": "profile",
+   "siteN": 2,
+   "match": "none"
+  },
+  {
+   "id": "smithwa",
+   "name": "Adam Smith",
+   "kind": "profile",
+   "siteN": 5,
+   "match": "bioguide",
+   "pulse": {
+    "id": "S000510",
+    "name": "Adam Smith",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "S000510"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 48,
+   "newWithText": 23,
+   "newWithIssue": 19,
+   "truncated": 0,
+   "bySource": {
+    "statements": 17,
+    "newsletters": 2
+   },
+   "newN": 24,
+   "reaches": true
+  },
+  {
+   "id": "smucker",
+   "name": "Lloyd Smucker",
+   "kind": "profile",
+   "siteN": 10,
+   "match": "bioguide",
+   "pulse": {
+    "id": "S001199",
+    "name": "Lloyd Smucker",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "S001199"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 54,
+   "newWithText": 63,
+   "newWithIssue": 56,
+   "truncated": 0,
+   "bySource": {
+    "statements": 44,
+    "newsletters": 12
+   },
+   "newN": 66,
+   "reaches": true
+  },
+  {
+   "id": "soto",
+   "name": "Darren Soto",
+   "kind": "profile",
+   "siteN": 8,
+   "match": "bioguide",
+   "pulse": {
+    "id": "S001200",
+    "name": "Darren Soto",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "S001200"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 52,
+   "newWithText": 47,
+   "newWithIssue": 46,
+   "truncated": 0,
+   "bySource": {
+    "newsletters": 35,
+    "statements": 11
+   },
+   "newN": 54,
+   "reaches": true
+  },
+  {
+   "id": "speters",
+   "name": "Scott H. Peters",
+   "kind": "profile",
+   "siteN": 11,
+   "match": "bioguide",
+   "pulse": {
+    "id": "P000608",
+    "name": "Scott Peters",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "P000608"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 3,
+   "newWithText": 84,
+   "newWithIssue": 84,
+   "truncated": 0,
+   "bySource": {
+    "newsletters": 34,
+    "statements": 50
+   },
+   "newN": 95,
+   "reaches": true
+  },
+  {
+   "id": "stefanik",
+   "name": "Elise M. Stefanik",
+   "kind": "profile",
+   "siteN": 4,
+   "match": "bioguide",
+   "pulse": {
+    "id": "S001196",
+    "name": "Elise Stefanik",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "S001196"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 32,
+   "newWithText": 159,
+   "newWithIssue": 147,
+   "truncated": 0,
+   "bySource": {
+    "statements": 118,
+    "newsletters": 29
+   },
+   "newN": 151,
+   "reaches": true
+  },
+  {
+   "id": "stelson",
+   "name": "Janelle Stelson",
+   "kind": "profile",
+   "siteN": 9,
+   "match": "none"
+  },
+  {
+   "id": "steube",
+   "name": "W. Gregory Steube",
+   "kind": "profile",
+   "siteN": 10,
+   "match": "bioguide",
+   "pulse": {
+    "id": "S001214",
+    "name": "W. Steube",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "S001214"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 25,
+   "newWithText": 67,
+   "newWithIssue": 64,
+   "truncated": 0,
+   "bySource": {
+    "statements": 51,
+    "newsletters": 13
+   },
+   "newN": 74,
+   "reaches": true
+  },
+  {
+   "id": "stratton",
+   "name": "Juliana Stratton",
+   "kind": "profile",
+   "siteN": 3,
+   "match": "none"
+  },
+  {
+   "id": "strickland",
+   "name": "Marilyn Strickland",
+   "kind": "profile",
+   "siteN": 11,
+   "match": "bioguide",
+   "pulse": {
+    "id": "S001159",
+    "name": "Marilyn Strickland",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "S001159"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 6,
+   "newWithText": 33,
+   "newWithIssue": 30,
+   "truncated": 0,
+   "bySource": {
+    "statements": 24,
+    "newsletters": 6
+   },
+   "newN": 41,
+   "reaches": true
+  },
+  {
+   "id": "strong",
+   "name": "Dale W. Strong",
+   "kind": "profile",
+   "siteN": 11,
+   "match": "bioguide",
+   "pulse": {
+    "id": "S001220",
+    "name": "Dale Strong",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "S001220"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 18,
+   "newWithText": 111,
+   "newWithIssue": 103,
+   "truncated": 0,
+   "bySource": {
+    "statements": 88,
+    "newsletters": 15
+   },
+   "newN": 114,
+   "reaches": true
+  },
+  {
+   "id": "suozzi",
+   "name": "Thomas R. Suozzi",
+   "kind": "profile",
+   "siteN": 12,
+   "match": "bioguide",
+   "pulse": {
+    "id": "S001201",
+    "name": "Thomas Suozzi",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "S001201"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 3,
+   "newWithText": 17,
+   "newWithIssue": 16,
+   "truncated": 0,
+   "bySource": {
+    "statements": 15,
+    "newsletters": 1
+   },
+   "newN": 28,
+   "reaches": true
+  },
+  {
+   "id": "talarico",
+   "name": "James Talarico",
+   "kind": "profile",
+   "siteN": 11,
+   "match": "name",
+   "pulse": {
+    "id": "5e4e2fd2-e8a9-46f3-aab5-ffbc782afa8b",
+    "name": "James Talarico",
+    "level": "state"
+   },
+   "personValues": 1,
+   "personSample": [
+    "5e4e2fd2-e8a9-46f3-aab5-ffbc782afa8b"
+   ],
+   "pulseRows": 347,
+   "more": false,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 0,
+   "newWithText": 0,
+   "newWithIssue": 0,
+   "truncated": 0,
+   "bySource": {},
+   "newN": 11,
+   "reaches": false
+  },
+  {
+   "id": "taylor",
+   "name": "David J. Taylor",
+   "kind": "profile",
+   "siteN": 13,
+   "match": "bioguide",
+   "pulse": {
+    "id": "T000490",
+    "name": "David Taylor",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "T000490"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 80,
+   "newWithText": 31,
+   "newWithIssue": 30,
+   "truncated": 0,
+   "bySource": {
+    "statements": 28,
+    "newsletters": 2
+   },
+   "newN": 43,
+   "reaches": true
+  },
+  {
+   "id": "taylortn",
+   "name": "Brent Taylor",
+   "kind": "profile",
+   "siteN": 7,
+   "match": "name",
+   "pulse": {
+    "id": "d3f48e28-4ee5-4027-9670-0d617ca6048e",
+    "name": "Brent Taylor",
+    "level": "state"
+   },
+   "personValues": 1,
+   "personSample": [
+    "d3f48e28-4ee5-4027-9670-0d617ca6048e"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 0,
+   "newWithText": 0,
+   "newWithIssue": 0,
+   "truncated": 0,
+   "bySource": {},
+   "newN": 7,
+   "reaches": false
+  },
+  {
+   "id": "taylorva",
+   "name": "Shannon Taylor",
+   "kind": "member-elect",
+   "siteN": 9,
+   "match": "none"
+  },
+  {
+   "id": "tedford",
+   "name": "Mark Tedford",
+   "kind": "profile",
+   "siteN": 1,
+   "match": "name (federal)",
+   "pulse": {
+    "id": "T000493",
+    "name": "Mark Tedford",
+    "level": "federal"
+   },
+   "personValues": 0,
+   "personSample": [],
+   "pulseRows": 0,
+   "more": false,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 0,
+   "newWithText": 0,
+   "newWithIssue": 0,
+   "truncated": 0,
+   "bySource": {},
+   "newN": 1,
+   "reaches": false
+  },
+  {
+   "id": "teixeira",
+   "name": "Mark Teixeira",
+   "kind": "member-elect",
+   "siteN": 7,
+   "match": "none"
+  },
+  {
+   "id": "tenney",
+   "name": "Claudia Tenney",
+   "kind": "profile",
+   "siteN": 7,
+   "match": "bioguide",
+   "pulse": {
+    "id": "T000478",
+    "name": "Claudia Tenney",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "T000478"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 8,
+   "newWithText": 63,
+   "newWithIssue": 59,
+   "truncated": 0,
+   "bySource": {
+    "newsletters": 21,
+    "statements": 38
+   },
+   "newN": 66,
+   "reaches": true
+  },
+  {
+   "id": "thanedar",
+   "name": "Shri Thanedar",
+   "kind": "profile",
+   "siteN": 9,
+   "match": "bioguide",
+   "pulse": {
+    "id": "T000488",
+    "name": "Shri Thanedar",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "T000488"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 3,
+   "newWithText": 48,
+   "newWithIssue": 46,
+   "truncated": 0,
+   "bySource": {
+    "newsletters": 31,
+    "statements": 15
+   },
+   "newN": 55,
+   "reaches": true
+  },
+  {
+   "id": "tiffany",
+   "name": "Thomas P. Tiffany",
+   "kind": "profile",
+   "siteN": 3,
+   "match": "bioguide",
+   "pulse": {
+    "id": "T000165",
+    "name": "Thomas Tiffany",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "T000165"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 7,
+   "newWithText": 64,
+   "newWithIssue": 63,
+   "truncated": 0,
+   "bySource": {
+    "statements": 23,
+    "newsletters": 40
+   },
+   "newN": 66,
+   "reaches": true
+  },
+  {
+   "id": "timmons",
+   "name": "William R. Timmons IV",
+   "kind": "profile",
+   "siteN": 8,
+   "match": "bioguide",
+   "pulse": {
+    "id": "T000480",
+    "name": "William Timmons",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "T000480"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 27,
+   "newWithText": 24,
+   "newWithIssue": 23,
+   "truncated": 0,
+   "bySource": {
+    "newsletters": 12,
+    "statements": 11
+   },
+   "newN": 31,
+   "reaches": true
+  },
+  {
+   "id": "tkelly",
+   "name": "Trent Kelly",
+   "kind": "profile",
+   "siteN": 5,
+   "match": "bioguide",
+   "pulse": {
+    "id": "K000388",
+    "name": "Trent Kelly",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "K000388"
+   ],
+   "pulseRows": 271,
+   "more": false,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 21,
+   "newWithText": 81,
+   "newWithIssue": 79,
+   "truncated": 0,
+   "bySource": {
+    "newsletters": 41,
+    "statements": 38
+   },
+   "newN": 84,
+   "reaches": true
+  },
+  {
+   "id": "toth",
+   "name": "Steve Toth",
+   "kind": "profile",
+   "siteN": 1,
+   "match": "name",
+   "pulse": {
+    "id": "6c80914d-b07b-4d27-95e2-0e5aa2b0c7d9",
+    "name": "Steve Toth",
+    "level": "state"
+   },
+   "personValues": 1,
+   "personSample": [
+    "6c80914d-b07b-4d27-95e2-0e5aa2b0c7d9"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 0,
+   "newWithText": 0,
+   "newWithIssue": 0,
+   "truncated": 0,
+   "bySource": {},
+   "newN": 1,
+   "reaches": false
+  },
+  {
+   "id": "trahan",
+   "name": "Lori Trahan",
+   "kind": "profile",
+   "siteN": 7,
+   "match": "bioguide",
+   "pulse": {
+    "id": "T000482",
+    "name": "Lori Trahan",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "T000482"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 7,
+   "newWithText": 83,
+   "newWithIssue": 76,
+   "truncated": 0,
+   "bySource": {
+    "statements": 57,
+    "newsletters": 19
+   },
+   "newN": 83,
+   "reaches": true
+  },
+  {
+   "id": "tronegarriott",
+   "name": "Sarah Trone Garriott",
+   "kind": "profile",
+   "siteN": 7,
+   "match": "none"
+  },
+  {
+   "id": "tscott",
+   "name": "Tim Scott",
+   "kind": "profile",
+   "siteN": 13,
+   "match": "bioguide",
+   "pulse": {
+    "id": "S001184",
+    "name": "Tim Scott",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "S001184"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 14,
+   "newWithText": 65,
+   "newWithIssue": 53,
+   "truncated": 0,
+   "bySource": {
+    "statements": 45,
+    "newsletters": 8
+   },
+   "newN": 66,
+   "reaches": true
+  },
+  {
+   "id": "turek",
+   "name": "Josh Turek",
+   "kind": "profile",
+   "siteN": 1,
+   "match": "name",
+   "pulse": {
+    "id": "c9679bfc-5a21-405a-bae1-e2de9a85baf8",
+    "name": "Josh Turek",
+    "level": "state"
+   },
+   "personValues": 1,
+   "personSample": [
+    "c9679bfc-5a21-405a-bae1-e2de9a85baf8"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 0,
+   "newWithText": 0,
+   "newWithIssue": 0,
+   "truncated": 0,
+   "bySource": {},
+   "newN": 1,
+   "reaches": false
+  },
+  {
+   "id": "underwood",
+   "name": "Lauren Underwood",
+   "kind": "profile",
+   "siteN": 8,
+   "match": "bioguide",
+   "pulse": {
+    "id": "U000040",
+    "name": "Lauren Underwood",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "U000040"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 13,
+   "newWithText": 57,
+   "newWithIssue": 53,
+   "truncated": 0,
+   "bySource": {
+    "statements": 48,
+    "newsletters": 5
+   },
+   "newN": 61,
+   "reaches": true
+  },
+  {
+   "id": "vanduyne",
+   "name": "Beth Van Duyne",
+   "kind": "profile",
+   "siteN": 13,
+   "match": "bioguide",
+   "pulse": {
+    "id": "V000134",
+    "name": "Beth Van Duyne",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "V000134"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 61,
+   "newWithText": 3,
+   "newWithIssue": 3,
+   "truncated": 0,
+   "bySource": {
+    "statements": 3
+   },
+   "newN": 16,
+   "reaches": true
+  },
+  {
+   "id": "vargas",
+   "name": "Juan Vargas",
+   "kind": "profile",
+   "siteN": 10,
+   "match": "bioguide",
+   "pulse": {
+    "id": "V000130",
+    "name": "Juan Vargas",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "V000130"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 23,
+   "newWithText": 72,
+   "newWithIssue": 68,
+   "truncated": 0,
+   "bySource": {
+    "statements": 48,
+    "newsletters": 20
+   },
+   "newN": 78,
+   "reaches": true
+  },
+  {
+   "id": "veasey",
+   "name": "Marc A. Veasey",
+   "kind": "profile",
+   "siteN": 5,
+   "match": "bioguide",
+   "pulse": {
+    "id": "V000131",
+    "name": "Marc Veasey",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "V000131"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 48,
+   "newWithText": 68,
+   "newWithIssue": 59,
+   "truncated": 0,
+   "bySource": {
+    "statements": 58,
+    "newsletters": 1
+   },
+   "newN": 64,
+   "reaches": true
+  },
+  {
+   "id": "vonwilpert",
+   "name": "Marni von Wilpert",
+   "kind": "member-elect",
+   "siteN": 4,
+   "match": "none"
+  },
+  {
+   "id": "wahab",
+   "name": "Aisha Wahab",
+   "kind": "profile",
+   "siteN": 1,
+   "match": "bioguide",
+   "pulse": {
+    "id": "W000832",
+    "name": "Aisha Wahab",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "W000832"
+   ],
+   "pulseRows": 3,
+   "more": false,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 0,
+   "newWithText": 3,
+   "newWithIssue": 0,
+   "truncated": 0,
+   "bySource": {},
+   "newN": 1,
+   "reaches": false
+  },
+  {
+   "id": "watsoncoleman",
+   "name": "Bonnie Watson Coleman",
+   "kind": "profile",
+   "siteN": 11,
+   "match": "bioguide",
+   "pulse": {
+    "id": "W000822",
+    "name": "Bonnie Watson Coleman",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "W000822"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 13,
+   "newWithText": 89,
+   "newWithIssue": 81,
+   "truncated": 0,
+   "bySource": {
+    "statements": 79,
+    "newsletters": 2
+   },
+   "newN": 92,
+   "reaches": true
+  },
+  {
+   "id": "weber",
+   "name": "Randy K. Weber, Sr.",
+   "kind": "profile",
+   "siteN": 14,
+   "match": "bioguide",
+   "pulse": {
+    "id": "W000814",
+    "name": "Randy Weber Sr.",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "W000814"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 14,
+   "newWithText": 89,
+   "newWithIssue": 71,
+   "truncated": 0,
+   "bySource": {
+    "newsletters": 46,
+    "statements": 25
+   },
+   "newN": 85,
+   "reaches": true
+  },
+  {
+   "id": "webster",
+   "name": "Daniel Webster",
+   "kind": "profile",
+   "siteN": 3,
+   "match": "bioguide",
+   "pulse": {
+    "id": "W000806",
+    "name": "Daniel Webster",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "W000806"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 24,
+   "newWithText": 149,
+   "newWithIssue": 139,
+   "truncated": 0,
+   "bySource": {
+    "statements": 71,
+    "newsletters": 68
+   },
+   "newN": 142,
+   "reaches": true
+  },
+  {
+   "id": "wellman",
+   "name": "Fred Wellman",
+   "kind": "member-elect",
+   "siteN": 2,
+   "match": "none"
+  },
+  {
+   "id": "whitesides",
+   "name": "George Whitesides",
+   "kind": "profile",
+   "siteN": 12,
+   "match": "bioguide",
+   "pulse": {
+    "id": "W000830",
+    "name": "George Whitesides",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "W000830"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 6,
+   "newWithText": 44,
+   "newWithIssue": 43,
+   "truncated": 0,
+   "bySource": {
+    "statements": 43
+   },
+   "newN": 55,
+   "reaches": true
+  },
+  {
+   "id": "wied",
+   "name": "Tony Wied",
+   "kind": "profile",
+   "siteN": 6,
+   "match": "bioguide",
+   "pulse": {
+    "id": "W000829",
+    "name": "Tony Wied",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "W000829"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 31,
+   "newWithText": 39,
+   "newWithIssue": 36,
+   "truncated": 0,
+   "bySource": {
+    "statements": 19,
+    "newsletters": 17
+   },
+   "newN": 42,
+   "reaches": true
+  },
+  {
+   "id": "womack",
+   "name": "Steve Womack",
+   "kind": "profile",
+   "siteN": 5,
+   "match": "bioguide",
+   "pulse": {
+    "id": "W000809",
+    "name": "Steve Womack",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "W000809"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 6,
+   "newWithText": 73,
+   "newWithIssue": 56,
+   "truncated": 0,
+   "bySource": {
+    "statements": 42,
+    "newsletters": 14
+   },
+   "newN": 61,
+   "reaches": true
+  },
+  {
+   "id": "womacknc",
+   "name": "LaKesha Womack",
+   "kind": "member-elect",
+   "siteN": 3,
+   "match": "none"
+  },
+  {
+   "id": "yakym",
+   "name": "Rudy Yakym III",
+   "kind": "profile",
+   "siteN": 8,
+   "match": "bioguide",
+   "pulse": {
+    "id": "Y000067",
+    "name": "Rudy Yakym",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "Y000067"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 8,
+   "newWithText": 58,
+   "newWithIssue": 54,
+   "truncated": 0,
+   "bySource": {
+    "newsletters": 27,
+    "statements": 27
+   },
+   "newN": 62,
+   "reaches": true
+  },
+  {
+   "id": "zinke",
+   "name": "Ryan K. Zinke",
+   "kind": "profile",
+   "siteN": 2,
+   "match": "bioguide",
+   "pulse": {
+    "id": "Z000018",
+    "name": "Ryan Zinke",
+    "level": "federal"
+   },
+   "personValues": 1,
+   "personSample": [
+    "Z000018"
+   ],
+   "pulseRows": 500,
+   "more": true,
+   "otherNames": 0,
+   "futureDated": 0,
+   "alreadyRead": 18,
+   "newWithText": 81,
+   "newWithIssue": 75,
+   "truncated": 0,
+   "bySource": {
+    "statements": 54,
+    "newsletters": 21
+   },
+   "newN": 77,
+   "reaches": true
+  }
+ ],
+ "summary": {
+  "waiting": 310,
+  "matchedByBioguide": 217,
+  "matchedByName": 15,
+  "ambiguous": 0,
+  "notInPulse": 77,
+  "withNewStatements": 215,
+  "wouldReach15": 207,
+  "otherNameRows": 0
+ }
+}

@@ -34,13 +34,13 @@ test('routed gifts from a partial search are a floor: "at least", and "so far" o
   const part=(complete,earmarks)=>unbought(person,{...disclosure,pacRows:rows,earmarks,earmarksComplete:complete}).parts.find(p=>p.key==='earmarks');
   const p=part(false,[]);assert.equal(p.floor,true);assert.match(p.note,/^At least \$0 in gifts routed through groups found so far: not every group has been searched, so the penalty can only grow/);
   const c=part(true,[{group:'x',amount:50000}]);assert.equal(c.floor,false);assert.equal(c.points,-1);assert.match(c.note,/^\$50,000 .*every group the FEC shows/);
-  assert.match(app,/\$\{p\.floor\?' <small>so far<\/small>':''\}/);
+  assert.match(app,/\$\{p\.floor\?` <small>\$\{esc\(p\.floorText\|\|'so far'\)\}<\/small>`:''\}/);
 });
 
 test('Working Families First on the page: a provisional number with no letter, on the score card and the tiles',()=>{
-  assert.ok(app.includes('if(pv)return `${head}<div class="st2-gc-pct st2-prov"><b>${num1(pv.pct)}</b><span>%</span></div><div class="st2-gc-label">Provisional, no grade yet</div>'),'the grade card: the number, no letter');
+  assert.ok(app.includes('if(pv)return `${head}<div class="st2-gc-pct st2-prov"><b>${num1(pv.pct)}</b><span>%</span></div><div class="st2-gc-label">${provQ(\'Provisional, no grade yet\',provisionalExplain(key,pv))}</div>'),'the grade card: the number, no letter');
   assert.ok(app.includes("${g?`<b class=\"st2-letter gr-${g}\">${gradeMark(res.pct)}</b>`:'<b class=\"st2-letter none\">—</b>'}"));
-  assert.match(app,/pv\?`<b class="hc-prov">Provisional<\/b><span>\$\{pct1\(pv\.pct\)\}<\/span>`/);
+  assert.ok(app.includes("pv?`${provQ('Provisional',provisionalExplain(k,pv),{tag:'b',cls:'hc-prov'})}<span>${pct1(pv.pct)}</span>`"),'the tile: Provisional, with its reason on hover, tap and focus');
   // The rankings and the Scores lists read pct, which a provisional result doesn't have.
   assert.match(app,/peoplefirst:x\.peoplefirst\.pct\}/);
   // A provisional Working Families First isn't news.

@@ -2,7 +2,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import {districtOf,newMembers,electionBox,districtSection,nameFits,outOf,campOf} from '../scripts/build-members-elect.mjs';
+import {districtOf,newMembers,electionBox,districtSection,nameFits,outOf,campOf,keepUnlisted} from '../scripts/build-members-elect.mjs';
 const read=f=>JSON.parse(fs.readFileSync(new URL(`../${f}`,import.meta.url),'utf8'));
 const E=read('public/members-elect.json'),D=read('public/research.json'),house=read('public/house.json').members,senate=read('public/senate.json').senators;
 const app=fs.readFileSync(new URL('../public/app.js',import.meta.url),'utf8');
@@ -62,4 +62,13 @@ test('the page shows them: basic profiles and the House page list',()=>{
   assert.match(app,/function electBlock\(\)/);assert.match(app,/HOUSE · MEMBER-ELECT/);
   assert.ok(app.indexOf('${electBlock()}')>app.indexOf('function renderHouse('),'on the House page');
   assert.match(fs.readFileSync(new URL('../public/boot.js',import.meta.url),'utf8'),/members-elect\.json/);
+});
+
+test('a member-elect whose row drops off Wikipedia\'s list is kept, unless their race is now skipped or profiled (Tedford, Dec. 10, 2026)',()=>{
+  const ted={id:'tedford',name:'Mark Tedford',seat:'OK-1',race:'H-OK-01'},rabb={id:'rabb',name:'Chris Rabb',seat:'PA-3',race:'H-PA-03'};
+  const previous=[ted,rabb],previousRaces=[{id:'H-OK-01',district:'OK-01'},{id:'H-PA-03',district:'PA-03'}];
+  const rows=[{district:'PA-03',first:'Chris',last:'Rabb'}];
+  assert.deepEqual(keepUnlisted({previous,previousRaces,rows}),{members:[ted],races:[previousRaces[0]]},'Rabb is rebuilt from the list; Tedford is kept');
+  assert.deepEqual(keepUnlisted({previous,previousRaces,rows,skip:{'OK-01':'Recount'}}).members,[],'a race put back on the skip list');
+  assert.deepEqual(keepUnlisted({previous,previousRaces,rows,profiled:new Map([['OK-01',{covered:true}]])}).members,[],'a race the site now profiles');
 });

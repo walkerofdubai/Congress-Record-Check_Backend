@@ -2,10 +2,10 @@
  "about": "The state legislature bills this person sponsored or cosponsored, with their votes on them, from Open States and LegiScan as the local refresh collected them, and (with --legiscan, since Dec. 2, 2026) the other bills on the issue questions they voted on (role null), with the votes that decided them. Written by npm run state:export (scripts/export-state-records.mjs); matched to the alignment questions with npm run state:acts.",
  "person": "tedford",
  "name": "Mark Tedford",
- "built": "2026-12-03",
+ "built": "2026-12-11",
  "counts": {
-  "bills": 568,
-  "votes": 531
+  "bills": 574,
+  "votes": 537
  },
  "bills": [
   {
@@ -8242,6 +8242,86 @@
   },
   {
    "state": "OK",
+   "session": "2023 First Special Session",
+   "year": "2023",
+   "identifier": "SB 12",
+   "title": "Mental health; creating the Mental Health Transport Revolving Fund; modifying procedures and requirements for transport of persons requiring treatment. Effective date.",
+   "role": null,
+   "date": "2023-05-26",
+   "url": "http://www.oklegislature.gov/BillInfo.aspx?Bill=sb12&Session=231X",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2023-05-26",
+     "motion": "House: THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "OK-SB12-2023"
+  },
+  {
+   "state": "OK",
+   "session": "2023 First Special Session",
+   "year": "2023",
+   "identifier": "SB 16",
+   "title": "Paid leave for employees; providing certain state employees to receive paid maternity leave; providing protections for certain employees. Effective date.",
+   "role": null,
+   "date": "2023-05-26",
+   "url": "http://www.oklegislature.gov/BillInfo.aspx?Bill=sb16&Session=231X",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2023-05-26",
+     "motion": "House: THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "OK-SB16-2023"
+  },
+  {
+   "state": "OK",
+   "session": "2023 First Special Session",
+   "year": "2023",
+   "identifier": "SB 18",
+   "title": "Medical marijuana; modifying the Oklahoma Medical Marijuana Authority Revolving Fund: limiting funding source; creating the Medical Marijuana Tax Fund. Effective date. Emergency.",
+   "role": null,
+   "date": "2023-05-26",
+   "url": "http://www.oklegislature.gov/BillInfo.aspx?Bill=sb18&Session=231X",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2023-05-26",
+     "motion": "House: THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "OK-SB18-2023"
+  },
+  {
+   "state": "OK",
+   "session": "2023 First Special Session",
+   "year": "2023",
+   "identifier": "SB 23",
+   "title": "Ambulance Service Provider Access Payment Program; relating to supplemental Medicaid reimbursement for ground emergency transportation; deleting certain requirement for reimbursement. Emergency.",
+   "role": null,
+   "date": "2023-05-26",
+   "url": "http://www.oklegislature.gov/BillInfo.aspx?Bill=sb23&Session=231X",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2023-05-26",
+     "motion": "House: THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "OK-SB23-2023"
+  },
+  {
+   "state": "OK",
    "session": "2024 Regular Session",
    "year": "2024",
    "identifier": "SB 711",
@@ -8343,6 +8423,46 @@
     }
    ],
    "key": "OK-SB712-2024"
+  },
+  {
+   "state": "OK",
+   "session": "2023 First Special Session",
+   "year": "2023",
+   "identifier": "HB 1009",
+   "title": "Legacy Capital Financing Fund; Historical society facilities; debt authorization; repealer; effective date; emergency.",
+   "role": null,
+   "date": "2023-05-24",
+   "url": "http://www.oklegislature.gov/BillInfo.aspx?Bill=hb1009&Session=231X",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2023-05-24",
+     "motion": "House: THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "OK-HB1009-2023"
+  },
+  {
+   "state": "OK",
+   "session": "2023 First Special Session",
+   "year": "2023",
+   "identifier": "HB 1032",
+   "title": "Legacy Capital Financing Fund; authorizing certain amount for certain purpose benefiting the Council on Law Enforcement Education and Training.",
+   "role": null,
+   "date": "2023-05-24",
+   "url": "http://www.oklegislature.gov/BillInfo.aspx?Bill=hb1032&Session=231X",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2023-05-24",
+     "motion": "House: THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "OK-HB1032-2023"
   },
   {
    "state": "OK",

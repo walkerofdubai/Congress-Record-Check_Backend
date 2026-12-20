@@ -1,0 +1,6104 @@
+{
+ "about": "The state legislature bills this person sponsored or cosponsored, with their votes on them, from Open States and LegiScan as the local refresh collected them, and (with --legiscan, since Dec. 2, 2026) the other bills on the issue questions they voted on (role null), with the votes that decided them. Written by npm run state:export (scripts/export-state-records.mjs); matched to the alignment questions with npm run state:acts.",
+ "person": "burlison",
+ "name": "Eric Burlison",
+ "built": "2026-12-17",
+ "counts": {
+  "bills": 381,
+  "votes": 171
+ },
+ "bills": [
+  {
+   "state": "MO",
+   "session": "2022",
+   "year": "2022",
+   "identifier": "SB 820",
+   "title": "Modifies provisions relating to utilities",
+   "role": "sponsor",
+   "date": "2022-06-29",
+   "url": "https://openstates.org/mo/bills/2022/SB820/",
+   "source": "Open States",
+   "votes": [],
+   "key": "MO-SB820-2022"
+  },
+  {
+   "state": "MO",
+   "session": "2022",
+   "year": "2022",
+   "identifier": "SB 1040",
+   "title": "Creates procedures for the appointment of commissioners to a convention called under Article V of the U.S. Constitution",
+   "role": "sponsor",
+   "date": "2022-05-13",
+   "url": "https://openstates.org/mo/bills/2022/SB1040/",
+   "source": "Open States",
+   "votes": [],
+   "key": "MO-SB1040-2022"
+  },
+  {
+   "state": "MO",
+   "session": "2022",
+   "year": "2022",
+   "identifier": "SB 667",
+   "title": "Modifies provisions relating to public funding of abortion facilities and affiliates and provisions relating to MO HealthNet providers",
+   "role": "sponsor",
+   "date": "2022-05-13",
+   "url": "https://openstates.org/mo/bills/2022/SB667/",
+   "source": "Open States",
+   "votes": [],
+   "key": "MO-SB667-2022"
+  },
+  {
+   "state": "MO",
+   "session": "2022",
+   "year": "2022",
+   "identifier": "SB 918",
+   "title": "Modifies provisions relating to environmental regulation",
+   "role": "sponsor",
+   "date": "2022-05-13",
+   "url": "https://openstates.org/mo/bills/2022/SB918/",
+   "source": "Open States",
+   "votes": [],
+   "key": "MO-SB918-2022"
+  },
+  {
+   "state": "MO",
+   "session": "2022",
+   "year": "2022",
+   "identifier": "SB 968",
+   "title": "Modifies provisions relating to business entities",
+   "role": "sponsor",
+   "date": "2022-05-13",
+   "url": "https://openstates.org/mo/bills/2022/SB968/",
+   "source": "Open States",
+   "votes": [],
+   "key": "MO-SB968-2022"
+  },
+  {
+   "state": "MO",
+   "session": "2022 Regular Session",
+   "year": "2022",
+   "identifier": "HB 1738",
+   "title": "Modifies the name of a current memorial highway designation to add the honoree's law enforcement rank",
+   "role": null,
+   "date": "2022-05-11",
+   "url": "https://www.house.mo.gov/Bill.aspx?bill=HB1738&year=2022&code=R",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2022-05-11",
+     "motion": "Senate: Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-HB1738-2022"
+  },
+  {
+   "state": "MO",
+   "session": "2022 Regular Session",
+   "year": "2022",
+   "identifier": "HB 2331",
+   "title": "Repeals provisions relating to certain health and licensing requirements",
+   "role": null,
+   "date": "2022-05-11",
+   "url": "https://www.house.mo.gov/Bill.aspx?bill=HB2331&year=2022&code=R",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2022-05-11",
+     "motion": "Senate: Third Reading",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-HB2331-2022"
+  },
+  {
+   "state": "MO",
+   "session": "2022 Regular Session",
+   "year": "2022",
+   "identifier": "HB 2365",
+   "title": "Makes the early learning quality assurance report program permanent",
+   "role": null,
+   "date": "2022-05-11",
+   "url": "https://www.house.mo.gov/Bill.aspx?bill=HB2365&year=2022&code=R",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2022-05-11",
+     "motion": "Senate: Third Reading",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-HB2365-2022"
+  },
+  {
+   "state": "MO",
+   "session": "2022",
+   "year": "2022",
+   "identifier": "SCR 25",
+   "title": "Applies to Congress for the calling of an Article V convention of the states to propose an amendment to the United States Constitution regarding term limits for members of Congress",
+   "role": "sponsor",
+   "date": "2022-05-10",
+   "url": "https://openstates.org/mo/bills/2022/SCR25/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2022-04-14",
+     "motion": "Senate: Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-SCR25-2022"
+  },
+  {
+   "state": "MO",
+   "session": "2022 Regular Session",
+   "year": "2022",
+   "identifier": "HB 1878",
+   "title": "Modifies provisions for voter identification",
+   "role": null,
+   "date": "2022-05-09",
+   "url": "https://www.house.mo.gov/Bill.aspx?bill=HB1878&year=2022&code=R",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2022-05-09",
+     "motion": "Senate: Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-HB1878-2022"
+  },
+  {
+   "state": "MO",
+   "session": "2022 Regular Session",
+   "year": "2022",
+   "identifier": "HB 2005",
+   "title": "Modifies provisions for eminent domain for utility purposes",
+   "role": null,
+   "date": "2022-05-04",
+   "url": "https://www.house.mo.gov/Bill.aspx?bill=HB2005&year=2022&code=R",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2022-05-04",
+     "motion": "Senate: Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-HB2005-2022"
+  },
+  {
+   "state": "MO",
+   "session": "2022 Regular Session",
+   "year": "2022",
+   "identifier": "HB 1552",
+   "title": "Changes provisions related to funding for charter schools",
+   "role": null,
+   "date": "2022-04-20",
+   "url": "https://www.house.mo.gov/Bill.aspx?bill=HB1552&year=2022&code=R",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2022-04-20",
+     "motion": "Senate: Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-HB1552-2022"
+  },
+  {
+   "state": "MO",
+   "session": "2022",
+   "year": "2022",
+   "identifier": "SB 1100",
+   "title": "Repeals statutes relating to certain duties of the Department of Health and Senior Services",
+   "role": "sponsor",
+   "date": "2022-04-20",
+   "url": "https://openstates.org/mo/bills/2022/SB1100/",
+   "source": "Open States",
+   "votes": [],
+   "key": "MO-SB1100-2022"
+  },
+  {
+   "state": "MO",
+   "session": "2022 Regular Session",
+   "year": "2022",
+   "identifier": "SB 683",
+   "title": "Modifies provisions relating to child care",
+   "role": null,
+   "date": "2022-04-20",
+   "url": "https://www.senate.mo.gov/22info/BTS_Web/Bill.aspx?SessionType=R&BillID=71259860",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2022-04-20",
+     "motion": "Senate: Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-SB683-2022"
+  },
+  {
+   "state": "MO",
+   "session": "2022",
+   "year": "2022",
+   "identifier": "SB 1073",
+   "title": "Creates provisions relating to the electric grid",
+   "role": "sponsor",
+   "date": "2022-04-06",
+   "url": "https://openstates.org/mo/bills/2022/SB1073/",
+   "source": "Open States",
+   "votes": [],
+   "key": "MO-SB1073-2022"
+  },
+  {
+   "state": "MO",
+   "session": "2022",
+   "year": "2022",
+   "identifier": "SB 645",
+   "title": "Modifies and creates provisions regarding the use of certain training, instructional, and curricular materials in public schools and charter schools",
+   "role": "cosponsor",
+   "date": "2022-04-06",
+   "url": "https://openstates.org/mo/bills/2022/SB645/",
+   "source": "Open States",
+   "votes": [],
+   "key": "MO-SB645-2022"
+  },
+  {
+   "state": "MO",
+   "session": "2022",
+   "year": "2022",
+   "identifier": "SB 753",
+   "title": "Establishes the \"Born-Alive Abortion Survivors Protection Act\"",
+   "role": "sponsor",
+   "date": "2022-03-30",
+   "url": "https://openstates.org/mo/bills/2022/SB753/",
+   "source": "Open States",
+   "votes": [],
+   "key": "MO-SB753-2022"
+  },
+  {
+   "state": "MO",
+   "session": "2022",
+   "year": "2022",
+   "identifier": "SB 1097",
+   "title": "Provides that dentists may enter into medical retainer agreements",
+   "role": "sponsor",
+   "date": "2022-03-28",
+   "url": "https://openstates.org/mo/bills/2022/SB1097/",
+   "source": "Open States",
+   "votes": [],
+   "key": "MO-SB1097-2022"
+  },
+  {
+   "state": "MO",
+   "session": "2022",
+   "year": "2022",
+   "identifier": "SB 668",
+   "title": "Modifies provisions relating to elections",
+   "role": "sponsor",
+   "date": "2022-03-23",
+   "url": "https://openstates.org/mo/bills/2022/SB668/",
+   "source": "Open States",
+   "votes": [],
+   "key": "MO-SB668-2022"
+  },
+  {
+   "state": "MO",
+   "session": "2022 Regular Session",
+   "year": "2022",
+   "identifier": "SJR 38",
+   "title": "Modifies constitutional provisions relating to funding for a police force established by a state board of police commissioners",
+   "role": null,
+   "date": "2022-03-21",
+   "url": "https://www.senate.mo.gov/22info/BTS_Web/Bill.aspx?SessionType=R&BillID=71259749",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2022-03-21",
+     "motion": "Senate: Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-SJR38-2022"
+  },
+  {
+   "state": "MO",
+   "session": "2022 Regular Session",
+   "year": "2022",
+   "identifier": "SB 678",
+   "title": "Modifies provisions relating to funding for the Kansas City Police Department",
+   "role": null,
+   "date": "2022-03-10",
+   "url": "https://www.senate.mo.gov/22info/BTS_Web/Bill.aspx?SessionType=R&BillID=71259748",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2022-03-10",
+     "motion": "Senate: Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-SB678-2022"
+  },
+  {
+   "state": "MO",
+   "session": "2022",
+   "year": "2022",
+   "identifier": "SB 881",
+   "title": "Authorizes a sales tax exemption for the purchase of certain solar energy systems",
+   "role": "sponsor",
+   "date": "2022-03-09",
+   "url": "https://openstates.org/mo/bills/2022/SB881/",
+   "source": "Open States",
+   "votes": [],
+   "key": "MO-SB881-2022"
+  },
+  {
+   "state": "MO",
+   "session": "2022",
+   "year": "2022",
+   "identifier": "SB 754",
+   "title": "Modifies provisions relating to telecommunication practices",
+   "role": "sponsor",
+   "date": "2022-03-08",
+   "url": "https://openstates.org/mo/bills/2022/SB754/",
+   "source": "Open States",
+   "votes": [],
+   "key": "MO-SB754-2022"
+  },
+  {
+   "state": "MO",
+   "session": "2022",
+   "year": "2022",
+   "identifier": "SB 1098",
+   "title": "Authorizes school districts to have differentiated teacher pay schedules",
+   "role": "sponsor",
+   "date": "2022-03-07",
+   "url": "https://openstates.org/mo/bills/2022/SB1098/",
+   "source": "Open States",
+   "votes": [],
+   "key": "MO-SB1098-2022"
+  },
+  {
+   "state": "MO",
+   "session": "2022",
+   "year": "2022",
+   "identifier": "SB 1099",
+   "title": "Enacts provisions relating to payment for anatomic pathology services",
+   "role": "sponsor",
+   "date": "2022-03-07",
+   "url": "https://openstates.org/mo/bills/2022/SB1099/",
+   "source": "Open States",
+   "votes": [],
+   "key": "MO-SB1099-2022"
+  },
+  {
+   "state": "MO",
+   "session": "2022",
+   "year": "2022",
+   "identifier": "SB 1101",
+   "title": "Modifies provisions relating to outdoor advertising",
+   "role": "sponsor",
+   "date": "2022-03-07",
+   "url": "https://openstates.org/mo/bills/2022/SB1101/",
+   "source": "Open States",
+   "votes": [],
+   "key": "MO-SB1101-2022"
+  },
+  {
+   "state": "MO",
+   "session": "2022",
+   "year": "2022",
+   "identifier": "SB 919",
+   "title": "Creates the offense of mail theft",
+   "role": "sponsor",
+   "date": "2022-03-07",
+   "url": "https://openstates.org/mo/bills/2022/SB919/",
+   "source": "Open States",
+   "votes": [],
+   "key": "MO-SB919-2022"
+  },
+  {
+   "state": "MO",
+   "session": "2022",
+   "year": "2022",
+   "identifier": "SB 752",
+   "title": "Modifies and removes provisions relating to concealed firearms",
+   "role": "sponsor",
+   "date": "2022-03-01",
+   "url": "https://openstates.org/mo/bills/2022/SB752/",
+   "source": "Open States",
+   "votes": [],
+   "key": "MO-SB752-2022"
+  },
+  {
+   "state": "MO",
+   "session": "2022",
+   "year": "2022",
+   "identifier": "SB 969",
+   "title": "Modifies provisions relating to construction costs for certain new electric generation facilities",
+   "role": "sponsor",
+   "date": "2022-02-24",
+   "url": "https://openstates.org/mo/bills/2022/SB969/",
+   "source": "Open States",
+   "votes": [],
+   "key": "MO-SB969-2022"
+  },
+  {
+   "state": "MO",
+   "session": "2022",
+   "year": "2022",
+   "identifier": "SB 975",
+   "title": "Modifies provisions relating to the admissibility of evidence of collateral source payments in civil cases",
+   "role": "sponsor",
+   "date": "2022-02-24",
+   "url": "https://openstates.org/mo/bills/2022/SB975/",
+   "source": "Open States",
+   "votes": [],
+   "key": "MO-SB975-2022"
+  },
+  {
+   "state": "MO",
+   "session": "2022",
+   "year": "2022",
+   "identifier": "SB 917",
+   "title": "Modifies the registration and licensing requirements for advanced practice registered nurses",
+   "role": "sponsor",
+   "date": "2022-02-16",
+   "url": "https://openstates.org/mo/bills/2022/SB917/",
+   "source": "Open States",
+   "votes": [],
+   "key": "MO-SB917-2022"
+  },
+  {
+   "state": "MO",
+   "session": "2022",
+   "year": "2022",
+   "identifier": "SB 666",
+   "title": "Modifies provisions on self-defense",
+   "role": "sponsor",
+   "date": "2022-02-10",
+   "url": "https://openstates.org/mo/bills/2022/SB666/",
+   "source": "Open States",
+   "votes": [],
+   "key": "MO-SB666-2022"
+  },
+  {
+   "state": "MO",
+   "session": "2022",
+   "year": "2022",
+   "identifier": "SB 879",
+   "title": "Establishes disclosure procedures for a claimant in an action for damages due to asbestos exposure",
+   "role": "sponsor",
+   "date": "2022-01-27",
+   "url": "https://openstates.org/mo/bills/2022/SB879/",
+   "source": "Open States",
+   "votes": [],
+   "key": "MO-SB879-2022"
+  },
+  {
+   "state": "MO",
+   "session": "2022",
+   "year": "2022",
+   "identifier": "SB 880",
+   "title": "Creates new provisions relating to labor organizations",
+   "role": "sponsor",
+   "date": "2022-01-27",
+   "url": "https://openstates.org/mo/bills/2022/SB880/",
+   "source": "Open States",
+   "votes": [],
+   "key": "MO-SB880-2022"
+  },
+  {
+   "state": "MO",
+   "session": "2022",
+   "year": "2022",
+   "identifier": "SB 821",
+   "title": "Provides that defendants in tort actions shall only be held severally liable, rather than jointly liable",
+   "role": "sponsor",
+   "date": "2022-01-20",
+   "url": "https://openstates.org/mo/bills/2022/SB821/",
+   "source": "Open States",
+   "votes": [],
+   "key": "MO-SB821-2022"
+  },
+  {
+   "state": "MO",
+   "session": "2022",
+   "year": "2022",
+   "identifier": "SB 822",
+   "title": "Enacts provisions relating to highway signs",
+   "role": "sponsor",
+   "date": "2022-01-20",
+   "url": "https://openstates.org/mo/bills/2022/SB822/",
+   "source": "Open States",
+   "votes": [],
+   "key": "MO-SB822-2022"
+  },
+  {
+   "state": "MO",
+   "session": "2021 1st Extraordinary Session",
+   "year": "2021",
+   "identifier": "SB 1",
+   "title": "Extends the sunset on certain health care provider federal reimbursement allowances and modifies provisions relating to certain family planning health care services",
+   "role": null,
+   "date": "2021-06-26",
+   "url": "https://www.senate.mo.gov/21info/BTS_Web/Bill.aspx?SessionType=E1&BillID=70268866",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-06-26",
+     "motion": "Senate: Third Reading",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-SB1-2021"
+  },
+  {
+   "state": "MO",
+   "session": "2021",
+   "year": "2021",
+   "identifier": "SCR 4",
+   "title": "Calls for an Article V convention of the states to propose amendments to the United States Constitution placing limits on the federal government",
+   "role": "sponsor",
+   "date": "2021-05-25",
+   "url": "https://openstates.org/mo/bills/2021/SCR4/",
+   "source": "Open States",
+   "votes": [],
+   "key": "MO-SCR4-2021"
+  },
+  {
+   "state": "MO",
+   "session": "2021",
+   "year": "2021",
+   "identifier": "SB 40",
+   "title": "Modifies provisions relating to the Department of Natural Resources",
+   "role": "sponsor",
+   "date": "2021-05-14",
+   "url": "https://openstates.org/mo/bills/2021/SB40/",
+   "source": "Open States",
+   "votes": [],
+   "key": "MO-SB40-2021"
+  },
+  {
+   "state": "MO",
+   "session": "2021",
+   "year": "2021",
+   "identifier": "SB 168",
+   "title": "Establishes the \"Born-Alive Abortion Survivors Protection Act\"",
+   "role": "sponsor",
+   "date": "2021-05-13",
+   "url": "https://openstates.org/mo/bills/2021/SB168/",
+   "source": "Open States",
+   "votes": [],
+   "key": "MO-SB168-2021"
+  },
+  {
+   "state": "MO",
+   "session": "2021",
+   "year": "2021",
+   "identifier": "SB 169",
+   "title": "Provides that a food or merchandise container shall not be deemed  to be misleading, misbranded, or unfairly marketed if the container is filled to less than its capacity if certain criteria are present",
+   "role": "sponsor",
+   "date": "2021-05-13",
+   "url": "https://openstates.org/mo/bills/2021/SB169/",
+   "source": "Open States",
+   "votes": [],
+   "key": "MO-SB169-2021"
+  },
+  {
+   "state": "MO",
+   "session": "2021",
+   "year": "2021",
+   "identifier": "SB 231",
+   "title": "Creates procedures for the appointment of commissioners to a convention called under Article V of the U.S. Constitution",
+   "role": "sponsor",
+   "date": "2021-05-13",
+   "url": "https://openstates.org/mo/bills/2021/SB231/",
+   "source": "Open States",
+   "votes": [],
+   "key": "MO-SB231-2021"
+  },
+  {
+   "state": "MO",
+   "session": "2021",
+   "year": "2021",
+   "identifier": "SB 330",
+   "title": "Adopts the Occupational Therapy Licensure Compact",
+   "role": "sponsor",
+   "date": "2021-05-13",
+   "url": "https://openstates.org/mo/bills/2021/SB330/",
+   "source": "Open States",
+   "votes": [],
+   "key": "MO-SB330-2021"
+  },
+  {
+   "state": "MO",
+   "session": "2021",
+   "year": "2021",
+   "identifier": "SB 333",
+   "title": "Modifies provisions relating to nonprofit organizations",
+   "role": "sponsor",
+   "date": "2021-05-13",
+   "url": "https://openstates.org/mo/bills/2021/SB333/",
+   "source": "Open States",
+   "votes": [],
+   "key": "MO-SB333-2021"
+  },
+  {
+   "state": "MO",
+   "session": "2021",
+   "year": "2021",
+   "identifier": "SB 39",
+   "title": "Creates additional protections to the right to bear arms",
+   "role": "sponsor",
+   "date": "2021-05-13",
+   "url": "https://openstates.org/mo/bills/2021/SB39/",
+   "source": "Open States",
+   "votes": [],
+   "key": "MO-SB39-2021"
+  },
+  {
+   "state": "MO",
+   "session": "2021",
+   "year": "2021",
+   "identifier": "SB 119",
+   "title": "Modifies provisions relating to telecommunication practices",
+   "role": "sponsor",
+   "date": "2021-05-05",
+   "url": "https://openstates.org/mo/bills/2021/SB119/",
+   "source": "Open States",
+   "votes": [],
+   "key": "MO-SB119-2021"
+  },
+  {
+   "state": "MO",
+   "session": "2021",
+   "year": "2021",
+   "identifier": "SB 382",
+   "title": "Modifies permanent total disability benefits payable under workers' compensation laws",
+   "role": "sponsor",
+   "date": "2021-04-22",
+   "url": "https://openstates.org/mo/bills/2021/SB382/",
+   "source": "Open States",
+   "votes": [],
+   "key": "MO-SB382-2021"
+  },
+  {
+   "state": "MO",
+   "session": "2021",
+   "year": "2021",
+   "identifier": "SB 249",
+   "title": "Specifies that restrictive covenants shall not limit or prohibit the installation of rooftop solar panels or solar collectors",
+   "role": "sponsor",
+   "date": "2021-04-21",
+   "url": "https://openstates.org/mo/bills/2021/SB249/",
+   "source": "Open States",
+   "votes": [],
+   "key": "MO-SB249-2021"
+  },
+  {
+   "state": "MO",
+   "session": "2021",
+   "year": "2021",
+   "identifier": "SB 257",
+   "title": "Modifies provisions relating to licensure of architects, engineers, and landscape architects",
+   "role": "sponsor",
+   "date": "2021-04-19",
+   "url": "https://openstates.org/mo/bills/2021/SB257/",
+   "source": "Open States",
+   "votes": [],
+   "key": "MO-SB257-2021"
+  },
+  {
+   "state": "MO",
+   "session": "2021",
+   "year": "2021",
+   "identifier": "SB 563",
+   "title": "Modifies provisions relating to nutrition assistance programs",
+   "role": "sponsor",
+   "date": "2021-04-14",
+   "url": "https://openstates.org/mo/bills/2021/SB563/",
+   "source": "Open States",
+   "votes": [],
+   "key": "MO-SB563-2021"
+  },
+  {
+   "state": "MO",
+   "session": "2021",
+   "year": "2021",
+   "identifier": "SB 539",
+   "title": "Creates new provisions relating to employment security",
+   "role": "sponsor",
+   "date": "2021-04-13",
+   "url": "https://openstates.org/mo/bills/2021/SB539/",
+   "source": "Open States",
+   "votes": [],
+   "key": "MO-SB539-2021"
+  },
+  {
+   "state": "MO",
+   "session": "2021",
+   "year": "2021",
+   "identifier": "SB 606",
+   "title": "Modifies provisions relating to outdoor advertising",
+   "role": "sponsor",
+   "date": "2021-04-13",
+   "url": "https://openstates.org/mo/bills/2021/SB606/",
+   "source": "Open States",
+   "votes": [],
+   "key": "MO-SB606-2021"
+  },
+  {
+   "state": "MO",
+   "session": "2021",
+   "year": "2021",
+   "identifier": "SB 331",
+   "title": "Establishes disclosure procedures for a claimant in an action for damages due to asbestos exposure",
+   "role": "sponsor",
+   "date": "2021-03-29",
+   "url": "https://openstates.org/mo/bills/2021/SB331/",
+   "source": "Open States",
+   "votes": [],
+   "key": "MO-SB331-2021"
+  },
+  {
+   "state": "MO",
+   "session": "2021 Regular Session",
+   "year": "2021",
+   "identifier": "SB 457",
+   "title": "Modifies provisions relating to child care",
+   "role": null,
+   "date": "2021-03-25",
+   "url": "https://www.senate.mo.gov/21info/BTS_Web/Bill.aspx?SessionType=R&BillID=57092336",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-03-25",
+     "motion": "Senate: Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-SB457-2021"
+  },
+  {
+   "state": "MO",
+   "session": "2021",
+   "year": "2021",
+   "identifier": "SB 537",
+   "title": "Modifies provisions relating to health information networks and health information exchanges",
+   "role": "sponsor",
+   "date": "2021-03-24",
+   "url": "https://openstates.org/mo/bills/2021/SB537/",
+   "source": "Open States",
+   "votes": [],
+   "key": "MO-SB537-2021"
+  },
+  {
+   "state": "MO",
+   "session": "2021",
+   "year": "2021",
+   "identifier": "SB 453",
+   "title": "Establishes the Stop Socialism Act which creates a cause of action against a public body that offers a competitive service to the economic detriment of a person offering the same competitive service",
+   "role": "sponsor",
+   "date": "2021-03-23",
+   "url": "https://openstates.org/mo/bills/2021/SB453/",
+   "source": "Open States",
+   "votes": [],
+   "key": "MO-SB453-2021"
+  },
+  {
+   "state": "MO",
+   "session": "2021",
+   "year": "2021",
+   "identifier": "SJR 29",
+   "title": "Modifies the process for voter approval of initiative petitions to amend the constitution",
+   "role": "sponsor",
+   "date": "2021-03-11",
+   "url": "https://openstates.org/mo/bills/2021/SJR29/",
+   "source": "Open States",
+   "votes": [],
+   "key": "MO-SJR29-2021"
+  },
+  {
+   "state": "MO",
+   "session": "2021",
+   "year": "2021",
+   "identifier": "SB 230",
+   "title": "Prohibits political subdivisions from prohibiting the connection or reconnection of a utility service based upon the type or source of energy",
+   "role": "sponsor",
+   "date": "2021-03-10",
+   "url": "https://openstates.org/mo/bills/2021/SB230/",
+   "source": "Open States",
+   "votes": [],
+   "key": "MO-SB230-2021"
+  },
+  {
+   "state": "MO",
+   "session": "2021",
+   "year": "2021",
+   "identifier": "SB 538",
+   "title": "Modifies provisions relating to pharmacy services in hospitals",
+   "role": "sponsor",
+   "date": "2021-03-04",
+   "url": "https://openstates.org/mo/bills/2021/SB538/",
+   "source": "Open States",
+   "votes": [],
+   "key": "MO-SB538-2021"
+  },
+  {
+   "state": "MO",
+   "session": "2021",
+   "year": "2021",
+   "identifier": "SB 540",
+   "title": "Modifies provisions regarding the expungement of records",
+   "role": "sponsor",
+   "date": "2021-03-04",
+   "url": "https://openstates.org/mo/bills/2021/SB540/",
+   "source": "Open States",
+   "votes": [],
+   "key": "MO-SB540-2021"
+  },
+  {
+   "state": "MO",
+   "session": "2021",
+   "year": "2021",
+   "identifier": "SB 118",
+   "title": "Creates new provisions of law relating to labor organizations",
+   "role": "sponsor",
+   "date": "2021-03-02",
+   "url": "https://openstates.org/mo/bills/2021/SB118/",
+   "source": "Open States",
+   "votes": [],
+   "key": "MO-SB118-2021"
+  },
+  {
+   "state": "MO",
+   "session": "2021",
+   "year": "2021",
+   "identifier": "SB 250",
+   "title": "Adds Department of Conservation nature or education centers to the list of properties registered sex offenders may not be present within 500 feet",
+   "role": "sponsor",
+   "date": "2021-03-02",
+   "url": "https://openstates.org/mo/bills/2021/SB250/",
+   "source": "Open States",
+   "votes": [],
+   "key": "MO-SB250-2021"
+  },
+  {
+   "state": "MO",
+   "session": "2021",
+   "year": "2021",
+   "identifier": "SB 170",
+   "title": "Modifies provisions relating to county regulation of county property",
+   "role": "sponsor",
+   "date": "2021-02-24",
+   "url": "https://openstates.org/mo/bills/2021/SB170/",
+   "source": "Open States",
+   "votes": [],
+   "key": "MO-SB170-2021"
+  },
+  {
+   "state": "MO",
+   "session": "2021",
+   "year": "2021",
+   "identifier": "SB 496",
+   "title": "WITHDRAWN",
+   "role": "sponsor",
+   "date": "2021-02-24",
+   "url": "https://openstates.org/mo/bills/2021/SB496/",
+   "source": "Open States",
+   "votes": [],
+   "key": "MO-SB496-2021"
+  },
+  {
+   "state": "MO",
+   "session": "2021",
+   "year": "2021",
+   "identifier": "SB 209",
+   "title": "Enacts provisions relating to group personal lines property and casualty insurance",
+   "role": "sponsor",
+   "date": "2021-02-23",
+   "url": "https://openstates.org/mo/bills/2021/SB209/",
+   "source": "Open States",
+   "votes": [],
+   "key": "MO-SB209-2021"
+  },
+  {
+   "state": "MO",
+   "session": "2021",
+   "year": "2021",
+   "identifier": "SB 381",
+   "title": "Provides that defendants in tort actions shall only be held severally liable",
+   "role": "sponsor",
+   "date": "2021-02-11",
+   "url": "https://openstates.org/mo/bills/2021/SB381/",
+   "source": "Open States",
+   "votes": [],
+   "key": "MO-SB381-2021"
+  },
+  {
+   "state": "MO",
+   "session": "2021",
+   "year": "2021",
+   "identifier": "SB 388",
+   "title": "Enacts provisions relating to highway signs",
+   "role": "sponsor",
+   "date": "2021-02-11",
+   "url": "https://openstates.org/mo/bills/2021/SB388/",
+   "source": "Open States",
+   "votes": [],
+   "key": "MO-SB388-2021"
+  },
+  {
+   "state": "MO",
+   "session": "2021",
+   "year": "2021",
+   "identifier": "SB 232",
+   "title": "Modifies provisions relating to licensing of dieticians",
+   "role": "sponsor",
+   "date": "2021-02-08",
+   "url": "https://openstates.org/mo/bills/2021/SB232/",
+   "source": "Open States",
+   "votes": [],
+   "key": "MO-SB232-2021"
+  },
+  {
+   "state": "MO",
+   "session": "2021",
+   "year": "2021",
+   "identifier": "SJR 11",
+   "title": "Modifies the initiative petition process",
+   "role": "sponsor",
+   "date": "2021-02-08",
+   "url": "https://openstates.org/mo/bills/2021/SJR11/",
+   "source": "Open States",
+   "votes": [],
+   "key": "MO-SJR11-2021"
+  },
+  {
+   "state": "MO",
+   "session": "2021",
+   "year": "2021",
+   "identifier": "SB 332",
+   "title": "Prohibits public institutions of higher learning from taking certain adverse actions against belief-based student associations based on such association's belief-related leadership requirements",
+   "role": "sponsor",
+   "date": "2021-02-04",
+   "url": "https://openstates.org/mo/bills/2021/SB332/",
+   "source": "Open States",
+   "votes": [],
+   "key": "MO-SB332-2021"
+  },
+  {
+   "state": "MO",
+   "session": "2021",
+   "year": "2021",
+   "identifier": "SB 208",
+   "title": "Modifies provisions relating to the management of hazardous waste",
+   "role": "sponsor",
+   "date": "2021-01-28",
+   "url": "https://openstates.org/mo/bills/2021/SB208/",
+   "source": "Open States",
+   "votes": [],
+   "key": "MO-SB208-2021"
+  },
+  {
+   "state": "MO",
+   "session": "2021",
+   "year": "2021",
+   "identifier": "SB 210",
+   "title": "Creates the offense of mail theft",
+   "role": "sponsor",
+   "date": "2021-01-28",
+   "url": "https://openstates.org/mo/bills/2021/SB210/",
+   "source": "Open States",
+   "votes": [],
+   "key": "MO-SB210-2021"
+  },
+  {
+   "state": "MO",
+   "session": "2021",
+   "year": "2021",
+   "identifier": "SB 117",
+   "title": "Modifies and removes provisions relating to concealed firearms",
+   "role": "sponsor",
+   "date": "2021-01-21",
+   "url": "https://openstates.org/mo/bills/2021/SB117/",
+   "source": "Open States",
+   "votes": [],
+   "key": "MO-SB117-2021"
+  },
+  {
+   "state": "MO",
+   "session": "2021",
+   "year": "2021",
+   "identifier": "SB 41",
+   "title": "Modifies the registration and licensing requirements for advanced practice registered nurses",
+   "role": "sponsor",
+   "date": "2021-01-14",
+   "url": "https://openstates.org/mo/bills/2021/SB41/",
+   "source": "Open States",
+   "votes": [],
+   "key": "MO-SB41-2021"
+  },
+  {
+   "state": "MO",
+   "session": "2020 Regular Session",
+   "year": "2020",
+   "identifier": "HB 1896",
+   "title": "Adds provisions relating medical marijuana and other controlled substances.",
+   "role": null,
+   "date": "2020-05-06",
+   "url": "https://www.house.mo.gov/Bill.aspx?bill=HB1896&year=2020&code=R",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2020-05-06",
+     "motion": "Senate: Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-HB1896-2020"
+  },
+  {
+   "state": "MO",
+   "session": "2020 Regular Session",
+   "year": "2020",
+   "identifier": "SB1079",
+   "title": "Modifies the process for the delivery of workers' compensation benefits",
+   "role": "sponsor",
+   "date": "2020-02-27",
+   "url": "https://legiscan.com/MO/bill/SB1079/2020",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-SB1079-2020"
+  },
+  {
+   "state": "MO",
+   "session": "2020 Regular Session",
+   "year": "2020",
+   "identifier": "SB 689",
+   "title": "Modifies provisions relating to licensing requirements for certain professionals",
+   "role": null,
+   "date": "2020-02-27",
+   "url": "https://www.senate.mo.gov/20info/BTS_Web/Bill.aspx?SessionType=R&BillID=26838102",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2020-02-27",
+     "motion": "Senate: Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-SB689-2020"
+  },
+  {
+   "state": "MO",
+   "session": "2020 Regular Session",
+   "year": "2020",
+   "identifier": "SB1048",
+   "title": "Prohibits political subdivisions from prohibiting the connection or reconnection of a utility service based upon the type or source of energy",
+   "role": "sponsor",
+   "date": "2020-02-26",
+   "url": "https://legiscan.com/MO/bill/SB1048/2020",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-SB1048-2020"
+  },
+  {
+   "state": "MO",
+   "session": "2020 Regular Session",
+   "year": "2020",
+   "identifier": "SB1049",
+   "title": "Enacts new provisions relating to health information exchanges",
+   "role": "sponsor",
+   "date": "2020-02-26",
+   "url": "https://legiscan.com/MO/bill/SB1049/2020",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-SB1049-2020"
+  },
+  {
+   "state": "MO",
+   "session": "2020 Regular Session",
+   "year": "2020",
+   "identifier": "SB1007",
+   "title": "Provides that the owner of an all-terrain vehicle (ATV) may, rather than shall, title and register their ATVs",
+   "role": "sponsor",
+   "date": "2020-02-17",
+   "url": "https://legiscan.com/MO/bill/SB1007/2020",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-SB1007-2020"
+  },
+  {
+   "state": "MO",
+   "session": "2020 Regular Session",
+   "year": "2020",
+   "identifier": "SB1008",
+   "title": "Specifies that restrictive covenants shall not limit or prohibit the installation of rooftop solar panels or solar collectors",
+   "role": "sponsor",
+   "date": "2020-02-17",
+   "url": "https://legiscan.com/MO/bill/SB1008/2020",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-SB1008-2020"
+  },
+  {
+   "state": "MO",
+   "session": "2020 Regular Session",
+   "year": "2020",
+   "identifier": "SB1009",
+   "title": "Permits the Division of Professional Registration to issue a state-certification for home inspectors",
+   "role": "sponsor",
+   "date": "2020-02-17",
+   "url": "https://legiscan.com/MO/bill/SB1009/2020",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-SB1009-2020"
+  },
+  {
+   "state": "MO",
+   "session": "2020 Regular Session",
+   "year": "2020",
+   "identifier": "SCR43",
+   "title": "Creates procedures for the appointment of commissioners to a convention called under Article V of the U.S. Constitution",
+   "role": "sponsor",
+   "date": "2020-02-17",
+   "url": "https://legiscan.com/MO/bill/SCR43/2020",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-SCR43-2020"
+  },
+  {
+   "state": "MO",
+   "session": "2020 Regular Session",
+   "year": "2020",
+   "identifier": "SB992",
+   "title": "Modifies provisions relating to the licensure of architects, engineers, and landscape architects",
+   "role": "sponsor",
+   "date": "2020-02-11",
+   "url": "https://legiscan.com/MO/bill/SB992/2020",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-SB992-2020"
+  },
+  {
+   "state": "MO",
+   "session": "2020 Regular Session",
+   "year": "2020",
+   "identifier": "SB993",
+   "title": "Establishes the \"Free Speech in Medicine Act\" regarding off-label uses of drugs, biological products, and medical devices",
+   "role": "sponsor",
+   "date": "2020-02-11",
+   "url": "https://legiscan.com/MO/bill/SB993/2020",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-SB993-2020"
+  },
+  {
+   "state": "MO",
+   "session": "2020 Regular Session",
+   "year": "2020",
+   "identifier": "SCR40",
+   "title": "Condemns the impeachment of President Donald J. Trump",
+   "role": "sponsor",
+   "date": "2020-01-27",
+   "url": "https://legiscan.com/MO/bill/SCR40/2020",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-SCR40-2020"
+  },
+  {
+   "state": "MO",
+   "session": "2020 Regular Session",
+   "year": "2020",
+   "identifier": "SB891",
+   "title": "Modifies provisions relating to physician maintenance of certification",
+   "role": "sponsor",
+   "date": "2020-01-15",
+   "url": "https://legiscan.com/MO/bill/SB891/2020",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-SB891-2020"
+  },
+  {
+   "state": "MO",
+   "session": "2020 Regular Session",
+   "year": "2020",
+   "identifier": "SB892",
+   "title": "Modifies provisions relating to the management of hazardous waste",
+   "role": "sponsor",
+   "date": "2020-01-15",
+   "url": "https://legiscan.com/MO/bill/SB892/2020",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-SB892-2020"
+  },
+  {
+   "state": "MO",
+   "session": "2020 Regular Session",
+   "year": "2020",
+   "identifier": "SB893",
+   "title": "Modifies provisions relating to professional registration",
+   "role": "sponsor",
+   "date": "2020-01-15",
+   "url": "https://legiscan.com/MO/bill/SB893/2020",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-SB893-2020"
+  },
+  {
+   "state": "MO",
+   "session": "2020 Regular Session",
+   "year": "2020",
+   "identifier": "SB894",
+   "title": "WITHDRAWN",
+   "role": "sponsor",
+   "date": "2020-01-15",
+   "url": "https://legiscan.com/MO/bill/SB894/2020",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-SB894-2020"
+  },
+  {
+   "state": "MO",
+   "session": "2020 Regular Session",
+   "year": "2020",
+   "identifier": "SB877",
+   "title": "Establishes the Expanded Workforce Access Act of 2020",
+   "role": "sponsor",
+   "date": "2020-01-14",
+   "url": "https://legiscan.com/MO/bill/SB877/2020",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-SB877-2020"
+  },
+  {
+   "state": "MO",
+   "session": "2020 Regular Session",
+   "year": "2020",
+   "identifier": "SB878",
+   "title": "Creates provisions relating to fines or penalties issued by the Department of Natural Resources",
+   "role": "sponsor",
+   "date": "2020-01-14",
+   "url": "https://legiscan.com/MO/bill/SB878/2020",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-SB878-2020"
+  },
+  {
+   "state": "MO",
+   "session": "2020 Regular Session",
+   "year": "2020",
+   "identifier": "SB879",
+   "title": "Provides that a person who is injured by a product has 15 years after the sale or lease of the product to bring a suit for damages",
+   "role": "sponsor",
+   "date": "2020-01-14",
+   "url": "https://legiscan.com/MO/bill/SB879/2020",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-SB879-2020"
+  },
+  {
+   "state": "MO",
+   "session": "2020 Regular Session",
+   "year": "2020",
+   "identifier": "SCR37",
+   "title": "Calls on a convention of the states proposing amendments to the United States Constitution placing limits on the federal government",
+   "role": "sponsor",
+   "date": "2020-01-14",
+   "url": "https://legiscan.com/MO/bill/SCR37/2020",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-SCR37-2020"
+  },
+  {
+   "state": "MO",
+   "session": "2020 Regular Session",
+   "year": "2020",
+   "identifier": "SB843",
+   "title": "Enacts provisions relating to group personal lines property and casualty insurance",
+   "role": "sponsor",
+   "date": "2020-01-09",
+   "url": "https://legiscan.com/MO/bill/SB843/2020",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-SB843-2020"
+  },
+  {
+   "state": "MO",
+   "session": "2020 Regular Session",
+   "year": "2020",
+   "identifier": "SB844",
+   "title": "Adds Department of Conservation nature or education centers to the list of properties registered sex offenders may not be present within 500 feet",
+   "role": "sponsor",
+   "date": "2020-01-09",
+   "url": "https://legiscan.com/MO/bill/SB844/2020",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-SB844-2020"
+  },
+  {
+   "state": "MO",
+   "session": "2020 Regular Session",
+   "year": "2020",
+   "identifier": "SB845",
+   "title": "Provides that defendants in tort actions shall only be held severally liable and not jointly",
+   "role": "sponsor",
+   "date": "2020-01-09",
+   "url": "https://legiscan.com/MO/bill/SB845/2020",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-SB845-2020"
+  },
+  {
+   "state": "MO",
+   "session": "2020 Regular Session",
+   "year": "2020",
+   "identifier": "SJR56",
+   "title": "Modifies a property tax exemption for certain veterans",
+   "role": "sponsor",
+   "date": "2020-01-09",
+   "url": "https://legiscan.com/MO/bill/SJR56/2020",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-SJR56-2020"
+  },
+  {
+   "state": "MO",
+   "session": "2020 Regular Session",
+   "year": "2020",
+   "identifier": "SB588",
+   "title": "Creates additional protections to the right to bear arms",
+   "role": "sponsor",
+   "date": "2020-01-08",
+   "url": "https://legiscan.com/MO/bill/SB588/2020",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-SB588-2020"
+  },
+  {
+   "state": "MO",
+   "session": "2020 Regular Session",
+   "year": "2020",
+   "identifier": "SB589",
+   "title": "Modifies provisions relating to sanctuary policies enacted by political subdivisions",
+   "role": "sponsor",
+   "date": "2020-01-08",
+   "url": "https://legiscan.com/MO/bill/SB589/2020",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-SB589-2020"
+  },
+  {
+   "state": "MO",
+   "session": "2020 Regular Session",
+   "year": "2020",
+   "identifier": "SB590",
+   "title": "Specifies when persons operating or riding a motorcycle or motortricycle must wear protective headgear",
+   "role": "sponsor",
+   "date": "2020-01-08",
+   "url": "https://legiscan.com/MO/bill/SB590/2020",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-SB590-2020"
+  },
+  {
+   "state": "MO",
+   "session": "2020 Regular Session",
+   "year": "2020",
+   "identifier": "SB663",
+   "title": "Modifies and removes provisions relating to concealed firearms",
+   "role": "sponsor",
+   "date": "2020-01-08",
+   "url": "https://legiscan.com/MO/bill/SB663/2020",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-SB663-2020"
+  },
+  {
+   "state": "MO",
+   "session": "2020 Regular Session",
+   "year": "2020",
+   "identifier": "SB664",
+   "title": "Modifies provisions relating to utilities",
+   "role": "sponsor",
+   "date": "2020-01-08",
+   "url": "https://legiscan.com/MO/bill/SB664/2020",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2020-03-05",
+     "motion": "Senate: Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-SB664-2020"
+  },
+  {
+   "state": "MO",
+   "session": "2020 Regular Session",
+   "year": "2020",
+   "identifier": "SB665",
+   "title": "Establishes the \"Born-Alive Abortion Survivors Protection Act\"",
+   "role": "sponsor",
+   "date": "2020-01-08",
+   "url": "https://legiscan.com/MO/bill/SB665/2020",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-SB665-2020"
+  },
+  {
+   "state": "MO",
+   "session": "2020 Regular Session",
+   "year": "2020",
+   "identifier": "SB714",
+   "title": "Modifies provisions relating to advanced practice registered nurses",
+   "role": "sponsor",
+   "date": "2020-01-08",
+   "url": "https://legiscan.com/MO/bill/SB714/2020",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-SB714-2020"
+  },
+  {
+   "state": "MO",
+   "session": "2020 Regular Session",
+   "year": "2020",
+   "identifier": "SB715",
+   "title": "Prohibits the enforcement of any federal rule or regulation promulgated by the United States Environmental Protection Agency unless the rule or regulation is approved by the General Assembly",
+   "role": "sponsor",
+   "date": "2020-01-08",
+   "url": "https://legiscan.com/MO/bill/SB715/2020",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-SB715-2020"
+  },
+  {
+   "state": "MO",
+   "session": "2020 Regular Session",
+   "year": "2020",
+   "identifier": "SB716",
+   "title": "Modifies the definition of \"public entity\" to include employees of multistate compact agencies for purposes of sovereign immunity",
+   "role": "sponsor",
+   "date": "2020-01-08",
+   "url": "https://legiscan.com/MO/bill/SB716/2020",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-SB716-2020"
+  },
+  {
+   "state": "MO",
+   "session": "2020 Regular Session",
+   "year": "2020",
+   "identifier": "SB745",
+   "title": "Modifies provisions regarding class actions for unlawful merchandising practices",
+   "role": "sponsor",
+   "date": "2020-01-08",
+   "url": "https://legiscan.com/MO/bill/SB745/2020",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-SB745-2020"
+  },
+  {
+   "state": "MO",
+   "session": "2020 Regular Session",
+   "year": "2020",
+   "identifier": "SB746",
+   "title": "Provides that a food or merchandise container shall not be deemed to be misleading, misbranded, or unfairly marketed if the container is filled to less than its capacity if certain criteria are present",
+   "role": "sponsor",
+   "date": "2020-01-08",
+   "url": "https://legiscan.com/MO/bill/SB746/2020",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-SB746-2020"
+  },
+  {
+   "state": "MO",
+   "session": "2020 Regular Session",
+   "year": "2020",
+   "identifier": "SB747",
+   "title": "Modifies provisions relating to county regulation of county property",
+   "role": "sponsor",
+   "date": "2020-01-08",
+   "url": "https://legiscan.com/MO/bill/SB747/2020",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-SB747-2020"
+  },
+  {
+   "state": "MO",
+   "session": "2020 Regular Session",
+   "year": "2020",
+   "identifier": "SB760",
+   "title": "Creates new provisions of law relating to labor organizations",
+   "role": "sponsor",
+   "date": "2020-01-08",
+   "url": "https://legiscan.com/MO/bill/SB760/2020",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-SB760-2020"
+  },
+  {
+   "state": "MO",
+   "session": "2020 Regular Session",
+   "year": "2020",
+   "identifier": "SB761",
+   "title": "Prohibits institutions of higher learning from discriminating against a religious student organization",
+   "role": "sponsor",
+   "date": "2020-01-08",
+   "url": "https://legiscan.com/MO/bill/SB761/2020",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-SB761-2020"
+  },
+  {
+   "state": "MO",
+   "session": "2020 Regular Session",
+   "year": "2020",
+   "identifier": "SB762",
+   "title": "Modifies provisions regarding unlawful merchandising practices for new residences",
+   "role": "sponsor",
+   "date": "2020-01-08",
+   "url": "https://legiscan.com/MO/bill/SB762/2020",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-SB762-2020"
+  },
+  {
+   "state": "MO",
+   "session": "2020 Regular Session",
+   "year": "2020",
+   "identifier": "SB767",
+   "title": "Modifies provisions on permanent total disability benefit",
+   "role": "sponsor",
+   "date": "2020-01-08",
+   "url": "https://legiscan.com/MO/bill/SB767/2020",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-SB767-2020"
+  },
+  {
+   "state": "MO",
+   "session": "2020 Regular Session",
+   "year": "2020",
+   "identifier": "SB769",
+   "title": "Modifies provisions relating to multiple employer self-insured health plans",
+   "role": "sponsor",
+   "date": "2020-01-08",
+   "url": "https://legiscan.com/MO/bill/SB769/2020",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-SB769-2020"
+  },
+  {
+   "state": "MO",
+   "session": "2020 Regular Session",
+   "year": "2020",
+   "identifier": "SB820",
+   "title": "Modifies provisions relating to the titling of abandoned property",
+   "role": "sponsor",
+   "date": "2020-01-08",
+   "url": "https://legiscan.com/MO/bill/SB820/2020",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-SB820-2020"
+  },
+  {
+   "state": "MO",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "SB 224",
+   "title": "Modifies various Supreme Court Rules relating to discovery",
+   "role": null,
+   "date": "2019-05-17",
+   "url": "https://www.senate.mo.gov/19info/BTS_Web/Bill.aspx?SessionType=R&BillID=1055374",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-05-06",
+     "motion": "Senate: Third Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-05-17",
+     "motion": "Senate: Third Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-05-17",
+     "motion": "Senate: Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-SB224-2019"
+  },
+  {
+   "state": "MO",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "HB 126",
+   "title": "To establish the \"Missouri Stands for the Unborn Act\" that places new limits on abortion.",
+   "role": null,
+   "date": "2019-05-15",
+   "url": "https://www.house.mo.gov/Bill.aspx?bill=HB126&year=2019&code=R",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-05-15",
+     "motion": "Senate: Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-HB126-2019"
+  },
+  {
+   "state": "MO",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "HB 19",
+   "title": "To appropriate money for purposes for the several departments and offices of state government; for planning and capital improvements including but not limited to major additions and renovations, new structures, and land improvements or acquisitions; to be expended only as provided in Article IV, Section 28 of the Constitution of Missouri, from the funds herein designated for the fiscal period beginning July 1, 2019 and ending June 30, 2020.",
+   "role": null,
+   "date": "2019-05-09",
+   "url": "https://www.house.mo.gov/Bill.aspx?bill=HB19&year=2019&code=R",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-05-09",
+     "motion": "Senate: Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-HB19-2019"
+  },
+  {
+   "state": "MO",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "HB 220",
+   "title": "Modifies provisions relating to the taxation of property involved in producing wind energy.",
+   "role": null,
+   "date": "2019-05-09",
+   "url": "https://www.house.mo.gov/Bill.aspx?bill=HB220&year=2019&code=R",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-05-09",
+     "motion": "Senate: Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-HB220-2019"
+  },
+  {
+   "state": "MO",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "SB 37",
+   "title": "Modifies the offense and penalties of promoting prostitution in the first degree",
+   "role": null,
+   "date": "2019-05-02",
+   "url": "https://www.senate.mo.gov/19info/BTS_Web/Bill.aspx?SessionType=R&BillID=26",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-05-02",
+     "motion": "Senate: Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-SB37-2019"
+  },
+  {
+   "state": "MO",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "HB 10",
+   "title": "Appropriates money for the expenses, grants, refunds, and distributions of the Department of Mental Health, Board of Public Buildings, and Department of Health and Senior Services.",
+   "role": null,
+   "date": "2019-04-24",
+   "url": "https://www.house.mo.gov/Bill.aspx?bill=HB10&year=2019&code=R",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-04-24",
+     "motion": "Senate: Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-HB10-2019"
+  },
+  {
+   "state": "MO",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "HB 898",
+   "title": "Establishes a \"Back the Blue\" special license plate.",
+   "role": null,
+   "date": "2019-04-18",
+   "url": "https://www.house.mo.gov/Bill.aspx?bill=HB898&year=2019&code=R",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-04-18",
+     "motion": "Senate: Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-HB898-2019"
+  },
+  {
+   "state": "MO",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "SB 60",
+   "title": "Modifies provisions relating to victims of certain crimes including rental agreements and prostitution and penalties of promoting prostitution in the first degree",
+   "role": null,
+   "date": "2019-04-16",
+   "url": "https://www.senate.mo.gov/19info/BTS_Web/Bill.aspx?SessionType=R&BillID=33",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-04-16",
+     "motion": "Senate: Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-SB60-2019"
+  },
+  {
+   "state": "MO",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "SCR 14",
+   "title": "Authorizes and directs the Office of Administration to execute and deliver a financing agreement for payment of debt service on transportation bonds issued by the Highways and Transportation Commission",
+   "role": null,
+   "date": "2019-04-15",
+   "url": "https://www.senate.mo.gov/19info/BTS_Web/Bill.aspx?SessionType=R&BillID=2393784",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-04-15",
+     "motion": "Senate: Third Reading",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-SCR14-2019"
+  },
+  {
+   "state": "MO",
+   "session": "2019",
+   "year": "2019",
+   "identifier": "SB 345",
+   "title": "Makes the performance or inducement of an abortion, except in a medical emergency, a criminal offense",
+   "role": "cosponsor",
+   "date": "2019-03-13",
+   "url": "https://openstates.org/mo/bills/2019/SB345/",
+   "source": "Open States",
+   "votes": [],
+   "key": "MO-SB345-2019"
+  },
+  {
+   "state": "MO",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "SB498",
+   "title": "Provides that food containers shall not be deemed to be misleading, misbranded, or unfairly marketed if the container is filled to less than its capacity if certain criteria are present",
+   "role": "sponsor",
+   "date": "2019-02-28",
+   "url": "https://legiscan.com/MO/bill/SB498/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-SB498-2019"
+  },
+  {
+   "state": "MO",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "SB499",
+   "title": "Consolidates the Missouri Department of Transportation and Highway Patrol Employees' Retirement System into the Missouri State Employees' Retirement System",
+   "role": "sponsor",
+   "date": "2019-02-28",
+   "url": "https://legiscan.com/MO/bill/SB499/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-SB499-2019"
+  },
+  {
+   "state": "MO",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "SB500",
+   "title": "Permits an unlicensed person to provide a service for which state law otherwise requires an occupational license, provided such unlicensed person makes a nonlicensed disclosure",
+   "role": "sponsor",
+   "date": "2019-02-28",
+   "url": "https://legiscan.com/MO/bill/SB500/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-SB500-2019"
+  },
+  {
+   "state": "MO",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "SJR30",
+   "title": "Creates new constitutional provisions relating to labor organizations",
+   "role": "sponsor",
+   "date": "2019-02-28",
+   "url": "https://legiscan.com/MO/bill/SJR30/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-SJR30-2019"
+  },
+  {
+   "state": "MO",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "SB463",
+   "title": "Creates new provisions relating to public contracts",
+   "role": "sponsor",
+   "date": "2019-02-27",
+   "url": "https://legiscan.com/MO/bill/SB463/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-SB463-2019"
+  },
+  {
+   "state": "MO",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "SB464",
+   "title": "Modifies provisions relating to county regulation of county property",
+   "role": "sponsor",
+   "date": "2019-02-27",
+   "url": "https://legiscan.com/MO/bill/SB464/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-SB464-2019"
+  },
+  {
+   "state": "MO",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "SB465",
+   "title": "Modifies provisions relating to early childhood education programs",
+   "role": "sponsor",
+   "date": "2019-02-27",
+   "url": "https://legiscan.com/MO/bill/SB465/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-SB465-2019"
+  },
+  {
+   "state": "MO",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "SB 28",
+   "title": "Modifies provisions relating to the Low-Income Housing Tax Credit",
+   "role": null,
+   "date": "2019-02-21",
+   "url": "https://www.senate.mo.gov/19info/BTS_Web/Bill.aspx?SessionType=R&BillID=81",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-02-21",
+     "motion": "Senate: Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-SB28-2019"
+  },
+  {
+   "state": "MO",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "SB399",
+   "title": "Modifies provisions relating to sales taxes on certain admission tickets",
+   "role": "sponsor",
+   "date": "2019-02-18",
+   "url": "https://legiscan.com/MO/bill/SB399/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-SB399-2019"
+  },
+  {
+   "state": "MO",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "SB400",
+   "title": "Modifies provisions relating to advanced practice registered nurses",
+   "role": "sponsor",
+   "date": "2019-02-18",
+   "url": "https://legiscan.com/MO/bill/SB400/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-SB400-2019"
+  },
+  {
+   "state": "MO",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "SB401",
+   "title": "Implements provisions relating to student data privacy, and establishes a student data privacy task force to study issues relating to student data privacy",
+   "role": "sponsor",
+   "date": "2019-02-18",
+   "url": "https://legiscan.com/MO/bill/SB401/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-SB401-2019"
+  },
+  {
+   "state": "MO",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "SB388",
+   "title": "Establishes the \"Born-Alive Abortion Survivors Protection Act\"",
+   "role": "sponsor",
+   "date": "2019-02-14",
+   "url": "https://legiscan.com/MO/bill/SB388/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-SB388-2019"
+  },
+  {
+   "state": "MO",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "SB389",
+   "title": "Modifies the definition of \"public entity\" to include employees of multistate compact agencies for purposes of sovereign immunity",
+   "role": "sponsor",
+   "date": "2019-02-14",
+   "url": "https://legiscan.com/MO/bill/SB389/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-SB389-2019"
+  },
+  {
+   "state": "MO",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "SB 6",
+   "title": "Modifies provisions relating to controlled substances, including the Schedules, medical marijuana, and criminal provisions involving controlled substances",
+   "role": null,
+   "date": "2019-02-14",
+   "url": "https://www.senate.mo.gov/19info/BTS_Web/Bill.aspx?SessionType=R&BillID=125",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-02-14",
+     "motion": "Senate: Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-SB6-2019"
+  },
+  {
+   "state": "MO",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "SB374",
+   "title": "Modifies provisions regarding unlawful merchandising practices",
+   "role": "sponsor",
+   "date": "2019-02-12",
+   "url": "https://legiscan.com/MO/bill/SB374/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-SB374-2019"
+  },
+  {
+   "state": "MO",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "SB367",
+   "title": "Creates additional protections to the right to bear arms",
+   "role": "sponsor",
+   "date": "2019-02-07",
+   "url": "https://legiscan.com/MO/bill/SB367/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-SB367-2019"
+  },
+  {
+   "state": "MO",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "SB347",
+   "title": "Enacts provisions relating to insurance holding companies",
+   "role": "sponsor",
+   "date": "2019-02-05",
+   "url": "https://legiscan.com/MO/bill/SB347/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-SB347-2019"
+  },
+  {
+   "state": "MO",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "SCR15",
+   "title": "Creates procedures for the appointment of commissioners to a convention called under Article V of the U.S. Constitution",
+   "role": "sponsor",
+   "date": "2019-02-05",
+   "url": "https://legiscan.com/MO/bill/SCR15/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-SCR15-2019"
+  },
+  {
+   "state": "MO",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "SB328",
+   "title": "Modifies the administrative rulemaking process by state agencies",
+   "role": "sponsor",
+   "date": "2019-01-31",
+   "url": "https://legiscan.com/MO/bill/SB328/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-SB328-2019"
+  },
+  {
+   "state": "MO",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "SB329",
+   "title": "Modifies provisions to allow wholesalers to employ persons 18 years of age to unload delivery vehicles and transfer liquor into retail premises with supervision",
+   "role": "sponsor",
+   "date": "2019-01-31",
+   "url": "https://legiscan.com/MO/bill/SB329/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-SB329-2019"
+  },
+  {
+   "state": "MO",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "SB314",
+   "title": "Prohibits institutions of higher learning from discriminating against a religious student organization",
+   "role": "sponsor",
+   "date": "2019-01-28",
+   "url": "https://legiscan.com/MO/bill/SB314/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-SB314-2019"
+  },
+  {
+   "state": "MO",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "SB315",
+   "title": "Prohibits political subdivisions from imposing any new occupational fees or licensing requirements on any profession if none have been imposed before August 28, 2019",
+   "role": "sponsor",
+   "date": "2019-01-28",
+   "url": "https://legiscan.com/MO/bill/SB315/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-SB315-2019"
+  },
+  {
+   "state": "MO",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "SB316",
+   "title": "Modifies provisions on permanent total disability benefits",
+   "role": "sponsor",
+   "date": "2019-01-28",
+   "url": "https://legiscan.com/MO/bill/SB316/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-SB316-2019"
+  },
+  {
+   "state": "MO",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "SB317",
+   "title": "Establishes the Silica Claims Priorities Act which prohibits a person from bringing a claim for injuries caused by silica unless certain evidence is presented",
+   "role": "sponsor",
+   "date": "2019-01-28",
+   "url": "https://legiscan.com/MO/bill/SB317/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-SB317-2019"
+  },
+  {
+   "state": "MO",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "SB318",
+   "title": "Establishes the Expanded Workforce Access Act of 2019",
+   "role": "sponsor",
+   "date": "2019-01-28",
+   "url": "https://legiscan.com/MO/bill/SB318/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-SB318-2019"
+  },
+  {
+   "state": "MO",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "SB120",
+   "title": "Specifies when persons operating or riding a motorcycle or motortricycle must wear protective headgear",
+   "role": "sponsor",
+   "date": "2019-01-09",
+   "url": "https://legiscan.com/MO/bill/SB120/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-SB120-2019"
+  },
+  {
+   "state": "MO",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "SB121",
+   "title": "Modifies provisions relating to the concealed carrying of firearms",
+   "role": "sponsor",
+   "date": "2019-01-09",
+   "url": "https://legiscan.com/MO/bill/SB121/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-SB121-2019"
+  },
+  {
+   "state": "MO",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "SB122",
+   "title": "Establishes the Stop Socialism Act which creates a cause of action against a public body that offers a competitive service to the economic detriment of a person offering the same competitive service",
+   "role": "sponsor",
+   "date": "2019-01-09",
+   "url": "https://legiscan.com/MO/bill/SB122/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-SB122-2019"
+  },
+  {
+   "state": "MO",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "SB144",
+   "title": "Adds call spoofing to the prohibited solicitations under the no-call list",
+   "role": "sponsor",
+   "date": "2019-01-09",
+   "url": "https://legiscan.com/MO/bill/SB144/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-SB144-2019"
+  },
+  {
+   "state": "MO",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "SB145",
+   "title": "Modifies provisions relating to public safety",
+   "role": "sponsor",
+   "date": "2019-01-09",
+   "url": "https://legiscan.com/MO/bill/SB145/2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-04-04",
+     "motion": "Senate: Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-SB145-2019"
+  },
+  {
+   "state": "MO",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "SB146",
+   "title": "Extends the sunset on the collection of certain fees credited to the Secretary of State's Technology Trust Fund",
+   "role": "sponsor",
+   "date": "2019-01-09",
+   "url": "https://legiscan.com/MO/bill/SB146/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-SB146-2019"
+  },
+  {
+   "state": "MO",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "SB62",
+   "title": "Modifies provisions relating to civil actions to recover damages for unlawful merchandising practices",
+   "role": "sponsor",
+   "date": "2019-01-09",
+   "url": "https://legiscan.com/MO/bill/SB62/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-SB62-2019"
+  },
+  {
+   "state": "MO",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "SB63",
+   "title": "Creates new provisions of law relating to labor organizations",
+   "role": "sponsor",
+   "date": "2019-01-09",
+   "url": "https://legiscan.com/MO/bill/SB63/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-SB63-2019"
+  },
+  {
+   "state": "MO",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "SB64",
+   "title": "Modifies provisions relating to sanctuary policies for municipalities",
+   "role": "sponsor",
+   "date": "2019-01-09",
+   "url": "https://legiscan.com/MO/bill/SB64/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-SB64-2019"
+  },
+  {
+   "state": "MO",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "SJR10",
+   "title": "Places a cap on annual appropriations and reduces income tax rates based on revenue growth",
+   "role": "sponsor",
+   "date": "2019-01-09",
+   "url": "https://legiscan.com/MO/bill/SJR10/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-SJR10-2019"
+  },
+  {
+   "state": "MO",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "SJR11",
+   "title": "Modifies the initiative petition process",
+   "role": "sponsor",
+   "date": "2019-01-09",
+   "url": "https://legiscan.com/MO/bill/SJR11/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-SJR11-2019"
+  },
+  {
+   "state": "MO",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "SB656",
+   "title": "Modifies provisions relating to county sheriffs, self defense, unlawful use of weapons, and concealed carry permits",
+   "role": "sponsor",
+   "date": "2016-09-14",
+   "url": "https://legiscan.com/MO/bill/SB656/2016",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-05-05",
+     "motion": "House: SB 656  SBs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2016-05-05",
+     "motion": "House: SB 656  SBs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2016-05-05",
+     "motion": "House: SB 656 (*HA 1 HA 5) SBs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2016-05-05",
+     "motion": "House: SB 656 (HA 2) SBs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2016-05-05",
+     "motion": "House: SB 656  SBs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2016-05-13",
+     "motion": "House: SB 656  BILLS IN CONFERENCE",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2016-05-13",
+     "motion": "House: SB 656  BILLS IN CONFERENCE",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2016-05-13",
+     "motion": "House: SB 656  BILLS IN CONFERENCE",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2016-05-13",
+     "motion": "House: SB 656  BILLS IN CONFERENCE",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2016-09-14",
+     "motion": "House: SB 656  Vetoed Senate Bills",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-SB656-2016"
+  },
+  {
+   "state": "MO",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "SB 947",
+   "title": "Creates regulations for insurance requirements for transportation network companies and transportation network company drivers",
+   "role": null,
+   "date": "2016-05-13",
+   "url": "https://www.senate.mo.gov/16info/BTS_Web/Bill.aspx?SessionType=R&BillID=25159289",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-05-13",
+     "motion": "House: SB 947  SBs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-SB947-2016"
+  },
+  {
+   "state": "MO",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "SCR 50",
+   "title": "Designates the month of September as Suicide Prevention Awareness Month",
+   "role": null,
+   "date": "2016-05-13",
+   "url": "https://www.senate.mo.gov/16info/BTS_Web/Bill.aspx?SessionType=R&BillID=23926103",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-05-13",
+     "motion": "House: SCR 50 SCRs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-SCR50-2016"
+  },
+  {
+   "state": "MO",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "SB 663",
+   "title": "Modifies provisions related to law enforcement officers, inmates, crime, preparation of land descriptions, courts, concealed carry permits, and public defenders",
+   "role": null,
+   "date": "2016-05-12",
+   "url": "https://www.senate.mo.gov/16info/BTS_Web/Bill.aspx?SessionType=R&BillID=22246620",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-05-12",
+     "motion": "House: SB 663  SBs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2016-05-12",
+     "motion": "House: SB 663  SBs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2016-05-12",
+     "motion": "House: SB 663  SBs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2016-05-12",
+     "motion": "House: SB 663 (HA 4, A.A.) SBs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-SB663-2016"
+  },
+  {
+   "state": "MO",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "SB 627",
+   "title": "Requires each public institution of higher education to develop and implement a policy to advise students and staff on available suicide prevention programs",
+   "role": null,
+   "date": "2016-05-09",
+   "url": "https://www.senate.mo.gov/16info/BTS_Web/Bill.aspx?SessionType=R&BillID=22246542",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-05-09",
+     "motion": "House: SB 627  SBs FOR THIRD READING",
+     "option": "no",
+     "result": "pass"
+    },
+    {
+     "date": "2016-05-09",
+     "motion": "House: SB 627  SBs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2016-05-09",
+     "motion": "House: SB 627  SBs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-SB627-2016"
+  },
+  {
+   "state": "MO",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "SB 586",
+   "title": "Modifies the definition of \"current operating expenditures\" and \"state adequacy target\" for the purposes of state funding and applies the definition of \"average daily attendance\" to charter schools",
+   "role": null,
+   "date": "2016-05-05",
+   "url": "https://www.senate.mo.gov/16info/BTS_Web/Bill.aspx?SessionType=R&BillID=22246606",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-04-19",
+     "motion": "House: SB 586  SBs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2016-04-19",
+     "motion": "House: SB 586  SBs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2016-05-05",
+     "motion": "House: SB 586  VETOED SENATE BILLS",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-SB586-2016"
+  },
+  {
+   "state": "MO",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB 1891",
+   "title": "Prohibits any public employee from being required to pay dues or other fees to a labor organization",
+   "role": null,
+   "date": "2016-05-04",
+   "url": "https://www.house.mo.gov/billsummary.aspx?bill=HB1891&year=2016&code=R",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-02-18",
+     "motion": "House: HB 1891 HBs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2016-02-18",
+     "motion": "House: HB 1891 HBs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2016-05-04",
+     "motion": "House: HB 1891  VETOED HOUSE BILLS",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-HB1891-2016"
+  },
+  {
+   "state": "MO",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB 2566",
+   "title": "Establishes the early learning quality assurance report pilot program",
+   "role": null,
+   "date": "2016-05-04",
+   "url": "https://www.house.mo.gov/billsummary.aspx?bill=HB2566&year=2016&code=R",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-05-04",
+     "motion": "House: HB 2566 HBs FOR THIRD READING",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-HB2566-2016"
+  },
+  {
+   "state": "MO",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "SB 765",
+   "title": "Modifies provisions relating to law enforcement officers and political subdivisions",
+   "role": null,
+   "date": "2016-05-02",
+   "url": "https://www.senate.mo.gov/16info/BTS_Web/Bill.aspx?SessionType=R&BillID=22259793",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-05-02",
+     "motion": "House: SB 765  SBs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2016-05-02",
+     "motion": "House: SB 765  SBs FOR THIRD READING",
+     "option": "no",
+     "result": "pass"
+    },
+    {
+     "date": "2016-05-02",
+     "motion": "House: SB 765 (HA 2, A.A.) SBs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-SB765-2016"
+  },
+  {
+   "state": "MO",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "SB 867",
+   "title": "Contains provisions relating to fire protection, sheltered workshops, assessments of mining property, consolidation of road districts, and property managers",
+   "role": null,
+   "date": "2016-05-02",
+   "url": "https://www.senate.mo.gov/16info/BTS_Web/Bill.aspx?SessionType=R&BillID=23924712",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-05-02",
+     "motion": "House: SB 867  SBs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2016-05-02",
+     "motion": "House: SB 867  SBs FOR THIRD READING",
+     "option": "no",
+     "result": "pass"
+    },
+    {
+     "date": "2016-05-02",
+     "motion": "House: SB 867  SBs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2016-05-02",
+     "motion": "House: SB 867 (HA 19, A.A.) SBs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-SB867-2016"
+  },
+  {
+   "state": "MO",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB1465",
+   "title": "Changes the laws regarding collaborative practice arrangements between advanced practice registered nurses and physicians",
+   "role": "sponsor",
+   "date": "2016-04-28",
+   "url": "https://legiscan.com/MO/bill/HB1465/2016",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-04-27",
+     "motion": "House: HB 1465 HBs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-HB1465-2016"
+  },
+  {
+   "state": "MO",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB 2473",
+   "title": "Prohibits law enforcement from releasing records containing personally identifiable health information, unless such information is redacted or a court orders disclosure",
+   "role": null,
+   "date": "2016-04-28",
+   "url": "https://www.house.mo.gov/billsummary.aspx?bill=HB2473&year=2016&code=R",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-04-28",
+     "motion": "House: HB 2473 HBs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-HB2473-2016"
+  },
+  {
+   "state": "MO",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB 1589",
+   "title": "Authorizes a tax credit for donations to a fund established for the provision of scholarships to foster care children",
+   "role": null,
+   "date": "2016-04-27",
+   "url": "https://www.house.mo.gov/billsummary.aspx?bill=HB1589&year=2016&code=R",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-04-27",
+     "motion": "House: HB 1589  HBs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2016-04-27",
+     "motion": "House: HB 1589  HBs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-HB1589-2016"
+  },
+  {
+   "state": "MO",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB1468",
+   "title": "Allows any person to carry a concealed firearm anywhere that isn't expressly prohibited by law",
+   "role": "sponsor",
+   "date": "2016-04-26",
+   "url": "https://legiscan.com/MO/bill/HB1468/2016",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-04-13",
+     "motion": "House: HB 1468 (HA 1 HA 2) HBs FOR PERFECTION",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2016-04-13",
+     "motion": "House: HB 1468 (HA 1 HA 2) HBs FOR PERFECTION",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2016-04-20",
+     "motion": "House: HB 1468  HBs FOR PERFECTION",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2016-04-20",
+     "motion": "House: HB 1468  HBs FOR PERFECTION",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2016-04-26",
+     "motion": "House: HB 1468 HBs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2016-04-26",
+     "motion": "House: HB 1468 HBs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-HB1468-2016"
+  },
+  {
+   "state": "MO",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB 1679",
+   "title": "Changes the laws regarding the dispensing of contraceptives",
+   "role": null,
+   "date": "2016-04-26",
+   "url": "https://www.house.mo.gov/billsummary.aspx?bill=HB1679&year=2016&code=R",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-04-26",
+     "motion": "House: HB 1679 HBs FOR THIRD READING",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-HB1679-2016"
+  },
+  {
+   "state": "MO",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB1928",
+   "title": "Creates the \"Legislative Task Force on Dyslexia\" and requires the Department of Elementary and Secondary Education to employ a dyslexia specialist and develop professional development programs for school staff",
+   "role": "sponsor",
+   "date": "2016-04-25",
+   "url": "https://legiscan.com/MO/bill/HB1928/2016",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-04-25",
+     "motion": "House: HB 1928 HBs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-HB1928-2016"
+  },
+  {
+   "state": "MO",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB 2057",
+   "title": "Specifies that except for credit card fees incurred no additional fee beyond $100 may be charged to process concealed carry permits and allows military members extra time to renew their permits",
+   "role": null,
+   "date": "2016-04-25",
+   "url": "https://www.house.mo.gov/billsummary.aspx?bill=HB2057&year=2016&code=R",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-04-25",
+     "motion": "House: HB 2057 HBs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2016-04-25",
+     "motion": "House: HB 2057 HBs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2016-04-25",
+     "motion": "House: HB 2057 HBs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-HB2057-2016"
+  },
+  {
+   "state": "MO",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB 2345",
+   "title": "Authorizes the highways and transportation commission to promulgate administrative rules to implement a connected vehicle technology testing program.",
+   "role": null,
+   "date": "2016-04-25",
+   "url": "https://www.house.mo.gov/billsummary.aspx?bill=HB2345&year=2016&code=R",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-04-25",
+     "motion": "House: HB 2345 HBs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-HB2345-2016"
+  },
+  {
+   "state": "MO",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB 2213",
+   "title": "Establishes the Missouri Compassionate Care Act regarding the licensure of medical cannabis centers and cultivation and prodiction facilities to provide medical cannabis to qualifying patients",
+   "role": null,
+   "date": "2016-04-21",
+   "url": "https://www.house.mo.gov/billsummary.aspx?bill=HB2213&year=2016&code=R",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-04-21",
+     "motion": "House: HB 2213 HBs FOR THIRD READING",
+     "option": "no",
+     "result": "fail"
+    }
+   ],
+   "key": "MO-HB2213-2016"
+  },
+  {
+   "state": "MO",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HCR57",
+   "title": "Applies to Congress for the calling of a convention to propose certain amendments to the United States Constitution which place limits on the federal government",
+   "role": "sponsor",
+   "date": "2016-04-21",
+   "url": "https://legiscan.com/MO/bill/HCR57/2016",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-04-21",
+     "motion": "House: HCR 57 HCRs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-HCR57-2016"
+  },
+  {
+   "state": "MO",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB 2069",
+   "title": "Changes the laws regarding abortion",
+   "role": null,
+   "date": "2016-04-14",
+   "url": "https://www.house.mo.gov/billsummary.aspx?bill=HB2069&year=2016&code=R",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-04-14",
+     "motion": "House: HB 2069 HBs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2016-04-14",
+     "motion": "House: HB 2069 HBs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-HB2069-2016"
+  },
+  {
+   "state": "MO",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB 2242",
+   "title": "Amends Missouri Supreme Court Rule 52.08 to prohibit a political subdivision from participating in any action in Missouri state court as a representative or member of a class to enforce or collect any tax",
+   "role": null,
+   "date": "2016-04-14",
+   "url": "https://www.house.mo.gov/billsummary.aspx?bill=HB2242&year=2016&code=R",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-04-14",
+     "motion": "House: HB 2242 HBs FOR THIRD READING",
+     "option": "yes",
+     "result": "fail"
+    }
+   ],
+   "key": "MO-HB2242-2016"
+  },
+  {
+   "state": "MO",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB 2605",
+   "title": "Changes the laws regarding children in foster care",
+   "role": null,
+   "date": "2016-04-14",
+   "url": "https://www.house.mo.gov/billsummary.aspx?bill=HB2605&year=2016&code=R",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-04-14",
+     "motion": "House: HB 2605 HBs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-HB2605-2016"
+  },
+  {
+   "state": "MO",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB 2667",
+   "title": "Allows ambulance districts to conduct fingerprint background checks on current and prospective employees and volunteers.",
+   "role": null,
+   "date": "2016-04-14",
+   "url": "https://www.house.mo.gov/billsummary.aspx?bill=HB2667&year=2016&code=R",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-04-14",
+     "motion": "House: HB 2667 HBs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-HB2667-2016"
+  },
+  {
+   "state": "MO",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB 1718",
+   "title": "Changes the Uniform Arbitration Act regarding agreements between employers and at-will employees",
+   "role": null,
+   "date": "2016-04-12",
+   "url": "https://www.house.mo.gov/billsummary.aspx?bill=HB1718&year=2016&code=R",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-04-12",
+     "motion": "House: HB 1718 HBs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-HB1718-2016"
+  },
+  {
+   "state": "MO",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB1466",
+   "title": "Establishes guidelines for the regulation of occupations and professions not regulated by the Division of Professional Registration",
+   "role": "sponsor",
+   "date": "2016-04-11",
+   "url": "https://legiscan.com/MO/bill/HB1466/2016",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-04-05",
+     "motion": "House: HB 1466 HBs FOR PERFECTION",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2016-04-11",
+     "motion": "House: HB 1466 HBs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-HB1466-2016"
+  },
+  {
+   "state": "MO",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB 1951",
+   "title": "Prohibits private land-use agreements from precluding amateur service communications",
+   "role": null,
+   "date": "2016-04-11",
+   "url": "https://www.house.mo.gov/billsummary.aspx?bill=HB1951&year=2016&code=R",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-04-11",
+     "motion": "House: HB 1951 HBs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-HB1951-2016"
+  },
+  {
+   "state": "MO",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB1464",
+   "title": "Exempts motorcyclists 21 years of age or older from wearing a helmet when operating a motorcycle or motortricycle if they have the appropriate health insurance coverage",
+   "role": "sponsor",
+   "date": "2016-04-07",
+   "url": "https://legiscan.com/MO/bill/HB1464/2016",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-04-07",
+     "motion": "House: HB 1464 HBs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-HB1464-2016"
+  },
+  {
+   "state": "MO",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB 2480",
+   "title": "Designates the second Saturday in June as \"Law Enforcement Appreciation Day\"",
+   "role": null,
+   "date": "2016-04-05",
+   "url": "https://www.house.mo.gov/billsummary.aspx?bill=HB2480&year=2016&code=R",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-04-05",
+     "motion": "House: HB 2480 HBs 3rd READING - CONSENT",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-HB2480-2016"
+  },
+  {
+   "state": "MO",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB 2029",
+   "title": "Changes the laws regarding step therapy for prescription drugs",
+   "role": null,
+   "date": "2016-03-29",
+   "url": "https://www.house.mo.gov/billsummary.aspx?bill=HB2029&year=2016&code=R",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-03-29",
+     "motion": "House: HB 2029 HBs FOR THIRD READING",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-HB2029-2016"
+  },
+  {
+   "state": "MO",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB 2108",
+   "title": "Changes the laws regarding tax returns to require certain employers to file electronically",
+   "role": null,
+   "date": "2016-03-29",
+   "url": "https://www.house.mo.gov/billsummary.aspx?bill=HB2108&year=2016&code=R",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-03-29",
+     "motion": "House: HB 2108 HBs FOR THIRD READING",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-HB2108-2016"
+  },
+  {
+   "state": "MO",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB 1370",
+   "title": "Changes the laws regarding consent for a minor to obtain an abortion",
+   "role": null,
+   "date": "2016-03-17",
+   "url": "https://www.house.mo.gov/billsummary.aspx?bill=HB1370&year=2016&code=R",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-03-17",
+     "motion": "House: HB 1370 HBs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2016-03-17",
+     "motion": "House: HB 1370 HBs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-HB1370-2016"
+  },
+  {
+   "state": "MO",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB 1400",
+   "title": "Allows camping trailers more than twenty-five years old to be permanently registered and be issued historic trailer license plates",
+   "role": null,
+   "date": "2016-03-17",
+   "url": "https://www.house.mo.gov/billsummary.aspx?bill=HB1400&year=2016&code=R",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-03-17",
+     "motion": "House: HB 1400 HBs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-HB1400-2016"
+  },
+  {
+   "state": "MO",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB 1678",
+   "title": "Requires public institutions of higher education to implement memorandums of understanding with law enforcement with respect to sexual assaults on campus",
+   "role": null,
+   "date": "2016-03-17",
+   "url": "https://www.house.mo.gov/billsummary.aspx?bill=HB1678&year=2016&code=R",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-03-17",
+     "motion": "House: HB 1678 HBs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-HB1678-2016"
+  },
+  {
+   "state": "MO",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB 2186",
+   "title": "Allows school districts to develop policies on student recognition for participation in the Constitution Project of the Missouri Supreme Court",
+   "role": null,
+   "date": "2016-03-15",
+   "url": "https://www.house.mo.gov/billsummary.aspx?bill=HB2186&year=2016&code=R",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-03-15",
+     "motion": "House: HB 2186 HBs 3rd READING - CONSENT",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-HB2186-2016"
+  },
+  {
+   "state": "MO",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB 1451",
+   "title": "Modifies provisions relating to charter schools",
+   "role": null,
+   "date": "2016-03-14",
+   "url": "https://www.house.mo.gov/billsummary.aspx?bill=HB1451&year=2016&code=R",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-03-14",
+     "motion": "House: HB 1451 HBs FOR THIRD READING",
+     "option": "no",
+     "result": "pass"
+    },
+    {
+     "date": "2016-03-14",
+     "motion": "House: HB 1451 HBs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-HB1451-2016"
+  },
+  {
+   "state": "MO",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB 2180",
+   "title": "Allows for consolidation of road districts within a county",
+   "role": null,
+   "date": "2016-03-14",
+   "url": "https://www.house.mo.gov/billsummary.aspx?bill=HB2180&year=2016&code=R",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-03-14",
+     "motion": "House: HB 2180 HBs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-HB2180-2016"
+  },
+  {
+   "state": "MO",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB 2010",
+   "title": "Appropriates money for the expenses, grants, refunds, and distributions of the Department of Mental Health, Board of Public Buildings, and Department of Health and Senior Services",
+   "role": null,
+   "date": "2016-03-10",
+   "url": "https://www.house.mo.gov/billsummary.aspx?bill=HB2010&year=2016&code=R",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-03-10",
+     "motion": "House: HB 2010 HABs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-HB2010-2016"
+  },
+  {
+   "state": "MO",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB 1649",
+   "title": "Establishes the Rescue the Forgotten law to provide immunity from civil liability for persons who render assistance to children trapped in motor vehicles",
+   "role": null,
+   "date": "2016-03-07",
+   "url": "https://www.house.mo.gov/billsummary.aspx?bill=HB1649&year=2016&code=R",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-03-07",
+     "motion": "House: HB 1649 HBs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2016-03-07",
+     "motion": "House: HB 1649 HBs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-HB1649-2016"
+  },
+  {
+   "state": "MO",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB1463",
+   "title": "Modifies provisions relating to sales tax on admission or fees to places of amusement and entertainment",
+   "role": "sponsor",
+   "date": "2016-03-03",
+   "url": "https://legiscan.com/MO/bill/HB1463/2016",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-02-24",
+     "motion": "House: HB 1463  HBs FOR PERFECTION",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2016-02-24",
+     "motion": "House: HB 1463 (HA 2) HBs FOR PERFECTION",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2016-03-03",
+     "motion": "House: HB 1463 HBs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-HB1463-2016"
+  },
+  {
+   "state": "MO",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB2662",
+   "title": "Establishes the “Short Term Rental Freedom Act” which prohibits political subdivisions from enacting or enforcing an ordinance prohibiting or unreasonably restricting residential dwelling rentals.",
+   "role": "sponsor",
+   "date": "2016-03-02",
+   "url": "https://legiscan.com/MO/bill/HB2662/2016",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB2662-2016"
+  },
+  {
+   "state": "MO",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB2655",
+   "title": "Authorizes an income tax credit for the eligible costs of bringing a sports or academic event to the state",
+   "role": "sponsor",
+   "date": "2016-03-01",
+   "url": "https://legiscan.com/MO/bill/HB2655/2016",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB2655-2016"
+  },
+  {
+   "state": "MO",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB 1480",
+   "title": "Allows voting machines to be used for the purpose of processing absentee ballots",
+   "role": null,
+   "date": "2016-02-25",
+   "url": "https://www.house.mo.gov/billsummary.aspx?bill=HB1480&year=2016&code=R",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-02-25",
+     "motion": "House: HB 1480 HBs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-HB1480-2016"
+  },
+  {
+   "state": "MO",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HCR 69",
+   "title": "Encourages the attorney general to take all necessary legal actions regarding EPA's final Clean Power Plan to prevent unlawful obligations being imposed on states and others",
+   "role": null,
+   "date": "2016-02-24",
+   "url": "https://www.house.mo.gov/billsummary.aspx?bill=HCR69&year=2016&code=R",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-02-24",
+     "motion": "House: HCR 69 HCRs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-HCR69-2016"
+  },
+  {
+   "state": "MO",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HJR99",
+   "title": "Proposes a constitutional amendment relating to parental rights",
+   "role": "sponsor",
+   "date": "2016-02-24",
+   "url": "https://legiscan.com/MO/bill/HJR99/2016",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HJR99-2016"
+  },
+  {
+   "state": "MO",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB 1401",
+   "title": "Allows community college police officers to establish regulations to control vehicular traffic on any thoroughfare owned or maintained by the college",
+   "role": null,
+   "date": "2016-02-18",
+   "url": "https://www.house.mo.gov/billsummary.aspx?bill=HB1401&year=2016&code=R",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-02-18",
+     "motion": "House: HB 1401 HBs FOR THIRD READING",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-HB1401-2016"
+  },
+  {
+   "state": "MO",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB 1877",
+   "title": "Changes the laws regarding the child abuse and neglect central registry and the reentry of children previously released from Children's Division custody",
+   "role": null,
+   "date": "2016-02-18",
+   "url": "https://www.house.mo.gov/billsummary.aspx?bill=HB1877&year=2016&code=R",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-02-18",
+     "motion": "House: HB 1877 HBs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-HB1877-2016"
+  },
+  {
+   "state": "MO",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB 2030",
+   "title": "Authorizes a tax deduction equal to fifty percent of the capital gain resulting from the sale of employer securities to a certain Missouri stock ownership plans",
+   "role": null,
+   "date": "2016-02-18",
+   "url": "https://www.house.mo.gov/billsummary.aspx?bill=HB2030&year=2016&code=R",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-02-18",
+     "motion": "House: HB 2030 HBs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2016-02-18",
+     "motion": "House: HB 2030 HBs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-HB2030-2016"
+  },
+  {
+   "state": "MO",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB2594",
+   "title": "Establishes the \"Local Economic and Academic Partnership Act\"",
+   "role": "sponsor",
+   "date": "2016-02-18",
+   "url": "https://legiscan.com/MO/bill/HB2594/2016",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB2594-2016"
+  },
+  {
+   "state": "MO",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB 1563",
+   "title": "Changes the laws regarding transportation network company insurance",
+   "role": null,
+   "date": "2016-02-11",
+   "url": "https://www.house.mo.gov/billsummary.aspx?bill=HB1563&year=2016&code=R",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-02-11",
+     "motion": "House: HB 1563  HBs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-HB1563-2016"
+  },
+  {
+   "state": "MO",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB 1619",
+   "title": "Establishes a two-year statute of limitations for actions against a mental health professional for malpractice, negligence, error, or mistake",
+   "role": null,
+   "date": "2016-02-04",
+   "url": "https://www.house.mo.gov/billsummary.aspx?bill=HB1619&year=2016&code=R",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-02-04",
+     "motion": "House: HB 1619 HBs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-HB1619-2016"
+  },
+  {
+   "state": "MO",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB2362",
+   "title": "Exempts unarmed security guards working on gambling boats from political subdivision licensing requirements",
+   "role": "sponsor",
+   "date": "2016-01-25",
+   "url": "https://legiscan.com/MO/bill/HB2362/2016",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB2362-2016"
+  },
+  {
+   "state": "MO",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB 1631",
+   "title": "Requires a person to submit a specified form of photo identification in order to vote in a public election with specified exemptions",
+   "role": null,
+   "date": "2016-01-21",
+   "url": "https://www.house.mo.gov/billsummary.aspx?bill=HB1631&year=2016&code=R",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-01-21",
+     "motion": "HB 1631 HBs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2016-01-21",
+     "motion": "HB 1631 HBs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-HB1631-2016"
+  },
+  {
+   "state": "MO",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB2350",
+   "title": "Changes the laws regarding telehealth services",
+   "role": "sponsor",
+   "date": "2016-01-21",
+   "url": "https://legiscan.com/MO/bill/HB2350/2016",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB2350-2016"
+  },
+  {
+   "state": "MO",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HJR 53",
+   "title": "Proposes a constitutional amendment specifying that a person seeking to vote in a public election may be required by general law to provide a valid government-issued photo identification",
+   "role": null,
+   "date": "2016-01-21",
+   "url": "https://www.house.mo.gov/billsummary.aspx?bill=HJR53&year=2016&code=R",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-01-21",
+     "motion": "HJR 53 HJRs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-HJR53-2016"
+  },
+  {
+   "state": "MO",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB 1979",
+   "title": "Imposes a six-month rule for lobbying by former members of the general assembly, by former statewide elected officials, and by former holders of an office that required senate confirmation",
+   "role": null,
+   "date": "2016-01-14",
+   "url": "https://www.house.mo.gov/billsummary.aspx?bill=HB1979&year=2016&code=R",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-01-14",
+     "motion": "HB 1979 HBs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-HB1979-2016"
+  },
+  {
+   "state": "MO",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB2153",
+   "title": "Provides that the statutory prohibition of the unlawful practice of optometry shall not apply to optometry students",
+   "role": "sponsor",
+   "date": "2016-01-12",
+   "url": "https://legiscan.com/MO/bill/HB2153/2016",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB2153-2016"
+  },
+  {
+   "state": "MO",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB1462",
+   "title": "Prohibits an employer from requiring a person to become a member of a labor organization as a condition or continuation of employment",
+   "role": "sponsor",
+   "date": "2016-01-06",
+   "url": "https://legiscan.com/MO/bill/HB1462/2016",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB1462-2016"
+  },
+  {
+   "state": "MO",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB1467",
+   "title": "Specifies that no appropriation from general revenue to the Department of Transportation will be expended if the department has spent funds from the State Road Fund for the same or like purpose",
+   "role": "sponsor",
+   "date": "2016-01-06",
+   "url": "https://legiscan.com/MO/bill/HB1467/2016",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB1467-2016"
+  },
+  {
+   "state": "MO",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB1469",
+   "title": "Adopts the Compact for a Balanced Budget",
+   "role": "sponsor",
+   "date": "2016-01-06",
+   "url": "https://legiscan.com/MO/bill/HB1469/2016",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB1469-2016"
+  },
+  {
+   "state": "MO",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HB1470",
+   "title": "Creates the \"Interstate Power Compact\" to protect member states' sovereignty and assurances granted under the Tenth Amendment with regard to the prevention and control of air pollution",
+   "role": "sponsor",
+   "date": "2016-01-06",
+   "url": "https://legiscan.com/MO/bill/HB1470/2016",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB1470-2016"
+  },
+  {
+   "state": "MO",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "HJR56",
+   "title": "Proposes a constitutional amendment to limit general revenue appropriations and mandate state income tax rate reductions in certain situations",
+   "role": "sponsor",
+   "date": "2016-01-06",
+   "url": "https://legiscan.com/MO/bill/HJR56/2016",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HJR56-2016"
+  },
+  {
+   "state": "MO",
+   "session": "2016 Regular Session",
+   "year": "2016",
+   "identifier": "SB836",
+   "title": "Establishes the Caregiver, Advise, Record, and Enable Act and a physical therapist compact, as well as allows optometry students to train under the supervision of a physician or optometrist",
+   "role": "sponsor",
+   "date": "2016-01-06",
+   "url": "https://legiscan.com/MO/bill/SB836/2016",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-SB836-2016"
+  },
+  {
+   "state": "MO",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HB116",
+   "title": "Prohibits an employer from requiring a person to become a member of a labor organization as a condition or continuation of employment",
+   "role": "sponsor",
+   "date": "2015-06-04",
+   "url": "https://legiscan.com/MO/bill/HB116/2015",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-02-11",
+     "motion": "HB 116  HBs FOR PERFECTION",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2015-02-12",
+     "motion": "HB 116 HBs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2015-05-13",
+     "motion": "HB 116  HBs WITH SENATE AMENDMENTS",
+     "option": "no",
+     "result": "fail"
+    },
+    {
+     "date": "2015-05-13",
+     "motion": "HB 116 HBs WITH SENATE AMENDMENTS",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2015-05-13",
+     "motion": "HB 116 HBs WITH SENATE AMENDMENTS",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2015-05-13",
+     "motion": "HB 116 HBs WITH SENATE AMENDMENTS",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-HB116-2015"
+  },
+  {
+   "state": "MO",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HB 1243",
+   "title": "Requires that an applicant for a navigator license must take an exam created by the Department of Insurance and submit to a criminal background check",
+   "role": null,
+   "date": "2015-04-27",
+   "url": "https://www.house.mo.gov/billsummary.aspx?bill=HB1243&year=2015&code=R",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-04-27",
+     "motion": "HB 1243 HBs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2015-04-27",
+     "motion": "HB 1243 HBs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-HB1243-2015"
+  },
+  {
+   "state": "MO",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HB 322",
+   "title": "Allows law enforcement agencies to perform a criminal record review for open records for the purpose of hiring any political subdivision employee",
+   "role": null,
+   "date": "2015-04-27",
+   "url": "https://www.house.mo.gov/billsummary.aspx?bill=HB322&year=2015&code=R",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-04-27",
+     "motion": "HB 322 HBs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-HB322-2015"
+  },
+  {
+   "state": "MO",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HB422",
+   "title": "Specifies that boards and commissions under the Division of Professional Registration may issue certain opinions for educational purposes",
+   "role": "sponsor",
+   "date": "2015-04-27",
+   "url": "https://legiscan.com/MO/bill/HB422/2015",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-04-27",
+     "motion": "HB 422 HBs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-HB422-2015"
+  },
+  {
+   "state": "MO",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HB 519",
+   "title": "Requires state employers to suspend pay or charge annual or sick leave if employees are placed on administrative leave for more than fifteen days",
+   "role": null,
+   "date": "2015-04-27",
+   "url": "https://www.house.mo.gov/billsummary.aspx?bill=HB519&year=2015&code=R",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-04-27",
+     "motion": "HB 519 HBs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2015-04-27",
+     "motion": "HB 519 HBs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-HB519-2015"
+  },
+  {
+   "state": "MO",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HB571",
+   "title": "Removes the limitation that landlords must only demand a security deposit in an amount less than two months' rent",
+   "role": "sponsor",
+   "date": "2015-04-27",
+   "url": "https://legiscan.com/MO/bill/HB571/2015",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-04-21",
+     "motion": "HB 571 HBs FOR PERFECTION",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2015-04-27",
+     "motion": "HB 571 HBs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2015-04-27",
+     "motion": "HB 571 HBs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-HB571-2015"
+  },
+  {
+   "state": "MO",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HB634",
+   "title": "Establishes guidelines for the regulation of occupations and professions not regulated by the Division of Professional Registration",
+   "role": "sponsor",
+   "date": "2015-04-27",
+   "url": "https://legiscan.com/MO/bill/HB634/2015",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-04-27",
+     "motion": "HB 634 HBs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-HB634-2015"
+  },
+  {
+   "state": "MO",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HB 658",
+   "title": "Allows school districts to develop policies on student recognition for participation in the Constitution Project of the Missouri Supreme Court",
+   "role": null,
+   "date": "2015-04-27",
+   "url": "https://www.house.mo.gov/billsummary.aspx?bill=HB658&year=2015&code=R",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-04-27",
+     "motion": "HB 658 HBs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-HB658-2015"
+  },
+  {
+   "state": "MO",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HB 762",
+   "title": "Specifies information acquired by law enforcement via a dashboard camera or a body camera must be inaccessible to the general public",
+   "role": null,
+   "date": "2015-04-23",
+   "url": "https://www.house.mo.gov/billsummary.aspx?bill=HB762&year=2015&code=R",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-04-23",
+     "motion": "HB 762 HBs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-HB762-2015"
+  },
+  {
+   "state": "MO",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HB 1058",
+   "title": "Modifies provisions of the Missouri clean water law",
+   "role": null,
+   "date": "2015-04-22",
+   "url": "https://www.house.mo.gov/billsummary.aspx?bill=HB1058&year=2015&code=R",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-04-22",
+     "motion": "HB 1058 HBs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-HB1058-2015"
+  },
+  {
+   "state": "MO",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HB117",
+   "title": "Modifies provisions relating to sales tax on admission or fees to places of amusement and entertainment",
+   "role": "sponsor",
+   "date": "2015-04-22",
+   "url": "https://legiscan.com/MO/bill/HB117/2015",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-04-22",
+     "motion": "HB 117 HBs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-HB117-2015"
+  },
+  {
+   "state": "MO",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HB 527",
+   "title": "Changes the laws regarding health benefit plan open enrollment periods",
+   "role": null,
+   "date": "2015-04-22",
+   "url": "https://www.house.mo.gov/billsummary.aspx?bill=HB527&year=2015&code=R",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-04-22",
+     "motion": "HB 527 HBs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-HB527-2015"
+  },
+  {
+   "state": "MO",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HB 630",
+   "title": "Changes the laws regarding credit for military service for members of the Police Retirement System of Kansas City and the Civilian Employees' Retirement System of the Police Department of Kansas City",
+   "role": null,
+   "date": "2015-04-22",
+   "url": "https://www.house.mo.gov/billsummary.aspx?bill=HB630&year=2015&code=R",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-04-22",
+     "motion": "HB 630 HBs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-HB630-2015"
+  },
+  {
+   "state": "MO",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HB 796",
+   "title": "Requires the Department of Social Services to allow the state's current supplemental nutrition assistance program work requirement waiver to expire",
+   "role": null,
+   "date": "2015-04-20",
+   "url": "https://www.house.mo.gov/billsummary.aspx?bill=HB796&year=2015&code=R",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-04-20",
+     "motion": "HB 796 HBs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-HB796-2015"
+  },
+  {
+   "state": "MO",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HB 976",
+   "title": "Specifies that any public, private, or parochial day care center, preschool, or nursery school must notify a parent, upon request, of whether there are any children attending who are not immunized",
+   "role": null,
+   "date": "2015-04-20",
+   "url": "https://www.house.mo.gov/billsummary.aspx?bill=HB976&year=2015&code=R",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-04-20",
+     "motion": "HB 976 HBs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2015-04-20",
+     "motion": "HB 976 HBs FOR THIRD READING",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-HB976-2015"
+  },
+  {
+   "state": "MO",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HB 1305",
+   "title": "Establishes the regulatory improvement commission to evaluate and provide recommendations for modification, consolidation, or repeal of regulations",
+   "role": null,
+   "date": "2015-04-16",
+   "url": "https://www.house.mo.gov/billsummary.aspx?bill=HB1305&year=2015&code=R",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-04-16",
+     "motion": "HB 1305 HBs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-HB1305-2015"
+  },
+  {
+   "state": "MO",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HB 218",
+   "title": "Allows any sheriff or deputy sheriff to assist another county's law enforcement when requested and specifies that the assisting county is responsible for all expenses and liability",
+   "role": null,
+   "date": "2015-04-16",
+   "url": "https://www.house.mo.gov/billsummary.aspx?bill=HB218&year=2015&code=R",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-04-16",
+     "motion": "HB 218 HBs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-HB218-2015"
+  },
+  {
+   "state": "MO",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HB 336",
+   "title": "Authorizes an election authority to accept voter registration applications with electronic signatures under certain conditions",
+   "role": null,
+   "date": "2015-04-13",
+   "url": "https://www.house.mo.gov/billsummary.aspx?bill=HB336&year=2015&code=R",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-04-13",
+     "motion": "HB 336 HBs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-HB336-2015"
+  },
+  {
+   "state": "MO",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HB523",
+   "title": "Exempts motorcyclists 21 years of age or older from wearing a helmet when operating a motorcycle or motortricycle if they have the appropriate health insurance coverage",
+   "role": "sponsor",
+   "date": "2015-04-13",
+   "url": "https://legiscan.com/MO/bill/HB523/2015",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-04-08",
+     "motion": "HB 523 HBs FOR PERFECTION",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2015-04-13",
+     "motion": "HB 523 HBs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-HB523-2015"
+  },
+  {
+   "state": "MO",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HB 35",
+   "title": "Allows camping trailers more than 25 years old to be permanently registered and be issued historic trailer license plates",
+   "role": null,
+   "date": "2015-04-09",
+   "url": "https://www.house.mo.gov/billsummary.aspx?bill=HB35&year=2015&code=R",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-04-09",
+     "motion": "HB 35 HBs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-HB35-2015"
+  },
+  {
+   "state": "MO",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HB 210",
+   "title": "Allows community college police officers to establish regulations to control vehicular traffic on any thoroughfare owned or maintained by the college",
+   "role": null,
+   "date": "2015-04-08",
+   "url": "https://www.house.mo.gov/billsummary.aspx?bill=HB210&year=2015&code=R",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-04-08",
+     "motion": "HB 210 HBs FOR THIRD READING",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-HB210-2015"
+  },
+  {
+   "state": "MO",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HB 501",
+   "title": "Requires course materials relating to sexual education to contain information regarding sexual predators, online predators, and the consequences of inappropriate text messaging",
+   "role": null,
+   "date": "2015-04-07",
+   "url": "https://www.house.mo.gov/billsummary.aspx?bill=HB501&year=2015&code=R",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-04-07",
+     "motion": "HB 501 HBs 3rd READING - CONSENT",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-HB501-2015"
+  },
+  {
+   "state": "MO",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HJR34",
+   "title": "Proposes a constitutional amendment to limit general revenue appropriations and mandate state income tax rate reductions in certain situations",
+   "role": "sponsor",
+   "date": "2015-04-02",
+   "url": "https://legiscan.com/MO/bill/HJR34/2015",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-04-02",
+     "motion": "HJR 34 HJRs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-HJR34-2015"
+  },
+  {
+   "state": "MO",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HB 325",
+   "title": "Establishes the Bring Jobs Home Act that authorizes a tax deduction for out-of-state businesses that relocate to Missouri",
+   "role": null,
+   "date": "2015-03-19",
+   "url": "https://www.house.mo.gov/billsummary.aspx?bill=HB325&year=2015&code=R",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-03-19",
+     "motion": "HB 325 HBs FOR THIRD READING",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-HB325-2015"
+  },
+  {
+   "state": "MO",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HB 589",
+   "title": "Requires the Missouri Medicaid Audit and Compliance Unit to notify providers of any changes in the interpretation or application of the requirements for reimbursement",
+   "role": null,
+   "date": "2015-03-19",
+   "url": "https://www.house.mo.gov/billsummary.aspx?bill=HB589&year=2015&code=R",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-03-19",
+     "motion": "HB 589 HBs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-HB589-2015"
+  },
+  {
+   "state": "MO",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HB635",
+   "title": "Changes the laws regarding the Amber Alert System and establishes Hailey's Law",
+   "role": "sponsor",
+   "date": "2015-03-19",
+   "url": "https://legiscan.com/MO/bill/HB635/2015",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-03-19",
+     "motion": "HB 635 HBs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-HB635-2015"
+  },
+  {
+   "state": "MO",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HB 108",
+   "title": "Establishes a two-year statute of limitations for actions against a mental health professional for malpractice, negligence, error, or mistake",
+   "role": null,
+   "date": "2015-03-18",
+   "url": "https://www.house.mo.gov/billsummary.aspx?bill=HB108&year=2015&code=R",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-03-18",
+     "motion": "HB 108 HBs 3rd READING - CONSENT",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-HB108-2015"
+  },
+  {
+   "state": "MO",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HB 276",
+   "title": "Allows up to $15,000 of the benefits of a life insurance policy to be exempt from attachment if used for funeral, cremation, or burial expenses",
+   "role": null,
+   "date": "2015-03-18",
+   "url": "https://www.house.mo.gov/billsummary.aspx?bill=HB276&year=2015&code=R",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-03-18",
+     "motion": "HB 276 HBs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-HB276-2015"
+  },
+  {
+   "state": "MO",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HB 10",
+   "title": "Appropriates money for the expenses, grants, refunds, and distributions of the Department of Mental Health, Board of Public Buildings, and Department of Health and Senior Services",
+   "role": null,
+   "date": "2015-03-12",
+   "url": "https://www.house.mo.gov/billsummary.aspx?bill=HB10&year=2015&code=R",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-03-12",
+     "motion": "HB 10 HABs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-HB10-2015"
+  },
+  {
+   "state": "MO",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HB1250",
+   "title": "Allows any person to carry a concealed firearm anywhere that isn't expressly prohibited by law",
+   "role": "sponsor",
+   "date": "2015-03-12",
+   "url": "https://legiscan.com/MO/bill/HB1250/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB1250-2015"
+  },
+  {
+   "state": "MO",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HB1256",
+   "title": "Establishes the \"Local Economic and Academic Partnership Act\"",
+   "role": "sponsor",
+   "date": "2015-03-12",
+   "url": "https://legiscan.com/MO/bill/HB1256/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB1256-2015"
+  },
+  {
+   "state": "MO",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HB1198",
+   "title": "Specifies that no appropriation from general revenue to the Department of Transportation will be expended if the department has spent funds from the State Road Fund for the same or like purposes",
+   "role": "sponsor",
+   "date": "2015-03-10",
+   "url": "https://legiscan.com/MO/bill/HB1198/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB1198-2015"
+  },
+  {
+   "state": "MO",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HB118",
+   "title": "Establishes a statutory cause of action replacing the common law action for damages against a health care provider for personal injury arising out of the rendering of or failure to render health services",
+   "role": "sponsor",
+   "date": "2015-03-09",
+   "url": "https://legiscan.com/MO/bill/HB118/2015",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-03-04",
+     "motion": "HB 118 HBs FOR PERFECTION",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2015-03-04",
+     "motion": "HB 118 HBs FOR PERFECTION",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2015-03-05",
+     "motion": "HB 118 HBs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-HB118-2015"
+  },
+  {
+   "state": "MO",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HCR 32",
+   "title": "Strongly urges the withdrawal of a proposed federal rule regarding carbon pollution emission guidelines for existing stationary sources",
+   "role": null,
+   "date": "2015-03-04",
+   "url": "https://www.house.mo.gov/billsummary.aspx?bill=HCR32&year=2015&code=R",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-03-04",
+     "motion": "HCR 32 HCRs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-HCR32-2015"
+  },
+  {
+   "state": "MO",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HB1068",
+   "title": "Changes the laws regarding long-term care facilities",
+   "role": "sponsor",
+   "date": "2015-02-26",
+   "url": "https://legiscan.com/MO/bill/HB1068/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB1068-2015"
+  },
+  {
+   "state": "MO",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HB1069",
+   "title": "Changes the laws regarding the Missouri Quality Home Care Council",
+   "role": "sponsor",
+   "date": "2015-02-26",
+   "url": "https://legiscan.com/MO/bill/HB1069/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB1069-2015"
+  },
+  {
+   "state": "MO",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HB 130",
+   "title": "Establishes the Prescription Drug Monitoring Program Act",
+   "role": null,
+   "date": "2015-02-26",
+   "url": "https://www.house.mo.gov/billsummary.aspx?bill=HB130&year=2015&code=R",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-02-26",
+     "motion": "HB 130 HBs FOR THIRD READING",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-HB130-2015"
+  },
+  {
+   "state": "MO",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HB 29",
+   "title": "Changes the laws regarding the foreign ownership of agricultural land",
+   "role": null,
+   "date": "2015-02-26",
+   "url": "https://www.house.mo.gov/billsummary.aspx?bill=HB29&year=2015&code=R",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-02-26",
+     "motion": "HB 29 HBs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2015-02-26",
+     "motion": "HB 29 HBs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-HB29-2015"
+  },
+  {
+   "state": "MO",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HB 30",
+   "title": "Requires a person to submit a specified form of photo identification in order to vote in a public election with specified exemptions",
+   "role": null,
+   "date": "2015-02-19",
+   "url": "https://www.house.mo.gov/billsummary.aspx?bill=HB30&year=2015&code=R",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-02-19",
+     "motion": "HB 30 HBs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2015-02-19",
+     "motion": "HB 30 HBs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-HB30-2015"
+  },
+  {
+   "state": "MO",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HB993",
+   "title": "Authorizes a sales tax exemption for data processing facilities",
+   "role": "sponsor",
+   "date": "2015-02-19",
+   "url": "https://legiscan.com/MO/bill/HB993/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB993-2015"
+  },
+  {
+   "state": "MO",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HJR 1",
+   "title": "Proposes a constitutional amendment specifying that a person seeking to vote in a public election may be required by general law to provide a valid government-issued photo identification",
+   "role": null,
+   "date": "2015-02-19",
+   "url": "https://www.house.mo.gov/billsummary.aspx?bill=HJR1&year=2015&code=R",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-02-19",
+     "motion": "HJR 1 HJRs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-HJR1-2015"
+  },
+  {
+   "state": "MO",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HCR 15",
+   "title": "Calls upon President Obama to support the TransCanada Keystone XL pipeline and the permitting for oil production off the northern coast of Alaska",
+   "role": null,
+   "date": "2015-02-17",
+   "url": "https://www.house.mo.gov/billsummary.aspx?bill=HCR15&year=2015&code=R",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-02-17",
+     "motion": "HCR 15 HCRs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2015-02-17",
+     "motion": "HCR 15 HCRs FOR THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MO-HCR15-2015"
+  },
+  {
+   "state": "MO",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HB921",
+   "title": "Creates the \"Legislative Task Force on Dyslexia\" and requires the Department of Elementary and Secondary Education to employ a dyslexia specialist and develop professional development programs for school staff",
+   "role": "sponsor",
+   "date": "2015-02-11",
+   "url": "https://legiscan.com/MO/bill/HB921/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB921-2015"
+  },
+  {
+   "state": "MO",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HB693",
+   "title": "Authorizes a sales tax exemption for electricity and gas used or consumed and the specified related infrastructure involved in the production or transmission of electricity to customers",
+   "role": "sponsor",
+   "date": "2015-01-27",
+   "url": "https://legiscan.com/MO/bill/HB693/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB693-2015"
+  },
+  {
+   "state": "MO",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HB633",
+   "title": "Changes the laws regarding collaborative practice arrangements between advanced practice registered nurses and physicians",
+   "role": "sponsor",
+   "date": "2015-01-22",
+   "url": "https://legiscan.com/MO/bill/HB633/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB633-2015"
+  },
+  {
+   "state": "MO",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HCR19",
+   "title": "Applies to Congress for the calling of a convention to propose certain amendments to the United States Constitution which place limits on the federal government",
+   "role": "sponsor",
+   "date": "2015-01-15",
+   "url": "https://legiscan.com/MO/bill/HCR19/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HCR19-2015"
+  },
+  {
+   "state": "MO",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HB421",
+   "title": "Prohibits the Department of Revenue from sharing motor vehicle information with any out of state entity for the purposes of enforcing a red light or speed camera violation",
+   "role": "sponsor",
+   "date": "2015-01-08",
+   "url": "https://legiscan.com/MO/bill/HB421/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB421-2015"
+  },
+  {
+   "state": "MO",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HB423",
+   "title": "Authorizes a sales tax holiday for goods manufactured in Missouri",
+   "role": "sponsor",
+   "date": "2015-01-08",
+   "url": "https://legiscan.com/MO/bill/HB423/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB423-2015"
+  },
+  {
+   "state": "MO",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HB424",
+   "title": "Requires the Department of Social Services to terminate a recipient's MO HealthNet benefits if it receives information that the recipient resides out of the state",
+   "role": "sponsor",
+   "date": "2015-01-08",
+   "url": "https://legiscan.com/MO/bill/HB424/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB424-2015"
+  },
+  {
+   "state": "MO",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HJR10",
+   "title": "Proposes a constitutional amendment that modifies compensation for members of the general assembly",
+   "role": "sponsor",
+   "date": "2015-01-07",
+   "url": "https://legiscan.com/MO/bill/HJR10/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HJR10-2015"
+  },
+  {
+   "state": "MO",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HJR11",
+   "title": "Proposes a constitutional amendment prohibiting state appropriations in any fiscal year from exceeding certain limits",
+   "role": "sponsor",
+   "date": "2015-01-07",
+   "url": "https://legiscan.com/MO/bill/HJR11/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HJR11-2015"
+  },
+  {
+   "state": "MO",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "HJR9",
+   "title": "Proposes a constitutional amendment authorizing an exemption from property tax for certain property of active-duty military personnel stationed outside the country",
+   "role": "sponsor",
+   "date": "2015-01-07",
+   "url": "https://legiscan.com/MO/bill/HJR9/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HJR9-2015"
+  },
+  {
+   "state": "MO",
+   "session": "2015 Regular Session",
+   "year": "2015",
+   "identifier": "SB146",
+   "title": "Modifies provisions of law relating to various regulated professions and establishes the Missouri Health Information Exchange Commission and the Perinatal Advisory Council",
+   "role": "sponsor",
+   "date": "2015-01-07",
+   "url": "https://legiscan.com/MO/bill/SB146/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-SB146-2015"
+  },
+  {
+   "state": "MO",
+   "session": "2014 Regular Session",
+   "year": "2014",
+   "identifier": "HB1614",
+   "title": "Adds dyslexia to the list of conditions that are considered qualifying needs for the purposes of Bryce's Law",
+   "role": "sponsor",
+   "date": "2014-07-08",
+   "url": "https://legiscan.com/MO/bill/HB1614/2014",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB1614-2014"
+  },
+  {
+   "state": "MO",
+   "session": "2014 Regular Session",
+   "year": "2014",
+   "identifier": "HJR75",
+   "title": "Proposes a constitutional amendment prohibiting state appropriations in any fiscal year from exceeding certain limits",
+   "role": "sponsor",
+   "date": "2014-05-07",
+   "url": "https://legiscan.com/MO/bill/HJR75/2014",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HJR75-2014"
+  },
+  {
+   "state": "MO",
+   "session": "2014 Regular Session",
+   "year": "2014",
+   "identifier": "HB1655",
+   "title": "Exempts motorcyclists age 21 and older from wearing a helmet when operating a motorcycle or motortricycle",
+   "role": "sponsor",
+   "date": "2014-04-28",
+   "url": "https://legiscan.com/MO/bill/HB1655/2014",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB1655-2014"
+  },
+  {
+   "state": "MO",
+   "session": "2014 Regular Session",
+   "year": "2014",
+   "identifier": "HB1179",
+   "title": "Changes the laws regarding sales and use taxes and the motor fuel tax and authorizes a sales and use tax exemption on the sale of a used manufactured home",
+   "role": "sponsor",
+   "date": "2014-04-10",
+   "url": "https://legiscan.com/MO/bill/HB1179/2014",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB1179-2014"
+  },
+  {
+   "state": "MO",
+   "session": "2014 Regular Session",
+   "year": "2014",
+   "identifier": "HB2248",
+   "title": "Changes the laws regarding the Amber Alert System and establishes Hailey's Law",
+   "role": "sponsor",
+   "date": "2014-04-01",
+   "url": "https://legiscan.com/MO/bill/HB2248/2014",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB2248-2014"
+  },
+  {
+   "state": "MO",
+   "session": "2014 Regular Session",
+   "year": "2014",
+   "identifier": "HB2255",
+   "title": "Authorizes a sales tax exemption for electricity and gas used or consumed and the specified related infrastructure involved in the production or transmission of electricity to customers",
+   "role": "sponsor",
+   "date": "2014-04-01",
+   "url": "https://legiscan.com/MO/bill/HB2255/2014",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB2255-2014"
+  },
+  {
+   "state": "MO",
+   "session": "2014 Regular Session",
+   "year": "2014",
+   "identifier": "HB2273",
+   "title": "Authorizes a sales tax exemption for drugs used in the treatment of terminal illnesses",
+   "role": "sponsor",
+   "date": "2014-04-01",
+   "url": "https://legiscan.com/MO/bill/HB2273/2014",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB2273-2014"
+  },
+  {
+   "state": "MO",
+   "session": "2014 Regular Session",
+   "year": "2014",
+   "identifier": "HB2285",
+   "title": "Changes the requirements for pharmacy licensure",
+   "role": "sponsor",
+   "date": "2014-04-01",
+   "url": "https://legiscan.com/MO/bill/HB2285/2014",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB2285-2014"
+  },
+  {
+   "state": "MO",
+   "session": "2014 Regular Session",
+   "year": "2014",
+   "identifier": "HB2286",
+   "title": "Makes a technical correction to the description of Greene County in the provisions regarding school district elections",
+   "role": "sponsor",
+   "date": "2014-04-01",
+   "url": "https://legiscan.com/MO/bill/HB2286/2014",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB2286-2014"
+  },
+  {
+   "state": "MO",
+   "session": "2014 Regular Session",
+   "year": "2014",
+   "identifier": "HB2138",
+   "title": "Specifies that a resident must have the right to sell directly to a buyer or purchase directly from a seller any farm-direct goods produced within the state without being subject to any state or local regulation",
+   "role": "cosponsor",
+   "date": "2014-03-12",
+   "url": "https://legiscan.com/MO/bill/HB2138/2014",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB2138-2014"
+  },
+  {
+   "state": "MO",
+   "session": "2014 Regular Session",
+   "year": "2014",
+   "identifier": "HB2099",
+   "title": "Establishes the Joint Interim Committee on Health Care Workforce Development",
+   "role": "cosponsor",
+   "date": "2014-03-06",
+   "url": "https://legiscan.com/MO/bill/HB2099/2014",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB2099-2014"
+  },
+  {
+   "state": "MO",
+   "session": "2014 Regular Session",
+   "year": "2014",
+   "identifier": "HB1173",
+   "title": "Establishes a statutory cause of action, replacing the common law action, for damages against a health care provider for personal injury arising out of the rendering of or failure to render health services",
+   "role": "sponsor",
+   "date": "2014-03-05",
+   "url": "https://legiscan.com/MO/bill/HB1173/2014",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB1173-2014"
+  },
+  {
+   "state": "MO",
+   "session": "2014 Regular Session",
+   "year": "2014",
+   "identifier": "HB2038",
+   "title": "Creates a tax credit for an employer that hires a student majoring in the field of science, technology, engineering, or mathematics for an internship",
+   "role": "cosponsor",
+   "date": "2014-02-27",
+   "url": "https://legiscan.com/MO/bill/HB2038/2014",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB2038-2014"
+  },
+  {
+   "state": "MO",
+   "session": "2014 Regular Session",
+   "year": "2014",
+   "identifier": "HB2034",
+   "title": "Phases out the current distribution method of the St. Louis County sales tax over 10 years until all the tax revenue is distributed based upon the location in which the sales were deemed consummated",
+   "role": "cosponsor",
+   "date": "2014-02-26",
+   "url": "https://legiscan.com/MO/bill/HB2034/2014",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB2034-2014"
+  },
+  {
+   "state": "MO",
+   "session": "2014 Regular Session",
+   "year": "2014",
+   "identifier": "HCR41",
+   "title": "Applies to Congress for the calling of a convention to propose certain amendments to the United States Constitution which place limits on the federal government",
+   "role": "cosponsor",
+   "date": "2014-02-26",
+   "url": "https://legiscan.com/MO/bill/HCR41/2014",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HCR41-2014"
+  },
+  {
+   "state": "MO",
+   "session": "2014 Regular Session",
+   "year": "2014",
+   "identifier": "HB1988",
+   "title": "Changes the laws regarding hearing instruments",
+   "role": "cosponsor",
+   "date": "2014-02-25",
+   "url": "https://legiscan.com/MO/bill/HB1988/2014",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB1988-2014"
+  },
+  {
+   "state": "MO",
+   "session": "2014 Regular Session",
+   "year": "2014",
+   "identifier": "HB1824",
+   "title": "Establishes guidelines for the regulation of occupations and professions not regulated by the Division of Professional Registration and those regulated professions that seek to substantially increase their scope of practice",
+   "role": "sponsor",
+   "date": "2014-02-11",
+   "url": "https://legiscan.com/MO/bill/HB1824/2014",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB1824-2014"
+  },
+  {
+   "state": "MO",
+   "session": "2014 Regular Session",
+   "year": "2014",
+   "identifier": "HB1770",
+   "title": "Prohibits an employer from requiring a person to become a member of a labor organization as a condition or continuation of employment",
+   "role": "sponsor",
+   "date": "2014-02-06",
+   "url": "https://legiscan.com/MO/bill/HB1770/2014",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB1770-2014"
+  },
+  {
+   "state": "MO",
+   "session": "2014 Regular Session",
+   "year": "2014",
+   "identifier": "HB1737",
+   "title": "Authorizes the Department of Corrections to promulgate rules to administer the death penalty",
+   "role": "sponsor",
+   "date": "2014-02-05",
+   "url": "https://legiscan.com/MO/bill/HB1737/2014",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB1737-2014"
+  },
+  {
+   "state": "MO",
+   "session": "2014 Regular Session",
+   "year": "2014",
+   "identifier": "HB1683",
+   "title": "Establishes guidelines for the regulation of occupations and professions not regulated by the Division of Professional Registration and allows pharmacists to administer any vaccine on the Centers for Disease Control and Prevention's adolescent or adult immunization schedule to persons seven years of age or older if authorized by a physician",
+   "role": "cosponsor",
+   "date": "2014-01-30",
+   "url": "https://legiscan.com/MO/bill/HB1683/2014",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB1683-2014"
+  },
+  {
+   "state": "MO",
+   "session": "2014 Regular Session",
+   "year": "2014",
+   "identifier": "HB1688",
+   "title": "Changes the laws regarding state income tax by exempting all income below the poverty line from tax",
+   "role": "sponsor",
+   "date": "2014-01-30",
+   "url": "https://legiscan.com/MO/bill/HB1688/2014",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB1688-2014"
+  },
+  {
+   "state": "MO",
+   "session": "2014 Regular Session",
+   "year": "2014",
+   "identifier": "SB717",
+   "title": "Modifies provisions of law relating to persons engaged in hair braiding, the practice of pharmacy, and licensure of federally employed pharmacists and hospital pharmacies",
+   "role": "sponsor",
+   "date": "2014-01-14",
+   "url": "https://legiscan.com/MO/bill/SB717/2014",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-SB717-2014"
+  },
+  {
+   "state": "MO",
+   "session": "2014 Regular Session",
+   "year": "2014",
+   "identifier": "HB1265",
+   "title": "Prohibits a political subdivision from discriminating between licensed professional counselors and other mental health professionals when establishing regulations or recommending services",
+   "role": "cosponsor",
+   "date": "2014-01-09",
+   "url": "https://legiscan.com/MO/bill/HB1265/2014",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB1265-2014"
+  },
+  {
+   "state": "MO",
+   "session": "2014 Regular Session",
+   "year": "2014",
+   "identifier": "HB1099",
+   "title": "Specifies that no person as a condition or continuation of employment can be required to engage in or cease engaging in specified labor organization practices",
+   "role": "sponsor",
+   "date": "2014-01-08",
+   "url": "https://legiscan.com/MO/bill/HB1099/2014",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB1099-2014"
+  },
+  {
+   "state": "MO",
+   "session": "2014 Regular Session",
+   "year": "2014",
+   "identifier": "HB1143",
+   "title": "Specifies that a person as a condition or continuation of employment cannot be required to become or refrain from becoming a member of or paying dues to a labor organization",
+   "role": "cosponsor",
+   "date": "2014-01-08",
+   "url": "https://legiscan.com/MO/bill/HB1143/2014",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB1143-2014"
+  },
+  {
+   "state": "MO",
+   "session": "2014 Regular Session",
+   "year": "2014",
+   "identifier": "HB1200",
+   "title": "Requires a public governmental body the provides information as required under the Open Meetings and Records Law to keep records of the release and provide them to the Office of Attorney General upon request",
+   "role": "sponsor",
+   "date": "2014-01-08",
+   "url": "https://legiscan.com/MO/bill/HB1200/2014",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB1200-2014"
+  },
+  {
+   "state": "MO",
+   "session": "2014 Regular Session",
+   "year": "2014",
+   "identifier": "HJR45",
+   "title": "Proposes a constitutional amendment limiting the liability for damages and authorizes the General Assembly to adjust the amount as necessary by law",
+   "role": "cosponsor",
+   "date": "2014-01-08",
+   "url": "https://legiscan.com/MO/bill/HJR45/2014",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HJR45-2014"
+  },
+  {
+   "state": "MO",
+   "session": "2013 Regular Session",
+   "year": "2013",
+   "identifier": "SB75",
+   "title": "Modifies provisions relating to public safety",
+   "role": "sponsor",
+   "date": "2013-07-12",
+   "url": "https://legiscan.com/MO/bill/SB75/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-SB75-2013"
+  },
+  {
+   "state": "MO",
+   "session": "2013 Regular Session",
+   "year": "2013",
+   "identifier": "SB330",
+   "title": "Modifies provisions relating to professional licenses",
+   "role": "sponsor",
+   "date": "2013-07-08",
+   "url": "https://legiscan.com/MO/bill/SB330/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-SB330-2013"
+  },
+  {
+   "state": "MO",
+   "session": "2013 Regular Session",
+   "year": "2013",
+   "identifier": "SB129",
+   "title": "Establishes the Volunteer Health Services Act to allow for licensed health care professionals to provide volunteer services for a sponsoring organization",
+   "role": "sponsor",
+   "date": "2013-07-03",
+   "url": "https://legiscan.com/MO/bill/SB129/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-SB129-2013"
+  },
+  {
+   "state": "MO",
+   "session": "2013 Regular Session",
+   "year": "2013",
+   "identifier": "SB29",
+   "title": "Requires authorization for certain labor unions to use dues and fees to make political contributions and requires consent for withholding earnings from paychecks",
+   "role": "sponsor",
+   "date": "2013-06-25",
+   "url": "https://legiscan.com/MO/bill/SB29/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-SB29-2013"
+  },
+  {
+   "state": "MO",
+   "session": "2013 Regular Session",
+   "year": "2013",
+   "identifier": "SB205",
+   "title": "Allows for higher education or armed services visits for children in foster care or in the Division of Youth Services and raises the age limit for foster care re-entry",
+   "role": "sponsor",
+   "date": "2013-06-13",
+   "url": "https://legiscan.com/MO/bill/SB205/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-SB205-2013"
+  },
+  {
+   "state": "MO",
+   "session": "2013 Regular Session",
+   "year": "2013",
+   "identifier": "SB234",
+   "title": "Requires an applicant for a marital and family therapist license to show a master's or doctoral degree from a Commission on Accreditation for Marriage and Family Therapy accredited program",
+   "role": "sponsor",
+   "date": "2013-05-17",
+   "url": "https://legiscan.com/MO/bill/SB234/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-SB234-2013"
+  },
+  {
+   "state": "MO",
+   "session": "2013 Regular Session",
+   "year": "2013",
+   "identifier": "HJR17",
+   "title": "Proposes a constitutional amendment prohibiting state appropriations in any fiscal year from exceeding certain limits",
+   "role": "sponsor",
+   "date": "2013-05-15",
+   "url": "https://legiscan.com/MO/bill/HJR17/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HJR17-2013"
+  },
+  {
+   "state": "MO",
+   "session": "2013 Regular Session",
+   "year": "2013",
+   "identifier": "HB555",
+   "title": "Exempts motorcyclists 21 years of age and older from wearing a helmet when operating a motorcycle or motortricycle and allows a temporary motorcycle instruction permit holder to renew the permit two additional times",
+   "role": "sponsor",
+   "date": "2013-05-06",
+   "url": "https://legiscan.com/MO/bill/HB555/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB555-2013"
+  },
+  {
+   "state": "MO",
+   "session": "2013 Regular Session",
+   "year": "2013",
+   "identifier": "HB625",
+   "title": "Specifies that the geographic proximity requirement in a collaborative practice arrangement may be waived for up to 28 days per year for rural health clinics under specified conditions",
+   "role": "sponsor",
+   "date": "2013-04-03",
+   "url": "https://legiscan.com/MO/bill/HB625/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB625-2013"
+  },
+  {
+   "state": "MO",
+   "session": "2013 Regular Session",
+   "year": "2013",
+   "identifier": "HB1029",
+   "title": "Authorizes an alternative method for calculating the Missouri taxable income of the interstate income of a corporation",
+   "role": "sponsor",
+   "date": "2013-04-02",
+   "url": "https://legiscan.com/MO/bill/HB1029/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB1029-2013"
+  },
+  {
+   "state": "MO",
+   "session": "2013 Regular Session",
+   "year": "2013",
+   "identifier": "HB1030",
+   "title": "Authorizes a tax credit for donations to charities for medical care and changes the laws regarding health care liability contracts",
+   "role": "sponsor",
+   "date": "2013-04-02",
+   "url": "https://legiscan.com/MO/bill/HB1030/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB1030-2013"
+  },
+  {
+   "state": "MO",
+   "session": "2013 Regular Session",
+   "year": "2013",
+   "identifier": "HB1038",
+   "title": "Establishes the Energy Compact to return authority for energy regulation to the states",
+   "role": "sponsor",
+   "date": "2013-04-02",
+   "url": "https://legiscan.com/MO/bill/HB1038/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB1038-2013"
+  },
+  {
+   "state": "MO",
+   "session": "2013 Regular Session",
+   "year": "2013",
+   "identifier": "SB10",
+   "title": "Creates a tax credit to attract amateur sporting events to the state",
+   "role": "sponsor",
+   "date": "2013-04-02",
+   "url": "https://legiscan.com/MO/bill/SB10/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-SB10-2013"
+  },
+  {
+   "state": "MO",
+   "session": "2013 Regular Session",
+   "year": "2013",
+   "identifier": "SB20",
+   "title": "Modifies provisions of law regarding certain benevolent tax credits",
+   "role": "sponsor",
+   "date": "2013-04-02",
+   "url": "https://legiscan.com/MO/bill/SB20/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-SB20-2013"
+  },
+  {
+   "state": "MO",
+   "session": "2013 Regular Session",
+   "year": "2013",
+   "identifier": "HB112",
+   "title": "Establishes a statutory cause of action, replacing the common law action, for damages against a health care provider for personal injury arising out of the rendering of or failure to render health care services",
+   "role": "sponsor",
+   "date": "2013-03-28",
+   "url": "https://legiscan.com/MO/bill/HB112/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB112-2013"
+  },
+  {
+   "state": "MO",
+   "session": "2013 Regular Session",
+   "year": "2013",
+   "identifier": "HB917",
+   "title": "Allows a deduction for one-half of the capital gains included in the taxpayer's federal adjusted gross income unless already deducted from the Missouri adjusted gross income under specified tax provisions",
+   "role": "sponsor",
+   "date": "2013-03-27",
+   "url": "https://legiscan.com/MO/bill/HB917/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB917-2013"
+  },
+  {
+   "state": "MO",
+   "session": "2013 Regular Session",
+   "year": "2013",
+   "identifier": "HB928",
+   "title": "Enacts the Education Compact to return authority to regulate education to the states",
+   "role": "sponsor",
+   "date": "2013-03-27",
+   "url": "https://legiscan.com/MO/bill/HB928/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB928-2013"
+  },
+  {
+   "state": "MO",
+   "session": "2013 Regular Session",
+   "year": "2013",
+   "identifier": "HB64",
+   "title": "Allows a labor organization to obtain a political contribution through an automatic payroll deduction if the employee or member consents to the contribution in writing annually",
+   "role": "sponsor",
+   "date": "2013-03-13",
+   "url": "https://legiscan.com/MO/bill/HB64/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB64-2013"
+  },
+  {
+   "state": "MO",
+   "session": "2013 Regular Session",
+   "year": "2013",
+   "identifier": "HB854",
+   "title": "Allows a dentist to delegate the tasks of placement of pit or fissure sealants and application of topical fluoride to dental assistants under his or her direct supervision",
+   "role": "sponsor",
+   "date": "2013-03-13",
+   "url": "https://legiscan.com/MO/bill/HB854/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB854-2013"
+  },
+  {
+   "state": "MO",
+   "session": "2013 Regular Session",
+   "year": "2013",
+   "identifier": "HB685",
+   "title": "Allows pharmacists to dispense emergency medication without prior authorization from the prescriber",
+   "role": "sponsor",
+   "date": "2013-02-25",
+   "url": "https://legiscan.com/MO/bill/HB685/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB685-2013"
+  },
+  {
+   "state": "MO",
+   "session": "2013 Regular Session",
+   "year": "2013",
+   "identifier": "HB565",
+   "title": "Revises the definition of \"professional counseling\" for the purposes of licensure of professional counselors",
+   "role": "cosponsor",
+   "date": "2013-02-12",
+   "url": "https://legiscan.com/MO/bill/HB565/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB565-2013"
+  },
+  {
+   "state": "MO",
+   "session": "2013 Regular Session",
+   "year": "2013",
+   "identifier": "HB536",
+   "title": "Creates a phased-in individual income tax deduction for business income and reduces the corporate income tax rate over a five-year period",
+   "role": "sponsor",
+   "date": "2013-02-11",
+   "url": "https://legiscan.com/MO/bill/HB536/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB536-2013"
+  },
+  {
+   "state": "MO",
+   "session": "2013 Regular Session",
+   "year": "2013",
+   "identifier": "HB87",
+   "title": "Changes the laws regarding certain benevolent tax credits",
+   "role": "sponsor",
+   "date": "2013-02-11",
+   "url": "https://legiscan.com/MO/bill/HB87/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB87-2013"
+  },
+  {
+   "state": "MO",
+   "session": "2013 Regular Session",
+   "year": "2013",
+   "identifier": "HB488",
+   "title": "Removes the exception for gross negligence from personal liability for members of the State Board of Chiropractic Examiners for acts committed in the performance of their official duties",
+   "role": "cosponsor",
+   "date": "2013-02-07",
+   "url": "https://legiscan.com/MO/bill/HB488/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB488-2013"
+  },
+  {
+   "state": "MO",
+   "session": "2013 Regular Session",
+   "year": "2013",
+   "identifier": "HB514",
+   "title": "Changes the laws regarding midwifery",
+   "role": "cosponsor",
+   "date": "2013-02-07",
+   "url": "https://legiscan.com/MO/bill/HB514/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB514-2013"
+  },
+  {
+   "state": "MO",
+   "session": "2013 Regular Session",
+   "year": "2013",
+   "identifier": "HB515",
+   "title": "Requires all children over 15 years of age in foster care or in the Division of Youth Services to receive a visit to a state university or community or technical college in the child's area",
+   "role": "sponsor",
+   "date": "2013-02-07",
+   "url": "https://legiscan.com/MO/bill/HB515/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB515-2013"
+  },
+  {
+   "state": "MO",
+   "session": "2013 Regular Session",
+   "year": "2013",
+   "identifier": "HB516",
+   "title": "Requires an applicant for a marital and family therapist license to show a master's or doctoral degree from a Commission on Accreditation for Marriage and Family Therapy accredited program",
+   "role": "sponsor",
+   "date": "2013-02-07",
+   "url": "https://legiscan.com/MO/bill/HB516/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB516-2013"
+  },
+  {
+   "state": "MO",
+   "session": "2013 Regular Session",
+   "year": "2013",
+   "identifier": "HB448",
+   "title": "Changes the laws regarding the licensure of hearing instrument specialists",
+   "role": "cosponsor",
+   "date": "2013-02-05",
+   "url": "https://legiscan.com/MO/bill/HB448/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB448-2013"
+  },
+  {
+   "state": "MO",
+   "session": "2013 Regular Session",
+   "year": "2013",
+   "identifier": "HB420",
+   "title": "Specifies that in any jurisdiction in which the open carry of firearms is prohibited by ordinance the open carry cannot be prohibited if the person meets specified conditions",
+   "role": "cosponsor",
+   "date": "2013-02-04",
+   "url": "https://legiscan.com/MO/bill/HB420/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB420-2013"
+  },
+  {
+   "state": "MO",
+   "session": "2013 Regular Session",
+   "year": "2013",
+   "identifier": "HB385",
+   "title": "Authorizes an income tax credit for the eligible costs of bringing a sporting event to the state",
+   "role": "sponsor",
+   "date": "2013-01-30",
+   "url": "https://legiscan.com/MO/bill/HB385/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB385-2013"
+  },
+  {
+   "state": "MO",
+   "session": "2013 Regular Session",
+   "year": "2013",
+   "identifier": "HB337",
+   "title": "Prohibits political subdivisions from discriminating between licensed professional counselors and other mental health professionals when promulgating regulations or recommending services",
+   "role": "cosponsor",
+   "date": "2013-01-29",
+   "url": "https://legiscan.com/MO/bill/HB337/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB337-2013"
+  },
+  {
+   "state": "MO",
+   "session": "2013 Regular Session",
+   "year": "2013",
+   "identifier": "HB190",
+   "title": "Establishes the Volunteer Health Services Act that allows certain licensed health professionals to provide volunteer professional health care services for a sponsoring organization",
+   "role": "sponsor",
+   "date": "2013-01-16",
+   "url": "https://legiscan.com/MO/bill/HB190/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB190-2013"
+  },
+  {
+   "state": "MO",
+   "session": "2013 Regular Session",
+   "year": "2013",
+   "identifier": "HB149",
+   "title": "Establishes the Broad-Based Tax Relief Act of 2013 regarding business income and corporate income taxes and clarifies that fees paid to places of recreation are not subject to state and local sales and use taxes",
+   "role": "sponsor",
+   "date": "2013-01-10",
+   "url": "https://legiscan.com/MO/bill/HB149/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB149-2013"
+  },
+  {
+   "state": "MO",
+   "session": "2013 Regular Session",
+   "year": "2013",
+   "identifier": "HB66",
+   "title": "Removes the provision that requires fire protection districts located in Greene County to have an audit performed every two years",
+   "role": "sponsor",
+   "date": "2013-01-09",
+   "url": "https://legiscan.com/MO/bill/HB66/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB66-2013"
+  },
+  {
+   "state": "MO",
+   "session": "2013 Regular Session",
+   "year": "2013",
+   "identifier": "HB77",
+   "title": "Specifies that no person as a condition or continuation of employment can be required to engage in or cease engaging in specified labor organization practices",
+   "role": "sponsor",
+   "date": "2013-01-09",
+   "url": "https://legiscan.com/MO/bill/HB77/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB77-2013"
+  },
+  {
+   "state": "MO",
+   "session": "2013 Regular Session",
+   "year": "2013",
+   "identifier": "HB88",
+   "title": "Changes who may be accepted by a drug court and allows a circuit court to establish a veterans treatment court to dispose of a case stemming from substance abuse or mental illness of a current military member or a veteran",
+   "role": "sponsor",
+   "date": "2013-01-09",
+   "url": "https://legiscan.com/MO/bill/HB88/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB88-2013"
+  },
+  {
+   "state": "MO",
+   "session": "2013 Regular Session",
+   "year": "2013",
+   "identifier": "HB97",
+   "title": "Prohibits the Missouri Housing Development Commission from requiring a prevailing hourly wage to be paid to a contractor on a project eligible for a housing tax credit if it is in a Governor-declared disaster area",
+   "role": "cosponsor",
+   "date": "2013-01-09",
+   "url": "https://legiscan.com/MO/bill/HB97/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB97-2013"
+  },
+  {
+   "state": "MO",
+   "session": "2013 Regular Session",
+   "year": "2013",
+   "identifier": "HB98",
+   "title": "Repeals the provisions regarding the prevailing hourly wage requirements and specifies that no person will be paid a prevailing wage with specified exceptions",
+   "role": "cosponsor",
+   "date": "2013-01-09",
+   "url": "https://legiscan.com/MO/bill/HB98/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB98-2013"
+  },
+  {
+   "state": "MO",
+   "session": "2013 Regular Session",
+   "year": "2013",
+   "identifier": "HJR6",
+   "title": "Proposes a constitutional amendment limiting the liability for noneconomic damages and authorizes the General Assembly to adjust the amount as necessary by law",
+   "role": "cosponsor",
+   "date": "2013-01-09",
+   "url": "https://legiscan.com/MO/bill/HJR6/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HJR6-2013"
+  },
+  {
+   "state": "MO",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "SB470",
+   "title": "Modifies various provisions relating to transportation",
+   "role": "sponsor",
+   "date": "2012-07-12",
+   "url": "https://legiscan.com/MO/bill/SB470/2012",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-SB470-2012"
+  },
+  {
+   "state": "MO",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "SB607",
+   "title": "Establishes procedure for resetting billboards during periods of highway construction",
+   "role": "sponsor",
+   "date": "2012-07-12",
+   "url": "https://legiscan.com/MO/bill/SB607/2012",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-SB607-2012"
+  },
+  {
+   "state": "MO",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "HB1402",
+   "title": "Changes the laws regarding transportation",
+   "role": "sponsor",
+   "date": "2012-07-10",
+   "url": "https://legiscan.com/MO/bill/HB1402/2012",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB1402-2012"
+  },
+  {
+   "state": "MO",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "SB480",
+   "title": "Modifies law with respect to motor vehicles and outboard motor titles",
+   "role": "sponsor",
+   "date": "2012-07-10",
+   "url": "https://legiscan.com/MO/bill/SB480/2012",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-SB480-2012"
+  },
+  {
+   "state": "MO",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "HR1880",
+   "title": "Recognizes various persons and groups for their leading role in restoring healthy populations of fish, wildlife, and other nature resources to abundance",
+   "role": "sponsor",
+   "date": "2012-05-08",
+   "url": "https://legiscan.com/MO/bill/HR1880/2012",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HR1880-2012"
+  },
+  {
+   "state": "MO",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "HB1966",
+   "title": "Renames The Uniform Business Records as Evidence Law to The Records of Regularly Conducted Activity and specifies what documents are not excluded by any hearsay rule",
+   "role": "sponsor",
+   "date": "2012-03-22",
+   "url": "https://legiscan.com/MO/bill/HB1966/2012",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB1966-2012"
+  },
+  {
+   "state": "MO",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "HR1391",
+   "title": "Recognizes the month of November as \"COPD Awareness Month\" and the effects this deadly disease has on the citizens of this state",
+   "role": "sponsor",
+   "date": "2012-03-22",
+   "url": "https://legiscan.com/MO/bill/HR1391/2012",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HR1391-2012"
+  },
+  {
+   "state": "MO",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "HB1945",
+   "title": "Removes the provision that requires fire protection districts located in Greene County to have an audit performed every two years",
+   "role": "sponsor",
+   "date": "2012-03-20",
+   "url": "https://legiscan.com/MO/bill/HB1945/2012",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB1945-2012"
+  },
+  {
+   "state": "MO",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "HB1785",
+   "title": "Allows a member of the National Rifle Association to obtain a National Rifle Association special license plate",
+   "role": "sponsor",
+   "date": "2012-02-21",
+   "url": "https://legiscan.com/MO/bill/HB1785/2012",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB1785-2012"
+  },
+  {
+   "state": "MO",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "HB1786",
+   "title": "Allows a member of the National Wild Turkey Federation to obtain a National Wild Turkey Federation special license plate",
+   "role": "sponsor",
+   "date": "2012-02-21",
+   "url": "https://legiscan.com/MO/bill/HB1786/2012",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB1786-2012"
+  },
+  {
+   "state": "MO",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "HB1612",
+   "title": "Changes the laws regarding the resetting of a sign for any phase or portion of construction or reconstruction of any street or highway and requires the words \"Thank You Troops\" to be added to specified signs",
+   "role": "sponsor",
+   "date": "2012-02-01",
+   "url": "https://legiscan.com/MO/bill/HB1612/2012",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB1612-2012"
+  },
+  {
+   "state": "MO",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "HB1535",
+   "title": "Exempts from state sales and use taxes certain business donations of tangible personal property held as inventory given to a sales tax exempt organization",
+   "role": "sponsor",
+   "date": "2012-01-26",
+   "url": "https://legiscan.com/MO/bill/HB1535/2012",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB1535-2012"
+  },
+  {
+   "state": "MO",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "HB1536",
+   "title": "Allows, upon voter approval, a political subdivision to replace any personal property taxes levied for funding the political subdivision with a revenue-neutral increase in local sales or real property taxes",
+   "role": "sponsor",
+   "date": "2012-01-26",
+   "url": "https://legiscan.com/MO/bill/HB1536/2012",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB1536-2012"
+  },
+  {
+   "state": "MO",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "HB1537",
+   "title": "Establishes the Show-Me Harvest Initiative which allows persons or entities to submit bids to the Department of Transportation to mow grass or vegetation along state roadways",
+   "role": "sponsor",
+   "date": "2012-01-26",
+   "url": "https://legiscan.com/MO/bill/HB1537/2012",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB1537-2012"
+  },
+  {
+   "state": "MO",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "HB1538",
+   "title": "Prohibits employers from requiring employees to engage in or cease engaging in certain labor practices as a condition or continuation of employment",
+   "role": "sponsor",
+   "date": "2012-01-26",
+   "url": "https://legiscan.com/MO/bill/HB1538/2012",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB1538-2012"
+  },
+  {
+   "state": "MO",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "HJR43",
+   "title": "Proposes a constitutional amendment prohibiting state appropriations in any fiscal year from exceeding certain limits",
+   "role": "sponsor",
+   "date": "2012-01-19",
+   "url": "https://legiscan.com/MO/bill/HJR43/2012",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HJR43-2012"
+  },
+  {
+   "state": "MO",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "HB1370",
+   "title": "Authorizes an income tax credit for the eligible costs of bringing a sporting event to the state",
+   "role": "sponsor",
+   "date": "2012-01-18",
+   "url": "https://legiscan.com/MO/bill/HB1370/2012",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB1370-2012"
+  },
+  {
+   "state": "MO",
+   "session": "2012 Regular Session",
+   "year": "2012",
+   "identifier": "HB1152",
+   "title": "Extends the provisions regarding the Children in Crisis Tax Credit to August 28, 2018",
+   "role": "sponsor",
+   "date": "2012-01-04",
+   "url": "https://legiscan.com/MO/bill/HB1152/2012",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB1152-2012"
+  },
+  {
+   "state": "MO",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "HB430",
+   "title": "Changes the laws regarding transportation",
+   "role": "sponsor",
+   "date": "2011-07-08",
+   "url": "https://legiscan.com/MO/bill/HB430/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB430-2011"
+  },
+  {
+   "state": "MO",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "HB270",
+   "title": "Changes the laws regarding health insurance benefits for state employees",
+   "role": "sponsor",
+   "date": "2011-07-07",
+   "url": "https://legiscan.com/MO/bill/HB270/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB270-2011"
+  },
+  {
+   "state": "MO",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "HB388",
+   "title": "Removes the provisions requiring the Department of Health and Senior Services to provide information to physicians to give to breast implantation patients regarding advantages, disadvantages, and risks",
+   "role": "sponsor",
+   "date": "2011-06-30",
+   "url": "https://legiscan.com/MO/bill/HB388/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB388-2011"
+  },
+  {
+   "state": "MO",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "HB423",
+   "title": "Authorizes Missouri to adopt the provisions of the Health Care Compact to improve health care policy by returning the authority to regulate health care to the state legislatures",
+   "role": "sponsor",
+   "date": "2011-04-27",
+   "url": "https://legiscan.com/MO/bill/HB423/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB423-2011"
+  },
+  {
+   "state": "MO",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "HB336",
+   "title": "Authorizes an income tax credit for the eligible costs of bringing certain sporting events to Missouri",
+   "role": "sponsor",
+   "date": "2011-04-07",
+   "url": "https://legiscan.com/MO/bill/HB336/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB336-2011"
+  },
+  {
+   "state": "MO",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "HB958",
+   "title": "Extends the income tax credit for a person who makes a contribution to a child advocacy center, a crisis care center, or an entity funded from the Court Appointed Special Advocate Fund to August 28, 2018",
+   "role": "sponsor",
+   "date": "2011-03-31",
+   "url": "https://legiscan.com/MO/bill/HB958/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB958-2011"
+  },
+  {
+   "state": "MO",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "HB326",
+   "title": "Prohibits state licensed professional counselors from being taxes or made liable to pay any municipal or corporation tax or license fee for the privilege of practicing the profession",
+   "role": "sponsor",
+   "date": "2011-01-26",
+   "url": "https://legiscan.com/MO/bill/HB326/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB326-2011"
+  },
+  {
+   "state": "MO",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "HB335",
+   "title": "Allows, upon voter approval, a political subdivision to replace any personal property taxes levied for funding the political subdivision with a revenue-neutral increase in local sales or real property taxes",
+   "role": "sponsor",
+   "date": "2011-01-26",
+   "url": "https://legiscan.com/MO/bill/HB335/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB335-2011"
+  },
+  {
+   "state": "MO",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "HB271",
+   "title": "Lowers the age at which a person can obtain a concealed carry endorsement from 23 to 21 years of age",
+   "role": "sponsor",
+   "date": "2011-01-20",
+   "url": "https://legiscan.com/MO/bill/HB271/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB271-2011"
+  },
+  {
+   "state": "MO",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "HJR11",
+   "title": "Proposes a constitutional amendment prohibiting appropriations in any fiscal year from exceeding certain limits",
+   "role": "sponsor",
+   "date": "2011-01-20",
+   "url": "https://legiscan.com/MO/bill/HJR11/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HJR11-2011"
+  },
+  {
+   "state": "MO",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "HJR12",
+   "title": "Proposes a constitutional amendment reducing the number of members of the House of Representatives from 163 to 103 beginning with the 98th General Assembly",
+   "role": "sponsor",
+   "date": "2011-01-20",
+   "url": "https://legiscan.com/MO/bill/HJR12/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HJR12-2011"
+  },
+  {
+   "state": "MO",
+   "session": "2011 Regular Session",
+   "year": "2011",
+   "identifier": "SB90",
+   "title": "Modifies various provisions regarding benefits provided by the state health care plan, rules promulgated by certain county health center boards, and the capping of non-covered dental and optometric services",
+   "role": "sponsor",
+   "date": "2011-01-11",
+   "url": "https://legiscan.com/MO/bill/SB90/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-SB90-2011"
+  },
+  {
+   "state": "MO",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "HB2205",
+   "title": "Allows an insurer to provide health insurance information regarding an enrollee's health benefit plan online unless a paper copy is requested by the enrollee by written, oral, or electronic means",
+   "role": "sponsor",
+   "date": "2010-03-31",
+   "url": "https://legiscan.com/MO/bill/HB2205/2010",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB2205-2010"
+  },
+  {
+   "state": "MO",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "HB2308",
+   "title": "Requires the state employee health care plan to offer benefit products that are actuarially equivalent to Medicare as part of a supplemental plan to eligible employees instead of the state-sponsored plan",
+   "role": "sponsor",
+   "date": "2010-03-04",
+   "url": "https://legiscan.com/MO/bill/HB2308/2010",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB2308-2010"
+  },
+  {
+   "state": "MO",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "HB2247",
+   "title": "Requires law enforcement officers to attempt to contact the registered owners of abandoned motor vehicles prior to towing if circumstances do not require immediate removal",
+   "role": "sponsor",
+   "date": "2010-02-25",
+   "url": "https://legiscan.com/MO/bill/HB2247/2010",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB2247-2010"
+  },
+  {
+   "state": "MO",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "HB2206",
+   "title": "Repeals the requirement to provide a hard copy of the Revised Statutes of Missouri at no charge to certain persons and entities and allows the statutes to be produced in a web-based electronic format",
+   "role": "sponsor",
+   "date": "2010-02-18",
+   "url": "https://legiscan.com/MO/bill/HB2206/2010",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB2206-2010"
+  },
+  {
+   "state": "MO",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "HB1659",
+   "title": "Establishes the Showme Green Initiative which allows persons or entities to submit bids to the Department of Transportation to mow grass or vegetation along state roadways",
+   "role": "sponsor",
+   "date": "2010-01-14",
+   "url": "https://legiscan.com/MO/bill/HB1659/2010",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB1659-2010"
+  },
+  {
+   "state": "MO",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "HB1660",
+   "title": "Prohibits state departments from contracting with any entity that has been found guilty of or pled guilty to intentionally or willfully violating any election, tax, or immigration law of this state",
+   "role": "sponsor",
+   "date": "2010-01-14",
+   "url": "https://legiscan.com/MO/bill/HB1660/2010",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB1660-2010"
+  },
+  {
+   "state": "MO",
+   "session": "2010 Regular Session",
+   "year": "2010",
+   "identifier": "HB1291",
+   "title": "Increases the period of time a concealed carry endorsement is valid from three years to five years from the date of issuance or renewal",
+   "role": "sponsor",
+   "date": "2010-01-06",
+   "url": "https://legiscan.com/MO/bill/HB1291/2010",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MO-HB1291-2010"
+  }
+ ]
+}

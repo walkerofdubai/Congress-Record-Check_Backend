@@ -2,7 +2,7 @@
  "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
  "person": "rscott",
  "name": "Rick Scott",
- "built": "2026-12-02",
+ "built": "2026-12-20",
  "claims": [
   {
    "claim": "“Well, first off, Donald Trump walked in with a crappy economy. The number of full-time jobs has been dropping almost the entire Biden administration.\"",
@@ -29,12 +29,12 @@
    "url": "https://politifact.com/factchecks/2024/aug/29/rick-scott/sen-rick-scott-said-3-states-removed-thousands-of/"
   },
   {
-   "claim": "Vice President Kamala Harris “supports Hamas.\"",
+   "claim": "“Joe Biden flew hundreds of thousands of illegals into Florida last year.”",
    "claimant": "Rick Scott",
-   "date": "2024-07-25",
-   "publisher": "FactCheck.org",
+   "date": "2024-05-04",
+   "publisher": "PolitiFact",
    "rating": "False",
-   "url": "https://www.factcheck.org/2024/07/republican-rhetoric-on-harris-position-on-israel-goes-too-far/"
+   "url": "https://politifact.com/factchecks/2024/may/09/rick-scott/biden-isnt-flying-migrants-to-florida-people-pay-f/"
   },
   {
    "claim": "Rainbow fentanyl is a threat to children on Halloween.",
@@ -43,14 +43,6 @@
    "publisher": "PolitiFact",
    "rating": "False",
    "url": "https://politifact.com/factchecks/2023/oct/31/rick-scott/rick-scott-warns-about-fentanyl-in-halloween-candy/"
-  },
-  {
-   "claim": "President Joe Biden \"cheated on his taxes. ... Biden improperly used a loophole to dodge half a million dollars in taxes that should have gone to Medicare.\"",
-   "claimant": "Sen. Rick Scott",
-   "date": "2023-02-08",
-   "publisher": "FactCheck.org",
-   "rating": "Not the Whole Story",
-   "url": "https://www.factcheck.org/2023/02/the-facts-on-sen-scotts-claim-that-biden-is-a-tax-cheat/"
   },
   {
    "claim": "President Joe Biden “cheated on his taxes and got away with it.”",
@@ -85,12 +77,12 @@
    "url": "https://politifact.com/factchecks/2022/oct/31/rick-scott/rick-scott-repeats-false-claim-democrats-cut-280-b/"
   },
   {
-   "claim": "“Joe Biden and the Democrats have and will continue to spread lies about where Republicans stand on abortion and women’s health care …. Republicans DO NOT want to throw doctors and women in jail.”",
+   "claim": "\"Medicare goes bankrupt in four years. Social Security goes bankrupt in 12 years.\"",
    "claimant": "Rick Scott",
-   "date": "2022-05-06",
-   "publisher": "The Washington Post",
-   "rating": "Four Pinocchios",
-   "url": "https://www.washingtonpost.com/politics/2022/05/06/pair-four-pinocchio-abortion-claims/"
+   "date": "2022-03-27",
+   "publisher": "FactCheck.org",
+   "rating": "Distorts the Facts",
+   "url": "https://www.factcheck.org/2022/03/examining-rick-scotts-claim-that-medicare-social-security-will-soon-go-bankrupt/"
   },
   {
    "claim": "Says his plan, which called for “all Americans” to “pay some income tax to have skin in the game,” wasn’t a proposal to increase taxes for some Americans.",
@@ -173,14 +165,6 @@
    "url": "https://politifact.com/factchecks/2021/feb/05/rick-scott/sen-rick-scott-misrepresents-covid-19s-toll-state/"
   },
   {
-   "claim": "“You have to remember what I went through in my 2018 election, where they completely violated the law. They found 95,000 votes after election night.”",
-   "claimant": "Rick Scott",
-   "date": "2021-01-21",
-   "publisher": "The Washington Post",
-   "rating": "Four Pinocchios",
-   "url": "https://www.washingtonpost.com/politics/2021/02/02/rick-scotts-zombie-claim-about-voter-fraud-2018/"
-  },
-  {
    "claim": "The Paris Climate Agreement is “bad for America,” because it \"does nothing to hold real polluters, like Communist China and India, accountable.\"",
    "claimant": "Rick Scott",
    "date": "2021-01-20",
@@ -197,36 +181,12 @@
    "url": "https://politifact.com/factchecks/2020/dec/04/rick-scott/scotts-claims-about-schumer-lack-evidence/"
   },
   {
-   "claim": "Says “Joe Biden supported the Castro regime and meeting with Maduro.”",
-   "claimant": "Rick Scott",
-   "date": "2020-06-28",
-   "publisher": "PolitiFact",
-   "rating": "Mostly False",
-   "url": "https://politifact.com/factchecks/2020/jul/01/rick-scott/scotts-misleading-attack-biden-about-castro-maduro/"
-  },
-  {
-   "claim": "\"Vice President Biden threatened a foreign country and forced them to fire a prosecutor who was investigating a company,\" that paid his son Hunter",
-   "claimant": "Sen. Rick Scott",
-   "date": "2020-01-29",
-   "publisher": "PolitiFact",
-   "rating": "False",
-   "url": "https://politifact.com/factchecks/2020/jan/30/rick-scott/sen-rick-scotts-iowa-ad-misleads-about-joe-biden-a/"
-  },
-  {
    "claim": "When Rick Scott was governor, Florida \"invested record funding in HIV/AIDS prevention.\"",
    "claimant": "Rick Scott",
    "date": "2019-09-11",
    "publisher": "PolitiFact",
    "rating": "Mostly False",
    "url": "https://politifact.com/factchecks/2019/sep/20/rick-scott/florida-sen-rick-scott-misleads-about-record-fundi/"
-  },
-  {
-   "claim": "Says \"Nicolás Maduro is carrying out a genocide on his people.\"",
-   "claimant": "Rick Scott",
-   "date": "2019-05-16",
-   "publisher": "PolitiFact",
-   "rating": "False",
-   "url": "https://politifact.com/factchecks/2019/may/16/rick-scott/problem-using-word-genocide-describe-venezuela/"
   },
   {
    "claim": "\"Want to know why hundreds of thousands of people have left New York and moved to Florida? I’ll be joining @SquawkCNBC at 7:45AM to talk about it. (Hint: lower taxes).\"",
@@ -269,7 +229,15 @@
    "url": "https://politifact.com/factchecks/2018/oct/01/rick-scott/fact-checking-gov-rick-scotts-attack-sen-bill-nels/"
   },
   {
-   "claim": "\"Fourth grade reading and math scores, first in the nation. Eighth grade reading, first. High school AP classes and college education, both ranked first in the nation.\"",
+   "claim": "Says Sen. Bill Nelson is a socialist.",
+   "claimant": "Gov. Rick Scott",
+   "date": "2018-09-27",
+   "publisher": "PolitiFact",
+   "rating": "Pants on Fire",
+   "url": "https://politifact.com/factchecks/2018/sep/27/rick-scott/gov-rick-scotts-ridiculous-statement-sen-bill-nels/"
+  },
+  {
+   "claim": "“Fourth grade reading and math scores, first in the nation. Eighth grade reading, first. High school AP classes and college education, both ranked first in the nation.”",
    "claimant": "Rick Scott",
    "date": "2018-09-26",
    "publisher": "PolitiFact",
@@ -339,22 +307,6 @@
    "publisher": "PolitiFact",
    "rating": "False",
    "url": "https://politifact.com/article/2016/jul/20/fact-checking-pence-cruz-third-night-republican-na/"
-  },
-  {
-   "claim": "\"Our economy is not growing.\"",
-   "claimant": "Rick Scott",
-   "date": "2016-07-21",
-   "publisher": "PolitiFact",
-   "rating": "False",
-   "url": "https://politifact.com/factchecks/2016/jul/21/rick-scott/florida-gov-rick-scott-wrongly-says-economy-not-gr/"
-  },
-  {
-   "claim": "\"If you care about the environment, we've got record funding.\"",
-   "claimant": "Rick Scott",
-   "date": "2016-05-11",
-   "publisher": "PolitiFact",
-   "rating": "Pants on Fire",
-   "url": "https://politifact.com/factchecks/2015/jun/08/rick-scott/rick-scott-says-we-have-record-funding-environment/"
   },
   {
    "claim": "Says Rick Scott \"stripped women of access to public health care.\"",

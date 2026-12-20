@@ -1,6 +1,6 @@
 {
  "about": "Each group's lean, from which party its PAC gifts and campaign spending helped (FEC bulk files). See scripts/build-group-lean.mjs.",
- "built": "2026-12-01",
+ "built": "2026-12-17",
  "cycles": [
   "2022",
   "2024",
@@ -101,8 +101,8 @@
   "seiu": {
    "lean": "democrat",
    "rShare": 0.4,
-   "R": 71233,
-   "D": 17744363
+   "R": 81233,
+   "D": 18156924
   },
   "heritage": {
    "lean": "republican",
@@ -185,9 +185,9 @@
   },
   "nar": {
    "lean": "bipartisan",
-   "rShare": 55.4,
-   "R": 10785333,
-   "D": 8686207
+   "rShare": 55.7,
+   "R": 11928790,
+   "D": 9502732
   },
   "aft": {
    "lean": "democrat",
@@ -307,8 +307,8 @@
   "seiu": {
    "lean": "democrat",
    "rShare": 0.4,
-   "R": 71233,
-   "D": 17744363,
+   "R": 81233,
+   "D": 18156924,
    "same": "seiu"
   },
   "afscme": {
@@ -561,6 +561,21 @@
   "lugar": {
    "lean": "bipartisan",
    "why": "It rates how often members work with the other party.",
+   "basis": "set"
+  },
+  "fp4a": {
+   "lean": "bipartisan",
+   "why": "Its scorecard grades members of both parties on foreign policy votes; no side is set for it here.",
+   "basis": "set"
+  },
+  "iaff": {
+   "lean": "bipartisan",
+   "why": "Its scorecard scores votes on firefighter and EMS bills, and members of both parties top it; no side is set for it here.",
+   "basis": "set"
+  },
+  "afa": {
+   "lean": "bipartisan",
+   "why": "Its scorecard grades members of both parties on immigration, trade and foreign policy; no side is set for it here.",
    "basis": "set"
   }
  }

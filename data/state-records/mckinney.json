@@ -2,12 +2,111 @@
  "about": "The state legislature bills this person sponsored or cosponsored, with their votes on them, from Open States and LegiScan as the local refresh collected them, and (with --legiscan, since Dec. 2, 2026) the other bills on the issue questions they voted on (role null), with the votes that decided them. Written by npm run state:export (scripts/export-state-records.mjs); matched to the alignment questions with npm run state:acts.",
  "person": "mckinney",
  "name": "Donavan McKinney",
- "built": "2026-12-03",
+ "built": "2026-12-17",
  "counts": {
-  "bills": 1307,
-  "votes": 504
+  "bills": 1325,
+  "votes": 508
  },
  "bills": [
+  {
+   "state": "MI",
+   "session": "2025-2026",
+   "year": "2026",
+   "identifier": "HB 6516",
+   "title": "Education: special education; emergency response plans for students with an IEP or 504 plan; provide for.",
+   "role": "cosponsor",
+   "date": "2026-12-15",
+   "url": "https://openstates.org/mi/bills/2025-2026/HB6516/",
+   "source": "Open States",
+   "votes": [],
+   "key": "MI-HB6516-2026"
+  },
+  {
+   "state": "MI",
+   "session": "103rd Legislature",
+   "year": "2025",
+   "identifier": "HB 5973",
+   "title": "Individual income tax: deductions; sunset on deductions for contributions to a first-time home buyer savings account; extend. Amends sec. 30 of 1967 PA 281 (MCL 206.30). TIE BAR WITH: HB 5967'26",
+   "role": null,
+   "date": "2026-12-02",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-5973",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2026-12-02",
+     "motion": "House Third Reading: Given Immediate Effect Roll Call #393",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MI-HB5973-2025"
+  },
+  {
+   "state": "MI",
+   "session": "103rd Legislature",
+   "year": "2025",
+   "identifier": "HB 6456",
+   "title": "Individual income tax: other; sunset and maximum account limit for first-time home buyer accounts; modify and increase. Amends secs. 5 & 11 of 2022 PA 6 (MCL 565.1005 & 565.1011).",
+   "role": null,
+   "date": "2026-12-02",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-6456",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2026-12-02",
+     "motion": "House Third Reading: Given Immediate Effect Roll Call #392",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MI-HB6456-2025"
+  },
+  {
+   "state": "MI",
+   "session": "2025-2026",
+   "year": "2026",
+   "identifier": "HB 4703",
+   "title": "Insurance: health insurers; coverage for group prenatal care services; require. Amends 1956 PA 218 (MCL 500.100 - 500.8302) by adding sec. 3406uu.",
+   "role": "cosponsor",
+   "date": "2026-12-01",
+   "url": "https://openstates.org/mi/bills/2025-2026/HB4703/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2026-12-01",
+     "motion": "roll call Roll Call #382 Yeas 91 Nays 6 Excused 0 Not Voting 13",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2026-06-25",
+     "motion": "passed; given immediate effect Roll Call #272 Yeas 102 Nays 4 Excused 0 Not Voting 4",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MI-HB4703-2026"
+  },
+  {
+   "state": "MI",
+   "session": "103rd Legislature",
+   "year": "2025",
+   "identifier": "HB 6489",
+   "title": "Property: conveyances; conveyance of Asylum Lake Preserve to Kalamazoo County; provide for. Creates land transfer act.",
+   "role": null,
+   "date": "2026-12-01",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-6489",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2026-12-01",
+     "motion": "House Third Reading: Given Immediate Effect Roll Call #386",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MI-HB6489-2025"
+  },
   {
    "state": "MI",
    "session": "2025-2026",
@@ -59,26 +158,6 @@
    "source": "Open States",
    "votes": [],
    "key": "MI-HB6465-2026"
-  },
-  {
-   "state": "MI",
-   "session": "2025-2026",
-   "year": "2026",
-   "identifier": "HB 4703",
-   "title": "Insurance: health insurers; coverage for group prenatal care services; require. Amends 1956 PA 218 (MCL 500.100 - 500.8302) by adding sec. 3406ss.",
-   "role": "cosponsor",
-   "date": "2026-10-06",
-   "url": "https://openstates.org/mi/bills/2025-2026/HB4703/",
-   "source": "Open States",
-   "votes": [
-    {
-     "date": "2026-06-25",
-     "motion": "passed; given immediate effect Roll Call #272 Yeas 102 Nays 4 Excused 0 Not Voting 4",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "MI-HB4703-2026"
   },
   {
    "state": "MI",
@@ -3868,19 +3947,6 @@
   },
   {
    "state": "MI",
-   "session": "2025-2026",
-   "year": "2025",
-   "identifier": "HB 5276",
-   "title": "Veterans: other; Vietnam veteran era bonus act; extend. Amends secs. 2 & 11 of 1974 PA 370 (MCL 35.1022 & 35.1031) & adds sec. 6a.",
-   "role": "cosponsor",
-   "date": "2025-11-13",
-   "url": "https://openstates.org/mi/bills/2025-2026/HB5276/",
-   "source": "Open States",
-   "votes": [],
-   "key": "MI-HB5276-2025"
-  },
-  {
-   "state": "MI",
    "session": "103rd Legislature",
    "year": "2025",
    "identifier": "HR0218",
@@ -4217,6 +4283,19 @@
    "source": "LegiScan",
    "votes": [],
    "key": "MI-HB5274-2025"
+  },
+  {
+   "state": "MI",
+   "session": "103rd Legislature",
+   "year": "2025",
+   "identifier": "HB5276",
+   "title": "Veterans: other; Vietnam veteran era bonus act; extend. Amends secs. 2 & 11 of 1974 PA 370 (MCL 35.1022 & 35.1031) & adds sec. 6a.",
+   "role": "cosponsor",
+   "date": "2025-11-12",
+   "url": "https://legiscan.com/MI/bill/HB5276/2025",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MI-HB5276-2025"
   },
   {
    "state": "MI",
@@ -8723,6 +8802,188 @@
    "source": "LegiScan",
    "votes": [],
    "key": "MI-HB4016-2025"
+  },
+  {
+   "state": "MI",
+   "session": "103rd Legislature",
+   "year": "2025",
+   "identifier": "HB6518",
+   "title": null,
+   "role": null,
+   "date": null,
+   "url": "https://legiscan.com/MI/bill/HB6518/2025",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MI-HB6518-2025"
+  },
+  {
+   "state": "MI",
+   "session": "103rd Legislature",
+   "year": "2025",
+   "identifier": "HB6520",
+   "title": null,
+   "role": null,
+   "date": null,
+   "url": "https://legiscan.com/MI/bill/HB6520/2025",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MI-HB6520-2025"
+  },
+  {
+   "state": "MI",
+   "session": "103rd Legislature",
+   "year": "2025",
+   "identifier": "HB6521",
+   "title": null,
+   "role": null,
+   "date": null,
+   "url": "https://legiscan.com/MI/bill/HB6521/2025",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MI-HB6521-2025"
+  },
+  {
+   "state": "MI",
+   "session": "103rd Legislature",
+   "year": "2025",
+   "identifier": "HB6522",
+   "title": null,
+   "role": null,
+   "date": null,
+   "url": "https://legiscan.com/MI/bill/HB6522/2025",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MI-HB6522-2025"
+  },
+  {
+   "state": "MI",
+   "session": "103rd Legislature",
+   "year": "2025",
+   "identifier": "HB6523",
+   "title": null,
+   "role": null,
+   "date": null,
+   "url": "https://legiscan.com/MI/bill/HB6523/2025",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MI-HB6523-2025"
+  },
+  {
+   "state": "MI",
+   "session": "103rd Legislature",
+   "year": "2025",
+   "identifier": "HB6524",
+   "title": null,
+   "role": null,
+   "date": null,
+   "url": "https://legiscan.com/MI/bill/HB6524/2025",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MI-HB6524-2025"
+  },
+  {
+   "state": "MI",
+   "session": "103rd Legislature",
+   "year": "2025",
+   "identifier": "HB6525",
+   "title": null,
+   "role": null,
+   "date": null,
+   "url": "https://legiscan.com/MI/bill/HB6525/2025",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MI-HB6525-2025"
+  },
+  {
+   "state": "MI",
+   "session": "103rd Legislature",
+   "year": "2025",
+   "identifier": "HB6526",
+   "title": null,
+   "role": null,
+   "date": null,
+   "url": "https://legiscan.com/MI/bill/HB6526/2025",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MI-HB6526-2025"
+  },
+  {
+   "state": "MI",
+   "session": "103rd Legislature",
+   "year": "2025",
+   "identifier": "HB6527",
+   "title": null,
+   "role": null,
+   "date": null,
+   "url": "https://legiscan.com/MI/bill/HB6527/2025",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MI-HB6527-2025"
+  },
+  {
+   "state": "MI",
+   "session": "103rd Legislature",
+   "year": "2025",
+   "identifier": "HB6528",
+   "title": null,
+   "role": null,
+   "date": null,
+   "url": "https://legiscan.com/MI/bill/HB6528/2025",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MI-HB6528-2025"
+  },
+  {
+   "state": "MI",
+   "session": "103rd Legislature",
+   "year": "2025",
+   "identifier": "HB6529",
+   "title": null,
+   "role": null,
+   "date": null,
+   "url": "https://legiscan.com/MI/bill/HB6529/2025",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MI-HB6529-2025"
+  },
+  {
+   "state": "MI",
+   "session": "103rd Legislature",
+   "year": "2025",
+   "identifier": "HB6534",
+   "title": null,
+   "role": null,
+   "date": null,
+   "url": "https://legiscan.com/MI/bill/HB6534/2025",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MI-HB6534-2025"
+  },
+  {
+   "state": "MI",
+   "session": "103rd Legislature",
+   "year": "2025",
+   "identifier": "HB6535",
+   "title": null,
+   "role": null,
+   "date": null,
+   "url": "https://legiscan.com/MI/bill/HB6535/2025",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MI-HB6535-2025"
+  },
+  {
+   "state": "MI",
+   "session": "103rd Legislature",
+   "year": "2025",
+   "identifier": "HB6567",
+   "title": null,
+   "role": null,
+   "date": null,
+   "url": "https://legiscan.com/MI/bill/HB6567/2025",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MI-HB6567-2025"
   },
   {
    "state": "MI",

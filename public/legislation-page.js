@@ -20,7 +20,7 @@ export const AREA_ISSUES={'Government ethics':['governance'],'Government oversig
   'Health care':['healthcare'],'Social Security & Medicare':['economic'],'Foreign policy & defense':['foreign'],'Elections & voting':['electoral'],
   'Immigration & border':['immigration'],'Reproductive rights':['social'],'Civil rights':['social'],'Civil liberties':[],
   'Technology & industrial policy':['technology','economic'],'Guns & public safety':['guns'],'Infrastructure & transportation':['infrastructure','transportation'],
-  'Criminal justice & policing':['criminal'],Housing:['housing']};
+  'Criminal justice & policing':['criminal'],Housing:['housing'],'Energy & environment':['environmental','infrastructure']};
 // (crypto is Technology, where the alignment questions put it)
 const CRYPTO=/crypto|stablecoin|digital asset/i;
 // [{id, name, icon, questions: [question text]}]. billQuestions: public/bill-questions.js; questions and categories:
@@ -126,10 +126,11 @@ export function helpedVoted(bill,g){
   }
   return {n,ok};
 }
-// The bills a search, issue, status and sort pick out. bills: legislationModel().
+// The bills a search, issue, status and sort pick out. bills: legislationModel(). A bill's other names ("aka": a popular
+// name like BAAJA, or the official title of a bill whose text was replaced) find it too (since Dec. 9, 2026).
 export function filterBills(bills,{q='',area='',issue='',status='',sort='money'}={}){
   const words=String(q).toLowerCase().split(/\s+/).filter(Boolean);
-  const text=b=>[b.title,b.num,...(b.keys||[]),b.area,...(b.issues||[]).map(i=>i.name),b.summary,...b.sides.for.map(g=>g.org),...b.sides.against.map(g=>g.org)].join(' ').toLowerCase();
+  const text=b=>[b.title,...(b.aka||[]),b.num,...(b.keys||[]),b.area,...(b.issues||[]).map(i=>i.name),b.summary,...b.sides.for.map(g=>g.org),...b.sides.against.map(g=>g.org)].join(' ').toLowerCase();
   const list=bills.filter(b=>(!area||b.area===area)&&(!issue||(b.issues||[]).some(i=>i.id===issue))&&(!status||b.st.key===status)&&words.every(w=>text(b).includes(w)));
   const when=b=>String(b.when||b.date||'');
   const cmp={money:(a,b)=>(b.moneyFor+b.moneyAgainst)-(a.moneyFor+a.moneyAgainst)||when(b).localeCompare(when(a)),

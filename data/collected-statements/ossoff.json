@@ -2,15 +2,24 @@
  "about": "What this person said that the local refresh collected (floor speeches in their own words, press releases, Bluesky and Threads posts), keeping only the sentences that name an alignment question's search phrases, for tagging to the questions (data/question-statements.json). From scripts/export-statements.mjs.",
  "person": "ossoff",
  "name": "Jon Ossoff",
- "built": "2026-12-01",
+ "built": "2026-12-20",
  "since": 2016,
  "counts": {
   "floor": 22,
   "press": 2,
-  "bluesky": 26,
+  "bluesky": 24,
   "threads": 0
  },
  "statements": [
+  {
+   "date": "2026-12-15",
+   "source": "bluesky",
+   "where": "Bluesky post",
+   "url": "https://bsky.app/profile/ossoff.senate.gov/post/3n4puvozhlk2i",
+   "sentences": [
+    "NEW: Sen. Ossoff’s 10-month investigation has uncovered credible reports of torture and severe human rights abuses at the former “Alligator Alcatraz” site in Florida."
+   ]
+  },
   {
    "date": "2026-11-09",
    "source": "floor",
@@ -266,33 +275,6 @@
    "url": "https://bsky.app/profile/ossoff.senate.gov/post/3m2pjiwyvi227",
    "sentences": [
     "1.4 million Georgians could see their premiums skyrocket next year if ACA tax credits expire."
-   ]
-  },
-  {
-   "date": "2025-09-17",
-   "source": "bluesky",
-   "where": "Bluesky post",
-   "url": "https://bsky.app/profile/ossoff.senate.gov/post/3lz26u2bzkk2c",
-   "sentences": [
-    "\"Hospital administrators say the bill, which included a $1 trillion cut to Medicaid funding, contributed to their decision to consolidate OB/GYN services.\""
-   ]
-  },
-  {
-   "date": "2025-09-17",
-   "source": "bluesky",
-   "where": "Bluesky post",
-   "url": "https://bsky.app/profile/ossoff.senate.gov/post/3lz2pittsoc25",
-   "sentences": [
-    "“Trump’s tariff chaos is driving up prices for Georgia families, as expected, while making jobs harder to find as businesses are paralyzed,” U.S. Sen. Jon Ossoff said in a statement."
-   ]
-  },
-  {
-   "date": "2025-09-15",
-   "source": "bluesky",
-   "where": "Bluesky post",
-   "url": "https://bsky.app/profile/ossoff.senate.gov/post/3lyvgexlols26",
-   "sentences": [
-    "Sen. Ossoff on rural Georgia hospitals ending health care services due to Medicaid cuts in the Trump budget law."
    ]
   },
   {

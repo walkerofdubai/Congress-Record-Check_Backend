@@ -1,0 +1,84 @@
+{
+ "about": "FEC cases the automatic legal check attached to the wrong person, found by reading each case's FEC page on Dec. 16, 2026. scripts/legal-check.mjs never attaches them again.",
+ "people": {
+  "csmith": [
+   "https://www.fec.gov/data/legal/matter-under-review/641/"
+  ],
+  "davisnc": [
+   "https://www.fec.gov/data/legal/matter-under-review/4069/"
+  ],
+  "mrogers": [
+   "https://www.fec.gov/legal/matter-under-review/4984/"
+  ],
+  "johnson": [
+   "https://www.fec.gov/legal/matter-under-review/7594/"
+  ],
+  "kennedy": [
+   "https://www.fec.gov/legal/matter-under-review/6276/",
+   "https://www.fec.gov/data/legal/matter-under-review/2093/"
+  ],
+  "mannion": [
+   "https://www.fec.gov/legal/matter-under-review/5699/"
+  ],
+  "sewell": [
+   "https://www.fec.gov/legal/matter-under-review/4624/"
+  ],
+  "lieu": [
+   "https://www.fec.gov/legal/matter-under-review/5121/"
+  ]
+ },
+ "notes": {
+  "csmith": [
+   {
+    "case": "Matter Under Review 641 (Smith, C C)",
+    "why": "Smith, C C is not Christopher H. Smith (other respondents are Georgia bank officers, 1979)"
+   }
+  ],
+  "davisnc": [
+   {
+    "case": "Matter Under Review 4069 (Davis, Don; Treasurer)",
+    "why": "Davis, Donald S. is the candidate; Donald G. Davis was 24 in 1996"
+   }
+  ],
+  "mrogers": [
+   {
+    "case": "Matter Under Review 4984: ROGERS FOR CONGRESS (Rogers, Michael)",
+    "why": "Rogers for Congress / Michael Rogers is the Michigan candidate (Brighton, MI), not Alabama's Mike D. Rogers, who first ran in 2002"
+   }
+  ],
+  "johnson": [
+   {
+    "case": "Matter Under Review 7594: ENBRIDGE, INC. (Johnson Victory PAC (State Cmte))",
+    "why": "Johnson Victory PAC (State Cmte) and Johnson for Congress: one of 356 respondents, no tie to Ron Johnson"
+   }
+  ],
+  "kennedy": [
+   {
+    "case": "Matter Under Review 6276: RON WEISER AND THE MICHIGAN REPUBLICAN STATE COMMITTEE, ETAL (Kennedy, John)",
+    "why": "Kennedy, John and Nancy are Michigan donors in a Michigan Republican State Committee case"
+   },
+   {
+    "case": "Matter Under Review 2093 (Kennedy, John)",
+    "why": "Kennedy, John is one of dozens of donors in a 1987 Illinois chiropractors PAC case"
+   }
+  ],
+  "mannion": [
+   {
+    "case": "Matter Under Review 5699: NEW YORK SENATE 2000 (Mannion, John FX)",
+    "why": "Mannion, John FX is not John W. Mannion"
+   }
+  ],
+  "sewell": [
+   {
+    "case": "Matter Under Review 4624: THE COALITION (Terri Sewell for Congress)",
+    "why": "Terri Sewell for Congress in a 1997-98 case, 12 years before this Terri Sewell first ran"
+   }
+  ],
+  "lieu": [
+   {
+    "case": "Matter Under Review 5121: NEW DEMOCRAT NETWORK (Lieu, Ted W.)",
+    "why": "Ted W. Lieu is named as Friends of Jane Harman's treasurer, not as a respondent in his own right"
+   }
+  ]
+ }
+}

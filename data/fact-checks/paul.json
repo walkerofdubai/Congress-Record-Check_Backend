@@ -2,23 +2,15 @@
  "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
  "person": "paul",
  "name": "Rand Paul",
- "built": "2026-12-02",
+ "built": "2026-12-20",
  "claims": [
   {
-   "claim": "\"Natural infection ... is giving profound immunity and then giving an immunity better than the vaccine\".",
+   "claim": "\"Natural infection ... is giving profound immunity and then giving an immunity better than the vaccine.\"",
    "claimant": "Rand Paul",
-   "date": "2022-02-10",
+   "date": "2022-01-21",
    "publisher": "FactCheck.org",
    "rating": "Misleading",
    "url": "https://www.factcheck.org/2022/01/scicheck-studies-show-boosted-immunity-against-omicron-with-booster-doses/"
-  },
-  {
-   "claim": "\"Natural infection ... is giving profound immunity and then giving an immunity better than the vaccine\".",
-   "claimant": "Rand Paul",
-   "date": "2022-02-10",
-   "publisher": "FactCheck.org",
-   "rating": "Engañoso",
-   "url": "https://www.factcheck.org/es/2022/02/scicheck-estudios-muestran-que-las-dosis-de-refuerzo-potencian-la-inmunidad-contra-omicron/"
   },
   {
    "claim": "“We now have the scientific evidence that shows the risk of myocarditis for young males is greater for the vaccine than it is for the disease.”",
@@ -29,20 +21,20 @@
    "url": "https://www.factcheck.org/2022/03/scicheck-benefits-of-covid-19-vaccination-outweigh-the-rare-risk-of-myocarditis-even-in-young-males/"
   },
   {
+   "claim": "\"Natural infection ... is giving profound immunity and then giving an immunity better than the vaccine.\"",
+   "claimant": "Rand Paul",
+   "date": "2022-01-21",
+   "publisher": "FactCheck.org",
+   "rating": "Engañoso",
+   "url": "https://www.factcheck.org/es/2022/02/scicheck-estudios-muestran-que-las-dosis-de-refuerzo-potencian-la-inmunidad-contra-omicron/"
+  },
+  {
    "claim": "“No one has been hospitalized for” the omicron variant of COVID-19.",
    "claimant": "Rand Paul",
    "date": "2022-01-05",
    "publisher": "PolitiFact",
    "rating": "False",
    "url": "https://politifact.com/factchecks/2022/jan/07/rand-paul/sen-rand-pauls-ad-was-wrong-claiming-there-are-no/"
-  },
-  {
-   "claim": "\"When you talk about the peer-reviewed studies of masks, there was one done in Denmark, showed that it didn’t work. When you look at all of Sweden — 1.8 million children have not been wearing masks for the last two years, they’ve had zero covid deaths.\"",
-   "claimant": "Rand Paul",
-   "date": "2021-11-29",
-   "publisher": "The Washington Post",
-   "rating": "Four Pinocchios",
-   "url": "https://www.washingtonpost.com/politics/2021/12/02/rand-pauls-false-claim-that-masks-dont-work/"
   },
   {
    "claim": "there’s no need for previously infected people to get vaccinated; vaccination offers no additional benefit",
@@ -67,14 +59,6 @@
    "publisher": "FactCheck.org",
    "rating": "No Evidence from Lab",
    "url": "https://www.factcheck.org/2021/07/scicheck-fauci-and-paul-round-2/"
-  },
-  {
-   "claim": "\"For years, Dr. Ralph Baric, a virologist in the U.S., has been collaborating with Dr. Shi Zhengli of the Wuhan Virology Institute, sharing his discoveries about how to create super viruses. This gain-of-function research has been funded by the NIH.\"",
-   "claimant": "Rand Paul",
-   "date": "2021-05-11",
-   "publisher": "The Washington Post",
-   "rating": "Two Pinocchios",
-   "url": "https://www.washingtonpost.com/politics/2021/05/18/fact-checking-senator-paul-dr-fauci-flap-over-wuhan-lab-funding/"
   },
   {
    "claim": "\"In Wisconsin, tens of thousands of absentee votes had only the name on them and no address. Historically those were thrown out, this time they weren't.\"",
@@ -157,28 +141,12 @@
    "url": "https://politifact.com/factchecks/2019/nov/11/rand-paul/rand-paul-said-trumps-actions-related-ukraine-were/"
   },
   {
-   "claim": "“They’re accusing President Trump of the same thing Joe Biden did, threatening the aid.”",
-   "claimant": "Rand Paul",
-   "date": "2019-11-10",
-   "publisher": "The Washington Post",
-   "rating": "False",
-   "url": "https://www.washingtonpost.com/politics/2019/11/12/fact-checkers-guide-impeachment-hearing-spin/"
-  },
-  {
    "claim": "\"Most people below $50,000 don’t pay any income tax. The top 1 percent in our country pay 40%.\"",
    "claimant": "Rand Paul",
    "date": "2019-10-11",
    "publisher": "PolitiFact",
    "rating": "Mostly True",
    "url": "https://politifact.com/factchecks/2019/oct/17/rand-paul/fact-checking-rand-pauls-appearance-view/"
-  },
-  {
-   "claim": "“The bottom line has to equal 1 percent. A 1 percent cut each year is about $13 billion, actually balances the budget in five years.”",
-   "claimant": "Rand Paul",
-   "date": "2018-04-26",
-   "publisher": "The Washington Post",
-   "rating": "Four Pinocchios",
-   "url": "https://www.washingtonpost.com/news/fact-checker/wp/2018/04/26/rand-pauls-claim-that-cutting-13-billion-a-year-would-balance-the-budget/"
   },
   {
    "claim": "\"It cost us more to shut the government down than to keep it open.\"",
@@ -211,6 +179,14 @@
    "publisher": "PolitiFact",
    "rating": "False",
    "url": "https://politifact.com/factchecks/2017/jan/17/rand-paul/no-70-foreign-aid-not-stolen-top/"
+  },
+  {
+   "claim": "\"The vast majority of people that got insurance under President Obama's Obamacare, the Affordable Care Act, got it through Medicaid.\"",
+   "claimant": "Rand Paul",
+   "date": "2017-01-15",
+   "publisher": "PolitiFact",
+   "rating": "Half True",
+   "url": "https://politifact.com/factchecks/2017/jan/15/rand-paul/medicaid-expansion-drove-health-insurance-coverage/"
   },
   {
    "claim": "Says John Bolton supported the Iraq War and said last year that \"I still think the decision to overthrow Saddam was correct.\"",

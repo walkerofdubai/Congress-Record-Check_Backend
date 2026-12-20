@@ -374,7 +374,7 @@ export async function getStatus(env) {
   }
   const off=new Set(RETIRED_FEEDS.map(k=>FEEDS[k].host).filter(h=>!ALL_KINDS.some(k=>hostOf(k)===h)));
   const keyNames=[...new Set(Object.entries(HOSTS).filter(([h])=>!off.has(h)).flatMap(([,h])=>[...(h.keys||[]),...(h.agent?[h.agent]:[])]))];
-  return {generatedAt:nowISO(),local:env.LOCAL_MODE===true,reviewedAt:config.reviewedAt,cycle:config.cycle,keys:{fec:!!env.FEC_API_KEY,congress:!!env.CONGRESS_API_KEY,...Object.fromEntries(keyNames.map(k=>[k,!!env[k]]))},jobs,
+  return {generatedAt:nowISO(),local:env.LOCAL_MODE===true,reviewedAt:config.reviewedAt,cycle:config.cycle,keys:{fec:!!env.FEC_API_KEY,congress:!!env.CONGRESS_API_KEY,...Object.fromEntries(keyNames.map(k=>[k,!!env[k]])),...(env.SCRIPT_KEYS_SET||{})},jobs,
     history:(await statement(env.DB,'SELECT job_id,status,at,message,row_count FROM refresh_history ORDER BY id DESC LIMIT 120').all()).results};
 }
 const GLOBAL_KINDS=FEED_KINDS.filter(k=>FEEDS[k].scope==='global');

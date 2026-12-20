@@ -13,6 +13,9 @@
 // in data/lobbying-bill-clients.json; a later run reads only this year's reports again, and anything a stopped run
 // didn't finish.
 //   npm run lobbying:bills               (--fresh reads everything again)
+//   npm run lobbying:bills -- --offline  no LDA.gov reads: only rebuilds the file from what's saved, for new donors
+// The donors are the full profiles' reviewed ones and, for every other sitting member, the business PACs in
+// public/business-donors.json (npm run business:donors).
 import fs from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath,pathToFileURL} from 'node:url';
@@ -72,7 +75,7 @@ async function lda(url,env,pace){
 
 if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
   // Requests start this far apart: about 14 a minute without a key (LDA.gov allows 15), about 100 with one (it allows 120).
-  const env=process.env,fresh=process.argv.includes('--fresh'),pace=env.LDA_API_KEY?600:4200;
+  const env=process.env,fresh=process.argv.includes('--fresh'),offline=process.argv.includes('--offline'),pace=env.LDA_API_KEY?600:4200;
   const read=f=>JSON.parse(fs.readFileSync(path.join(ROOT,f),'utf8'));
   const research=read('public/research.json'),senate=read('public/senate.json'),house=read('public/house.json');
   const bills=(research.bills||[]).map(b=>Object.assign({},b,billScore(b))).filter(b=>b.status==='scored');
@@ -83,7 +86,7 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
   const save=()=>fs.writeFileSync(CACHE,JSON.stringify(cache,null,0)+'\n');
   // --only=119-hr-1 reads just that bill (its versions too), to try a run.
   const only=process.argv.find(a=>a.startsWith('--only='))?.slice(7);
-  const list=searches(bills,thisYear).filter(s=>!only||s.credit===only||s.key===only),failed=[];
+  const list=offline?[]:searches(bills,thisYear).filter(s=>!only||s.credit===only||s.key===only),failed=[];
   console.log(`${bills.length} scored bills, ${list.length} searches${env.LDA_API_KEY?'':' (no LDA_API_KEY in .dev.vars, so about 14 requests a minute)'}.`);
   for(const s of list){
     const id=searchId(s),had=cache.searches[id];
@@ -111,7 +114,7 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
   // Coalitions' members, from the newest registration of each coalition client (read once; --fresh reads them again).
   const coalitionIds=new Set(Object.values(cache.searches).flatMap(x=>Object.entries(x.clients||{}).filter(([n])=>COALITION.test(n)).map(([,id])=>id)).filter(id=>/^\d+$/.test(id||'')));
   let newCoalitions=0;
-  for(const id of coalitionIds){
+  for(const id of offline?[]:coalitionIds){
     if(cache.coalitions[id])continue;
     try{
       const d=await lda(`https://lda.gov/api/v1/filings/?client_id=${encodeURIComponent(id)}&filing_type=RR&page_size=5`,env,pace);
@@ -123,7 +126,8 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
   save();
   // Keep only the names that match a profile's top business donor.
   const scorer=makeScorer(research),people=gradedPeople(research,{senate:senate.senators||[],house:house.members||[]});
-  const donors=[...new Map(people.flatMap(p=>scorer.businessDonors(p)).map(d=>[d.words.join(' '),d.words])).values()];
+  let bulk=null;try{bulk=read('public/business-donors.json');}catch{}
+  const donors=[...new Map(people.flatMap(p=>scorer.ccInputs(p,bulk).donors||[]).map(d=>[d.words.join(' '),d.words])).values()];
   const out={about:'Who lobbied on each scored Working Families First bill (LDA.gov reports, and coalitions\' listed members), kept when the name matches a profile\'s top business donor. See scripts/build-lobbied-bills.mjs and public/lobbied.js.',
     built:today,bills:{}};
   for(const b of bills){

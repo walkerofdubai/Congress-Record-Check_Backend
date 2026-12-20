@@ -28,13 +28,14 @@ test('written for everyone with a state record by npm run state:acts',()=>{
 test('on the profile: totals, filters, 10 at a time, the votes and the Ideology tags',()=>{
   const app=read('../public/app.js'),css=read('../public/remake.css');
   assert.ok(app.includes('const SB_SHOW=10;'));
-  assert.ok(app.includes("const hasStateRecord=s=>!s.stateRecord&&!!((s.stateLeg||[]).length||s.recordType==='state_legislator');"));
-  assert.ok(app.includes("[['all','All',()=>true],['sponsor','Sponsored',b=>b.r==='sponsor'],['cosponsor','Cosponsored',b=>b.r==='cosponsor'],['voted','Voted on',b=>!!b.v],['tagged','Counts in Ideology',b=>!!b.q]]"));
+  // Since Dec. 6, 2026 the saved bills show beside a reviewed state record too, and for every member Wikidata says served.
+  assert.ok(app.includes("const hasStateRecord=s=>!!(s.stateRecord||(s.stateLeg||[]).length||s.recordType==='state_legislator'||stateSvc(s));"));
+  assert.ok(app.includes("[['all','All',()=>true],['sponsor','Listed sponsor',b=>b.r==='sponsor'],['cosponsor','Cosponsored',b=>b.r==='cosponsor'],['voted','Voted on',b=>!!b.v],['tagged','Counts in Ideology',b=>!!b.q]]"));
   assert.ok(app.includes('Counts in Ideology: “${esc(QB[q].label||QB[q].q)}” (the bill takes the ${esc(QB[q].sides[side])} side)'));
   assert.ok(app.includes('votes that decided a bill'));
   assert.ok(app.includes("their votes on other bills aren't collected yet"),'says what it can\'t show');
   assert.ok(app.includes("hasStateRecord(s)?'<section class=\"recsec state\" id=\"state-bills\">"));
-  assert.ok(app.includes("window.RecordLive?.profile(s,host,['stateBills'])"),'no saved copy yet: the live one');
+  assert.ok(app.includes("window.RecordLive?.profile(s,host.querySelector('.sb-live'),['stateBills'])"),'no saved copy yet: the live one');
   assert.match(css,/\.sb-y \{ color: var\(--good\); \} \.sb-n \{ color: var\(--crit\); \}/);
 });
 

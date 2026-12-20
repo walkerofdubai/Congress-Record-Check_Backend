@@ -5,7 +5,7 @@
 // Writes data/ratings-probe.txt (for each address: what it answered, its title, the links and tables on it, whether the
 // profiled members' names appear in it, and the data addresses its scripts ask for) and, for each page, a copy without
 // its scripts and styles (at most 150 KB) in data/ratings-samples/; for a PDF, its text. Commit and push both so the readers can be written.
-// It asks as Public Ledger, about one page every two seconds. A site that answers with a bot check is recorded as such
+// It asks as CivicTrace, about one page every two seconds. A site that answers with a bot check is recorded as such
 // and left alone: the rule is to leave a group out rather than get around a block or type its ratings in by hand.
 import fs from 'node:fs/promises';
 import {pathToFileURL} from 'node:url';

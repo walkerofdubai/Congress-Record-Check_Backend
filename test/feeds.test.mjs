@@ -9,7 +9,7 @@ import fs from 'node:fs/promises';
 import zlib from 'node:zlib';
 import configFile from '../data/config.json' with {type:'json'};
 const config=withRemovedConfig(configFile);
-import {FEEDS,billsInText,committeeCode,isOrg,normalizeHouseApiVote,houseApiURL,namesPerson,namesCampaign} from '../src/feeds.mjs';
+import {FEEDS,billsInText,committeeCode,isOrg,normalizeHouseApiVote,houseApiURL,namesPerson,namesCampaign,billYear} from '../src/feeds.mjs';
 import {requestSource,missingKey,cleanURL,unzipFile,HOSTS,fetchPage} from '../src/sources.mjs';
 import {mergeTrades,mergeStateBills,mergeNews,committeeDiff,stateBillKey} from '../src/merge.mjs';
 import {initialize,runRefresh,getProfile,getStatus,statement,addJob} from '../src/refresh.mjs';
@@ -115,6 +115,12 @@ test('state records from Open States and LegiScan merge by state, session year a
   const bill=os.rows.find(r=>r.id==='ocd-bill/1');assert.equal(bill.role,'sponsor');assert.equal(bill.votes[0].option,'yes');
   assert.equal(os.snapshot.person,'ocd-person/abc','the Open States ID found is saved with the snapshot');assert.ok(!os.snapshot.rows.some(r=>r.id==='os-person'));assert.equal(os.calls[0].init.headers['X-API-KEY'],'ok');
   await assert.rejects(run('state-openstates','x',{state:'tx',name:'Same Name'},[[/\/people\?/,{results:[{id:'ocd-person/1'},{id:'ocd-person/2'}]}]]),/Several Open States people/);
+  // A member of Congress who left the legislature years ago, and a namesake who sits there now (Dec. 6, 2026).
+  const namesake=[[/\/people\?/,{results:[{id:'ocd-person/now',name:'Mike Rogers'}]}],[/\/bills\?/,{results:[{id:'ocd-bill/9',session:'2025',latest_action_date:'2025-03-01'},{id:'ocd-bill/8',session:'2024',latest_action_date:'2024-03-01'}],pagination:{max_page:1}}]];
+  await assert.rejects(run('state-openstates','rogersal',{state:'al',name:'Mike Rogers',years:[2011,2015]},namesake),/outside the years served \(2011–2015\): probably a namesake/);
+  const same=await run('state-openstates','x',{state:'al',name:'Mike Rogers',years:[2018,2024]},namesake);
+  assert.ok(same.rows.some(r=>r.id==='ocd-bill/9'),'bills from the years served: the same person');
+  assert.equal(billYear({session:'89',latest_action_date:'2025-05-01'}),2025);assert.equal(billYear({session:'2023-2024'}),2023);
   const ls=await run('state-legiscan','talarico',{state:'TX',first:'James',last:'Talarico',legiscan:null},[
     [/getSessionList/,{status:'OK',sessions:[{session_id:2100,year_start:2025,special:0},{session_id:2000,year_start:2023,special:0}]}],
     [/getSessionPeople/,{status:'OK',sessionpeople:{people:[{people_id:77,first_name:'James',last_name:'Talarico'}]}}],

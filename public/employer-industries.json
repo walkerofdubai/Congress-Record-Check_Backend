@@ -1,0 +1,978 @@
+{
+ "about": "Industry of donor employers that file with the SEC: exact name match, then the SEC's own industry code (scripts/employer-industries.mjs). Shown only; no score uses it.",
+ "built": "2026-12-19",
+ "names": {
+  "ANTHROPIC": {
+   "label": "Technology",
+   "sic": "7372",
+   "sec": "Anthropic, PBC",
+   "cik": 2130357
+  },
+  "GENTEX": {
+   "label": "Motor Vehicle Parts & Accessories",
+   "sic": "3714",
+   "sec": "GENTEX CORP",
+   "cik": 355811
+  },
+  "APOLLO GLOBAL MANAGEMENT": {
+   "label": "Finance: investment firm",
+   "sic": "6282",
+   "sec": "Apollo Global Management, Inc.",
+   "cik": 1858681
+  },
+  "ROCKET COMPANIES": {
+   "label": "Finance: lending",
+   "sic": "6162",
+   "sec": "Rocket Companies, Inc.",
+   "cik": 1805284
+  },
+  "ROBINHOOD MARKETS": {
+   "label": "Finance: investment firm",
+   "sic": "6211",
+   "sec": "Robinhood Markets, Inc.",
+   "cik": 1783879
+  },
+  "BLACKSTONE": {
+   "label": "Finance: investment firm",
+   "sic": "6282",
+   "sec": "Blackstone Inc.",
+   "cik": 1393818
+  },
+  "TRUIST FINANCIAL": {
+   "label": "Finance: banking",
+   "sic": "6021",
+   "sec": "TRUIST FINANCIAL CORP",
+   "cik": 92230
+  },
+  "PALANTIR TECHNOLOGIES": {
+   "label": "Technology",
+   "sic": "7372",
+   "sec": "Palantir Technologies Inc.",
+   "cik": 1321655
+  },
+  "TENET HEALTHCARE": {
+   "label": "Health care",
+   "sic": "8062",
+   "sec": "TENET HEALTHCARE CORP",
+   "cik": 70318
+  },
+  "OSHKOSH": {
+   "label": "Motor Vehicles & Passenger Car Bodies",
+   "sic": "3711",
+   "sec": "OSHKOSH CORP",
+   "cik": 775158
+  },
+  "STATE STREET": {
+   "label": "Finance: banking",
+   "sic": "6022",
+   "sec": "STATE STREET CORP",
+   "cik": 93751
+  },
+  "ARES MANAGEMENT": {
+   "label": "Finance: investment firm",
+   "sic": "6282",
+   "sec": "Ares Management Corp",
+   "cik": 1176948
+  },
+  "MICROSOFT": {
+   "label": "Technology",
+   "sic": "7372",
+   "sec": "MICROSOFT CORP",
+   "cik": 789019
+  },
+  "CARNIVAL": {
+   "label": "Water Transportation",
+   "sic": "4400",
+   "sec": "Carnival Corp Ltd.",
+   "cik": 815097
+  },
+  "GCM GROSVENOR": {
+   "label": "Finance: investment firm",
+   "sic": "6282",
+   "sec": "GCM Grosvenor Inc.",
+   "cik": 1819796
+  },
+  "CONOCOPHILLIPS": {
+   "label": "Energy",
+   "sic": "2911",
+   "sec": "CONOCOPHILLIPS",
+   "cik": 1163165
+  },
+  "AMEREN": {
+   "label": "Energy: utilities",
+   "sic": "4931",
+   "sec": "AMEREN CORP",
+   "cik": 1002910
+  },
+  "JOHNSON AND JOHNSON": {
+   "label": "Drugs and biotech",
+   "sic": "2834",
+   "sec": "JOHNSON & JOHNSON",
+   "cik": 200406
+  },
+  "ORACLE": {
+   "label": "Technology",
+   "sic": "7372",
+   "sec": "ORACLE CORP",
+   "cik": 1341439
+  },
+  "AFLAC": {
+   "label": "Insurance",
+   "sic": "6321",
+   "sec": "AFLAC INC",
+   "cik": 4977
+  },
+  "COREWEAVE": {
+   "label": "Technology",
+   "sic": "7372",
+   "sec": "CoreWeave, Inc.",
+   "cik": 1769628
+  },
+  "FRANKLIN TEMPLETON": {
+   "label": "Finance: investment firm",
+   "sic": "6282",
+   "sec": "FRANKLIN TEMPLETON INC",
+   "cik": 38777
+  },
+  "SUNRUN": {
+   "label": "Construction - Special Trade Contractors",
+   "sic": "1700",
+   "sec": "Sunrun Inc.",
+   "cik": 1469367
+  },
+  "HEALTHEQUITY": {
+   "label": "Business Services",
+   "sic": "7389",
+   "sec": "HEALTHEQUITY, INC.",
+   "cik": 1428336
+  },
+  "PRUDENTIAL FINANCIAL": {
+   "label": "Insurance",
+   "sic": "6311",
+   "sec": "PRUDENTIAL FINANCIAL INC",
+   "cik": 1137774
+  },
+  "BOSTON BEER": {
+   "label": "Malt Beverages",
+   "sic": "2082",
+   "sec": "BOSTON BEER CO INC",
+   "cik": 949870
+  },
+  "APPLE": {
+   "label": "Technology: chips and hardware",
+   "sic": "3571",
+   "sec": "Apple Inc.",
+   "cik": 320193
+  },
+  "AMGEN": {
+   "label": "Drugs and biotech",
+   "sic": "2836",
+   "sec": "AMGEN INC",
+   "cik": 318154
+  },
+  "COLUMBIA SPORTSWEAR": {
+   "label": "Apparel & Other Finishd Prods of Fabrics & Similar Matl",
+   "sic": "2300",
+   "sec": "COLUMBIA SPORTSWEAR CO",
+   "cik": 1050797
+  },
+  "AT AND T": {
+   "label": "Media, telecom and entertainment",
+   "sic": "4813",
+   "sec": "AT&T INC.",
+   "cik": 732717
+  },
+  "ANTERO RESOURCES": {
+   "label": "Energy",
+   "sic": "1311",
+   "sec": "ANTERO RESOURCES Corp",
+   "cik": 1433270
+  },
+  "LEIDOS": {
+   "label": "Technology",
+   "sic": "7373",
+   "sec": "Leidos Holdings, Inc.",
+   "cik": 1336920
+  },
+  "AMERICAN ELECTRIC POWER": {
+   "label": "Energy: utilities",
+   "sic": "4911",
+   "sec": "AMERICAN ELECTRIC POWER CO INC",
+   "cik": 4904
+  },
+  "ECHOSTAR": {
+   "label": "Media, telecom and entertainment",
+   "sic": "4899",
+   "sec": "EchoStar CORP",
+   "cik": 1415404
+  },
+  "GENERAL MOTORS": {
+   "label": "Motor Vehicles & Passenger Car Bodies",
+   "sic": "3711",
+   "sec": "General Motors Co",
+   "cik": 1467858
+  },
+  "CME GROUP": {
+   "label": "Finance: investment firm",
+   "sic": "6200",
+   "sec": "CME GROUP INC.",
+   "cik": 1156375
+  },
+  "PHILLIPS 66": {
+   "label": "Energy",
+   "sic": "2911",
+   "sec": "Phillips 66",
+   "cik": 1534701
+  },
+  "DRAFTKINGS": {
+   "label": "Miscellaneous Amusement & Recreation",
+   "sic": "7990",
+   "sec": "DraftKings Inc.",
+   "cik": 1883685
+  },
+  "BANK OF NEW YORK MELLON": {
+   "label": "Finance: banking",
+   "sic": "6022",
+   "sec": "Bank of New York Mellon Corp",
+   "cik": 1390777
+  },
+  "COMCAST": {
+   "label": "Media, telecom and entertainment",
+   "sic": "4841",
+   "sec": "COMCAST CORP",
+   "cik": 1166691
+  },
+  "DAVITA": {
+   "label": "Health care",
+   "sic": "8090",
+   "sec": "DAVITA INC.",
+   "cik": 927066
+  },
+  "GENWORTH FINANCIAL": {
+   "label": "Insurance",
+   "sic": "6311",
+   "sec": "GENWORTH FINANCIAL INC",
+   "cik": 1276520
+  },
+  "DUKE ENERGY": {
+   "label": "Energy: utilities",
+   "sic": "4931",
+   "sec": "Duke Energy CORP",
+   "cik": 1326160
+  },
+  "DATADOG": {
+   "label": "Technology",
+   "sic": "7372",
+   "sec": "Datadog, Inc.",
+   "cik": 1561550
+  },
+  "LOCKHEED MARTIN": {
+   "label": "Defense and aerospace",
+   "sic": "3760",
+   "sec": "LOCKHEED MARTIN CORP",
+   "cik": 936468
+  },
+  "NELNET": {
+   "label": "Finance: lending",
+   "sic": "6141",
+   "sec": "NELNET INC",
+   "cik": 1258602
+  },
+  "BEONE MEDICINES": {
+   "label": "Drugs and biotech",
+   "sic": "2834",
+   "sec": "BeOne Medicines Ltd.",
+   "cik": 1651308
+  },
+  "WESTLAKE": {
+   "label": "Industrial Organic Chemicals",
+   "sic": "2860",
+   "sec": "WESTLAKE CORP",
+   "cik": 1262823
+  },
+  "GRIFFON": {
+   "label": "Metal Doors, Sash, Frames, Moldings & Trim",
+   "sic": "3442",
+   "sec": "GRIFFON CORP",
+   "cik": 50725
+  },
+  "MORGAN STANLEY": {
+   "label": "Finance: investment firm",
+   "sic": "6211",
+   "sec": "MORGAN STANLEY",
+   "cik": 895421
+  },
+  "ARCHROCK": {
+   "label": "Energy: utilities",
+   "sic": "4922",
+   "sec": "Archrock, Inc.",
+   "cik": 1389050
+  },
+  "BLACKROCK": {
+   "label": "Finance: investment firm",
+   "sic": "6211",
+   "sec": "BlackRock, Inc.",
+   "cik": 2012383
+  },
+  "RED ROCK RESORTS": {
+   "label": "Airlines and travel",
+   "sic": "7011",
+   "sec": "Red Rock Resorts, Inc.",
+   "cik": 1653653
+  },
+  "GENERAL DYNAMICS": {
+   "label": "Defense and aerospace",
+   "sic": "3730",
+   "sec": "GENERAL DYNAMICS CORP",
+   "cik": 40533
+  },
+  "ECOLAB": {
+   "label": "Soap, Detergents, Cleang Preparations, Perfumes, Cosmetics",
+   "sic": "2840",
+   "sec": "ECOLAB INC.",
+   "cik": 31462
+  },
+  "CONSTELLATION ENERGY": {
+   "label": "Energy: utilities",
+   "sic": "4911",
+   "sec": "Constellation Energy Corp",
+   "cik": 1868275
+  },
+  "WALMART": {
+   "label": "Retail: Variety Stores",
+   "sic": "5331",
+   "sec": "Walmart Inc.",
+   "cik": 104169
+  },
+  "YORK SPACE SYSTEMS": {
+   "label": "Defense and aerospace",
+   "sic": "3760",
+   "sec": "York Space Systems Inc.",
+   "cik": 2086587
+  },
+  "AURORA INNOVATION": {
+   "label": "Technology",
+   "sic": "7373",
+   "sec": "Aurora Innovation, Inc.",
+   "cik": 1828108
+  },
+  "OSI SYSTEMS": {
+   "label": "Technology: chips and hardware",
+   "sic": "3674",
+   "sec": "OSI SYSTEMS INC",
+   "cik": 1039065
+  },
+  "BREAD FINANCIAL": {
+   "label": "Finance: lending",
+   "sic": "6141",
+   "sec": "BREAD FINANCIAL HOLDINGS, INC.",
+   "cik": 1101215
+  },
+  "EXELON": {
+   "label": "Energy: utilities",
+   "sic": "4931",
+   "sec": "EXELON CORP",
+   "cik": 1109357
+  },
+  "CITIGROUP": {
+   "label": "Finance: banking",
+   "sic": "6021",
+   "sec": "CITIGROUP INC",
+   "cik": 831001
+  },
+  "AAR": {
+   "label": "Defense and aerospace",
+   "sic": "3720",
+   "sec": "AAR CORP",
+   "cik": 1750
+  },
+  "DTE ENERGY": {
+   "label": "Energy: utilities",
+   "sic": "4911",
+   "sec": "DTE ENERGY CO",
+   "cik": 936340
+  },
+  "OPKO HEALTH": {
+   "label": "Drugs and biotech",
+   "sic": "2834",
+   "sec": "OPKO HEALTH, INC.",
+   "cik": 944809
+  },
+  "NVIDIA": {
+   "label": "Technology: chips and hardware",
+   "sic": "3674",
+   "sec": "NVIDIA CORP",
+   "cik": 1045810
+  },
+  "BOEING": {
+   "label": "Defense and aerospace",
+   "sic": "3721",
+   "sec": "BOEING CO",
+   "cik": 12927
+  },
+  "CCC INTELLIGENT SOLUTIONS": {
+   "label": "Technology",
+   "sic": "7372",
+   "sec": "CCC Intelligent Solutions Holdings Inc.",
+   "cik": 1818201
+  },
+  "VERANO": {
+   "label": "Agricultural Production-Crops",
+   "sic": "0100",
+   "sec": "Verano Holdings Corp.",
+   "cik": 1848416
+  },
+  "CRESCO LABS": {
+   "label": "Drugs and biotech",
+   "sic": "2833",
+   "sec": "Cresco Labs Inc.",
+   "cik": 1832928
+  },
+  "UNION PACIFIC": {
+   "label": "Railroads, Line-Haul Operating",
+   "sic": "4011",
+   "sec": "UNION PACIFIC CORP",
+   "cik": 100885
+  },
+  "AIRBNB": {
+   "label": "To Dwellings & Other Buildings",
+   "sic": "7340",
+   "sec": "Airbnb, Inc.",
+   "cik": 1559720
+  },
+  "X ENERGY": {
+   "label": "Fabricated Plate Work (Boiler Shops)",
+   "sic": "3443",
+   "sec": "X-Energy, Inc.",
+   "cik": 2088896
+  },
+  "AMAERO": {
+   "label": "Miscellaneous Primary Metal Products",
+   "sic": "3390",
+   "sec": "Amaero Inc.",
+   "cik": 2141616
+  },
+  "STANDARD NUCLEAR": {
+   "label": "Industrial Inorganic Chemicals",
+   "sic": "2810",
+   "sec": "Standard Nuclear, Inc.",
+   "cik": 2086716
+  },
+  "FORD MOTOR": {
+   "label": "Motor Vehicles & Passenger Car Bodies",
+   "sic": "3711",
+   "sec": "FORD MOTOR CO",
+   "cik": 37996
+  },
+  "MARCUS AND MILLICHAP": {
+   "label": "Real estate",
+   "sic": "6531",
+   "sec": "Marcus & Millichap, Inc.",
+   "cik": 1578732
+  },
+  "SOUTHWEST AIRLINES": {
+   "label": "Airlines and travel",
+   "sic": "4512",
+   "sec": "SOUTHWEST AIRLINES CO",
+   "cik": 92380
+  },
+  "CORECIVIC": {
+   "label": "Real estate",
+   "sic": "6798",
+   "sec": "CoreCivic, Inc.",
+   "cik": 1070985
+  },
+  "COPART": {
+   "label": "Retail: Auto Dealers & Gasoline Stations",
+   "sic": "5500",
+   "sec": "COPART INC",
+   "cik": 900075
+  },
+  "DELTA AIR LINES": {
+   "label": "Airlines and travel",
+   "sic": "4512",
+   "sec": "DELTA AIR LINES, INC.",
+   "cik": 27904
+  },
+  "AST SPACEMOBILE": {
+   "label": "Media, telecom and entertainment",
+   "sic": "4899",
+   "sec": "AST SpaceMobile, Inc.",
+   "cik": 1780312
+  },
+  "BLOCK": {
+   "label": "Technology",
+   "sic": "7372",
+   "sec": "Block, Inc.",
+   "cik": 1512673
+  },
+  "UNITED STATES ANTIMONY": {
+   "label": "Primary Smelting & Refining of Nonferrous Metals",
+   "sic": "3330",
+   "sec": "UNITED STATES ANTIMONY CORP",
+   "cik": 101538
+  },
+  "VISA": {
+   "label": "Business Services",
+   "sic": "7389",
+   "sec": "VISA INC.",
+   "cik": 1403161
+  },
+  "FREEPORT MCMORAN": {
+   "label": "Metal Mining",
+   "sic": "1000",
+   "sec": "FREEPORT-MCMORAN INC",
+   "cik": 831259
+  },
+  "EVERCORE": {
+   "label": "Finance: investment firm",
+   "sic": "6282",
+   "sec": "Evercore Inc.",
+   "cik": 1360901
+  },
+  "AUTOZONE": {
+   "label": "Retail: Auto & Home Supply Stores",
+   "sic": "5531",
+   "sec": "AUTOZONE INC",
+   "cik": 866787
+  },
+  "AEROVIRONMENT": {
+   "label": "Defense and aerospace",
+   "sic": "3721",
+   "sec": "AeroVironment Inc",
+   "cik": 1368622
+  },
+  "AAON": {
+   "label": "Air-Cond & Warm Air Heatg Equip & Comm & Indl Refrig Equip",
+   "sic": "3585",
+   "sec": "AAON, INC.",
+   "cik": 824142
+  },
+  "NEXTERA ENERGY": {
+   "label": "Energy: utilities",
+   "sic": "4911",
+   "sec": "NEXTERA ENERGY INC",
+   "cik": 753308
+  },
+  "METLIFE": {
+   "label": "Insurance",
+   "sic": "6311",
+   "sec": "METLIFE INC",
+   "cik": 1099219
+  },
+  "INTERCONTINENTAL EXCHANGE": {
+   "label": "Finance: investment firm",
+   "sic": "6200",
+   "sec": "Intercontinental Exchange, Inc.",
+   "cik": 1571949
+  },
+  "BOYD GAMING": {
+   "label": "Airlines and travel",
+   "sic": "7011",
+   "sec": "BOYD GAMING CORP",
+   "cik": 906553
+  },
+  "DOCUSIGN": {
+   "label": "Technology",
+   "sic": "7372",
+   "sec": "DOCUSIGN, INC.",
+   "cik": 1261333
+  },
+  "COUPANG": {
+   "label": "Retail: Catalog & Mail-Order Houses",
+   "sic": "5961",
+   "sec": "Coupang, Inc.",
+   "cik": 1834584
+  },
+  "LIFTOFF MOBILE": {
+   "label": "Technology",
+   "sic": "7374",
+   "sec": "Liftoff Mobile, Inc.",
+   "cik": 1850351
+  },
+  "JOBY AVIATION": {
+   "label": "Defense and aerospace",
+   "sic": "3721",
+   "sec": "Joby Aviation, Inc.",
+   "cik": 1819848
+  },
+  "COPT DEFENSE PROPERTIES": {
+   "label": "Real estate",
+   "sic": "6798",
+   "sec": "COPT DEFENSE PROPERTIES",
+   "cik": 860546
+  },
+  "MONGODB": {
+   "label": "Technology",
+   "sic": "7372",
+   "sec": "MongoDB, Inc.",
+   "cik": 1441816
+  },
+  "GRAIL": {
+   "label": "Health care",
+   "sic": "8071",
+   "sec": "GRAIL, Inc.",
+   "cik": 1699031
+  },
+  "CHENIERE ENERGY": {
+   "label": "Energy: utilities",
+   "sic": "4924",
+   "sec": "Cheniere Energy, Inc.",
+   "cik": 3570
+  },
+  "ENOVA INTERNATIONAL": {
+   "label": "Finance: lending",
+   "sic": "6141",
+   "sec": "Enova International, Inc.",
+   "cik": 1529864
+  },
+  "LEGEND BIOTECH": {
+   "label": "Drugs and biotech",
+   "sic": "2834",
+   "sec": "Legend Biotech Corp",
+   "cik": 1801198
+  },
+  "AMERIPRISE FINANCIAL": {
+   "label": "Finance: investment firm",
+   "sic": "6282",
+   "sec": "AMERIPRISE FINANCIAL INC",
+   "cik": 820027
+  },
+  "EOG RESOURCES": {
+   "label": "Energy",
+   "sic": "1311",
+   "sec": "EOG RESOURCES INC",
+   "cik": 821189
+  },
+  "HIMS AND HERS HEALTH": {
+   "label": "Health care",
+   "sic": "8011",
+   "sec": "Hims & Hers Health, Inc.",
+   "cik": 1773751
+  },
+  "NETFLIX": {
+   "label": "Video Tape Rental",
+   "sic": "7841",
+   "sec": "NETFLIX INC",
+   "cik": 1065280
+  },
+  "BROADCOM": {
+   "label": "Technology: chips and hardware",
+   "sic": "3674",
+   "sec": "Broadcom Inc.",
+   "cik": 1730168
+  },
+  "KROGER": {
+   "label": "Retail: Grocery Stores",
+   "sic": "5411",
+   "sec": "KROGER CO",
+   "cik": 56873
+  },
+  "INCYTE": {
+   "label": "Commercial Physical & Biological Research",
+   "sic": "8731",
+   "sec": "INCYTE CORP",
+   "cik": 879169
+  },
+  "DXC TECHNOLOGY": {
+   "label": "Technology",
+   "sic": "7374",
+   "sec": "DXC Technology Co",
+   "cik": 1688568
+  },
+  "DOMINION ENERGY": {
+   "label": "Energy: utilities",
+   "sic": "4911",
+   "sec": "DOMINION ENERGY, INC",
+   "cik": 715957
+  },
+  "LEONARDO DRS": {
+   "label": "Defense and aerospace",
+   "sic": "3812",
+   "sec": "Leonardo DRS, Inc.",
+   "cik": 1833756
+  },
+  "DOW": {
+   "label": "Plastic Materials, Synth Resins & Nonvulcan Elastomers",
+   "sic": "2821",
+   "sec": "DOW INC.",
+   "cik": 1751788
+  },
+  "YUM BRANDS": {
+   "label": "Retail: Eating Places",
+   "sic": "5812",
+   "sec": "YUM BRANDS INC",
+   "cik": 1041061
+  },
+  "DROPBOX": {
+   "label": "Technology",
+   "sic": "7372",
+   "sec": "DROPBOX, INC.",
+   "cik": 1467623
+  },
+  "NASDAQ": {
+   "label": "Finance: investment firm",
+   "sic": "6200",
+   "sec": "NASDAQ, INC.",
+   "cik": 1120193
+  },
+  "TALEN ENERGY": {
+   "label": "Energy: utilities",
+   "sic": "4911",
+   "sec": "Talen Energy Corp",
+   "cik": 1622536
+  },
+  "S AND P GLOBAL": {
+   "label": "Consumer Credit Reporting, Collection Agencies",
+   "sic": "7320",
+   "sec": "S&P Global Inc.",
+   "cik": 64040
+  },
+  "EDWARDS LIFESCIENCES": {
+   "label": "Medical devices",
+   "sic": "3842",
+   "sec": "Edwards Lifesciences Corp",
+   "cik": 1099800
+  },
+  "MAXIMUS": {
+   "label": "Business Services",
+   "sic": "7389",
+   "sec": "MAXIMUS, INC.",
+   "cik": 1032220
+  },
+  "INSPERITY": {
+   "label": "Help Supply Services",
+   "sic": "7363",
+   "sec": "INSPERITY, INC.",
+   "cik": 1000753
+  },
+  "TARGET": {
+   "label": "Retail: Variety Stores",
+   "sic": "5331",
+   "sec": "TARGET CORP",
+   "cik": 27419
+  },
+  "PTC": {
+   "label": "Technology",
+   "sic": "7372",
+   "sec": "PTC INC.",
+   "cik": 857005
+  },
+  "CYTOKINETICS": {
+   "label": "Drugs and biotech",
+   "sic": "2834",
+   "sec": "CYTOKINETICS INC",
+   "cik": 1061983
+  },
+  "STANDARD MOTOR PRODUCTS": {
+   "label": "Motor Vehicle Parts & Accessories",
+   "sic": "3714",
+   "sec": "STANDARD MOTOR PRODUCTS, INC.",
+   "cik": 93389
+  },
+  "AXON ENTERPRISE": {
+   "label": "Defense and aerospace",
+   "sic": "3480",
+   "sec": "AXON ENTERPRISE, INC.",
+   "cik": 1069183
+  },
+  "SERVICENOW": {
+   "label": "Technology",
+   "sic": "7372",
+   "sec": "ServiceNow, Inc.",
+   "cik": 1373715
+  },
+  "CENTENE": {
+   "label": "Insurance",
+   "sic": "6324",
+   "sec": "CENTENE CORP",
+   "cik": 1071739
+  },
+  "MEDICAL PROPERTIES TRUST": {
+   "label": "Real estate",
+   "sic": "6798",
+   "sec": "MEDICAL PROPERTIES TRUST INC",
+   "cik": 1287865
+  },
+  "BLOOM ENERGY": {
+   "label": "Electrical Industrial Apparatus",
+   "sic": "3620",
+   "sec": "Bloom Energy Corp",
+   "cik": 1664703
+  },
+  "SLIDE INSURANCE": {
+   "label": "Insurance",
+   "sic": "6331",
+   "sec": "Slide Insurance Holdings, Inc.",
+   "cik": 1886428
+  },
+  "INTERNATIONAL BUSINESS MACHINES": {
+   "label": "Technology: chips and hardware",
+   "sic": "3570",
+   "sec": "INTERNATIONAL BUSINESS MACHINES CORP",
+   "cik": 51143
+  },
+  "OVINTIV": {
+   "label": "Energy",
+   "sic": "1311",
+   "sec": "Ovintiv Inc.",
+   "cik": 1792580
+  },
+  "TRANSDIGM GROUP": {
+   "label": "Defense and aerospace",
+   "sic": "3728",
+   "sec": "TransDigm Group INC",
+   "cik": 1260221
+  },
+  "ADOBE": {
+   "label": "Technology",
+   "sic": "7372",
+   "sec": "ADOBE INC.",
+   "cik": 796343
+  },
+  "TECNOGLASS": {
+   "label": "Flat Glass",
+   "sic": "3211",
+   "sec": "Tecnoglass Holdings Inc.",
+   "cik": 1534675
+  },
+  "MATSON": {
+   "label": "Water Transportation",
+   "sic": "4400",
+   "sec": "Matson, Inc.",
+   "cik": 3453
+  },
+  "ROBLOX": {
+   "label": "Technology",
+   "sic": "7372",
+   "sec": "Roblox Corp",
+   "cik": 1315098
+  },
+  "QUANTA SERVICES": {
+   "label": "Electrical Work",
+   "sic": "1731",
+   "sec": "QUANTA SERVICES, INC.",
+   "cik": 1050915
+  },
+  "EXELIXIS": {
+   "label": "Drugs and biotech",
+   "sic": "2836",
+   "sec": "EXELIXIS, INC.",
+   "cik": 939767
+  },
+  "PENUMBRA": {
+   "label": "Medical devices",
+   "sic": "3841",
+   "sec": "Penumbra Inc",
+   "cik": 1321732
+  },
+  "KRATOS DEFENSE AND SECURITY SOLUTIONS": {
+   "label": "Defense and aerospace",
+   "sic": "3760",
+   "sec": "KRATOS DEFENSE & SECURITY SOLUTIONS, INC.",
+   "cik": 1069258
+  },
+  "WASTE CONNECTIONS": {
+   "label": "Waste and environmental services",
+   "sic": "4953",
+   "sec": "Waste Connections, Inc.",
+   "cik": 1318220
+  },
+  "CENTERPOINT ENERGY": {
+   "label": "Energy: utilities",
+   "sic": "4911",
+   "sec": "CENTERPOINT ENERGY INC",
+   "cik": 1130310
+  },
+  "EVERGY": {
+   "label": "Energy: utilities",
+   "sic": "4931",
+   "sec": "Evergy, Inc.",
+   "cik": 1711269
+  },
+  "GLOBAL INDUSTRIAL": {
+   "label": "Wholesale-Industrial Machinery & Equipment",
+   "sic": "5084",
+   "sec": "GLOBAL INDUSTRIAL Co",
+   "cik": 945114
+  },
+  "FEDEX": {
+   "label": "Airlines and travel",
+   "sic": "4513",
+   "sec": "FEDEX CORP",
+   "cik": 1048911
+  },
+  "FIRST HORIZON": {
+   "label": "Finance: banking",
+   "sic": "6021",
+   "sec": "FIRST HORIZON CORP",
+   "cik": 36966
+  },
+  "GRAY MEDIA": {
+   "label": "Media, telecom and entertainment",
+   "sic": "4833",
+   "sec": "GRAY MEDIA, INC",
+   "cik": 43196
+  },
+  "HAWAIIAN ELECTRIC INDUSTRIES": {
+   "label": "Energy: utilities",
+   "sic": "4911",
+   "sec": "HAWAIIAN ELECTRIC INDUSTRIES INC",
+   "cik": 354707
+  },
+  "PLUG POWER": {
+   "label": "Electrical Industrial Apparatus",
+   "sic": "3620",
+   "sec": "PLUG POWER INC",
+   "cik": 1093691
+  },
+  "BIOGEN": {
+   "label": "Drugs and biotech",
+   "sic": "2836",
+   "sec": "BIOGEN INC.",
+   "cik": 875045
+  },
+  "GRAND CANYON EDUCATION": {
+   "label": "Educational Services",
+   "sic": "8200",
+   "sec": "Grand Canyon Education, Inc.",
+   "cik": 1434588
+  },
+  "UNITED AIRLINES": {
+   "label": "Airlines and travel",
+   "sic": "4512",
+   "sec": "United Airlines Holdings, Inc.",
+   "cik": 100517
+  },
+  "INTEL": {
+   "label": "Technology: chips and hardware",
+   "sic": "3674",
+   "sec": "INTEL CORP",
+   "cik": 50863
+  },
+  "BWX TECHNOLOGIES": {
+   "label": "Engines & Turbines",
+   "sic": "3510",
+   "sec": "BWX Technologies, Inc.",
+   "cik": 1486957
+  },
+  "PLEXUS": {
+   "label": "Technology: chips and hardware",
+   "sic": "3672",
+   "sec": "PLEXUS CORP",
+   "cik": 785786
+  },
+  "TYSON FOODS": {
+   "label": "Poultry Slaughtering and Processing",
+   "sic": "2015",
+   "sec": "TYSON FOODS, INC.",
+   "cik": 100493
+  },
+  "NOVOCURE": {
+   "label": "Medical devices",
+   "sic": "3841",
+   "sec": "NovoCure Ltd",
+   "cik": 1645113
+  }
+ }
+}

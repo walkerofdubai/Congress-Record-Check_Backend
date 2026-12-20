@@ -7,9 +7,10 @@
 // Writes public/group-ratings.json:
 //   {checked, groups: {key: {org, lean, issue, url, year, read, why?}},
 //    people: {id: [{group, org, lean, issue, score?, grade?, year, url, name}]}}
-// It asks as Public Ledger, a page at a time with a pause between. A site that answers with a bot check is left out
+// It asks as CivicTrace, a page at a time with a pause between. A site that answers with a bot check is left out
 // and said so; nothing is typed in by hand.
 import fs from 'node:fs/promises';
+import fsSync from 'node:fs';
 import {pathToFileURL} from 'node:url';
 import {botCheck} from './page-tools.mjs';
 import {pdfText} from '../src/pdf.mjs';
@@ -225,7 +226,7 @@ export const araLatest=html=>{const links=[...String(html).matchAll(/href="([^"]
 export async function browserData(page,match,{settle=8000,need=null,act=null,timeout=90000}={}){
   let playwright;
   try{playwright=await import('playwright');}
-  catch{throw new Error('this group is read in a browser: run npm install --no-save playwright && npx playwright install chromium once');}
+  catch{throw new Error('this group is read in a browser: run npm install && npx playwright install chromium once');}
   const browser=await playwright.chromium.launch();
   try{
     const p=await browser.newPage(),got=[],seen=[],pending=[];
@@ -316,6 +317,18 @@ export const C4IP_YEAR=2026;
 export const AJP_XLSX='https://ajpaction.org/wp-content/uploads/2026/05/AJP-Action-Congressional-Scorecard-2026.xlsx';
 // CPAC (the ratings its Congress page draws from its site's database): each member's latest yearly rating and lifetime
 // rating, keyed by Bioguide ID.
+// ratings.cpac.org: scores joined to lawmakers by Bioguide ID (the id's capital letter + six digits marks a member of Congress).
+export function readCpacApi(lawmakers,scores){
+  const by=new Map((lawmakers||[]).map(l=>[l.ratings_mycpac_id,l])),out=[];
+  for(const sc of scores||[]){
+    const id=sc?.ratings_mycpac_id,l=by.get(id);
+    if(!/^[A-Z]\d{6}$/.test(id||'')||!l||!Number.isFinite(sc.score))continue;
+    const chamber=/sen/i.test(sc.Title||'')?'S':/rep|del|com/i.test(sc.Title||'')?'H':null;if(!chamber)continue;
+    out.push({name:l.Name,state:l.state_code,chamber,party:l.Party||null,bioguide:id,score:Math.round(sc.score),
+      ...(Number.isFinite(sc.lifetimeScore)?{lifetime:Math.round(sc.lifetimeScore)}:{}),year:Number.isFinite(sc.year)?Math.round(sc.year):null});
+  }
+  return out;
+}
 export function readCpac(items){
   const out=[];
   for(const it of items||[]){
@@ -489,9 +502,23 @@ export const READERS=[
         const by=new Map();for(const j of pages(got))for(const r of readC4ip(j,{year:C4IP_YEAR}))by.set(r.bioguide||r.name,r);
         return [...by.values()];
       }}},
-  // Its site's database answers only the page's own session, so it's read in a browser.
-  {key:'cpac',org:'CPAC',lean:'conservative',issue:'Overall',url:'https://www.cpac.org/foundation/ratings/us',
-    rows:async(fetchPage,{browse=browserData}={})=>readCpac(cloudItems(await browse('https://www.cpac.org/foundation/ratings/us',/\/_api\/cloud-data\/v2\/items\/query/)))},
+  // CPAC's ratings site (ratings.cpac.org, moved from the old Wix page on Oct. 2026) serves its own JSON: every lawmaker and each
+  // year's scores, keyed by Bioguide ID. Read directly, no browser; the newest year's scores are asked for first.
+  {key:'cpac',org:'CPAC',lean:'conservative',issue:'Overall',url:'https://ratings.cpac.org/',
+    rows:async(fetchPage,{today=new Date()}={})=>{
+      const B='https://ratings.cpac.org/api/apps/6a1762f455c4e8dd8e3b0424/entities';
+      const law=JSON.parse(await fetchPage(`${B}/Lawmakers?q=${encodeURIComponent('{"State":"US"}')}&sort=Name&limit=5000`));
+      for(let y=today.getUTCFullYear();y>=today.getUTCFullYear()-2;y--){
+        const scores=[];
+        for(let skip=0;skip<20000;skip+=5000){
+          const page=JSON.parse(await fetchPage(`${B}/Scores?q=${encodeURIComponent(`{"year":${y}}`)}&sort=ratings_mycpac_id&limit=5000&skip=${skip}`));
+          scores.push(...page);
+          // Ids sort capitals first, so the Congress (Bioguide IDs) comes before the state legislators' ids.
+          if(page.length<5000||!/^[A-Z]\d{6}$/.test(page.at(-1)?.ratings_mycpac_id||''))break;
+        }
+        const got=readCpacApi(law,scores);if(got.length)return got;
+      }
+      return [];}},
   // The sitting Congress's grades; early in a new Congress, before any are posted, the one before.
   {key:'numbersusa',org:'NumbersUSA',lean:'conservative',issue:'Immigration',url:'https://www.numbersusa.org/grades/',
     rows:async(fetchPage,{wait=2000,today=new Date(),browse=browserData}={})=>{const now=congressOf(today.getUTCFullYear());
@@ -536,25 +563,25 @@ export const PROBED={
   scf:['Senate Conservatives Fund','conservative','Overall','none','https://www.senateconservatives.com/'],
   nra:['NRA','conservative','Guns','no-list','https://www.nrapvf.org/grades/'],
   nrlc:['National Right to Life','conservative','Abortion','blocked','https://www.nrlc.org/federal/scorecard/'],
-  chamber:['U.S. Chamber of Commerce','conservative','Labor','not-found','https://www.uschamber.com/how-they-voted'],
+  chamber:['U.S. Chamber of Commerce','conservative','Labor','none','https://www.uschamber.com/how-they-voted'],
   nfib:['NFIB','conservative','Labor','blocked','https://www.nfib.com/advocacy/'],
   edf:['Environmental Defense Fund','liberal','Environment','none','https://www.edfaction.org/'],
   nrdc:['NRDC','liberal','Environment','blocked','https://www.nrdcactionfund.org/'],
   aflcio:['AFL-CIO','liberal','Labor','blocked','https://aflcio.org/scorecard'],
   seiu:['SEIU','liberal','Labor','none','https://www.seiu.org/'],
   afscme:['AFSCME','liberal','Labor','none','https://www.afscme.org/'],
-  nea:['NEA','liberal','Labor','none','https://educationvotes.nea.org/'],
+  nea:['NEA','liberal','Labor','to-build','https://educationvotes.nea.org/'],
   aft:['AFT','liberal','Labor','none','https://www.aft.org/'],
   giffords:['Giffords','liberal','Guns','states','https://giffords.org/lawcenter/resources/scorecard/'],
   everytown:['Everytown','liberal','Guns','none','https://www.everytown.org/'],
-  hrc:['Human Rights Campaign','liberal','Civil rights','permission','https://www.hrc.org/resources/congressional-scorecard'],
+  hrc:['Human Rights Campaign','liberal','Civil rights','to-build','https://www.hrc.org/resources/congressional-scorecard'],
   aclu:['ACLU','liberal','Civil rights','permission','https://www.aclu.org/congressional-scorecards'],
   // Added November 8, 2026 (data/ratings-probe.txt).
   nssf:['National Shooting Sports Foundation','conservative','Guns','image','https://www.nssf.org/government-relations/report-card/'],
-  sfla:['Students for Life Action','conservative','Abortion','blocked','https://www.studentsforlifeaction.org/'],
+  sfla:['Students for Life Action','conservative','Abortion','to-build','https://www.studentsforlifeaction.org/'],
   aea:['American Energy Alliance','conservative','Environment','to-build','https://www.americanenergyalliance.org/american-energy-scorecard/'],
-  defenders:['Defenders of Wildlife','liberal','Environment','image','https://defenders.org/sites/default/files/2026-03/Conservation-Report-Card-2025.pdf'],
-  climatehawks:['Climate Hawks Vote','liberal','Environment','to-build','https://climatehawksvote.com/'],
+  defenders:['Defenders of Wildlife','liberal','Environment','none','https://defenders.org/sites/default/files/2026-03/Conservation-Report-Card-2025.pdf'],
+  climatehawks:['Climate Hawks Vote','liberal','Environment','none','https://climatehawksvote.com/'],
   cwa:['Communications Workers of America','liberal','Labor','to-build','https://scorecard.cwa-union.org/'],
   teamsters:['Teamsters','liberal','Labor','old','https://teamster.org/political-legislative-scorecards/'],
   apwu:['American Postal Workers Union','liberal','Labor','none','https://apwu.org/congressional-voting-records/'],
@@ -562,16 +589,19 @@ export const PROBED={
   ccagw:['Council for Citizens Against Government Waste','conservative','Taxes & spending','to-build','https://ccagwratings.org/'],
   network:['NETWORK Lobby for Catholic Social Justice','liberal','Taxes & spending','image','https://networklobby.org/news/11526-voting-record/'],
   naacp:['NAACP','liberal','Civil rights','old','https://naacp.org/find-resources/legislative-report-cards'],
-  civilrights:['The Leadership Conference on Civil and Human Rights','liberal','Civil rights','unreadable','https://civilrights.org/voting-record/'],
-  aauw:['AAUW','liberal','Civil rights','image','https://www.aauwaction.org/voter-education/congressional-voting-record/'],
+  civilrights:['The Leadership Conference on Civil and Human Rights','liberal','Civil rights','to-build','https://civilrights.org/voting-record/'],
+  aauw:['AAUW','liberal','Civil rights','none','https://www.aauwaction.org/voter-education/congressional-voting-record/'],
   ada:['Americans for Democratic Action','liberal','Overall','to-build','https://adaction.org/'],
   ncpssm:['National Committee to Preserve Social Security and Medicare','liberal','Seniors','to-build','https://www.ncpssm.org/scorecard/'],
-  ecu:['End Citizens United','liberal','Money in politics','none','https://www.endcitizensunited.org/'],
-  commoncause:['Common Cause','liberal','Money in politics','to-build','https://democracyscorecard.org/'],
-  imeu:['IMEU Policy Project','liberal','Israel, Palestine & Iran','blocked','https://imeupolicyproject.org/scorecard'],
+  ecu:['End Citizens United','liberal','Money in politics','to-build','https://www.endcitizensunited.org/'],
+  commoncause:['Common Cause','liberal','Money in politics','none','https://democracyscorecard.org/'],
+  imeu:['IMEU Policy Project','liberal','Israel, Palestine & Iran','to-build','https://imeupolicyproject.org/scorecard'],
   napo:['National Association of Police Organizations','conservative','Policing','none','https://www.napo.org/'],
   norml:['NORML','liberal','Marijuana','to-build','https://vote.norml.org/'],
-  lugar:['The Lugar Center (Bipartisan Index)','none','Bipartisanship','old','https://www.thelugarcenter.org/ourwork-Bipartisan-Index.html'],
+  fp4a:['Foreign Policy for America','none','Foreign policy','to-build','https://fp4a.org/scorecard/'],
+  iaff:['International Association of Fire Fighters','none','Labor','to-build','https://www.iaff.org/legislative-scorecard/'],
+  afa:['America First Foundation','none','Immigration','to-build','https://americafirstfoundation.org/scorecard'],
+  lugar:['The Lugar Center (Bipartisan Index)','none','Bipartisanship','to-build','https://www.thelugarcenter.org/ourwork-Bipartisan-Index.html'],
 };
 // The statuses not shown on profiles.
 export const HIDDEN=new Set(['none','states','old']);
@@ -581,13 +611,24 @@ export const probedGroups=()=>Object.fromEntries(Object.entries(PROBED).map(([k,
 const plain=s=>String(s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/\b(jr|sr|ii|iii|iv)\b\.?/g,'').replace(/[^a-z\s'-]/g,' ').replace(/\s+/g,' ').trim();
 const lastOf=s=>{const w=plain(s).split(' ').filter(Boolean);return w.at(-1)||'';};
 const firstOf=s=>plain(s).split(' ').filter(Boolean)[0]||'';
+// Each sitting member's party by profile id, from the two directories (the profile files themselves don't carry it).
+export function partyById(){return new Map([...dirInfo()].map(([k,v])=>[k,v.party]));}
+export function dirInfo(){
+  const out=new Map();
+  for(const f of ['senate.json','house.json']){
+    try{const j=JSON.parse(fsSync.readFileSync(new URL(`public/${f}`,root),'utf8'));for(const m of j.senators||j.members||[])if(m.party)out.set(m.id,{party:m.party,since:m.since||null});}catch{}
+  }
+  return out;
+}
 export function matchPerson(row,people){
   // A group that lists each member's Bioguide ID is matched on it.
   if(row.bioguide){const b=people.find(p=>p.bioguide===row.bioguide);if(b)return b;}
   const last=lastOf(row.name),first=firstOf(row.name);
   // A list whose letters may be cut off (row.clipped) matches a last name of five or more letters on its end.
   const sameLast=p=>{const l=lastOf(p.name);return l===last||!!row.clipped&&last.length>=5&&l.endsWith(last);};
-  let hits=people.filter(p=>sameLast(p)&&(!row.state||!p.state||row.state===p.state)&&(!row.chamber||!p.chamber||row.chamber===p.chamber||p.cand));
+  // A row that names a party (the Republican Liberty Caucus lists only Republicans) is never matched to a profile of another party.
+  const sameParty=p=>!row.party||!p.party||String(row.party)[0]===String(p.party)[0];
+  let hits=people.filter(p=>sameLast(p)&&sameParty(p)&&(!row.state||!p.state||row.state===p.state)&&(!row.chamber||!p.chamber||row.chamber===p.chamber||p.cand));
   // A House district, when both give one, must agree: it tells apart two members of one state with the same last name,
   // and a former member from another district.
   // An at-large seat is 0 here and 1 in some groups' lists; a state with one seat has no other.
@@ -648,7 +689,7 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
   // shows the same ratings.
   const config=JSON.parse(await fs.readFile(new URL('data/config.json',root),'utf8'));
   const full=[...research.members,...research.cands],have=new Set(full.map(p=>p.id));
-  const people=[...full,...config.people.filter(p=>p.basic&&!have.has(p.id))].map(p=>({id:p.id,name:p.name,short:p.short,state:stateCode(p.state)||stateCode(p.stateName),chamber:p.chamber,district:p.chamber==='H'?districtOf(p.district):null,bioguide:p.bioguide||null,cand:!!p.cand}));
+  const people=[...full,...config.people.filter(p=>p.basic&&!have.has(p.id))].map(p=>({id:p.id,name:p.name,short:p.short,state:stateCode(p.state)||stateCode(p.stateName),party:p.party||partyById().get(p.id)||null,chamber:p.chamber,district:p.chamber==='H'?districtOf(p.district):null,bioguide:p.bioguide||null,cand:!!p.cand}));
   const file=new URL('public/group-ratings.json',root);
   const out=await fs.readFile(file,'utf8').then(JSON.parse,()=>({groups:{},people:{}}));
   const checked=new Date().toISOString().slice(0,10);
@@ -664,7 +705,8 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
     }catch(e){out.groups[r.key]={...(out.groups[r.key]||{}),org:r.org,lean:r.lean,issue:r.issue,url:r.url,why:e.message,tried:checked};console.log(`not read: ${e.message}`);}
     await sleep(2000);
   }
-  for(const [k,g] of Object.entries(probedGroups()))if(!READERS.some(r=>r.key===k))out.groups[k]=g;
+  // A group read through a browser by a Claude session (scripts/ratings-import.mjs) keeps what it was given.
+  for(const [k,g] of Object.entries(probedGroups()))if(!READERS.some(r=>r.key===k)&&!out.groups[k]?.source)out.groups[k]=g;
   // A group no longer listed (taken off the list) is dropped, with its ratings.
   const listed=new Set([...READERS.map(r=>r.key),...Object.keys(PROBED)]);
   for(const k of Object.keys(out.groups))if(!listed.has(k))delete out.groups[k];

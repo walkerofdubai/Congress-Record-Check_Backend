@@ -82,7 +82,10 @@ test('a no-stocks status with stock trades after it began is sent back for revie
 
 test('the reviewed statuses on file are cited, and show on the Ethics index without changing a grade',()=>{
   const ppl=[...D.members,...D.cands],held=ppl.filter(p=>p.holdings);
-  assert.deepEqual(held.map(p=>[p.id,p.holdings.status]).sort(),[['hinson','no-stocks'],['ossoff','blind-trust']]);
+  // reviewed by a person: these two; the rest were set by the automatic rule (npm run review:holdings -- --auto), each from
+  // a report read in full, and say so
+  assert.deepEqual(held.filter(p=>!p.holdings.auto).map(p=>[p.id,p.holdings.status]).sort(),[['hinson','no-stocks'],['ossoff','blind-trust']]);
+  for(const p of held.filter(p=>p.holdings.auto)){assert.match(p.holdings.note,/^Set automatically: their \d{4} annual report/,p.id);assert.match(p.holdings.since,/^\d{4}$/,p.id);}
   for(const p of held){assert.ok(HOLDINGS[p.holdings.status]);assert.match(p.holdings.src.u,/^https:\/\//);assert.ok(p.holdings.note&&p.holdings.since);}
   const sc=makeScorer(D);
   assert.equal(sc.ethics(ppl.find(p=>p.id==='ossoff')).insider.why,'Holdings in a qualified blind trust');

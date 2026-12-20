@@ -1,0 +1,1623 @@
+{
+ "about": "Each member in office whose Wikidata entry (matched by Bioguide ID) lists a seat in a state or territorial legislature: the state, the chambers (H lower, S upper) and the first and last year of the seats. Read by npm run state:service -- --wikidata; the site file is public/state-service.json.",
+ "read": "2026-12-17",
+ "rows": [
+  {
+   "bioguide": "A000369",
+   "state": "NV",
+   "chambers": "HS",
+   "from": 1997,
+   "to": 2011
+  },
+  {
+   "bioguide": "A000370",
+   "state": "NC",
+   "chambers": "H",
+   "from": 1994,
+   "to": 2014
+  },
+  {
+   "bioguide": "B000490",
+   "state": "GA",
+   "chambers": "HS",
+   "from": 1977,
+   "to": 1993
+  },
+  {
+   "bioguide": "B000668",
+   "state": "OR",
+   "chambers": "HS",
+   "from": null,
+   "to": null
+  },
+  {
+   "bioguide": "B000740",
+   "state": "OK",
+   "chambers": "S",
+   "from": 2014,
+   "to": 2020
+  },
+  {
+   "bioguide": "B001230",
+   "state": "WI",
+   "chambers": "H",
+   "from": 1993,
+   "to": 1999
+  },
+  {
+   "bioguide": "B001243",
+   "state": "TN",
+   "chambers": "S",
+   "from": 1999,
+   "to": 2003
+  },
+  {
+   "bioguide": "B001257",
+   "state": "FL",
+   "chambers": "H",
+   "from": 1998,
+   "to": 2006
+  },
+  {
+   "bioguide": "B001261",
+   "state": "WY",
+   "chambers": "S",
+   "from": 2003,
+   "to": 2007
+  },
+  {
+   "bioguide": "B001277",
+   "state": "CT",
+   "chambers": "HS",
+   "from": 1984,
+   "to": 1990
+  },
+  {
+   "bioguide": "B001278",
+   "state": "OR",
+   "chambers": "HS",
+   "from": 2007,
+   "to": 2011
+  },
+  {
+   "bioguide": "B001281",
+   "state": "OH",
+   "chambers": "H",
+   "from": 1999,
+   "to": 2008
+  },
+  {
+   "bioguide": "B001285",
+   "state": "CA",
+   "chambers": "H",
+   "from": 2006,
+   "to": 2012
+  },
+  {
+   "bioguide": "B001295",
+   "state": "IL",
+   "chambers": "H",
+   "from": 1995,
+   "to": 2014
+  },
+  {
+   "bioguide": "B001296",
+   "state": "PA",
+   "chambers": "H",
+   "from": 2008,
+   "to": 2014
+  },
+  {
+   "bioguide": "B001299",
+   "state": "IN",
+   "chambers": "S",
+   "from": 2010,
+   "to": 2016
+  },
+  {
+   "bioguide": "B001302",
+   "state": "AZ",
+   "chambers": "HS",
+   "from": 2003,
+   "to": 2016
+  },
+  {
+   "bioguide": "B001306",
+   "state": "OH",
+   "chambers": "HS",
+   "from": null,
+   "to": null
+  },
+  {
+   "bioguide": "B001307",
+   "state": "IN",
+   "chambers": "H",
+   "from": 2010,
+   "to": 2018
+  },
+  {
+   "bioguide": "B001309",
+   "state": "TN",
+   "chambers": "HS",
+   "from": null,
+   "to": null
+  },
+  {
+   "bioguide": "B001314",
+   "state": "FL",
+   "chambers": "HS",
+   "from": 2000,
+   "to": 2022
+  },
+  {
+   "bioguide": "B001316",
+   "state": "MO",
+   "chambers": "HS",
+   "from": 2009,
+   "to": 2023
+  },
+  {
+   "bioguide": "B001317",
+   "state": "OK",
+   "chambers": "S",
+   "from": 2010,
+   "to": 2018
+  },
+  {
+   "bioguide": "B001318",
+   "state": "VT",
+   "chambers": "S",
+   "from": 2015,
+   "to": 2023
+  },
+  {
+   "bioguide": "B001322",
+   "state": "WA",
+   "chambers": "S",
+   "from": 2011,
+   "to": 2019
+  },
+  {
+   "bioguide": "B001326",
+   "state": "OR",
+   "chambers": "H",
+   "from": 2017,
+   "to": 2025
+  },
+  {
+   "bioguide": "C000127",
+   "state": "WA",
+   "chambers": "H",
+   "from": 1987,
+   "to": 1993
+  },
+  {
+   "bioguide": "C000880",
+   "state": "ID",
+   "chambers": "S",
+   "from": 1984,
+   "to": 1992
+  },
+  {
+   "bioguide": "C001047",
+   "state": "WV",
+   "chambers": "H",
+   "from": 1996,
+   "to": 2000
+  },
+  {
+   "bioguide": "C001053",
+   "state": "OK",
+   "chambers": "S",
+   "from": 1988,
+   "to": 1991
+  },
+  {
+   "bioguide": "C001055",
+   "state": "HI",
+   "chambers": "H",
+   "from": 1994,
+   "to": 2002
+  },
+  {
+   "bioguide": "C001059",
+   "state": "CA",
+   "chambers": "HS",
+   "from": 1978,
+   "to": 2002
+  },
+  {
+   "bioguide": "C001063",
+   "state": "TX",
+   "chambers": "H",
+   "from": 1987,
+   "to": 2001
+  },
+  {
+   "bioguide": "C001068",
+   "state": "TN",
+   "chambers": "S",
+   "from": 1982,
+   "to": 2006
+  },
+  {
+   "bioguide": "C001069",
+   "state": "CT",
+   "chambers": "H",
+   "from": 1987,
+   "to": 1994
+  },
+  {
+   "bioguide": "C001075",
+   "state": "LA",
+   "chambers": "S",
+   "from": 2006,
+   "to": 2008
+  },
+  {
+   "bioguide": "C001080",
+   "state": "CA",
+   "chambers": "H",
+   "from": 2001,
+   "to": 2006
+  },
+  {
+   "bioguide": "C001091",
+   "state": "TX",
+   "chambers": "H",
+   "from": 2002,
+   "to": 2012
+  },
+  {
+   "bioguide": "C001101",
+   "state": "MA",
+   "chambers": "HS",
+   "from": 2008,
+   "to": 2013
+  },
+  {
+   "bioguide": "C001103",
+   "state": "GA",
+   "chambers": "HS",
+   "from": 2005,
+   "to": 2014
+  },
+  {
+   "bioguide": "C001108",
+   "state": "KY",
+   "chambers": "H",
+   "from": 2001,
+   "to": 2012
+  },
+  {
+   "bioguide": "C001110",
+   "state": "CA",
+   "chambers": "HS",
+   "from": 1998,
+   "to": 2014
+  },
+  {
+   "bioguide": "C001118",
+   "state": "VA",
+   "chambers": "H",
+   "from": 2002,
+   "to": 2018
+  },
+  {
+   "bioguide": "C001125",
+   "state": "LA",
+   "chambers": "HS",
+   "from": null,
+   "to": null
+  },
+  {
+   "bioguide": "C001130",
+   "state": "TX",
+   "chambers": "H",
+   "from": 2021,
+   "to": 2023
+  },
+  {
+   "bioguide": "C001136",
+   "state": "NJ",
+   "chambers": "H",
+   "from": 1998,
+   "to": 2025
+  },
+  {
+   "bioguide": "D000032",
+   "state": "FL",
+   "chambers": "H",
+   "from": 2016,
+   "to": 2020
+  },
+  {
+   "bioguide": "D000197",
+   "state": "CO",
+   "chambers": "H",
+   "from": 1992,
+   "to": 1996
+  },
+  {
+   "bioguide": "D000230",
+   "state": "NC",
+   "chambers": "S",
+   "from": 2009,
+   "to": 2023
+  },
+  {
+   "bioguide": "D000399",
+   "state": "TX",
+   "chambers": "S",
+   "from": 1973,
+   "to": 1985
+  },
+  {
+   "bioguide": "D000600",
+   "state": "FL",
+   "chambers": "HS",
+   "from": 1988,
+   "to": 2002
+  },
+  {
+   "bioguide": "D000623",
+   "state": "CA",
+   "chambers": "HS",
+   "from": 2006,
+   "to": 2014
+  },
+  {
+   "bioguide": "D000631",
+   "state": "PA",
+   "chambers": "H",
+   "from": 2012,
+   "to": 2018
+  },
+  {
+   "bioguide": "D000635",
+   "state": "OR",
+   "chambers": "H",
+   "from": 2020,
+   "to": 2024
+  },
+  {
+   "bioguide": "E000071",
+   "state": "TX",
+   "chambers": "H",
+   "from": 2021,
+   "to": 2021
+  },
+  {
+   "bioguide": "E000246",
+   "state": "NC",
+   "chambers": "S",
+   "from": 2016,
+   "to": 2023
+  },
+  {
+   "bioguide": "E000294",
+   "state": "MN",
+   "chambers": "H",
+   "from": 2005,
+   "to": 2011
+  },
+  {
+   "bioguide": "E000295",
+   "state": "IA",
+   "chambers": "S",
+   "from": 2011,
+   "to": 2014
+  },
+  {
+   "bioguide": "E000296",
+   "state": "PA",
+   "chambers": "H",
+   "from": 1981,
+   "to": 2016
+  },
+  {
+   "bioguide": "E000297",
+   "state": "NY",
+   "chambers": "HS",
+   "from": 1996,
+   "to": 2016
+  },
+  {
+   "bioguide": "E000301",
+   "state": "MD",
+   "chambers": "S",
+   "from": 2019,
+   "to": 2025
+  },
+  {
+   "bioguide": "F000110",
+   "state": "LA",
+   "chambers": "S",
+   "from": 1988,
+   "to": 2020
+  },
+  {
+   "bioguide": "F000246",
+   "state": "TX",
+   "chambers": "HS",
+   "from": 2013,
+   "to": 2021
+  },
+  {
+   "bioguide": "F000446",
+   "state": "IA",
+   "chambers": "S",
+   "from": null,
+   "to": null
+  },
+  {
+   "bioguide": "F000450",
+   "state": "NC",
+   "chambers": "S",
+   "from": 1994,
+   "to": 2004
+  },
+  {
+   "bioguide": "F000462",
+   "state": "FL",
+   "chambers": "H",
+   "from": 1986,
+   "to": 2002
+  },
+  {
+   "bioguide": "F000463",
+   "state": "NE",
+   "chambers": "HS",
+   "from": 2005,
+   "to": 2013
+  },
+  {
+   "bioguide": "F000469",
+   "state": "ID",
+   "chambers": "S",
+   "from": 2005,
+   "to": 2014
+  },
+  {
+   "bioguide": "F000470",
+   "state": "MN",
+   "chambers": "S",
+   "from": 1996,
+   "to": 2018
+  },
+  {
+   "bioguide": "F000471",
+   "state": "WI",
+   "chambers": "S",
+   "from": 1995,
+   "to": 2021
+  },
+  {
+   "bioguide": "F000474",
+   "state": "NE",
+   "chambers": "S",
+   "from": null,
+   "to": null
+  },
+  {
+   "bioguide": "F000475",
+   "state": "MN",
+   "chambers": "H",
+   "from": 2003,
+   "to": 2009
+  },
+  {
+   "bioguide": "F000477",
+   "state": "NC",
+   "chambers": "S",
+   "from": 2013,
+   "to": 2023
+  },
+  {
+   "bioguide": "F000478",
+   "state": "SC",
+   "chambers": "H",
+   "from": 2015,
+   "to": 2022
+  },
+  {
+   "bioguide": "F000480",
+   "state": "CA",
+   "chambers": "H",
+   "from": 2016,
+   "to": 2024
+  },
+  {
+   "bioguide": "F000483",
+   "state": "CA",
+   "chambers": "H",
+   "from": 2016,
+   "to": 2024
+  },
+  {
+   "bioguide": "F000484",
+   "state": "FL",
+   "chambers": "HS",
+   "from": 2016,
+   "to": 2025
+  },
+  {
+   "bioguide": "G000386",
+   "state": "IA",
+   "chambers": "H",
+   "from": 1959,
+   "to": 1975
+  },
+  {
+   "bioguide": "G000546",
+   "state": "MO",
+   "chambers": "HS",
+   "from": 1992,
+   "to": 2000
+  },
+  {
+   "bioguide": "G000558",
+   "state": "KY",
+   "chambers": "S",
+   "from": 1999,
+   "to": 2008
+  },
+  {
+   "bioguide": "G000559",
+   "state": "CA",
+   "chambers": "HS",
+   "from": 1974,
+   "to": 1990
+  },
+  {
+   "bioguide": "G000568",
+   "state": "VA",
+   "chambers": "H",
+   "from": 1994,
+   "to": 2010
+  },
+  {
+   "bioguide": "G000574",
+   "state": "AZ",
+   "chambers": "H",
+   "from": 2011,
+   "to": 2014
+  },
+  {
+   "bioguide": "G000576",
+   "state": "WI",
+   "chambers": "HS",
+   "from": 1993,
+   "to": 2015
+  },
+  {
+   "bioguide": "G000586",
+   "state": "IL",
+   "chambers": "S",
+   "from": 1993,
+   "to": 1999
+  },
+  {
+   "bioguide": "G000587",
+   "state": "TX",
+   "chambers": "S",
+   "from": 2013,
+   "to": 2019
+  },
+  {
+   "bioguide": "G000589",
+   "state": "TX",
+   "chambers": "H",
+   "from": 2017,
+   "to": 2019
+  },
+  {
+   "bioguide": "G000592",
+   "state": "ME",
+   "chambers": "H",
+   "from": 2014,
+   "to": 2018
+  },
+  {
+   "bioguide": "G000597",
+   "state": "NY",
+   "chambers": "H",
+   "from": 2013,
+   "to": 2020
+  },
+  {
+   "bioguide": "G000601",
+   "state": "TX",
+   "chambers": "H",
+   "from": 2013,
+   "to": 2025
+  },
+  {
+   "bioguide": "G000605",
+   "state": "CA",
+   "chambers": "H",
+   "from": 2012,
+   "to": 2022
+  },
+  {
+   "bioguide": "H000874",
+   "state": "MD",
+   "chambers": "S",
+   "from": 1967,
+   "to": 1978
+  },
+  {
+   "bioguide": "H001042",
+   "state": "HI",
+   "chambers": "H",
+   "from": 1981,
+   "to": 1994
+  },
+  {
+   "bioguide": "H001052",
+   "state": "MD",
+   "chambers": "S",
+   "from": 1998,
+   "to": 2010
+  },
+  {
+   "bioguide": "H001066",
+   "state": "NV",
+   "chambers": "H",
+   "from": 2004,
+   "to": 2012
+  },
+  {
+   "bioguide": "H001068",
+   "state": "CA",
+   "chambers": "H",
+   "from": 2006,
+   "to": 2012
+  },
+  {
+   "bioguide": "H001076",
+   "state": "NH",
+   "chambers": "S",
+   "from": 2004,
+   "to": 2010
+  },
+  {
+   "bioguide": "H001093",
+   "state": "IN",
+   "chambers": "S",
+   "from": 2014,
+   "to": 2022
+  },
+  {
+   "bioguide": "H001094",
+   "state": "OR",
+   "chambers": "H",
+   "from": 2009,
+   "to": 2017
+  },
+  {
+   "bioguide": "H001099",
+   "state": "FL",
+   "chambers": "HS",
+   "from": 2000,
+   "to": 2012
+  },
+  {
+   "bioguide": "J000289",
+   "state": "OH",
+   "chambers": "HS",
+   "from": 1995,
+   "to": 2006
+  },
+  {
+   "bioguide": "J000294",
+   "state": "NY",
+   "chambers": "H",
+   "from": 2007,
+   "to": 2012
+  },
+  {
+   "bioguide": "J000298",
+   "state": "WA",
+   "chambers": "S",
+   "from": 2015,
+   "to": 2016
+  },
+  {
+   "bioguide": "J000299",
+   "state": "LA",
+   "chambers": "H",
+   "from": 2015,
+   "to": 2017
+  },
+  {
+   "bioguide": "J000310",
+   "state": "TX",
+   "chambers": "H",
+   "from": 2019,
+   "to": 2025
+  },
+  {
+   "bioguide": "K000375",
+   "state": "MA",
+   "chambers": "HS",
+   "from": 1977,
+   "to": 1998
+  },
+  {
+   "bioguide": "K000385",
+   "state": "IL",
+   "chambers": "H",
+   "from": 2003,
+   "to": 2007
+  },
+  {
+   "bioguide": "K000397",
+   "state": "CA",
+   "chambers": "H",
+   "from": 2014,
+   "to": 2016
+  },
+  {
+   "bioguide": "K000400",
+   "state": "CA",
+   "chambers": "HS",
+   "from": 2018,
+   "to": 2022
+  },
+  {
+   "bioguide": "K000402",
+   "state": "NY",
+   "chambers": "S",
+   "from": 2011,
+   "to": 2024
+  },
+  {
+   "bioguide": "K000403",
+   "state": "UT",
+   "chambers": "HS",
+   "from": 2013,
+   "to": 2025
+  },
+  {
+   "bioguide": "L000491",
+   "state": "OK",
+   "chambers": "H",
+   "from": 1988,
+   "to": 1994
+  },
+  {
+   "bioguide": "L000557",
+   "state": "CT",
+   "chambers": "S",
+   "from": 1983,
+   "to": 1995
+  },
+  {
+   "bioguide": "L000562",
+   "state": "MA",
+   "chambers": "HS",
+   "from": 1995,
+   "to": 2001
+  },
+  {
+   "bioguide": "L000566",
+   "state": "OH",
+   "chambers": "HS",
+   "from": 1997,
+   "to": 2007
+  },
+  {
+   "bioguide": "L000571",
+   "state": "WY",
+   "chambers": "HS",
+   "from": 1979,
+   "to": 1995
+  },
+  {
+   "bioguide": "L000582",
+   "state": "CA",
+   "chambers": "HS",
+   "from": 2005,
+   "to": 2014
+  },
+  {
+   "bioguide": "L000583",
+   "state": "GA",
+   "chambers": "HS",
+   "from": 2005,
+   "to": 2013
+  },
+  {
+   "bioguide": "L000585",
+   "state": "IL",
+   "chambers": "S",
+   "from": 2011,
+   "to": 2015
+  },
+  {
+   "bioguide": "L000602",
+   "state": "PA",
+   "chambers": "H",
+   "from": 2019,
+   "to": 2022
+  },
+  {
+   "bioguide": "L000606",
+   "state": "NY",
+   "chambers": "HS",
+   "from": 2005,
+   "to": 2017
+  },
+  {
+   "bioguide": "M000133",
+   "state": "MA",
+   "chambers": "H",
+   "from": 1973,
+   "to": 1976
+  },
+  {
+   "bioguide": "M000194",
+   "state": "SC",
+   "chambers": "H",
+   "from": 2018,
+   "to": 2020
+  },
+  {
+   "bioguide": "M000317",
+   "state": "NY",
+   "chambers": "H",
+   "from": 2011,
+   "to": 2021
+  },
+  {
+   "bioguide": "M000934",
+   "state": "KS",
+   "chambers": "S",
+   "from": 1989,
+   "to": 1997
+  },
+  {
+   "bioguide": "M001111",
+   "state": "WA",
+   "chambers": "S",
+   "from": 1989,
+   "to": 1993
+  },
+  {
+   "bioguide": "M001137",
+   "state": "NY",
+   "chambers": "H",
+   "from": 1992,
+   "to": 1998
+  },
+  {
+   "bioguide": "M001143",
+   "state": "MN",
+   "chambers": "H",
+   "from": 1992,
+   "to": 2001
+  },
+  {
+   "bioguide": "M001153",
+   "state": "AK",
+   "chambers": "H",
+   "from": 1999,
+   "to": 2002
+  },
+  {
+   "bioguide": "M001160",
+   "state": "WI",
+   "chambers": "HS",
+   "from": 1989,
+   "to": 2004
+  },
+  {
+   "bioguide": "M001169",
+   "state": "CT",
+   "chambers": "HS",
+   "from": 1999,
+   "to": 2007
+  },
+  {
+   "bioguide": "M001176",
+   "state": "OR",
+   "chambers": "H",
+   "from": 1999,
+   "to": 2009
+  },
+  {
+   "bioguide": "M001177",
+   "state": "CA",
+   "chambers": "HS",
+   "from": 1982,
+   "to": 2008
+  },
+  {
+   "bioguide": "M001188",
+   "state": "NY",
+   "chambers": "H",
+   "from": 2009,
+   "to": 2012
+  },
+  {
+   "bioguide": "M001194",
+   "state": "MI",
+   "chambers": "HS",
+   "from": 2003,
+   "to": 2014
+  },
+  {
+   "bioguide": "M001205",
+   "state": "WV",
+   "chambers": "H",
+   "from": 2006,
+   "to": 2018
+  },
+  {
+   "bioguide": "M001206",
+   "state": "NY",
+   "chambers": "H",
+   "from": 1991,
+   "to": 2018
+  },
+  {
+   "bioguide": "M001212",
+   "state": "AL",
+   "chambers": "H",
+   "from": 2010,
+   "to": 2018
+  },
+  {
+   "bioguide": "M001217",
+   "state": "FL",
+   "chambers": "H",
+   "from": null,
+   "to": null
+  },
+  {
+   "bioguide": "M001219",
+   "state": "GU",
+   "chambers": "H",
+   "from": 2019,
+   "to": 2023
+  },
+  {
+   "bioguide": "M001220",
+   "state": "KY",
+   "chambers": "S",
+   "from": 2012,
+   "to": 2023
+  },
+  {
+   "bioguide": "M001225",
+   "state": "CA",
+   "chambers": "H",
+   "from": 2012,
+   "to": 2022
+  },
+  {
+   "bioguide": "M001227",
+   "state": "VA",
+   "chambers": "HS",
+   "from": 2006,
+   "to": 2023
+  },
+  {
+   "bioguide": "M001231",
+   "state": "NY",
+   "chambers": "S",
+   "from": 2020,
+   "to": 2024
+  },
+  {
+   "bioguide": "M001233",
+   "state": "IN",
+   "chambers": "HS",
+   "from": 2008,
+   "to": 2024
+  },
+  {
+   "bioguide": "M001234",
+   "state": "MN",
+   "chambers": "HS",
+   "from": 2019,
+   "to": 2024
+  },
+  {
+   "bioguide": "M001235",
+   "state": "WV",
+   "chambers": "H",
+   "from": 2017,
+   "to": 2019
+  },
+  {
+   "bioguide": "M001237",
+   "state": "MI",
+   "chambers": "S",
+   "from": 2023,
+   "to": 2025
+  },
+  {
+   "bioguide": "M001238",
+   "state": "DE",
+   "chambers": "S",
+   "from": 2020,
+   "to": 2025
+  },
+  {
+   "bioguide": "M001239",
+   "state": "VA",
+   "chambers": "HS",
+   "from": 2018,
+   "to": 2025
+  },
+  {
+   "bioguide": "M001241",
+   "state": "CA",
+   "chambers": "S",
+   "from": 2020,
+   "to": 2024
+  },
+  {
+   "bioguide": "N000002",
+   "state": "NY",
+   "chambers": "H",
+   "from": 1977,
+   "to": 1992
+  },
+  {
+   "bioguide": "N000188",
+   "state": "NJ",
+   "chambers": "HS",
+   "from": 2010,
+   "to": 2014
+  },
+  {
+   "bioguide": "N000189",
+   "state": "WA",
+   "chambers": "H",
+   "from": 2003,
+   "to": 2009
+  },
+  {
+   "bioguide": "N000190",
+   "state": "SC",
+   "chambers": "H",
+   "from": 2005,
+   "to": 2017
+  },
+  {
+   "bioguide": "O000019",
+   "state": "CA",
+   "chambers": "H",
+   "from": 2014,
+   "to": 2020
+  },
+  {
+   "bioguide": "O000173",
+   "state": "MN",
+   "chambers": "H",
+   "from": 2017,
+   "to": 2019
+  },
+  {
+   "bioguide": "O000176",
+   "state": "MD",
+   "chambers": "H",
+   "from": 2006,
+   "to": 2015
+  },
+  {
+   "bioguide": "O000177",
+   "state": "MO",
+   "chambers": "HS",
+   "from": 2007,
+   "to": 2023
+  },
+  {
+   "bioguide": "P000034",
+   "state": "NJ",
+   "chambers": "S",
+   "from": 1983,
+   "to": 1988
+  },
+  {
+   "bioguide": "P000145",
+   "state": "CA",
+   "chambers": "S",
+   "from": 2006,
+   "to": 2014
+  },
+  {
+   "bioguide": "P000595",
+   "state": "MI",
+   "chambers": "S",
+   "from": 1995,
+   "to": 2002
+  },
+  {
+   "bioguide": "P000597",
+   "state": "ME",
+   "chambers": "S",
+   "from": 1992,
+   "to": 2000
+  },
+  {
+   "bioguide": "P000607",
+   "state": "WI",
+   "chambers": "H",
+   "from": 1999,
+   "to": 2013
+  },
+  {
+   "bioguide": "P000614",
+   "state": "NH",
+   "chambers": "H",
+   "from": 2002,
+   "to": 2006
+  },
+  {
+   "bioguide": "P000620",
+   "state": "CO",
+   "chambers": "HS",
+   "from": 2013,
+   "to": 2023
+  },
+  {
+   "bioguide": "P000621",
+   "state": "NJ",
+   "chambers": "HS",
+   "from": 1997,
+   "to": 2025
+  },
+  {
+   "bioguide": "P000622",
+   "state": "FL",
+   "chambers": "H",
+   "from": 2006,
+   "to": 2014
+  },
+  {
+   "bioguide": "R000122",
+   "state": "RI",
+   "chambers": "S",
+   "from": 1985,
+   "to": 1991
+  },
+  {
+   "bioguide": "R000305",
+   "state": "NC",
+   "chambers": "H",
+   "from": null,
+   "to": null
+  },
+  {
+   "bioguide": "R000575",
+   "state": "AL",
+   "chambers": "H",
+   "from": 1994,
+   "to": 2002
+  },
+  {
+   "bioguide": "R000584",
+   "state": "ID",
+   "chambers": "S",
+   "from": 1974,
+   "to": 2002
+  },
+  {
+   "bioguide": "R000603",
+   "state": "NC",
+   "chambers": "S",
+   "from": 2009,
+   "to": 2012
+  },
+  {
+   "bioguide": "R000605",
+   "state": "SD",
+   "chambers": "S",
+   "from": 1991,
+   "to": 2001
+  },
+  {
+   "bioguide": "R000606",
+   "state": "MD",
+   "chambers": "S",
+   "from": 2007,
+   "to": 2016
+  },
+  {
+   "bioguide": "R000610",
+   "state": "PA",
+   "chambers": "S",
+   "from": 2015,
+   "to": 2019
+  },
+  {
+   "bioguide": "R000617",
+   "state": "IL",
+   "chambers": "H",
+   "from": 2018,
+   "to": 2022
+  },
+  {
+   "bioguide": "R000619",
+   "state": "OH",
+   "chambers": "S",
+   "from": 2019,
+   "to": 2024
+  },
+  {
+   "bioguide": "R000620",
+   "state": "CA",
+   "chambers": "H",
+   "from": 2018,
+   "to": 2024
+  },
+  {
+   "bioguide": "R000621",
+   "state": "WA",
+   "chambers": "S",
+   "from": 2019,
+   "to": 2024
+  },
+  {
+   "bioguide": "S000148",
+   "state": "NY",
+   "chambers": "H",
+   "from": 1975,
+   "to": 1980
+  },
+  {
+   "bioguide": "S000185",
+   "state": "VA",
+   "chambers": "HS",
+   "from": 1978,
+   "to": 1993
+  },
+  {
+   "bioguide": "S000510",
+   "state": "WA",
+   "chambers": "S",
+   "from": 1991,
+   "to": 1997
+  },
+  {
+   "bioguide": "S001145",
+   "state": "IL",
+   "chambers": "H",
+   "from": 1990,
+   "to": 1998
+  },
+  {
+   "bioguide": "S001148",
+   "state": "ID",
+   "chambers": "H",
+   "from": 1984,
+   "to": 1998
+  },
+  {
+   "bioguide": "S001150",
+   "state": "CA",
+   "chambers": "S",
+   "from": 1996,
+   "to": 2000
+  },
+  {
+   "bioguide": "S001172",
+   "state": "NE",
+   "chambers": "S",
+   "from": 1999,
+   "to": 2007
+  },
+  {
+   "bioguide": "S001176",
+   "state": "LA",
+   "chambers": "HS",
+   "from": 1995,
+   "to": 2008
+  },
+  {
+   "bioguide": "S001181",
+   "state": "NH",
+   "chambers": "S",
+   "from": 1992,
+   "to": 1996
+  },
+  {
+   "bioguide": "S001183",
+   "state": "AZ",
+   "chambers": "H",
+   "from": 1989,
+   "to": 1994
+  },
+  {
+   "bioguide": "S001184",
+   "state": "SC",
+   "chambers": "H",
+   "from": 2009,
+   "to": 2011
+  },
+  {
+   "bioguide": "S001188",
+   "state": "IN",
+   "chambers": "HS",
+   "from": 2002,
+   "to": 2010
+  },
+  {
+   "bioguide": "S001189",
+   "state": "GA",
+   "chambers": "H",
+   "from": 1997,
+   "to": 2010
+  },
+  {
+   "bioguide": "S001194",
+   "state": "HI",
+   "chambers": "H",
+   "from": 1998,
+   "to": 2006
+  },
+  {
+   "bioguide": "S001195",
+   "state": "MO",
+   "chambers": "H",
+   "from": 2005,
+   "to": 2013
+  },
+  {
+   "bioguide": "S001199",
+   "state": "PA",
+   "chambers": "S",
+   "from": 2009,
+   "to": 2016
+  },
+  {
+   "bioguide": "S001200",
+   "state": "FL",
+   "chambers": "HS",
+   "from": 2007,
+   "to": 2016
+  },
+  {
+   "bioguide": "S001214",
+   "state": "FL",
+   "chambers": "HS",
+   "from": null,
+   "to": null
+  },
+  {
+   "bioguide": "S001218",
+   "state": "NM",
+   "chambers": "H",
+   "from": 2019,
+   "to": 2021
+  },
+  {
+   "bioguide": "S001223",
+   "state": "OH",
+   "chambers": "H",
+   "from": 2015,
+   "to": 2022
+  },
+  {
+   "bioguide": "S001226",
+   "state": "OR",
+   "chambers": "H",
+   "from": 2017,
+   "to": 2023
+  },
+  {
+   "bioguide": "S001227",
+   "state": "MO",
+   "chambers": "S",
+   "from": 2009,
+   "to": 2017
+  },
+  {
+   "bioguide": "S001228",
+   "state": "KS",
+   "chambers": "S",
+   "from": 2001,
+   "to": 2011
+  },
+  {
+   "bioguide": "S001230",
+   "state": "VA",
+   "chambers": "HS",
+   "from": 2020,
+   "to": 2025
+  },
+  {
+   "bioguide": "T000165",
+   "state": "WI",
+   "chambers": "HS",
+   "from": 2011,
+   "to": 2020
+  },
+  {
+   "bioguide": "T000468",
+   "state": "NV",
+   "chambers": "S",
+   "from": 1989,
+   "to": 2008
+  },
+  {
+   "bioguide": "T000469",
+   "state": "NY",
+   "chambers": "H",
+   "from": 1983,
+   "to": 2007
+  },
+  {
+   "bioguide": "T000474",
+   "state": "CA",
+   "chambers": "HS",
+   "from": 2008,
+   "to": 2014
+  },
+  {
+   "bioguide": "T000476",
+   "state": "NC",
+   "chambers": "H",
+   "from": 2007,
+   "to": 2015
+  },
+  {
+   "bioguide": "T000478",
+   "state": "NY",
+   "chambers": "H",
+   "from": 2011,
+   "to": 2016
+  },
+  {
+   "bioguide": "T000480",
+   "state": "SC",
+   "chambers": "S",
+   "from": 2016,
+   "to": 2018
+  },
+  {
+   "bioguide": "T000481",
+   "state": "MI",
+   "chambers": "H",
+   "from": 2009,
+   "to": 2014
+  },
+  {
+   "bioguide": "T000487",
+   "state": "HI",
+   "chambers": "S",
+   "from": 2006,
+   "to": 2018
+  },
+  {
+   "bioguide": "T000488",
+   "state": "MI",
+   "chambers": "H",
+   "from": 2021,
+   "to": 2023
+  },
+  {
+   "bioguide": "V000128",
+   "state": "MD",
+   "chambers": "HS",
+   "from": 1990,
+   "to": 2002
+  },
+  {
+   "bioguide": "V000130",
+   "state": "CA",
+   "chambers": "HS",
+   "from": 2000,
+   "to": 2012
+  },
+  {
+   "bioguide": "V000131",
+   "state": "TX",
+   "chambers": "H",
+   "from": 2004,
+   "to": 2012
+  },
+  {
+   "bioguide": "W000187",
+   "state": "CA",
+   "chambers": "H",
+   "from": 1977,
+   "to": 1991
+  },
+  {
+   "bioguide": "W000437",
+   "state": "MS",
+   "chambers": "S",
+   "from": 1988,
+   "to": 1995
+  },
+  {
+   "bioguide": "W000788",
+   "state": "GA",
+   "chambers": "S",
+   "from": 2017,
+   "to": 2021
+  },
+  {
+   "bioguide": "W000795",
+   "state": "SC",
+   "chambers": "S",
+   "from": 1984,
+   "to": 2001
+  },
+  {
+   "bioguide": "W000797",
+   "state": "FL",
+   "chambers": "HS",
+   "from": 1992,
+   "to": 2004
+  },
+  {
+   "bioguide": "W000798",
+   "state": "MI",
+   "chambers": "H",
+   "from": 1983,
+   "to": 1998
+  },
+  {
+   "bioguide": "W000800",
+   "state": "VT",
+   "chambers": "S",
+   "from": 1981,
+   "to": 2007
+  },
+  {
+   "bioguide": "W000806",
+   "state": "FL",
+   "chambers": "HS",
+   "from": 1980,
+   "to": 2008
+  },
+  {
+   "bioguide": "W000808",
+   "state": "FL",
+   "chambers": "HS",
+   "from": 1998,
+   "to": 2010
+  },
+  {
+   "bioguide": "W000814",
+   "state": "TX",
+   "chambers": "H",
+   "from": 2009,
+   "to": 2013
+  },
+  {
+   "bioguide": "W000821",
+   "state": "AR",
+   "chambers": "H",
+   "from": 2011,
+   "to": 2015
+  },
+  {
+   "bioguide": "W000822",
+   "state": "NJ",
+   "chambers": "H",
+   "from": 1998,
+   "to": 2014
+  },
+  {
+   "bioguide": "W000832",
+   "state": "CA",
+   "chambers": "S",
+   "from": 2022,
+   "to": 2026
+  },
+  {
+   "bioguide": "Z000018",
+   "state": "MT",
+   "chambers": "S",
+   "from": 2009,
+   "to": 2011
+  }
+ ]
+}

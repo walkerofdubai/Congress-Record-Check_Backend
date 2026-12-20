@@ -56,6 +56,8 @@ export function sameName(first,last,p){
 }
 // Open States and LegiScan cover state legislatures from about 2010; a career that ended earlier has no bills to read.
 export const STATE_COVERAGE_FROM=2010;
+// A bill's year: its session's ("2023", "2023-2024"), or else its latest action's (Texas numbers its sessions, "89").
+export const billYear=b=>Number(String(b?.session||'').match(/(?:19|20)\d{2}/)?.[0]||String(b?.latest_action_date||'').slice(0,4))||null;
 const stateNotCovered=a=>a.years&&a.years[1]<STATE_COVERAGE_FROM?`Served in the state legislature ${a.years[0]}–${a.years[1]}, before Open States and LegiScan cover it (from about ${STATE_COVERAGE_FROM})`:null;
 // A name without middle initials or a suffix ("Roger W. Marshall" → "Roger Marshall").
 const plainName=name=>{const w=String(name).replace(/,?\s+(Jr\.?|Sr\.?|III|II|IV)$/i,'').split(/\s+/);return w.length>2?`${w[0]} ${w.at(-1)}`:w.join(' ');};
@@ -402,6 +404,13 @@ export const FEEDS={
           found=[...ids].map(id=>({id}));
         }
         need(found.length===1,found.length?'Several Open States people match; set openstates in data/config.json':'No Open States person matches; set openstates in data/config.json');
+        // The people search finds whoever sits now, so a member of Congress who left years ago can match a namesake serving
+        // today (Dec. 6, 2026): a person found by name must have bills from the years served, or nothing is kept.
+        if(a.years){
+          const d=await requestSource(`https://v3.openstates.org/bills?jurisdiction=${a.state}&sponsor=${encodeURIComponent(found[0].id)}&sort=updated_desc&per_page=20&page=1`,env);
+          const yrs=list(d?.results).map(billYear).filter(Boolean);
+          need(!yrs.length||yrs.some(y=>y>=a.years[0]-1&&y<=a.years[1]+1),`The Open States person found for ${a.name} has bills only from ${Math.min(...yrs)}–${Math.max(...yrs)}, outside the years served (${a.years[0]}–${a.years[1]}): probably a namesake; set openstates in data/config.json`);
+        }
         return {rows:[{id:STATE_PERSON,person:found[0].id}],next:JSON.stringify({person:found[0].id,page:1})};
       }
       const d=await requestSource(`https://v3.openstates.org/bills?jurisdiction=${a.state}&sponsor=${encodeURIComponent(c.person)}&sort=updated_desc&per_page=20&page=${c.page}&include=sponsorships&include=votes`,env);

@@ -1,0 +1,3619 @@
+{
+ "about": "The state legislature bills this person sponsored or cosponsored, with their votes on them, from Open States and LegiScan as the local refresh collected them, and (with --legiscan, since Dec. 2, 2026) the other bills on the issue questions they voted on (role null), with the votes that decided them. Written by npm run state:export (scripts/export-state-records.mjs); matched to the alignment questions with npm run state:acts.",
+ "person": "rmoore",
+ "name": "Riley M. Moore",
+ "built": "2026-12-11",
+ "counts": {
+  "bills": 189,
+  "votes": 172
+ },
+ "bills": [
+  {
+   "state": "WV",
+   "session": "2018 1st Special Session",
+   "year": "2018",
+   "identifier": "HB 102",
+   "title": "Relating to the West Virginia Fire, EMS, and Law-Enforcement Officer Survivor Benefit Act",
+   "role": null,
+   "date": "2018-05-21",
+   "url": "http://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=102&year=2018&sessiontype=1X&btype=bill",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-05-21",
+     "motion": "Passed House (Roll No. 578)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2018-05-21",
+     "motion": "House concurred in Senate amendment and passed bill (Roll No. 597)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-HB102-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "HB4447",
+   "title": "Providing for a uniform and efficient system of broadband conduit installation",
+   "role": "cosponsor",
+   "date": "2018-04-17",
+   "url": "https://legiscan.com/WV/bill/HB4447/2018",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-02-28",
+     "motion": "Passed House (Roll No. 253)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2018-03-10",
+     "motion": "House adopted conference report and passed bill (Roll No. 553)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-HB4447-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "HB4453",
+   "title": "Relating to judicial review of contested cases under the West Virginia Department of Health and Human Resources Board of Review",
+   "role": "cosponsor",
+   "date": "2018-04-17",
+   "url": "https://legiscan.com/WV/bill/HB4453/2018",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-02-27",
+     "motion": "Passed House (Roll No. 237)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-HB4453-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "HB4486",
+   "title": "Relating to persons required to obtain a license to engage in the business of currency exchange",
+   "role": "cosponsor",
+   "date": "2018-04-17",
+   "url": "https://legiscan.com/WV/bill/HB4486/2018",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-02-27",
+     "motion": "Passed House (Roll No. 238)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-HB4486-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "HB4502",
+   "title": "Adding the crimes of murder and armed robbery to the list of offenses for which a prosecutor may apply for an order authorizing interception",
+   "role": "cosponsor",
+   "date": "2018-04-17",
+   "url": "https://legiscan.com/WV/bill/HB4502/2018",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-02-23",
+     "motion": "Passed House (Roll No. 208)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2018-03-07",
+     "motion": "House concurred in Senate amendment and passed bill (Roll No. 361)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-HB4502-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "HB4627",
+   "title": "Relating to providing a limitation on the eminent domain authority of a municipal park board",
+   "role": "sponsor",
+   "date": "2018-04-17",
+   "url": "https://legiscan.com/WV/bill/HB4627/2018",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-02-28",
+     "motion": "Passed House (Roll No. 262)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2018-03-10",
+     "motion": "House concurred in Senate amendment and passed bill (Roll No. 560)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-HB4627-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "HB4002",
+   "title": "Providing that all delegates shall be elected from one hundred single districts following the United States Census in 2020",
+   "role": "cosponsor",
+   "date": "2018-04-16",
+   "url": "https://legiscan.com/WV/bill/HB4002/2018",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-01-22",
+     "motion": "Passed House (Roll No. 6)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2018-03-10",
+     "motion": "House concurred in Senate amendment and passed bill (Roll No. 502)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-HB4002-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "HB4015",
+   "title": "Relating to the management and continuous inventory of vehicles owned, leased, operated, or acquired by the state and its agencies",
+   "role": "cosponsor",
+   "date": "2018-04-16",
+   "url": "https://legiscan.com/WV/bill/HB4015/2018",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-02-15",
+     "motion": "Passed House (Roll No. 116)",
+     "option": "nv",
+     "result": "pass"
+    },
+    {
+     "date": "2018-03-07",
+     "motion": "House concurred in Senate amendment and passed bill (Roll No. 356)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-HB4015-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "HB4138",
+   "title": "Requiring certain public or private schools and daycare centers to install carbon monoxide detectors",
+   "role": "cosponsor",
+   "date": "2018-04-16",
+   "url": "https://legiscan.com/WV/bill/HB4138/2018",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-02-02",
+     "motion": "Passed House (Roll No. 39)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2018-03-02",
+     "motion": "House concurred in Senate amendment and passed bill (Roll No. 290)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-HB4138-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "HB4169",
+   "title": "Requiring certain establishments and facilities to post human trafficking assistance notices",
+   "role": "cosponsor",
+   "date": "2018-04-16",
+   "url": "https://legiscan.com/WV/bill/HB4169/2018",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-01-26",
+     "motion": "Passed House (Roll No. 25)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2018-03-05",
+     "motion": "House concurred in Senate amendment and passed bill (Roll No. 301)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-HB4169-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "HB4186",
+   "title": "Relating generally to guaranteed asset protection waivers",
+   "role": "cosponsor",
+   "date": "2018-04-16",
+   "url": "https://legiscan.com/WV/bill/HB4186/2018",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-02-09",
+     "motion": "Passed House (Roll No. 69)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2018-03-10",
+     "motion": "House adopted conference report and passed bill (Roll No. 500)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-HB4186-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "HB4324",
+   "title": "Relating to the employment of individuals by municipal paid fire departments under civil service",
+   "role": "cosponsor",
+   "date": "2018-04-16",
+   "url": "https://legiscan.com/WV/bill/HB4324/2018",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-02-20",
+     "motion": "Passed House (Roll No. 165)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2018-03-10",
+     "motion": "House concurred in Senate amendment and passed bill (Roll No. 544)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-HB4324-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "HB4347",
+   "title": "Relating to voluntary contributions to the West Virginia State Police Forensic Laboratory Fund",
+   "role": "sponsor",
+   "date": "2018-04-16",
+   "url": "https://legiscan.com/WV/bill/HB4347/2018",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-02-23",
+     "motion": "Passed House (Roll No. 207)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-HB4347-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "HB4350",
+   "title": "Eliminating the regulation of upholstery",
+   "role": "cosponsor",
+   "date": "2018-04-16",
+   "url": "https://legiscan.com/WV/bill/HB4350/2018",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-02-08",
+     "motion": "Passed House (Roll No. 66)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2018-03-10",
+     "motion": "House concurred in Senate amendment and passed bill (Roll No. 517)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-HB4350-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "HB4410",
+   "title": "Removing the requirement that the State Auditor receive copies of the Limited Video Lottery bids",
+   "role": "sponsor",
+   "date": "2018-04-16",
+   "url": "https://legiscan.com/WV/bill/HB4410/2018",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-02-09",
+     "motion": "Passed House (Roll No. 72)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2018-03-05",
+     "motion": "House concurred in Senate amendment and passed bill (Roll No. 327)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-HB4410-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "HB 4338",
+   "title": "Relating to the powers and authority of the Divisions of Administrative Services, and Corrections and Rehabilitation of the Department of Military Affairs and Public Safety",
+   "role": null,
+   "date": "2018-03-10",
+   "url": "http://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4338&year=2018&sessiontype=RS&btype=bill",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-02-28",
+     "motion": "Passed House (Roll No. 246)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2018-03-10",
+     "motion": "House concurred in Senate amend with amend, passed bill (Roll No. 515)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-HB4338-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "HB 4392",
+   "title": "Relating to Medicaid subrogation liens of the Department of Health and Human Resources",
+   "role": null,
+   "date": "2018-03-10",
+   "url": "http://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4392&year=2018&sessiontype=RS&btype=bill",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-02-28",
+     "motion": "Passed House (Roll No. 251)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2018-03-10",
+     "motion": "House concurred in Senate amend with title amend, passed (Roll No. 506)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-HB4392-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "HCR85",
+   "title": "Requesting the legislatures and departments of transportation of Maryland, Pennsylvania, and Virginia to endorse and pursue the construction of a new four-lane, limited access highway, extending Interstate Highway 99 from its present terminus at Bedford, Pennsylvania, to Covington, Virginia",
+   "role": "cosponsor",
+   "date": "2018-03-10",
+   "url": "https://legiscan.com/WV/bill/HCR85/2018",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WV-HCR85-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "SB 261",
+   "title": "Transferring certain powers and programs of WV Affordable Housing Trust Fund to WV Housing Development Fund",
+   "role": null,
+   "date": "2018-03-10",
+   "url": "http://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=261&year=2018&sessiontype=RS&btype=bill",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-03-08",
+     "motion": "Passed House (Roll No. 418)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2018-03-10",
+     "motion": "Passed House (Roll No. 507)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-SB261-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "SB 313",
+   "title": "Waiving occupational fees and licensing requirements for certain low-income individuals, military families, and young workers",
+   "role": null,
+   "date": "2018-03-10",
+   "url": "http://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=313&year=2018&sessiontype=RS&btype=bill",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-03-09",
+     "motion": "Passed House (Roll No. 448)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2018-03-10",
+     "motion": "Passed House (Roll No. 565)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-SB313-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "SB 406",
+   "title": "Clarifying that ground emergency medical transportation is eligible for Medicare and Medicaid reimbursement",
+   "role": null,
+   "date": "2018-03-09",
+   "url": "http://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=406&year=2018&sessiontype=RS&btype=bill",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-03-09",
+     "motion": "Passed House (Roll No. 453)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2018-03-09",
+     "motion": "Effective from passage (Roll No. 454)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-SB406-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "SB 407",
+   "title": "Licensing and approval of child care programs",
+   "role": null,
+   "date": "2018-03-09",
+   "url": "http://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=407&year=2018&sessiontype=RS&btype=bill",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-03-09",
+     "motion": "Passed House (Roll No. 455)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-SB407-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "SB 438",
+   "title": "Relating to debt service on bonds secured by State Excess Lottery Revenue Fund",
+   "role": null,
+   "date": "2018-03-09",
+   "url": "http://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=438&year=2018&sessiontype=RS&btype=bill",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-03-09",
+     "motion": "Passed House (Roll No. 459)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-SB438-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "SB 521",
+   "title": "Requiring chief executive of municipal law-enforcement agency be certified law-enforcement officer",
+   "role": null,
+   "date": "2018-03-09",
+   "url": "http://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=521&year=2018&sessiontype=RS&btype=bill",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-03-09",
+     "motion": "Passed House (Roll No. 470)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-SB521-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "HCR19",
+   "title": "World Moyamoya Awareness Day",
+   "role": "cosponsor",
+   "date": "2018-03-08",
+   "url": "https://legiscan.com/WV/bill/HCR19/2018",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WV-HCR19-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "SB 273",
+   "title": "Reducing use of certain prescription drugs",
+   "role": null,
+   "date": "2018-03-08",
+   "url": "http://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=273&year=2018&sessiontype=RS&btype=bill",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-03-08",
+     "motion": "Passed House (Roll No. 399)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-SB273-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "HCR101",
+   "title": "Requesting the Governor’s Task Force on Public Employee Insurance Agency Stability to review means and methods of including medical facilities",
+   "role": "cosponsor",
+   "date": "2018-03-07",
+   "url": "https://legiscan.com/WV/bill/HCR101/2018",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WV-HCR101-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "HCR56",
+   "title": "Requesting the Joint Committee on Government and Finance study the Public Employees Insurance Agency and potential alternative methods to control healthcare costs",
+   "role": "cosponsor",
+   "date": "2018-03-07",
+   "url": "https://legiscan.com/WV/bill/HCR56/2018",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WV-HCR56-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "SB 359",
+   "title": "Authorizing Supreme Court establish curricula for mental hygiene commissioners and certain magistrates",
+   "role": null,
+   "date": "2018-03-07",
+   "url": "http://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=359&year=2018&sessiontype=RS&btype=bill",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-03-07",
+     "motion": "Passed House (Roll No. 368)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2018-03-07",
+     "motion": "Effective from passage (Roll No. 369)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-SB359-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "SB 555",
+   "title": "Providing immunity from civil liability for qualified directors of certain governmental and nonprofit entities",
+   "role": null,
+   "date": "2018-03-07",
+   "url": "http://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=555&year=2018&sessiontype=RS&btype=bill",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-03-07",
+     "motion": "Passed House (Roll No. 378)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-SB555-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "SB 102",
+   "title": "Creating WV Uniform Fiduciary Access to Digital Assets Act",
+   "role": null,
+   "date": "2018-03-06",
+   "url": "http://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=102&year=2018&sessiontype=RS&btype=bill",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-03-06",
+     "motion": "Passed House (Roll No. 337)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-SB102-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "SB 110",
+   "title": "Requiring certain licensees notify law enforcement or EMS of life-threatening emergency on premises",
+   "role": null,
+   "date": "2018-03-05",
+   "url": "http://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=110&year=2018&sessiontype=RS&btype=bill",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-03-05",
+     "motion": "Passed House (Roll No. 311)",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-SB110-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "SB 404",
+   "title": "Relating to sex offender registry information",
+   "role": null,
+   "date": "2018-03-05",
+   "url": "http://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=404&year=2018&sessiontype=RS&btype=bill",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-03-05",
+     "motion": "Passed House (Roll No. 320)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-SB404-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "SJR 12",
+   "title": "No Constitutional right to abortion Amendment",
+   "role": null,
+   "date": "2018-03-05",
+   "url": "http://www.wvlegislature.gov/Bill_Status/Resolution_History.cfm?year=2018&sessiontype=RS&input4=12&billtype=JR&houseorig=S&btype=res",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-03-05",
+     "motion": "Passed House (Roll No. 309)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-SJR12-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "HR12",
+   "title": "Memorializing the life of the Honorable Clyde McNeill See, Jr., former Speaker of the House of Delegates, dedicated community leader, public servant and family man",
+   "role": "cosponsor",
+   "date": "2018-03-02",
+   "url": "https://legiscan.com/WV/bill/HR12/2018",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-03-02",
+     "motion": "Adopted by House (Roll No. 275)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-HR12-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "HB 3004",
+   "title": "Relating to filling vacancies in certain offices",
+   "role": null,
+   "date": "2018-03-01",
+   "url": "http://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=3004&year=2018&sessiontype=RS&btype=bill",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-01-25",
+     "motion": "Passed House (Roll No. 14)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2018-03-01",
+     "motion": "House concurred in Senate amendment and passed bill (Roll No. 269)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-HB3004-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "SB 348",
+   "title": "Allowing for disposal of service weapons of special DNR police officers",
+   "role": null,
+   "date": "2018-03-01",
+   "url": "http://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=348&year=2018&sessiontype=RS&btype=bill",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-03-01",
+     "motion": "Passed House (Roll No. 274)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-SB348-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "HB 4145",
+   "title": "Increasing the annual salaries of members of the West Virginia State Police, public school teachers and school service personnel",
+   "role": null,
+   "date": "2018-02-28",
+   "url": "http://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4145&year=2018&sessiontype=RS&btype=bill",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-02-28",
+     "motion": "Passed House (Roll No. 267)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-HB4145-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "HB 4153",
+   "title": "Imposing a health care related provider tax on certain health care organizations",
+   "role": null,
+   "date": "2018-02-28",
+   "url": "http://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4153&year=2018&sessiontype=RS&btype=bill",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-02-28",
+     "motion": "Passed House (Roll No. 243)",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-HB4153-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "HB4345",
+   "title": "Relating to limitations on permits for growers, processors and dispensaries of medical cannabis",
+   "role": "sponsor",
+   "date": "2018-02-28",
+   "url": "https://legiscan.com/WV/bill/HB4345/2018",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-02-28",
+     "motion": "Motion to amend on 3rd Reading rejected (Roll No. 248)",
+     "option": "no",
+     "result": "fail"
+    },
+    {
+     "date": "2018-02-28",
+     "motion": "Passed House (Roll No. 249)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-HB4345-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "HB4357",
+   "title": "West Virginia Small Wireless Facilities Deployment Act",
+   "role": "cosponsor",
+   "date": "2018-02-28",
+   "url": "https://legiscan.com/WV/bill/HB4357/2018",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-02-28",
+     "motion": "Passed House (Roll No. 250)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-HB4357-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "HB 2889",
+   "title": "Allowing military veterans with certain military ratings to qualify for examinations required of probationary police officer",
+   "role": null,
+   "date": "2018-02-26",
+   "url": "http://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=2889&year=2018&sessiontype=RS&btype=bill",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-02-26",
+     "motion": "Passed House (Roll No. 214)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-HB2889-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "HB 4289",
+   "title": "Relating to disability pensions of municipal employees",
+   "role": null,
+   "date": "2018-02-23",
+   "url": "http://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4289&year=2018&sessiontype=RS&btype=bill",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-02-23",
+     "motion": "Passed House (Roll No. 206)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-HB4289-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "HR9",
+   "title": "Memorializing the life of the Honorable Tony Jerome Lewis, dedicated husband, father, grandfather, coalminer, soldier, farmer, businessman and public servant",
+   "role": "cosponsor",
+   "date": "2018-02-23",
+   "url": "https://legiscan.com/WV/bill/HR9/2018",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-02-23",
+     "motion": "Adopted by House (Roll No. 201)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-HR9-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "HB4451",
+   "title": "Creating the West Virginia Sentencing Commission",
+   "role": "cosponsor",
+   "date": "2018-02-22",
+   "url": "https://legiscan.com/WV/bill/HB4451/2018",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-02-22",
+     "motion": "Passed House (Roll No. 195)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-HB4451-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "HB 4001",
+   "title": "Relating to eligibility and fraud requirements for public assistance",
+   "role": null,
+   "date": "2018-02-20",
+   "url": "http://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4001&year=2018&sessiontype=RS&btype=bill",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-02-20",
+     "motion": "Passed House (Roll No. 159)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-HB4001-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "HB 4285",
+   "title": "Relating to the West Virginia Safe Mortgage Licensing Act",
+   "role": null,
+   "date": "2018-02-20",
+   "url": "http://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4285&year=2018&sessiontype=RS&btype=bill",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-02-20",
+     "motion": "Passed House (Roll No. 162)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2018-02-20",
+     "motion": "Passed House (Roll No. 163)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-HB4285-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "HB4428",
+   "title": "Allowing training hours earned through public school education or apprenticeship to count towards an applicant’s occupational certification",
+   "role": "cosponsor",
+   "date": "2018-02-20",
+   "url": "https://legiscan.com/WV/bill/HB4428/2018",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-02-20",
+     "motion": "Passed House (Roll No. 170)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2018-03-10",
+     "motion": "House concurred in Senate amend with amend, passed bill (Roll No. 505)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-HB4428-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "HB 2995",
+   "title": "Permitting certain animal euthanasia technicians who have been certified by other states be certified animal euthanasia technicians in West Virginia",
+   "role": null,
+   "date": "2018-02-14",
+   "url": "http://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=2995&year=2018&sessiontype=RS&btype=bill",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-02-14",
+     "motion": "Passed House (Roll No. 96)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-HB2995-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "HB4515",
+   "title": "Relating to elections of judges",
+   "role": "cosponsor",
+   "date": "2018-02-13",
+   "url": "https://legiscan.com/WV/bill/HB4515/2018",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WV-HB4515-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "HB4548",
+   "title": "Relating to the registration of lobbyists",
+   "role": "sponsor",
+   "date": "2018-02-13",
+   "url": "https://legiscan.com/WV/bill/HB4548/2018",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WV-HB4548-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "HB4596",
+   "title": "Relating to terminating parental rights if an infant has tested positive for a Schedule I drug",
+   "role": "cosponsor",
+   "date": "2018-02-13",
+   "url": "https://legiscan.com/WV/bill/HB4596/2018",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WV-HB4596-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "SB 62",
+   "title": "Adjusting requirements for hiring school attendance directors",
+   "role": null,
+   "date": "2018-02-13",
+   "url": "http://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=62&year=2018&sessiontype=RS&btype=bill",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-02-13",
+     "motion": "Passed House (Roll No. 89)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-SB62-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "HB4492",
+   "title": "Relating to the renewal of automobile insurance policies",
+   "role": "sponsor",
+   "date": "2018-02-12",
+   "url": "https://legiscan.com/WV/bill/HB4492/2018",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WV-HB4492-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "HB4503",
+   "title": "West Virginia New Markets Jobs Act",
+   "role": "sponsor",
+   "date": "2018-02-12",
+   "url": "https://legiscan.com/WV/bill/HB4503/2018",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WV-HB4503-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "HB 4025",
+   "title": "Permitting reciprocity for licensure as a pharmacy technician",
+   "role": null,
+   "date": "2018-02-09",
+   "url": "http://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4025&year=2018&sessiontype=RS&btype=bill",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-02-09",
+     "motion": "Passed House (Roll No. 68)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-HB4025-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "HB4487",
+   "title": "Providing a special license plate for pollinators",
+   "role": "cosponsor",
+   "date": "2018-02-09",
+   "url": "https://legiscan.com/WV/bill/HB4487/2018",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WV-HB4487-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "HB 4275",
+   "title": "Relating to the law-enforcement authority of the director and officers of the division of protective services",
+   "role": null,
+   "date": "2018-02-07",
+   "url": "http://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4275&year=2018&sessiontype=RS&btype=bill",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-02-07",
+     "motion": "Passed House (Roll No. 62)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-HB4275-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "HB4452",
+   "title": "Creating newly-established small business tax credits",
+   "role": "sponsor",
+   "date": "2018-02-07",
+   "url": "https://legiscan.com/WV/bill/HB4452/2018",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WV-HB4452-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "HR5",
+   "title": "Requesting the West Virginia Public Employees Insurance Agency (PEIA) Finance Board maintain its current financial plan for the coming year",
+   "role": "cosponsor",
+   "date": "2018-02-07",
+   "url": "https://legiscan.com/WV/bill/HR5/2018",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-02-07",
+     "motion": "Adopted by House (Roll No. 54)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-HR5-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "HCR42",
+   "title": "Requesting the Joint Committee on Government and Finance study methods to incentivize and advise middle and high school students to participate in career and technical education programs",
+   "role": "cosponsor",
+   "date": "2018-02-05",
+   "url": "https://legiscan.com/WV/bill/HCR42/2018",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WV-HCR42-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "HB4406",
+   "title": "Relating to the licensing of advance deposit wagering",
+   "role": "cosponsor",
+   "date": "2018-02-02",
+   "url": "https://legiscan.com/WV/bill/HB4406/2018",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WV-HB4406-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "HB4408",
+   "title": "Relating generally to limited video lottery",
+   "role": "cosponsor",
+   "date": "2018-02-02",
+   "url": "https://legiscan.com/WV/bill/HB4408/2018",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WV-HB4408-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "HB4409",
+   "title": "Removing restrictions on where certain traditional lottery games may be played",
+   "role": "cosponsor",
+   "date": "2018-02-02",
+   "url": "https://legiscan.com/WV/bill/HB4409/2018",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WV-HB4409-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "HB4411",
+   "title": "Relating to the requirements of the Real Estate Division for members of the Board of Public Works",
+   "role": "sponsor",
+   "date": "2018-02-02",
+   "url": "https://legiscan.com/WV/bill/HB4411/2018",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WV-HB4411-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "HB4396",
+   "title": "Permitting wagering on the results of certain professional or collegiate sports or athletic events",
+   "role": "cosponsor",
+   "date": "2018-02-01",
+   "url": "https://legiscan.com/WV/bill/HB4396/2018",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WV-HB4396-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "HB4367",
+   "title": "Relating to admissibility of certain evidence in a civil action for damages",
+   "role": "sponsor",
+   "date": "2018-01-31",
+   "url": "https://legiscan.com/WV/bill/HB4367/2018",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WV-HB4367-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "HB 4010",
+   "title": "Providing no requirement to perform or host a marriage ceremony that does not conform to sincerely held religious beliefs",
+   "role": null,
+   "date": "2018-01-30",
+   "url": "http://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4010&year=2018&sessiontype=RS&btype=bill",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-01-30",
+     "motion": "Passed House (Roll No. 30)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-HB4010-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "HB4353",
+   "title": "Establishing a fee for the expungement of certain criminal convictions",
+   "role": "cosponsor",
+   "date": "2018-01-30",
+   "url": "https://legiscan.com/WV/bill/HB4353/2018",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WV-HB4353-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "HB4319",
+   "title": "Adding “sexual orientation” and “gender identity” to the categories covered by the Human Rights Act",
+   "role": "cosponsor",
+   "date": "2018-01-26",
+   "url": "https://legiscan.com/WV/bill/HB4319/2018",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WV-HB4319-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "HB4326",
+   "title": "Exempting veterans from obtaining a certificate of training in handling a firearm",
+   "role": "cosponsor",
+   "date": "2018-01-26",
+   "url": "https://legiscan.com/WV/bill/HB4326/2018",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WV-HB4326-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "HB4329",
+   "title": "Requiring pawnbrokers to providing certain information to law-enforcement agencies",
+   "role": "cosponsor",
+   "date": "2018-01-26",
+   "url": "https://legiscan.com/WV/bill/HB4329/2018",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-02-05",
+     "motion": "Amendment rejected (Roll No. 47)",
+     "option": "no",
+     "result": "fail"
+    }
+   ],
+   "key": "WV-HB4329-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "HB4334",
+   "title": "Requiring certain boards that seek to increase a fee or seek to impose a new fee to also submit cost saving measures",
+   "role": "cosponsor",
+   "date": "2018-01-26",
+   "url": "https://legiscan.com/WV/bill/HB4334/2018",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WV-HB4334-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "HB4297",
+   "title": "Prohibiting state licensing boards from hiring lobbyists",
+   "role": "cosponsor",
+   "date": "2018-01-25",
+   "url": "https://legiscan.com/WV/bill/HB4297/2018",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WV-HB4297-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "HB4301",
+   "title": "Requiring all state agencies to develop a plan to evaluate a transition to cloud based data storage",
+   "role": "cosponsor",
+   "date": "2018-01-25",
+   "url": "https://legiscan.com/WV/bill/HB4301/2018",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WV-HB4301-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "HB4281",
+   "title": "Prohibiting civil rights violations based on gender identity, or sexual orientation",
+   "role": "cosponsor",
+   "date": "2018-01-24",
+   "url": "https://legiscan.com/WV/bill/HB4281/2018",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WV-HB4281-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "HB4291",
+   "title": "Exempting from certain contract and common carrier laws motor vehicles used exclusively in the transportation of railroad personnel",
+   "role": "cosponsor",
+   "date": "2018-01-24",
+   "url": "https://legiscan.com/WV/bill/HB4291/2018",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WV-HB4291-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "HB4254",
+   "title": "Placing a seven-day supply limitation on the amount of Schedule II drugs which can be lawfully prescribed",
+   "role": "sponsor",
+   "date": "2018-01-23",
+   "url": "https://legiscan.com/WV/bill/HB4254/2018",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WV-HB4254-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "HB 3089",
+   "title": "Relating to the adoption of instructional resources for use in the public schools",
+   "role": null,
+   "date": "2018-01-22",
+   "url": "http://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=3089&year=2018&sessiontype=RS&btype=bill",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-01-22",
+     "motion": "Passed House (Roll No. 5)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-HB3089-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "HB 4013",
+   "title": "Clarifying venue in West Virginia state courts as it applies to nonresidents of the state",
+   "role": null,
+   "date": "2018-01-22",
+   "url": "http://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4013&year=2018&sessiontype=RS&btype=bill",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-01-22",
+     "motion": "Passed House (Roll No. 7)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-HB4013-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "HB 4026",
+   "title": "Exempting cashiers from licensure under the Larry W. Border Pharmacy Practice Act",
+   "role": null,
+   "date": "2018-01-22",
+   "url": "http://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4026&year=2018&sessiontype=RS&btype=bill",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-01-22",
+     "motion": "Passed House (Roll No. 8)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-HB4026-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "HB4240",
+   "title": "Relating to expungement of the records associated with driving under the influence",
+   "role": "cosponsor",
+   "date": "2018-01-22",
+   "url": "https://legiscan.com/WV/bill/HB4240/2018",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WV-HB4240-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "HB4243",
+   "title": "Requiring county boards of education to conduct regular structural inspections of school facilities and structures",
+   "role": "cosponsor",
+   "date": "2018-01-22",
+   "url": "https://legiscan.com/WV/bill/HB4243/2018",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WV-HB4243-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "HB4244",
+   "title": "Granting business tax credits to businesses that financially support students enrolled in the state’s community and technical colleges",
+   "role": "cosponsor",
+   "date": "2018-01-22",
+   "url": "https://legiscan.com/WV/bill/HB4244/2018",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WV-HB4244-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "HB4249",
+   "title": "Allowing private entities to lease buildings to local school boards in cases of emergency or condemnation",
+   "role": "cosponsor",
+   "date": "2018-01-22",
+   "url": "https://legiscan.com/WV/bill/HB4249/2018",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WV-HB4249-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "HB 4005",
+   "title": "Clarifying that appeals to the Supreme Court are a matter of right",
+   "role": null,
+   "date": "2018-01-18",
+   "url": "http://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4005&year=2018&sessiontype=RS&btype=bill",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-01-18",
+     "motion": "Passed House (Roll No. 3)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-HB4005-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "HB4141",
+   "title": "Allowing replacement costs of employer-provided property to be deducted from an employee’s final paycheck",
+   "role": "cosponsor",
+   "date": "2018-01-16",
+   "url": "https://legiscan.com/WV/bill/HB4141/2018",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WV-HB4141-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "HJR104",
+   "title": "Judicial Budget Oversight Amendment",
+   "role": "cosponsor",
+   "date": "2018-01-16",
+   "url": "https://legiscan.com/WV/bill/HJR104/2018",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WV-HJR104-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "HB4003",
+   "title": "Reducing the use of certain prescription drugs",
+   "role": "cosponsor",
+   "date": "2018-01-12",
+   "url": "https://legiscan.com/WV/bill/HB4003/2018",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WV-HB4003-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "HB4007",
+   "title": "Allowing home-schooled students to participate in secondary school extracurricular activities",
+   "role": "cosponsor",
+   "date": "2018-01-12",
+   "url": "https://legiscan.com/WV/bill/HB4007/2018",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WV-HB4007-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "HB2375",
+   "title": "Establishing a Small Business Empowerment and Economic Expansion Program providing tax relief to newly-established small businesses",
+   "role": "sponsor",
+   "date": "2018-01-10",
+   "url": "https://legiscan.com/WV/bill/HB2375/2018",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WV-HB2375-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "HB2441",
+   "title": "Permitting honorably discharged veterans to hunt, trap or fish in this state without first obtaining a license",
+   "role": "cosponsor",
+   "date": "2018-01-10",
+   "url": "https://legiscan.com/WV/bill/HB2441/2018",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WV-HB2441-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "HB2575",
+   "title": "Relating to disqualification for unemployment benefits",
+   "role": "cosponsor",
+   "date": "2018-01-10",
+   "url": "https://legiscan.com/WV/bill/HB2575/2018",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WV-HB2575-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "HB2580",
+   "title": "Relating to damages for medical monitoring",
+   "role": "cosponsor",
+   "date": "2018-01-10",
+   "url": "https://legiscan.com/WV/bill/HB2580/2018",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WV-HB2580-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "HB2591",
+   "title": "Small Business Tax Credit",
+   "role": "cosponsor",
+   "date": "2018-01-10",
+   "url": "https://legiscan.com/WV/bill/HB2591/2018",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WV-HB2591-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "HB2649",
+   "title": "Adding violations of law upon which a public servant’s retirement plan may be forfeited",
+   "role": "cosponsor",
+   "date": "2018-01-10",
+   "url": "https://legiscan.com/WV/bill/HB2649/2018",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WV-HB2649-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "HB2756",
+   "title": "Making Promise scholarships available for students pursuing certificates or degrees through an accredited community and technical college",
+   "role": "cosponsor",
+   "date": "2018-01-10",
+   "url": "https://legiscan.com/WV/bill/HB2756/2018",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WV-HB2756-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "HB2757",
+   "title": "Relating to Medical Professional Liability",
+   "role": "cosponsor",
+   "date": "2018-01-10",
+   "url": "https://legiscan.com/WV/bill/HB2757/2018",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WV-HB2757-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "HB2872",
+   "title": "Relating to changes in distribution of net terminal income, excess net terminal income and excess lottery fund",
+   "role": "cosponsor",
+   "date": "2018-01-10",
+   "url": "https://legiscan.com/WV/bill/HB2872/2018",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WV-HB2872-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "HB2884",
+   "title": "Requiring funding by the West Virginia Library Commission to local libraries be based on the population served by each respective library",
+   "role": "cosponsor",
+   "date": "2018-01-10",
+   "url": "https://legiscan.com/WV/bill/HB2884/2018",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WV-HB2884-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "HB2924",
+   "title": "Relating to installation of conduit for fiber optic cable on state highway construction projects",
+   "role": "cosponsor",
+   "date": "2018-01-10",
+   "url": "https://legiscan.com/WV/bill/HB2924/2018",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WV-HB2924-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "HB2943",
+   "title": "Authorizing the Lottery Commission to introduce games whose winning tickets are determined by the outcome of a licensed horse race",
+   "role": "sponsor",
+   "date": "2018-01-10",
+   "url": "https://legiscan.com/WV/bill/HB2943/2018",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WV-HB2943-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "HB2992",
+   "title": "Relating to civil asset forfeiture",
+   "role": "cosponsor",
+   "date": "2018-01-10",
+   "url": "https://legiscan.com/WV/bill/HB2992/2018",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WV-HB2992-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2018 Regular Session",
+   "year": "2018",
+   "identifier": "HB3056",
+   "title": "Relating to Promise scholarship program requirements for home schooled students",
+   "role": "cosponsor",
+   "date": "2018-01-10",
+   "url": "https://legiscan.com/WV/bill/HB3056/2018",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WV-HB3056-2018"
+  },
+  {
+   "state": "WV",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HB2001",
+   "title": "Relating to ethics and transparency in government",
+   "role": "cosponsor",
+   "date": "2017-05-23",
+   "url": "https://legiscan.com/WV/bill/HB2001/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-02-27",
+     "motion": "Passed House (Roll No. 18)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-04-08",
+     "motion": "House concurred in Senate amendment and passed bill (Roll No. 584)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-HB2001-2017"
+  },
+  {
+   "state": "WV",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HB2475",
+   "title": "Authorizing the Tax Commissioner to collect tax, interest and penalties due and owing from payments to vendors and contractors from the Auditor and other state, county, district or municipal officers and agents",
+   "role": "cosponsor",
+   "date": "2017-05-23",
+   "url": "https://legiscan.com/WV/bill/HB2475/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-24",
+     "motion": "Passed House (Roll No. 156)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-HB2475-2017"
+  },
+  {
+   "state": "WV",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HB2585",
+   "title": "Creating felony crime of conducting financial transactions involving proceeds of criminal activity",
+   "role": "cosponsor",
+   "date": "2017-05-23",
+   "url": "https://legiscan.com/WV/bill/HB2585/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-02-28",
+     "motion": "Passed House (Roll No. 31)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-04-08",
+     "motion": "House adopted conference report and passed bill (Roll No. 589)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-HB2585-2017"
+  },
+  {
+   "state": "WV",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HB2679",
+   "title": "Relating to the possession of firearms in parks and park facilities",
+   "role": "cosponsor",
+   "date": "2017-05-23",
+   "url": "https://legiscan.com/WV/bill/HB2679/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-23",
+     "motion": "Amendment rejected (Roll No. 150)",
+     "option": "no",
+     "result": "fail"
+    },
+    {
+     "date": "2017-03-24",
+     "motion": "Passed House (Roll No. 160)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-04-08",
+     "motion": "House concurred in Senate amendment and passed bill (Roll No. 526)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-HB2679-2017"
+  },
+  {
+   "state": "WV",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HB2767",
+   "title": "Authorizing the Secretary of State to transmit electronic versions of undeliverable mail to the circuit clerks",
+   "role": "cosponsor",
+   "date": "2017-05-23",
+   "url": "https://legiscan.com/WV/bill/HB2767/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-21",
+     "motion": "Passed House (Roll No. 131)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-04-07",
+     "motion": "House concurred in Senate amendment and passed bill (Roll No. 504)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-HB2767-2017"
+  },
+  {
+   "state": "WV",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HB2771",
+   "title": "Relating to temporary teaching certificates for Armed Forces spouses",
+   "role": "cosponsor",
+   "date": "2017-05-23",
+   "url": "https://legiscan.com/WV/bill/HB2771/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-28",
+     "motion": "Passed House (Roll No. 220)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-04-08",
+     "motion": "House concurred in Senate amendment and passed bill (Roll No. 533)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-HB2771-2017"
+  },
+  {
+   "state": "WV",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HB2850",
+   "title": "Relating to product liability actions",
+   "role": "cosponsor",
+   "date": "2017-05-23",
+   "url": "https://legiscan.com/WV/bill/HB2850/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-27",
+     "motion": "Passed House (Roll No. 197)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-HB2850-2017"
+  },
+  {
+   "state": "WV",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HB2851",
+   "title": "Updating fee structure provisions for broker-dealers",
+   "role": "cosponsor",
+   "date": "2017-05-23",
+   "url": "https://legiscan.com/WV/bill/HB2851/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-29",
+     "motion": "Passed House (Roll No. 261)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-04-08",
+     "motion": "House concurred in Senate amendment and passed bill (Roll No. 576)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-HB2851-2017"
+  },
+  {
+   "state": "WV",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HB2857",
+   "title": "West Virginia Safer Workplaces Act",
+   "role": "cosponsor",
+   "date": "2017-05-23",
+   "url": "https://legiscan.com/WV/bill/HB2857/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-23",
+     "motion": "Passed House (Roll No. 145)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-04-08",
+     "motion": "House concurred in Senate amendment and passed bill (Roll No. 535)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-HB2857-2017"
+  },
+  {
+   "state": "WV",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HB2941",
+   "title": "Requiring the Commissioner of the Division of Highways to utilize the Attorney General for all legal assistance and services",
+   "role": "cosponsor",
+   "date": "2017-05-23",
+   "url": "https://legiscan.com/WV/bill/HB2941/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-28",
+     "motion": "Passed House (Roll No. 230)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-HB2941-2017"
+  },
+  {
+   "state": "WV",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HB2980",
+   "title": "Relating to civil lawsuit filing fees for multiple defendant civil action",
+   "role": "sponsor",
+   "date": "2017-05-23",
+   "url": "https://legiscan.com/WV/bill/HB2980/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-25",
+     "motion": "Passed House (Roll No. 183)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-04-08",
+     "motion": "House concurred in Senate amendment and passed bill (Roll No. 517)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-HB2980-2017"
+  },
+  {
+   "state": "WV",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HB 2002",
+   "title": "Relating to parental notification of abortions performed on unemancipated minors",
+   "role": null,
+   "date": "2017-04-08",
+   "url": "http://www.legis.state.wv.us/Bill_Status/Bills_history.cfm?input=2002&year=2017&sessiontype=RS&btype=bill",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-28",
+     "motion": "Passed House (Roll No. 209)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-04-08",
+     "motion": "House concurred in Senate amendment (Roll No. 540)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-04-08",
+     "motion": "Passed House (Roll No. 541)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-HB2002-2017"
+  },
+  {
+   "state": "WV",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HB 2704",
+   "title": "Prohibiting persons convicted of sexual offenses against children with whom they hold positions of trust from holding certification or license valid in public schools",
+   "role": null,
+   "date": "2017-04-08",
+   "url": "http://www.legis.state.wv.us/Bill_Status/Bills_history.cfm?input=2704&year=2017&sessiontype=RS&btype=bill",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-28",
+     "motion": "Passed House (Roll No. 217)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-04-08",
+     "motion": "House concurred in Senate amendment and passed bill (Roll No. 587)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-HB2704-2017"
+  },
+  {
+   "state": "WV",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HB 2739",
+   "title": "Relating to supplemental Medicaid provider reimbursement",
+   "role": null,
+   "date": "2017-04-08",
+   "url": "http://www.legis.state.wv.us/Bill_Status/Bills_history.cfm?input=2739&year=2017&sessiontype=RS&btype=bill",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-17",
+     "motion": "Passed House (Roll No. 116)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-04-08",
+     "motion": "House concurred in Senate amendment and passed bill (Roll No. 532)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-HB2739-2017"
+  },
+  {
+   "state": "WV",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HB 2781",
+   "title": "Requiring a person desiring to vote to present documentation identifying the voter to one of the poll clerks",
+   "role": null,
+   "date": "2017-04-08",
+   "url": "http://www.legis.state.wv.us/Bill_Status/Bills_history.cfm?input=2781&year=2017&sessiontype=RS&btype=bill",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-28",
+     "motion": "Passed House (Roll No. 221)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-04-08",
+     "motion": "House concurred in Senate amendment and passed bill (Roll No. 593)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-04-08",
+     "motion": "Effective from passage (Roll No. 594)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-HB2781-2017"
+  },
+  {
+   "state": "WV",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HB 2804",
+   "title": "Removing chiropractors from the list of medical professions required to obtain continuing education on mental health conditions common to veterans and family members",
+   "role": null,
+   "date": "2017-04-08",
+   "url": "http://www.legis.state.wv.us/Bill_Status/Bills_history.cfm?input=2804&year=2017&sessiontype=RS&btype=bill",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-28",
+     "motion": "Passed House (Roll No. 223)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-04-08",
+     "motion": "House concurred in Senate amendment and passed bill (Roll No. 549)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-HB2804-2017"
+  },
+  {
+   "state": "WV",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HB 2925",
+   "title": "Permitting a child sixteen years of age or older to petition for a change of parental custody",
+   "role": null,
+   "date": "2017-04-08",
+   "url": "http://www.legis.state.wv.us/Bill_Status/Bills_history.cfm?input=2925&year=2017&sessiontype=RS&btype=bill",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-28",
+     "motion": "Passed House (Roll No. 223)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-04-08",
+     "motion": "House concurred in Senate amendment and passed bill (Roll No. 549)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-HB2925-2017"
+  },
+  {
+   "state": "WV",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HCR137",
+   "title": "Study of methods to incentivize and advise middle and high school students to participate in career and technical education programs",
+   "role": "cosponsor",
+   "date": "2017-04-08",
+   "url": "https://legiscan.com/WV/bill/HCR137/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WV-HCR137-2017"
+  },
+  {
+   "state": "WV",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HCR139",
+   "title": "Study of the tax on sales of tobacco products other than cigarettes and the excise tax on e-cigarette liquid",
+   "role": "cosponsor",
+   "date": "2017-04-08",
+   "url": "https://legiscan.com/WV/bill/HCR139/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WV-HCR139-2017"
+  },
+  {
+   "state": "WV",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "SB 116",
+   "title": "Authorizing MAPS promulgate legislative rules",
+   "role": null,
+   "date": "2017-04-08",
+   "url": "http://www.legis.state.wv.us/Bill_Status/Bills_history.cfm?input=116&year=2017&sessiontype=RS&btype=bill",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-07",
+     "motion": "Passed House (Roll No. 471)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-04-07",
+     "motion": "Effective from passage (Roll No. 472)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-04-08",
+     "motion": "House concurred in Senate amendment and passed bill (Roll No. 578)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-04-08",
+     "motion": "Effective from passage (Roll No. 579)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-SB116-2017"
+  },
+  {
+   "state": "WV",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "SB 606",
+   "title": "Relating to minimum wage and maximum hours for employees",
+   "role": null,
+   "date": "2017-04-08",
+   "url": "http://www.legis.state.wv.us/Bill_Status/Bills_history.cfm?input=606&year=2017&sessiontype=RS&btype=bill",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-06",
+     "motion": "Passed House (Roll No. 416)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-04-08",
+     "motion": "House concurred in Senate amendment and passed bill (Roll No. 553)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-SB606-2017"
+  },
+  {
+   "state": "WV",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HCR41",
+   "title": "Major Martin Robison Delany Memorial Bridge",
+   "role": "cosponsor",
+   "date": "2017-04-07",
+   "url": "https://legiscan.com/WV/bill/HCR41/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WV-HCR41-2017"
+  },
+  {
+   "state": "WV",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HR18",
+   "title": "Memorializing the life of the Honorable Otis Anderson Leggett",
+   "role": "cosponsor",
+   "date": "2017-04-07",
+   "url": "https://legiscan.com/WV/bill/HR18/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-07",
+     "motion": "Adopted by House (Roll No. 475)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-HR18-2017"
+  },
+  {
+   "state": "WV",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HR19",
+   "title": "Recognizing and honoring the heroic efforts of West Virginia first responders during the state’s unprecedented and historic flooding of June 2016",
+   "role": "cosponsor",
+   "date": "2017-04-07",
+   "url": "https://legiscan.com/WV/bill/HR19/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WV-HR19-2017"
+  },
+  {
+   "state": "WV",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "SB 239",
+   "title": "Limiting use of wages by employers and labor organizations for political activities",
+   "role": null,
+   "date": "2017-04-07",
+   "url": "http://www.legis.state.wv.us/Bill_Status/Bills_history.cfm?input=239&year=2017&sessiontype=RS&btype=bill",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-07",
+     "motion": "Passed House (Roll No. 497)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-SB239-2017"
+  },
+  {
+   "state": "WV",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "SB 40",
+   "title": "Requiring inclusion of protocols for response to after-school emergencies in school crisis response plans",
+   "role": null,
+   "date": "2017-04-07",
+   "url": "http://www.legis.state.wv.us/Bill_Status/Bills_history.cfm?input=40&year=2017&sessiontype=RS&btype=bill",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-07",
+     "motion": "Passed House (Roll No. 469)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-SB40-2017"
+  },
+  {
+   "state": "WV",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HB 2373",
+   "title": "Authorizing school bus drivers trained in administration of epinephrine auto-injectors to administer auto-injectors",
+   "role": null,
+   "date": "2017-04-06",
+   "url": "http://www.legis.state.wv.us/Bill_Status/Bills_history.cfm?input=2373&year=2017&sessiontype=RS&btype=bill",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-16",
+     "motion": "Passed House (Roll No. 100)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-04-06",
+     "motion": "House concurred in Senate amendment and passed bill (Roll No. 397)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-HB2373-2017"
+  },
+  {
+   "state": "WV",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "SB 386",
+   "title": "Creating WV Medical Cannabis Act",
+   "role": null,
+   "date": "2017-04-06",
+   "url": "http://www.legis.state.wv.us/Bill_Status/Bills_history.cfm?input=386&year=2017&sessiontype=RS&btype=bill",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-04",
+     "motion": "Passed House (Roll No. 357)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-04-06",
+     "motion": "House concurred in Senate amendment and passed bill (Roll No. 464)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-SB386-2017"
+  },
+  {
+   "state": "WV",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "SB 461",
+   "title": "Exempting WV State Police from state purchasing requirements",
+   "role": null,
+   "date": "2017-04-06",
+   "url": "http://www.legis.state.wv.us/Bill_Status/Bills_history.cfm?input=461&year=2017&sessiontype=RS&btype=bill",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-06",
+     "motion": "Passed House (Roll No. 433)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-SB461-2017"
+  },
+  {
+   "state": "WV",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "SB 490",
+   "title": "Clarifying standard of liability for officers of corporation",
+   "role": null,
+   "date": "2017-04-06",
+   "url": "http://www.legis.state.wv.us/Bill_Status/Bills_history.cfm?input=490&year=2017&sessiontype=RS&btype=bill",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-06",
+     "motion": "Passed House (Roll No. 413)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-SB490-2017"
+  },
+  {
+   "state": "WV",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "SB 690",
+   "title": "Authorizing WV State Police impose and collect fees for agencies and entities using their facilities",
+   "role": null,
+   "date": "2017-04-06",
+   "url": "http://www.legis.state.wv.us/Bill_Status/Bills_history.cfm?input=690&year=2017&sessiontype=RS&btype=bill",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-06",
+     "motion": "Passed House (Roll No. 421)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-04-06",
+     "motion": "Effective from passage (Roll No. 422)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-SB690-2017"
+  },
+  {
+   "state": "WV",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HB 2519",
+   "title": "Medicaid program compact",
+   "role": null,
+   "date": "2017-04-04",
+   "url": "http://www.legis.state.wv.us/Bill_Status/Bills_history.cfm?input=2519&year=2017&sessiontype=RS&btype=bill",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-23",
+     "motion": "Passed House (Roll No. 143)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-04-04",
+     "motion": "Passed House (Roll No. 368)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-HB2519-2017"
+  },
+  {
+   "state": "WV",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "SB 186",
+   "title": "Adjusting date when children become eligible for certain school programs and school attendance requirements",
+   "role": null,
+   "date": "2017-04-04",
+   "url": "http://www.legis.state.wv.us/Bill_Status/Bills_history.cfm?input=186&year=2017&sessiontype=RS&btype=bill",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-04",
+     "motion": "Passed House (Roll No. 345)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-SB186-2017"
+  },
+  {
+   "state": "WV",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "SB 392",
+   "title": "Relating to Municipal Police Officers and Firefighters Retirement System",
+   "role": null,
+   "date": "2017-04-04",
+   "url": "http://www.legis.state.wv.us/Bill_Status/Bills_history.cfm?input=392&year=2017&sessiontype=RS&btype=bill",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-04",
+     "motion": "Passed House (Roll No. 358)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-SB392-2017"
+  },
+  {
+   "state": "WV",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "SB 398",
+   "title": "Creating Emergency Volunteer Health Practitioners Act",
+   "role": null,
+   "date": "2017-04-04",
+   "url": "http://www.legis.state.wv.us/Bill_Status/Bills_history.cfm?input=398&year=2017&sessiontype=RS&btype=bill",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-04",
+     "motion": "Passed House (Roll No. 359)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-SB398-2017"
+  },
+  {
+   "state": "WV",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HCR26",
+   "title": "Naming the NASA IV & V Facility at Fairmont for West Virginia mathematician Katherine Coleman Johnson",
+   "role": "cosponsor",
+   "date": "2017-04-03",
+   "url": "https://legiscan.com/WV/bill/HCR26/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-03",
+     "motion": "Adopted by House, Special Calendar (Roll No. 308)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-HCR26-2017"
+  },
+  {
+   "state": "WV",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "SB 230",
+   "title": "Relating to certain WV officials carrying concealed firearm nationwide",
+   "role": null,
+   "date": "2017-04-03",
+   "url": "http://www.legis.state.wv.us/Bill_Status/Bills_history.cfm?input=230&year=2017&sessiontype=RS&btype=bill",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-03",
+     "motion": "Passed House (Roll No. 323)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-SB230-2017"
+  },
+  {
+   "state": "WV",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "SB 437",
+   "title": "Discontinuing WV Greyhound Breeding Development Fund",
+   "role": null,
+   "date": "2017-04-01",
+   "url": "http://www.legis.state.wv.us/Bill_Status/Bills_history.cfm?input=437&year=2017&sessiontype=RS&btype=bill",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-01",
+     "motion": "Passed House (Roll No. 302)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-SB437-2017"
+  },
+  {
+   "state": "WV",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "SB 445",
+   "title": "Amending definition of \"abused child\"",
+   "role": null,
+   "date": "2017-04-01",
+   "url": "http://www.legis.state.wv.us/Bill_Status/Bills_history.cfm?input=445&year=2017&sessiontype=RS&btype=bill",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-01",
+     "motion": "Passed House (Roll No. 303)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-SB445-2017"
+  },
+  {
+   "state": "WV",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "SB 456",
+   "title": "Relating to standards for termination of parental rights in child abuse and neglect cases",
+   "role": null,
+   "date": "2017-04-01",
+   "url": "http://www.legis.state.wv.us/Bill_Status/Bills_history.cfm?input=456&year=2017&sessiontype=RS&btype=bill",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-01",
+     "motion": "Passed House (Roll No. 304)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-04-01",
+     "motion": "Effective from passage (Roll No. 305)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-SB456-2017"
+  },
+  {
+   "state": "WV",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "SB 233",
+   "title": "Excluding from protection oral communications uttered in child care center under Wiretapping and Electronic Surveillance Act",
+   "role": null,
+   "date": "2017-03-31",
+   "url": "http://www.legis.state.wv.us/Bill_Status/Bills_history.cfm?input=233&year=2017&sessiontype=RS&btype=bill",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-31",
+     "motion": "Passed House (Roll No. 277)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-SB233-2017"
+  },
+  {
+   "state": "WV",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "SB 247",
+   "title": "Authorizing prosecuting attorney designate and deliver grand jury records for investigative purposes",
+   "role": null,
+   "date": "2017-03-31",
+   "url": "http://www.legis.state.wv.us/Bill_Status/Bills_history.cfm?input=247&year=2017&sessiontype=RS&btype=bill",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-31",
+     "motion": "Passed House (Roll No. 278)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-03-31",
+     "motion": "Effective from passage (Roll No. 279)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-SB247-2017"
+  },
+  {
+   "state": "WV",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "SB 497",
+   "title": "Relating to liability for health care providers who provide services at school athletic events",
+   "role": null,
+   "date": "2017-03-31",
+   "url": "http://www.legis.state.wv.us/Bill_Status/Bills_history.cfm?input=497&year=2017&sessiontype=RS&btype=bill",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-31",
+     "motion": "Passed House (Roll No. 286)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-SB497-2017"
+  },
+  {
+   "state": "WV",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "SB 684",
+   "title": "Relating generally to WV State Police",
+   "role": null,
+   "date": "2017-03-31",
+   "url": "http://www.legis.state.wv.us/Bill_Status/Bills_history.cfm?input=684&year=2017&sessiontype=RS&btype=bill",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-31",
+     "motion": "Passed House (Roll No. 288)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-03-31",
+     "motion": "Effective from passage (Roll No. 289)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-SB684-2017"
+  },
+  {
+   "state": "WV",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HR16",
+   "title": "Honoring and memorializing the life of Gerald \"Jerry\" L. Crosier",
+   "role": "cosponsor",
+   "date": "2017-03-30",
+   "url": "https://legiscan.com/WV/bill/HR16/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-30",
+     "motion": "Adopted by House (Roll No. 265)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-HR16-2017"
+  },
+  {
+   "state": "WV",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HB 2129",
+   "title": "Relating to the powers and authority of state and local law enforcement to enforce underage drinking laws at private clubs",
+   "role": null,
+   "date": "2017-03-29",
+   "url": "http://www.legis.state.wv.us/Bill_Status/Bills_history.cfm?input=2129&year=2017&sessiontype=RS&btype=bill",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-29",
+     "motion": "Passed House (Roll No. 252)",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-HB2129-2017"
+  },
+  {
+   "state": "WV",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HB 2195",
+   "title": "Relating to requiring comprehensive drug awareness and prevention program in all public schools",
+   "role": null,
+   "date": "2017-03-29",
+   "url": "http://www.legis.state.wv.us/Bill_Status/Bills_history.cfm?input=2195&year=2017&sessiontype=RS&btype=bill",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-29",
+     "motion": "Passed House (Roll No. 253)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-HB2195-2017"
+  },
+  {
+   "state": "WV",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HB 2561",
+   "title": "Relating to public school support",
+   "role": null,
+   "date": "2017-03-28",
+   "url": "http://www.legis.state.wv.us/Bill_Status/Bills_history.cfm?input=2561&year=2017&sessiontype=RS&btype=bill",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-28",
+     "motion": "Passed House (Roll No. 213)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-HB2561-2017"
+  },
+  {
+   "state": "WV",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HB 2794",
+   "title": "Relating to the means of giving notice to a debt collector of a consumer’s representation by legal counsel",
+   "role": null,
+   "date": "2017-03-28",
+   "url": "http://www.legis.state.wv.us/Bill_Status/Bills_history.cfm?input=2794&year=2017&sessiontype=RS&btype=bill",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-28",
+     "motion": "Passed House (Roll No. 222)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-HB2794-2017"
+  },
+  {
+   "state": "WV",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HB 2930",
+   "title": "Allowing powerball, hot lotto, and mega millions winners to remain anonymous",
+   "role": null,
+   "date": "2017-03-28",
+   "url": "http://www.legis.state.wv.us/Bill_Status/Bills_history.cfm?input=2930&year=2017&sessiontype=RS&btype=bill",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-28",
+     "motion": "Passed House (Roll No. 229)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-HB2930-2017"
+  },
+  {
+   "state": "WV",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HB 2963",
+   "title": "Eliminating tax lien waiver requirement for estates of nonresidents",
+   "role": null,
+   "date": "2017-03-28",
+   "url": "http://www.legis.state.wv.us/Bill_Status/Bills_history.cfm?input=2963&year=2017&sessiontype=RS&btype=bill",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-28",
+     "motion": "Passed House (Roll No. 233)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-HB2963-2017"
+  },
+  {
+   "state": "WV",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HB2763",
+   "title": "Relating to the approval by the Council for Community and Technical College Education of acquisitions",
+   "role": "cosponsor",
+   "date": "2017-03-27",
+   "url": "https://legiscan.com/WV/bill/HB2763/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-27",
+     "motion": "Passed House (Roll No. 195)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-HB2763-2017"
+  },
+  {
+   "state": "WV",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HB 2869",
+   "title": "Providing for paid leave for certain state officers and employees during a declared state of emergency",
+   "role": null,
+   "date": "2017-03-27",
+   "url": "http://www.legis.state.wv.us/Bill_Status/Bills_history.cfm?input=2869&year=2017&sessiontype=RS&btype=bill",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-27",
+     "motion": "Passed House (Roll No. 198)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-HB2869-2017"
+  },
+  {
+   "state": "WV",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HB 2939",
+   "title": "Relating to the sale of items in the State Police Academy post exchange to the public",
+   "role": null,
+   "date": "2017-03-27",
+   "url": "http://www.legis.state.wv.us/Bill_Status/Bills_history.cfm?input=2939&year=2017&sessiontype=RS&btype=bill",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-27",
+     "motion": "Passed House (Roll No. 200)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-HB2939-2017"
+  },
+  {
+   "state": "WV",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HB2788",
+   "title": "Allowing military veterans with certain military ratings to qualify for examinations required of a probationary firefighter",
+   "role": "cosponsor",
+   "date": "2017-03-25",
+   "url": "https://legiscan.com/WV/bill/HB2788/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-25",
+     "motion": "Passed House (Roll No. 176)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-HB2788-2017"
+  },
+  {
+   "state": "WV",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HCR106",
+   "title": "Placing appropriate supplemental signs on Interstate 77 at Exits 111 and 114 to direct travelers to the Sissonville Business District.",
+   "role": "cosponsor",
+   "date": "2017-03-25",
+   "url": "https://legiscan.com/WV/bill/HCR106/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WV-HCR106-2017"
+  },
+  {
+   "state": "WV",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "SB 127",
+   "title": "Authorizing certain Department of Revenue to promulgate legislative rules",
+   "role": null,
+   "date": "2017-03-23",
+   "url": "http://www.legis.state.wv.us/Bill_Status/Bills_history.cfm?input=127&year=2017&sessiontype=RS&btype=bill",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-23",
+     "motion": "Passed House (Roll No. 141)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-03-23",
+     "motion": "Effective from passage (Roll No. 142)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-SB127-2017"
+  },
+  {
+   "state": "WV",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HB2738",
+   "title": "Providing flexibility in the transfer process of school personnel",
+   "role": "cosponsor",
+   "date": "2017-03-21",
+   "url": "https://legiscan.com/WV/bill/HB2738/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-21",
+     "motion": "Passed House (Roll No. 130)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-HB2738-2017"
+  },
+  {
+   "state": "WV",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HB 3030",
+   "title": "Relating to appeals as a matter of right in the West Virginia Supreme Court of Appeals",
+   "role": null,
+   "date": "2017-03-21",
+   "url": "http://www.legis.state.wv.us/Bill_Status/Bills_history.cfm?input=3030&year=2017&sessiontype=RS&btype=bill",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-21",
+     "motion": "Passed House (Roll No. 135)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-HB3030-2017"
+  },
+  {
+   "state": "WV",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HB 2898",
+   "title": "Authorizing the Joint Committee on Government and Finance to request and obtain criminal background checks of employees of the Legislature",
+   "role": null,
+   "date": "2017-03-20",
+   "url": "http://www.legis.state.wv.us/Bill_Status/Bills_history.cfm?input=2898&year=2017&sessiontype=RS&btype=bill",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-20",
+     "motion": "Passed House (Roll No. 125)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-HB2898-2017"
+  },
+  {
+   "state": "WV",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HB 2318",
+   "title": "Relating generally to human trafficking",
+   "role": null,
+   "date": "2017-03-16",
+   "url": "http://www.legis.state.wv.us/Bill_Status/Bills_history.cfm?input=2318&year=2017&sessiontype=RS&btype=bill",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-02-22",
+     "motion": "Passed House (Roll No. 10)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-03-16",
+     "motion": "House concurred in Senate amend with amend, passed bill (Roll No. 95)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-HB2318-2017"
+  },
+  {
+   "state": "WV",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HB 2301",
+   "title": "Relating to direct primary care",
+   "role": null,
+   "date": "2017-03-15",
+   "url": "http://www.legis.state.wv.us/Bill_Status/Bills_history.cfm?input=2301&year=2017&sessiontype=RS&btype=bill",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-02-22",
+     "motion": "Passed House (Roll No. 9)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-03-15",
+     "motion": "Passed House (Roll No. 90)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-HB2301-2017"
+  },
+  {
+   "state": "WV",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "SB 231",
+   "title": "Relating to State Board of Education and Medicaid-eligible children",
+   "role": null,
+   "date": "2017-03-15",
+   "url": "http://www.legis.state.wv.us/Bill_Status/Bills_history.cfm?input=231&year=2017&sessiontype=RS&btype=bill",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-02",
+     "motion": "Passed House (Roll No. 39)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-03-15",
+     "motion": "House concurred in Senate amendment and passed bill (Roll No. 92)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-SB231-2017"
+  },
+  {
+   "state": "WV",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HB2979",
+   "title": "Creating a resort license for the sale of alcoholic liquors and nonintoxicating beers",
+   "role": "sponsor",
+   "date": "2017-03-13",
+   "url": "https://legiscan.com/WV/bill/HB2979/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WV-HB2979-2017"
+  },
+  {
+   "state": "WV",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HB 2554",
+   "title": "West Virginia Contractor Licensing Act",
+   "role": null,
+   "date": "2017-03-10",
+   "url": "http://www.legis.state.wv.us/Bill_Status/Bills_history.cfm?input=2554&year=2017&sessiontype=RS&btype=bill",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-10",
+     "motion": "Passed House (Roll No. 78)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-HB2554-2017"
+  },
+  {
+   "state": "WV",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HB 2571",
+   "title": "Developing a resource for use by parents to monitor and track deaf and hard-of-hearing children’s expressive and receptive language acquisition",
+   "role": null,
+   "date": "2017-03-10",
+   "url": "http://www.legis.state.wv.us/Bill_Status/Bills_history.cfm?input=2571&year=2017&sessiontype=RS&btype=bill",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-10",
+     "motion": "Passed House (Roll No. 80)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-HB2571-2017"
+  },
+  {
+   "state": "WV",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HB2913",
+   "title": "Relating to the licensing of advance deposit wagering",
+   "role": "cosponsor",
+   "date": "2017-03-10",
+   "url": "https://legiscan.com/WV/bill/HB2913/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WV-HB2913-2017"
+  },
+  {
+   "state": "WV",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HB2933",
+   "title": "Relating to the consumers sales and service taxes and use taxes",
+   "role": "sponsor",
+   "date": "2017-03-10",
+   "url": "https://legiscan.com/WV/bill/HB2933/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-25",
+     "motion": "Shall the bill be rejected? House Rule 103 (Roll No. 191)",
+     "option": "no",
+     "result": "fail"
+    }
+   ],
+   "key": "WV-HB2933-2017"
+  },
+  {
+   "state": "WV",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HB2934",
+   "title": "Eliminating the tax brackets under the personal income tax and changing the rate of the tax",
+   "role": "cosponsor",
+   "date": "2017-03-10",
+   "url": "https://legiscan.com/WV/bill/HB2934/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WV-HB2934-2017"
+  },
+  {
+   "state": "WV",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HJR23",
+   "title": "Relating to the establishment of a general fund expenditure limit",
+   "role": "cosponsor",
+   "date": "2017-03-10",
+   "url": "https://legiscan.com/WV/bill/HJR23/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WV-HJR23-2017"
+  },
+  {
+   "state": "WV",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HB2791",
+   "title": "Creating the Debt Resolution Services Division",
+   "role": "cosponsor",
+   "date": "2017-03-06",
+   "url": "https://legiscan.com/WV/bill/HB2791/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WV-HB2791-2017"
+  },
+  {
+   "state": "WV",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HCR40",
+   "title": "John Hancock Hall Memorial Bridge",
+   "role": "cosponsor",
+   "date": "2017-03-02",
+   "url": "https://legiscan.com/WV/bill/HCR40/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WV-HCR40-2017"
+  },
+  {
+   "state": "WV",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HB2764",
+   "title": "Allowing the State Building Commission or the Higher Education Policy Commission to request and receive money from the Investment Management Board",
+   "role": "cosponsor",
+   "date": "2017-03-01",
+   "url": "https://legiscan.com/WV/bill/HB2764/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WV-HB2764-2017"
+  },
+  {
+   "state": "WV",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HB2733",
+   "title": "Requiring a detailed explanation of any appropriation designated as “Other assets” in the Governor’s proposed budget expenditures",
+   "role": "sponsor",
+   "date": "2017-02-28",
+   "url": "https://legiscan.com/WV/bill/HB2733/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WV-HB2733-2017"
+  },
+  {
+   "state": "WV",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HB2687",
+   "title": "Providing that military veterans with a one hundred percent service related disability are exempt from property taxation",
+   "role": "cosponsor",
+   "date": "2017-02-23",
+   "url": "https://legiscan.com/WV/bill/HB2687/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WV-HB2687-2017"
+  },
+  {
+   "state": "WV",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HB 2468",
+   "title": "Making it illegal to transport a minor across state lines to obtain an abortion without written consent of both parents",
+   "role": null,
+   "date": "2017-02-22",
+   "url": "http://www.legis.state.wv.us/Bill_Status/Bills_history.cfm?input=2468&year=2017&sessiontype=RS&btype=bill",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-02-22",
+     "motion": "Passed House (Roll No. 11)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-HB2468-2017"
+  },
+  {
+   "state": "WV",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HB2650",
+   "title": "Youth Mental Health Protection Act",
+   "role": "cosponsor",
+   "date": "2017-02-22",
+   "url": "https://legiscan.com/WV/bill/HB2650/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WV-HB2650-2017"
+  },
+  {
+   "state": "WV",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HB2669",
+   "title": "Relating to eligibility to register to vote",
+   "role": "cosponsor",
+   "date": "2017-02-22",
+   "url": "https://legiscan.com/WV/bill/HB2669/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WV-HB2669-2017"
+  },
+  {
+   "state": "WV",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HB2629",
+   "title": "Permitting a corporation to be represented by an officer of that corporation",
+   "role": "cosponsor",
+   "date": "2017-02-21",
+   "url": "https://legiscan.com/WV/bill/HB2629/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WV-HB2629-2017"
+  },
+  {
+   "state": "WV",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HB2529",
+   "title": "Adding sexual orientation to the categories covered by the Human Rights Act",
+   "role": "cosponsor",
+   "date": "2017-02-17",
+   "url": "https://legiscan.com/WV/bill/HB2529/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WV-HB2529-2017"
+  },
+  {
+   "state": "WV",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HJR17",
+   "title": "Amend Supervision of Free Schools Amendment",
+   "role": "cosponsor",
+   "date": "2017-02-16",
+   "url": "https://legiscan.com/WV/bill/HJR17/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WV-HJR17-2017"
+  },
+  {
+   "state": "WV",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HB 2006",
+   "title": "Increasing the penalties for violating the Whistle-blower Law",
+   "role": null,
+   "date": "2017-02-15",
+   "url": "http://www.legis.state.wv.us/Bill_Status/Bills_history.cfm?input=2006&year=2017&sessiontype=RS&btype=bill",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-02-15",
+     "motion": "Passed House (Roll No. 1)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WV-HB2006-2017"
+  },
+  {
+   "state": "WV",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HCR12",
+   "title": "Overdose Awareness Day",
+   "role": "cosponsor",
+   "date": "2017-02-15",
+   "url": "https://legiscan.com/WV/bill/HCR12/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WV-HCR12-2017"
+  },
+  {
+   "state": "WV",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HB2437",
+   "title": "Exempting persons practicing animal husbandry from provisions requiring licensing of veterinarians",
+   "role": "cosponsor",
+   "date": "2017-02-14",
+   "url": "https://legiscan.com/WV/bill/HB2437/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WV-HB2437-2017"
+  },
+  {
+   "state": "WV",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HB2387",
+   "title": "Requiring the State Board of Education to prescribe a comprehensive drug awareness and prevention program",
+   "role": "cosponsor",
+   "date": "2017-02-13",
+   "url": "https://legiscan.com/WV/bill/HB2387/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WV-HB2387-2017"
+  }
+ ]
+}

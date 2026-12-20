@@ -167,9 +167,9 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
   let fill=null;
   if(process.argv.includes('--legiscan')){
     if(!process.env.LEGISCAN_API_KEY){console.log('No LEGISCAN_API_KEY in .dev.vars: run it without --legiscan, or add the key.');process.exit(1);}
-    const {requestSource}=await import('../src/sources.mjs');
+    const {requestSource,withRetry}=await import('../src/sources.mjs');
     // A big state's session dataset (Texas, New York, Tennessee) runs past the usual 40 MB.
-    const get=url=>requestSource(url,process.env,{maxChars:450_000_000,big:true,timeout:300_000});
+    const get=url=>withRetry(()=>requestSource(url,process.env,{maxChars:450_000_000,big:true,timeout:300_000}),{onRetry:(e,n)=>console.log(`  LegiScan connection dropped (${e.cause?.code||e.message}); trying again (${n})…`)});
     const cacheDir=path.join(root,'.local','legiscan'),searches=read('data/question-search.json');delete searches.about;const tests=searchTests(searches);
     // Where and when each served: the legislature's state (the most common on their bills) and stateLegYears in data/config.json.
     const years=Object.fromEntries([...(read('data/config.json').people||[]),...(read('public/members-elect.json').members||[])].filter(p=>p.stateLegYears).map(p=>[p.id,p.stateLegYears]));

@@ -1,0 +1,4361 @@
+{
+ "about": "The state legislature bills this person sponsored or cosponsored, with their votes on them, from Open States and LegiScan as the local refresh collected them, and (with --legiscan, since Dec. 2, 2026) the other bills on the issue questions they voted on (role null), with the votes that decided them. Written by npm run state:export (scripts/export-state-records.mjs); matched to the alignment questions with npm run state:acts.",
+ "person": "rouzer",
+ "name": "David Rouzer",
+ "built": "2026-12-11",
+ "counts": {
+  "bills": 267,
+  "votes": 134
+ },
+ "bills": [
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S229",
+   "title": "Amend Environmental Laws 2012",
+   "role": "sponsor",
+   "date": "2012-08-01",
+   "url": "https://legiscan.com/NC/bill/S229/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-05-04",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S229-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S810",
+   "title": "Regulatory Reform Act of 2012",
+   "role": "sponsor",
+   "date": "2012-07-16",
+   "url": "https://legiscan.com/NC/bill/S810/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S810-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S105",
+   "title": "Increase Penalties/Murder and DWI Deaths",
+   "role": "sponsor",
+   "date": "2012-07-12",
+   "url": "https://legiscan.com/NC/bill/S105/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-03-23",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-05-03",
+     "motion": "Motion 9\\To Concur",
+     "option": "no",
+     "result": "fail"
+    }
+   ],
+   "key": "NC-S105-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S141",
+   "title": "Law Enforcement/Various Other Changes",
+   "role": "sponsor",
+   "date": "2012-07-12",
+   "url": "https://legiscan.com/NC/bill/S141/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-04-20",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S141-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S635",
+   "title": "Minors/Sentencing for 1st Degree Murder",
+   "role": "sponsor",
+   "date": "2012-07-12",
+   "url": "https://legiscan.com/NC/bill/S635/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-06-08",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S635-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S755",
+   "title": "Ed. Employees Ass'n./Equal Access Act",
+   "role": "sponsor",
+   "date": "2012-07-12",
+   "url": "https://legiscan.com/NC/bill/S755/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-06-08",
+     "motion": "Amendment 1",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-06-08",
+     "motion": "Amendment 2",
+     "option": "no",
+     "result": "fail"
+    },
+    {
+     "date": "2011-06-08",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S755-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S820",
+   "title": "Clean Energy and Economic Security Act",
+   "role": "sponsor",
+   "date": "2012-07-02",
+   "url": "https://legiscan.com/NC/bill/S820/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S820-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S959",
+   "title": "Welcome Home Vietnam Veterans Day",
+   "role": "sponsor",
+   "date": "2012-07-02",
+   "url": "https://legiscan.com/NC/bill/S959/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S959-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S828",
+   "title": "Unemployment Insurance Changes",
+   "role": "sponsor",
+   "date": "2012-06-29",
+   "url": "https://legiscan.com/NC/bill/S828/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S828-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S443",
+   "title": "NC Museum of Art/Cemetery Comm. Changes",
+   "role": "sponsor",
+   "date": "2012-06-28",
+   "url": "https://legiscan.com/NC/bill/S443/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-06-08",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S443-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S900",
+   "title": "Surf City Deannexation",
+   "role": "sponsor",
+   "date": "2012-06-28",
+   "url": "https://legiscan.com/NC/bill/S900/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S900-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S960",
+   "title": "Honor Bob Shaw",
+   "role": "sponsor",
+   "date": "2012-06-28",
+   "url": "https://legiscan.com/NC/bill/S960/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S960-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S491",
+   "title": "Continue Local Food Advisory Council",
+   "role": "sponsor",
+   "date": "2012-06-26",
+   "url": "https://legiscan.com/NC/bill/S491/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-06-07",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S491-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S749",
+   "title": "Various Motor Vehicle Law Changes",
+   "role": "sponsor",
+   "date": "2012-06-26",
+   "url": "https://legiscan.com/NC/bill/S749/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-05-11",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S749-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S826",
+   "title": "Revenue Laws Tech., Clarifying, & Admin Chngs",
+   "role": "sponsor",
+   "date": "2012-06-26",
+   "url": "https://legiscan.com/NC/bill/S826/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S826-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S890",
+   "title": "Transportation Reform/Codify Executive Order",
+   "role": "sponsor",
+   "date": "2012-06-26",
+   "url": "https://legiscan.com/NC/bill/S890/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S890-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S895",
+   "title": "DOT Division of Motor Vehicles Leg. Requests.-AB",
+   "role": "sponsor",
+   "date": "2012-06-26",
+   "url": "https://legiscan.com/NC/bill/S895/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S895-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S958",
+   "title": "Honor Jim Forrester",
+   "role": "sponsor",
+   "date": "2012-06-26",
+   "url": "https://legiscan.com/NC/bill/S958/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S958-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S824",
+   "title": "Expedited Rule Making for Forced Combination",
+   "role": "sponsor",
+   "date": "2012-06-20",
+   "url": "https://legiscan.com/NC/bill/S824/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S824-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S889",
+   "title": "RPO Area Definition",
+   "role": "sponsor",
+   "date": "2012-06-20",
+   "url": "https://legiscan.com/NC/bill/S889/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S889-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S612",
+   "title": "State Leased Space/PED Study",
+   "role": "sponsor",
+   "date": "2012-06-07",
+   "url": "https://legiscan.com/NC/bill/S612/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S612-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S888",
+   "title": "Ethics Requirements for MPOs/RPOs",
+   "role": "sponsor",
+   "date": "2012-06-07",
+   "url": "https://legiscan.com/NC/bill/S888/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S888-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S795",
+   "title": "Excellent Public Schools Act",
+   "role": "sponsor",
+   "date": "2012-06-04",
+   "url": "https://legiscan.com/NC/bill/S795/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S795-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S886",
+   "title": "Strengthen Bd. of Trans. Ethics Policy",
+   "role": "sponsor",
+   "date": "2012-06-04",
+   "url": "https://legiscan.com/NC/bill/S886/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S886-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S891",
+   "title": "Update Ch. 136 with Term \"Chief Engineer.\"-AB",
+   "role": "sponsor",
+   "date": "2012-06-04",
+   "url": "https://legiscan.com/NC/bill/S891/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S891-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S892",
+   "title": "Require DOT Strategic Prioritization Process",
+   "role": "sponsor",
+   "date": "2012-06-04",
+   "url": "https://legiscan.com/NC/bill/S892/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S892-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S893",
+   "title": "Privacy of Turnpike Authority Toll Data.-AB",
+   "role": "sponsor",
+   "date": "2012-06-04",
+   "url": "https://legiscan.com/NC/bill/S893/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S893-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S902",
+   "title": "DOT to Study Tolls on Interstate 95",
+   "role": "sponsor",
+   "date": "2012-05-25",
+   "url": "https://legiscan.com/NC/bill/S902/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S902-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S882",
+   "title": "Honor Veterans",
+   "role": "sponsor",
+   "date": "2012-05-23",
+   "url": "https://legiscan.com/NC/bill/S882/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S882-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S887",
+   "title": "Strengthen Bd. of Trans. Ethics Policy",
+   "role": "sponsor",
+   "date": "2012-05-23",
+   "url": "https://legiscan.com/NC/bill/S887/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S887-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S860",
+   "title": "Sales of Motor Vehicles/Units of Government",
+   "role": "sponsor",
+   "date": "2012-05-22",
+   "url": "https://legiscan.com/NC/bill/S860/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S860-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S851",
+   "title": "Boards & Commissions Efficiency Act of 2012",
+   "role": "sponsor",
+   "date": "2012-05-21",
+   "url": "https://legiscan.com/NC/bill/S851/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S851-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S809",
+   "title": "Environmental Technical Corrections 2012",
+   "role": "sponsor",
+   "date": "2012-05-17",
+   "url": "https://legiscan.com/NC/bill/S809/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S809-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S811",
+   "title": "ENR Reports Consolidation",
+   "role": "sponsor",
+   "date": "2012-05-17",
+   "url": "https://legiscan.com/NC/bill/S811/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S811-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S812",
+   "title": "Protect DENR from Co-Applicant Liability",
+   "role": "sponsor",
+   "date": "2012-05-17",
+   "url": "https://legiscan.com/NC/bill/S812/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S812-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S819",
+   "title": "Urge Congress Adopt Domestic Energy Policy",
+   "role": "sponsor",
+   "date": "2012-05-17",
+   "url": "https://legiscan.com/NC/bill/S819/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S819-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S825",
+   "title": "Appraisal Mgmt Co Reported to Dept of Revenue",
+   "role": "sponsor",
+   "date": "2012-05-17",
+   "url": "https://legiscan.com/NC/bill/S825/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S825-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S827",
+   "title": "Extend Tax Provisions",
+   "role": "sponsor",
+   "date": "2012-05-17",
+   "url": "https://legiscan.com/NC/bill/S827/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S827-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S9",
+   "title": "No Discriminatory Purpose in Death Penalty",
+   "role": "sponsor",
+   "date": "2011-12-14",
+   "url": "https://legiscan.com/NC/bill/S9/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-02-10",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S9-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "H 854",
+   "title": "Abortion-Woman's Right to Know Act",
+   "role": null,
+   "date": "2011-07-28",
+   "url": "http://www.ncga.state.nc.us/gascripts/BillLookUp/BillLookUp.pl?Session=2011&BillID=H854&votesToView=all",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-07-28",
+     "motion": "Motion 11\\OVERRIDE VETO",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-H854-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S532",
+   "title": "ESC/Jobs Reform",
+   "role": "sponsor",
+   "date": "2011-07-26",
+   "url": "https://legiscan.com/NC/bill/S532/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-06-02",
+     "motion": "Amendment 1",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-06-02",
+     "motion": "Amendment 2\\Motion 1\\To Table",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-06-02",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-06-16",
+     "motion": "Motion 9\\To Concur",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-07-13",
+     "motion": "Motion 11\\OVERRIDE VETO",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S532-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S33",
+   "title": "Medical Liability Reforms",
+   "role": "sponsor",
+   "date": "2011-07-25",
+   "url": "https://legiscan.com/NC/bill/S33/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-03-02",
+     "motion": "Amendment 1",
+     "option": "no",
+     "result": "fail"
+    },
+    {
+     "date": "2011-03-02",
+     "motion": "Amendment 2",
+     "option": "no",
+     "result": "fail"
+    },
+    {
+     "date": "2011-03-02",
+     "motion": "Amendment 3",
+     "option": "no",
+     "result": "pass"
+    },
+    {
+     "date": "2011-03-02",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-04-26",
+     "motion": "Motion 9\\To Concur",
+     "option": "no",
+     "result": "fail"
+    },
+    {
+     "date": "2011-06-09",
+     "motion": "Conference Rpt\\Motion 8\\To Adopt",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-07-13",
+     "motion": "Motion 11\\OVERRIDE VETO",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S33-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S781",
+   "title": "Regulatory Reform Act of 2011",
+   "role": "sponsor",
+   "date": "2011-07-25",
+   "url": "https://legiscan.com/NC/bill/S781/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S781-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S 496",
+   "title": "Medicaid and Health Choice Provider Req",
+   "role": null,
+   "date": "2011-07-13",
+   "url": "http://www.ncga.state.nc.us/gascripts/BillLookUp/BillLookUp.pl?Session=2011&BillID=S496&votesToView=all",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-06-16",
+     "motion": "Motion 9\\To Concur",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-07-13",
+     "motion": "Motion 11\\OVERRIDE VETO",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S496-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S709",
+   "title": "Energy Jobs Act",
+   "role": "sponsor",
+   "date": "2011-06-30",
+   "url": "https://legiscan.com/NC/bill/S709/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-05-10",
+     "motion": "Amendment 1",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-05-10",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-06-15",
+     "motion": "Motion 9\\To Concur",
+     "option": "no",
+     "result": "fail"
+    },
+    {
+     "date": "2011-06-16",
+     "motion": "Conference Rpt\\Motion 8\\To Adopt",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-07-13",
+     "motion": "Motion 11\\OVERRIDE VETO",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S709-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S110",
+   "title": "Permit Terminal Groins",
+   "role": "sponsor",
+   "date": "2011-06-28",
+   "url": "https://legiscan.com/NC/bill/S110/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-03-10",
+     "motion": "SECOND READING",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-03-14",
+     "motion": "Amendment 1",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-03-14",
+     "motion": "Third Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-04-28",
+     "motion": "Motion 9\\To Concur",
+     "option": "no",
+     "result": "fail"
+    },
+    {
+     "date": "2011-06-14",
+     "motion": "Conference Rpt\\Motion 8\\To Adopt",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S110-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S144",
+   "title": "Cash Converters Must Keep Purchase Records",
+   "role": "sponsor",
+   "date": "2011-06-27",
+   "url": "https://legiscan.com/NC/bill/S144/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-05-02",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-06-16",
+     "motion": "Motion 9\\To Concur",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S144-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S425",
+   "title": "Ecosystem Enhancement Program Changes",
+   "role": "sponsor",
+   "date": "2011-06-27",
+   "url": "https://legiscan.com/NC/bill/S425/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-06-08",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-06-16",
+     "motion": "Motion 9\\To Concur",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S425-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S474",
+   "title": "Photo ID for Certain Controlled Substances",
+   "role": "sponsor",
+   "date": "2011-06-27",
+   "url": "https://legiscan.com/NC/bill/S474/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-04-20",
+     "motion": "Amendment 1",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-04-20",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-06-16",
+     "motion": "Motion 9\\To Concur",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S474-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S602",
+   "title": "Domestic Fowl Stray/Commercial Poultry Lands",
+   "role": "sponsor",
+   "date": "2011-06-27",
+   "url": "https://legiscan.com/NC/bill/S602/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-05-18",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S602-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S609",
+   "title": "Facilitate Locum Tenens Physicians",
+   "role": "sponsor",
+   "date": "2011-06-27",
+   "url": "https://legiscan.com/NC/bill/S609/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-06-07",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-06-17",
+     "motion": "House Amd 1,2\\Motion 9\\To Concur",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S609-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S636",
+   "title": "Modify Graduated Licensing Requirements",
+   "role": "sponsor",
+   "date": "2011-06-27",
+   "url": "https://legiscan.com/NC/bill/S636/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-06-08",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-06-17",
+     "motion": "House Amd 1,2\\Motion 9\\To Concur",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S636-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S644",
+   "title": "DSS Adoption Assistance Agreements Binding",
+   "role": "sponsor",
+   "date": "2011-06-27",
+   "url": "https://legiscan.com/NC/bill/S644/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-05-16",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-06-16",
+     "motion": "Motion 9\\To Concur",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S644-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S726",
+   "title": "Multiple Birth Sibling Classroom Placement",
+   "role": "sponsor",
+   "date": "2011-06-27",
+   "url": "https://legiscan.com/NC/bill/S726/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-06-07",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-06-16",
+     "motion": "Motion 9\\To Concur",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S726-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S214",
+   "title": "Transportation Map Corridors/Condemnation",
+   "role": "sponsor",
+   "date": "2011-06-23",
+   "url": "https://legiscan.com/NC/bill/S214/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-06-08",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S214-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S309",
+   "title": "Conservation Easements Stewardship Funds",
+   "role": "sponsor",
+   "date": "2011-06-23",
+   "url": "https://legiscan.com/NC/bill/S309/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-06-07",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S309-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S378",
+   "title": "Energy Crops for Biofuels Feedstocks",
+   "role": "sponsor",
+   "date": "2011-06-23",
+   "url": "https://legiscan.com/NC/bill/S378/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-04-06",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S378-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S394",
+   "title": "Clarify Process/Reportable Offenses in Sch",
+   "role": "sponsor",
+   "date": "2011-06-23",
+   "url": "https://legiscan.com/NC/bill/S394/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-04-13",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S394-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S484",
+   "title": "REPS Credits at Cleanfields Parks",
+   "role": "sponsor",
+   "date": "2011-06-23",
+   "url": "https://legiscan.com/NC/bill/S484/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-05-24",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S484-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S493",
+   "title": "Codify NC Century Farms Program in DACS",
+   "role": "sponsor",
+   "date": "2011-06-23",
+   "url": "https://legiscan.com/NC/bill/S493/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-04-27",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S493-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S499",
+   "title": "Clarify Ag Development/Preservation in DACS",
+   "role": "sponsor",
+   "date": "2011-06-23",
+   "url": "https://legiscan.com/NC/bill/S499/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-06-02",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S499-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S603",
+   "title": "Pesticide Registration Paper Reduction",
+   "role": "sponsor",
+   "date": "2011-06-23",
+   "url": "https://legiscan.com/NC/bill/S603/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-06-07",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-06-07",
+     "motion": "Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S603-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S676",
+   "title": "Clarify Water & Well Rights/Private Property",
+   "role": "sponsor",
+   "date": "2011-06-23",
+   "url": "https://legiscan.com/NC/bill/S676/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-05-04",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-05-12",
+     "motion": "Amendment 1",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-05-12",
+     "motion": "Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S676-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S 600",
+   "title": "Out-of-State Law Enforcement/Special Events",
+   "role": null,
+   "date": "2011-06-17",
+   "url": "http://www.ncga.state.nc.us/gascripts/BillLookUp/BillLookUp.pl?Session=2011&BillID=S600&votesToView=all",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-06-17",
+     "motion": "Motion 9\\To Concur",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S600-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S 762",
+   "title": "Assault on Law Enforcement & EM Worker/Felony",
+   "role": null,
+   "date": "2011-06-17",
+   "url": "http://www.ncga.state.nc.us/gascripts/BillLookUp/BillLookUp.pl?Session=2011&BillID=S762&votesToView=all",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-06-08",
+     "motion": "Third Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-06-17",
+     "motion": "Motion 9\\To Concur",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S762-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S8",
+   "title": "No Cap on Number of Charter Schools",
+   "role": "sponsor",
+   "date": "2011-06-17",
+   "url": "https://legiscan.com/NC/bill/S8/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-02-23",
+     "motion": "Amendment 1",
+     "option": "no",
+     "result": "fail"
+    },
+    {
+     "date": "2011-02-23",
+     "motion": "Amendment 2",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-02-23",
+     "motion": "Amendment 3",
+     "option": "no",
+     "result": "fail"
+    },
+    {
+     "date": "2011-02-23",
+     "motion": "Amendment 4",
+     "option": "no",
+     "result": "fail"
+    },
+    {
+     "date": "2011-02-23",
+     "motion": "Amendment 5",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-02-23",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-02-24",
+     "motion": "Third Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-04-14",
+     "motion": "Motion 9\\To Concur",
+     "option": "no",
+     "result": "fail"
+    },
+    {
+     "date": "2011-06-09",
+     "motion": "Conference Rpt\\Motion 8\\To Adopt",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S8-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S47",
+   "title": "Restore Partisan Judicial Elections",
+   "role": "sponsor",
+   "date": "2011-06-16",
+   "url": "https://legiscan.com/NC/bill/S47/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-06-08",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S47-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S 498",
+   "title": "Modify Law Re: Corporal Punishment",
+   "role": null,
+   "date": "2011-06-16",
+   "url": "http://www.ncga.state.nc.us/gascripts/BillLookUp/BillLookUp.pl?Session=2011&BillID=S498&votesToView=all",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-06-16",
+     "motion": "Motion 9\\To Concur",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S498-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "H 744",
+   "title": "Safe Students Act",
+   "role": null,
+   "date": "2011-06-15",
+   "url": "http://www.ncga.state.nc.us/gascripts/BillLookUp/BillLookUp.pl?Session=2011&BillID=H744&votesToView=all",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-06-15",
+     "motion": "Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-H744-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S565",
+   "title": "Observe July as Watermelon Month",
+   "role": "sponsor",
+   "date": "2011-06-14",
+   "url": "https://legiscan.com/NC/bill/S565/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-06-14",
+     "motion": "Motion 8\\To Adopt",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S565-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S501",
+   "title": "Swine House Renovations/Site Limits",
+   "role": "sponsor",
+   "date": "2011-06-13",
+   "url": "https://legiscan.com/NC/bill/S501/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-04-27",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-06-02",
+     "motion": "Motion 9\\To Concur",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S501-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S 597",
+   "title": "Behavioral Health Services for Military",
+   "role": null,
+   "date": "2011-06-09",
+   "url": "http://www.ncga.state.nc.us/gascripts/BillLookUp/BillLookUp.pl?Session=2011&BillID=S597&votesToView=all",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-06-09",
+     "motion": "Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S597-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S447",
+   "title": "Rewrite Landscape Contractor Laws",
+   "role": "sponsor",
+   "date": "2011-06-08",
+   "url": "https://legiscan.com/NC/bill/S447/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-06-08",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S447-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S675",
+   "title": "Require Community Service/Work First Program",
+   "role": "sponsor",
+   "date": "2011-06-08",
+   "url": "https://legiscan.com/NC/bill/S675/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-06-08",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-06-08",
+     "motion": "Amendment 1",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-06-08",
+     "motion": "Amendment 2",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-06-08",
+     "motion": "Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S675-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S779",
+   "title": "Honor Veterans",
+   "role": "sponsor",
+   "date": "2011-05-25",
+   "url": "https://legiscan.com/NC/bill/S779/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-05-25",
+     "motion": "Motion 8\\To Adopt",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S779-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S 245",
+   "title": "Medicaid Billing by Local Health Departments",
+   "role": null,
+   "date": "2011-05-23",
+   "url": "http://www.ncga.state.nc.us/gascripts/BillLookUp/BillLookUp.pl?Session=2011&BillID=S245&votesToView=all",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-05-23",
+     "motion": "Motion 9\\To Concur",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S245-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S 316",
+   "title": "Add'l Section 1915 Medicaid Waiver Sites",
+   "role": null,
+   "date": "2011-05-23",
+   "url": "http://www.ncga.state.nc.us/gascripts/BillLookUp/BillLookUp.pl?Session=2011&BillID=S316&votesToView=all",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-04-07",
+     "motion": "Third Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-05-23",
+     "motion": "House Amd 1\\Motion 9\\To Concur",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S316-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "H 280",
+   "title": "County Law Enforcement Service District",
+   "role": null,
+   "date": "2011-05-19",
+   "url": "http://www.ncga.state.nc.us/gascripts/BillLookUp/BillLookUp.pl?Session=2011&BillID=H280&votesToView=all",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-05-19",
+     "motion": "Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-H280-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S212",
+   "title": "Cemeteries/Survey Stamp",
+   "role": "sponsor",
+   "date": "2011-05-12",
+   "url": "https://legiscan.com/NC/bill/S212/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-03-16",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S212-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S 19",
+   "title": "Union Fire Fee Sunset Repealed",
+   "role": null,
+   "date": "2011-05-11",
+   "url": "http://www.ncga.state.nc.us/gascripts/BillLookUp/BillLookUp.pl?Session=2011&BillID=S19&votesToView=all",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-05-11",
+     "motion": "Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S19-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S663",
+   "title": "Study Child Support Guidelines",
+   "role": "sponsor",
+   "date": "2011-04-19",
+   "url": "https://legiscan.com/NC/bill/S663/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S663-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S664",
+   "title": "Law Enforcement Officer Fairness Act",
+   "role": "sponsor",
+   "date": "2011-04-19",
+   "url": "https://legiscan.com/NC/bill/S664/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S664-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S672",
+   "title": "Study/Radiologist Assistant Licensure",
+   "role": "sponsor",
+   "date": "2011-04-19",
+   "url": "https://legiscan.com/NC/bill/S672/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S672-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S674",
+   "title": "Civil Justice System Reforms",
+   "role": "sponsor",
+   "date": "2011-04-19",
+   "url": "https://legiscan.com/NC/bill/S674/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S674-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S677",
+   "title": "NC Conservation Trust Fund Commission",
+   "role": "sponsor",
+   "date": "2011-04-19",
+   "url": "https://legiscan.com/NC/bill/S677/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S677-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S678",
+   "title": "Automotive Glass Repair/Ins. Coverage",
+   "role": "sponsor",
+   "date": "2011-04-19",
+   "url": "https://legiscan.com/NC/bill/S678/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S678-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S680",
+   "title": "Constitutional Convention/Hydrocarbons",
+   "role": "sponsor",
+   "date": "2011-04-19",
+   "url": "https://legiscan.com/NC/bill/S680/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S680-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S681",
+   "title": "Require Quid Pro Quo for Agency Rule Making",
+   "role": "sponsor",
+   "date": "2011-04-19",
+   "url": "https://legiscan.com/NC/bill/S681/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S681-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S688",
+   "title": "Recognize Billy Graham as Native Son",
+   "role": "sponsor",
+   "date": "2011-04-19",
+   "url": "https://legiscan.com/NC/bill/S688/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S688-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S725",
+   "title": "Campaign Finance Reform",
+   "role": "sponsor",
+   "date": "2011-04-19",
+   "url": "https://legiscan.com/NC/bill/S725/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S725-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S736",
+   "title": "No State Funds for Abortions",
+   "role": "sponsor",
+   "date": "2011-04-19",
+   "url": "https://legiscan.com/NC/bill/S736/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S736-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S747",
+   "title": "Offshore Wind Jobs and Economic Development",
+   "role": "sponsor",
+   "date": "2011-04-19",
+   "url": "https://legiscan.com/NC/bill/S747/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S747-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S751",
+   "title": "Statutory Cap for Motor Fuel Excise Tax Rate",
+   "role": "sponsor",
+   "date": "2011-04-19",
+   "url": "https://legiscan.com/NC/bill/S751/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S751-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S767",
+   "title": "Public Contracts/Multiple Award",
+   "role": "sponsor",
+   "date": "2011-04-19",
+   "url": "https://legiscan.com/NC/bill/S767/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S767-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S634",
+   "title": "Constitutional Conv./Repeal Federal Law/Regs",
+   "role": "sponsor",
+   "date": "2011-04-18",
+   "url": "https://legiscan.com/NC/bill/S634/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S634-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S637",
+   "title": "Constitutional Conv./Laws Apply to Congress",
+   "role": "sponsor",
+   "date": "2011-04-18",
+   "url": "https://legiscan.com/NC/bill/S637/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S637-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S638",
+   "title": "Agricultural Water Resources Assistance",
+   "role": "sponsor",
+   "date": "2011-04-18",
+   "url": "https://legiscan.com/NC/bill/S638/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S638-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S643",
+   "title": "Temporary Child Custody Orders",
+   "role": "sponsor",
+   "date": "2011-04-18",
+   "url": "https://legiscan.com/NC/bill/S643/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S643-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S605",
+   "title": "\"Don't Tread on Me\" Special Plate",
+   "role": "sponsor",
+   "date": "2011-04-14",
+   "url": "https://legiscan.com/NC/bill/S605/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S605-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S610",
+   "title": "Constitutional Convention/Balanced Budget",
+   "role": "sponsor",
+   "date": "2011-04-14",
+   "url": "https://legiscan.com/NC/bill/S610/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S610-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S611",
+   "title": "Propane Gas Tax Equalization Act",
+   "role": "sponsor",
+   "date": "2011-04-14",
+   "url": "https://legiscan.com/NC/bill/S611/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S611-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S614",
+   "title": "Agriculture Research Stations' Evaluation",
+   "role": "sponsor",
+   "date": "2011-04-14",
+   "url": "https://legiscan.com/NC/bill/S614/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S614-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S622",
+   "title": "Limit ETJ",
+   "role": "sponsor",
+   "date": "2011-04-14",
+   "url": "https://legiscan.com/NC/bill/S622/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S622-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S587",
+   "title": "Study ElectriCities Relief",
+   "role": "sponsor",
+   "date": "2011-04-13",
+   "url": "https://legiscan.com/NC/bill/S587/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S587-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S595",
+   "title": "Voter Identification at Polls",
+   "role": "sponsor",
+   "date": "2011-04-13",
+   "url": "https://legiscan.com/NC/bill/S595/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S595-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S596",
+   "title": "Statewide Public Defender Offices",
+   "role": "sponsor",
+   "date": "2011-04-13",
+   "url": "https://legiscan.com/NC/bill/S596/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S596-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S598",
+   "title": "EIS to Consider Adverse Impacts on Farms",
+   "role": "sponsor",
+   "date": "2011-04-13",
+   "url": "https://legiscan.com/NC/bill/S598/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S598-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S599",
+   "title": "Rendering Act Amendments",
+   "role": "sponsor",
+   "date": "2011-04-13",
+   "url": "https://legiscan.com/NC/bill/S599/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-06-09",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S599-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S368",
+   "title": "Modify Public Swimming Pool Requirements",
+   "role": "sponsor",
+   "date": "2011-04-12",
+   "url": "https://legiscan.com/NC/bill/S368/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-03-23",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-04-05",
+     "motion": "Motion 9\\To Concur",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S368-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S561",
+   "title": "Sedimentation Civil Penalty Cap & Remissions",
+   "role": "sponsor",
+   "date": "2011-04-11",
+   "url": "https://legiscan.com/NC/bill/S561/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-06-09",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S561-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S566",
+   "title": "First in Turf Special Plate",
+   "role": "sponsor",
+   "date": "2011-04-11",
+   "url": "https://legiscan.com/NC/bill/S566/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S566-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S541",
+   "title": "OSHA/Define Agricultural Operation",
+   "role": "sponsor",
+   "date": "2011-04-07",
+   "url": "https://legiscan.com/NC/bill/S541/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S541-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S542",
+   "title": "Community Colleges/E-Procurement Exemption",
+   "role": "sponsor",
+   "date": "2011-04-07",
+   "url": "https://legiscan.com/NC/bill/S542/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S542-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S524",
+   "title": "Strengthening Residential Placement",
+   "role": "sponsor",
+   "date": "2011-04-06",
+   "url": "https://legiscan.com/NC/bill/S524/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S524-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S530",
+   "title": "Prohibit Involuntary Annexation of Farms",
+   "role": "sponsor",
+   "date": "2011-04-06",
+   "url": "https://legiscan.com/NC/bill/S530/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-04-28",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S530-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S531",
+   "title": "Grandparents' Visitation Rights",
+   "role": "sponsor",
+   "date": "2011-04-06",
+   "url": "https://legiscan.com/NC/bill/S531/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S531-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S20",
+   "title": "Amend Law Regulating Proprietary Schools",
+   "role": "sponsor",
+   "date": "2011-03-31",
+   "url": "https://legiscan.com/NC/bill/S20/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-02-24",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S20-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S 295",
+   "title": "Marshville Charter Consolidation",
+   "role": null,
+   "date": "2011-03-31",
+   "url": "http://www.ncga.state.nc.us/gascripts/BillLookUp/BillLookUp.pl?Session=2011&BillID=S295&votesToView=all",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-03-31",
+     "motion": "Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S295-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S482",
+   "title": "ALJ Final Decison Authority",
+   "role": "sponsor",
+   "date": "2011-03-31",
+   "url": "https://legiscan.com/NC/bill/S482/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S482-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S485",
+   "title": "Farmland Preservation Special Plate",
+   "role": "sponsor",
+   "date": "2011-03-31",
+   "url": "https://legiscan.com/NC/bill/S485/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S485-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S489",
+   "title": "Effectiveness of Job Creation Programs",
+   "role": "sponsor",
+   "date": "2011-03-31",
+   "url": "https://legiscan.com/NC/bill/S489/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-05-17",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S489-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S490",
+   "title": "Automobile Insurance Regulatory Modernization",
+   "role": "sponsor",
+   "date": "2011-03-31",
+   "url": "https://legiscan.com/NC/bill/S490/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S490-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S492",
+   "title": "Protect Landowner Water Rights",
+   "role": "sponsor",
+   "date": "2011-03-31",
+   "url": "https://legiscan.com/NC/bill/S492/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-06-08",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S492-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S494",
+   "title": "Gas Tax Refund for Emergency Communicators",
+   "role": "sponsor",
+   "date": "2011-03-31",
+   "url": "https://legiscan.com/NC/bill/S494/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S494-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S461",
+   "title": "Amend Weight Limits for Farm Products",
+   "role": "sponsor",
+   "date": "2011-03-30",
+   "url": "https://legiscan.com/NC/bill/S461/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-04-21",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S461-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S470",
+   "title": "Modify Comm. College Construction Process",
+   "role": "sponsor",
+   "date": "2011-03-30",
+   "url": "https://legiscan.com/NC/bill/S470/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S470-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S476",
+   "title": "New Home Purchase Stimulus",
+   "role": "sponsor",
+   "date": "2011-03-30",
+   "url": "https://legiscan.com/NC/bill/S476/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S476-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S446",
+   "title": "Comm. Coll. Tuition for Members of Military",
+   "role": "sponsor",
+   "date": "2011-03-29",
+   "url": "https://legiscan.com/NC/bill/S446/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-06-06",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S446-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S456",
+   "title": "Candidate List Party or Unaffiliated Status",
+   "role": "sponsor",
+   "date": "2011-03-29",
+   "url": "https://legiscan.com/NC/bill/S456/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-06-08",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S456-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S441",
+   "title": "Amend Weight Requirements-Certain Vehicles",
+   "role": "sponsor",
+   "date": "2011-03-28",
+   "url": "https://legiscan.com/NC/bill/S441/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S441-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S109",
+   "title": "Spending Cuts for the Current Fiscal Year",
+   "role": "sponsor",
+   "date": "2011-03-25",
+   "url": "https://legiscan.com/NC/bill/S109/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-03-01",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-03-02",
+     "motion": "Amendment 1",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-03-02",
+     "motion": "Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S109-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S22",
+   "title": "APA Rules: Limit Additional Costs",
+   "role": "sponsor",
+   "date": "2011-03-25",
+   "url": "https://legiscan.com/NC/bill/S22/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-02-09",
+     "motion": "Amendment 1",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-02-09",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-03-15",
+     "motion": "Motion 9\\To Concur",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S22-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S32",
+   "title": "Hospital Medicaid Assessment/Payment Program",
+   "role": "sponsor",
+   "date": "2011-03-25",
+   "url": "https://legiscan.com/NC/bill/S32/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-02-24",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-02-28",
+     "motion": "Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S32-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S7",
+   "title": "Add Controlled Substances",
+   "role": "sponsor",
+   "date": "2011-03-25",
+   "url": "https://legiscan.com/NC/bill/S7/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-02-10",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-03-15",
+     "motion": "Motion 9\\To Concur",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S7-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S423",
+   "title": "Educ. Oversight Comm. Study of Teacher Tenure",
+   "role": "sponsor",
+   "date": "2011-03-24",
+   "url": "https://legiscan.com/NC/bill/S423/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-04-07",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S423-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S428",
+   "title": "Selective Vegetation Amendments/W&S Study",
+   "role": "sponsor",
+   "date": "2011-03-24",
+   "url": "https://legiscan.com/NC/bill/S428/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-05-11",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S428-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S429",
+   "title": "Hunting Protection Act",
+   "role": "sponsor",
+   "date": "2011-03-24",
+   "url": "https://legiscan.com/NC/bill/S429/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S429-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S412",
+   "title": "Public Meetings/Records Law Violations",
+   "role": "sponsor",
+   "date": "2011-03-23",
+   "url": "https://legiscan.com/NC/bill/S412/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S412-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S383",
+   "title": "TANF Block Grant Funds/Boys & Girls Club",
+   "role": "sponsor",
+   "date": "2011-03-21",
+   "url": "https://legiscan.com/NC/bill/S383/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S383-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S388",
+   "title": "Transfer Forestry & Forestry Council to DACS",
+   "role": "sponsor",
+   "date": "2011-03-21",
+   "url": "https://legiscan.com/NC/bill/S388/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S388-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S389",
+   "title": "Transfer Child Nutrition Program to DACS",
+   "role": "sponsor",
+   "date": "2011-03-21",
+   "url": "https://legiscan.com/NC/bill/S389/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S389-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S380",
+   "title": "ETJ/Definition of Bona Fide Farm Purposes",
+   "role": "sponsor",
+   "date": "2011-03-17",
+   "url": "https://legiscan.com/NC/bill/S380/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-05-03",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-05-10",
+     "motion": "Amendment 1",
+     "option": "no",
+     "result": "fail"
+    },
+    {
+     "date": "2011-05-10",
+     "motion": "Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S380-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S353",
+   "title": "Unborn Victims of Violence Act",
+   "role": "sponsor",
+   "date": "2011-03-16",
+   "url": "https://legiscan.com/NC/bill/S353/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S353-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S352",
+   "title": "Restore Confidence in Government",
+   "role": "sponsor",
+   "date": "2011-03-15",
+   "url": "https://legiscan.com/NC/bill/S352/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S352-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S 13",
+   "title": "Balanced Budget Act of 2011",
+   "role": null,
+   "date": "2011-03-09",
+   "url": "http://www.ncga.state.nc.us/gascripts/BillLookUp/BillLookUp.pl?Session=2011&BillID=S13&votesToView=all",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-02-07",
+     "motion": "Third Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-03-09",
+     "motion": "Motion 11\\Override Veto",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S13-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S303",
+   "title": "Real ID Compliance/Limited Duration Licenses",
+   "role": "sponsor",
+   "date": "2011-03-09",
+   "url": "https://legiscan.com/NC/bill/S303/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-06-08",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S303-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S308",
+   "title": "State Regulation of Greenhouse Gas Emissions",
+   "role": "sponsor",
+   "date": "2011-03-09",
+   "url": "https://legiscan.com/NC/bill/S308/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-03-16",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S308-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S314",
+   "title": "Goldsboro Deannexation",
+   "role": "sponsor",
+   "date": "2011-03-09",
+   "url": "https://legiscan.com/NC/bill/S314/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S314-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S97",
+   "title": "Clarify Refunds of Tax Overpayments",
+   "role": "sponsor",
+   "date": "2011-03-09",
+   "url": "https://legiscan.com/NC/bill/S97/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-02-24",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S97-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S232",
+   "title": "Delineate Coastal Wetlands Riparian Buffers",
+   "role": "sponsor",
+   "date": "2011-03-07",
+   "url": "https://legiscan.com/NC/bill/S232/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S232-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S233",
+   "title": "Expand Charitable Property Tax Exemption",
+   "role": "sponsor",
+   "date": "2011-03-07",
+   "url": "https://legiscan.com/NC/bill/S233/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S233-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S234",
+   "title": "12th Senatorial District Local Act",
+   "role": "sponsor",
+   "date": "2011-03-07",
+   "url": "https://legiscan.com/NC/bill/S234/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S234-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S235",
+   "title": "Suspend Motor Fuel Excise Tax With an Offset",
+   "role": "sponsor",
+   "date": "2011-03-07",
+   "url": "https://legiscan.com/NC/bill/S235/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S235-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S211",
+   "title": "Exempt Pallets for Ag Use From Sales Tax",
+   "role": "sponsor",
+   "date": "2011-03-03",
+   "url": "https://legiscan.com/NC/bill/S211/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S211-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S213",
+   "title": "Waccamaw River/Isolated River Basin",
+   "role": "sponsor",
+   "date": "2011-03-03",
+   "url": "https://legiscan.com/NC/bill/S213/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S213-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S226",
+   "title": "Repeal Land Transfer Tax",
+   "role": "sponsor",
+   "date": "2011-03-03",
+   "url": "https://legiscan.com/NC/bill/S226/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S226-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S184",
+   "title": "Building Code/School Animal Husbandry Bldgs",
+   "role": "sponsor",
+   "date": "2011-03-02",
+   "url": "https://legiscan.com/NC/bill/S184/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S184-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S158",
+   "title": "PED to Study Motor Fleet Management",
+   "role": "sponsor",
+   "date": "2011-03-01",
+   "url": "https://legiscan.com/NC/bill/S158/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S158-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S114",
+   "title": "No Standardized Testing Unless Req'd by Feds",
+   "role": "sponsor",
+   "date": "2011-02-23",
+   "url": "https://legiscan.com/NC/bill/S114/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S114-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S121",
+   "title": "Eligibility Requirements/Public Assistance",
+   "role": "sponsor",
+   "date": "2011-02-23",
+   "url": "https://legiscan.com/NC/bill/S121/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S121-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S106",
+   "title": "Defense of Marriage",
+   "role": "sponsor",
+   "date": "2011-02-22",
+   "url": "https://legiscan.com/NC/bill/S106/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S106-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S108",
+   "title": "Civil Litigation Costs Reform Act of 2011",
+   "role": "sponsor",
+   "date": "2011-02-22",
+   "url": "https://legiscan.com/NC/bill/S108/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S108-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S17",
+   "title": "Joint Regulatory Reform Committee",
+   "role": "sponsor",
+   "date": "2011-02-22",
+   "url": "https://legiscan.com/NC/bill/S17/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-02-08",
+     "motion": "Amendment 1",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-02-08",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S17-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S85",
+   "title": "Veterans Park Dedication",
+   "role": "sponsor",
+   "date": "2011-02-21",
+   "url": "https://legiscan.com/NC/bill/S85/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-02-21",
+     "motion": "Motion 7\\To Adopt",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S85-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S86",
+   "title": "Laura's Law",
+   "role": "sponsor",
+   "date": "2011-02-17",
+   "url": "https://legiscan.com/NC/bill/S86/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S86-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S87",
+   "title": "Level Playing Field/Local Gov't Competition",
+   "role": "sponsor",
+   "date": "2011-02-17",
+   "url": "https://legiscan.com/NC/bill/S87/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S87-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S78",
+   "title": "Special Plate for Girl Scouts",
+   "role": "sponsor",
+   "date": "2011-02-16",
+   "url": "https://legiscan.com/NC/bill/S78/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S78-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S67",
+   "title": "Sunshine Amendment",
+   "role": "sponsor",
+   "date": "2011-02-15",
+   "url": "https://legiscan.com/NC/bill/S67/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S67-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S73",
+   "title": "\"Choose Life\" Special Plate",
+   "role": "sponsor",
+   "date": "2011-02-15",
+   "url": "https://legiscan.com/NC/bill/S73/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S73-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S74",
+   "title": "Comm. Colleges/Opt Out of Fed'l Loan Program",
+   "role": "sponsor",
+   "date": "2011-02-15",
+   "url": "https://legiscan.com/NC/bill/S74/2011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2011-02-24",
+     "motion": "Second Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-03-01",
+     "motion": "Amendment 1",
+     "option": "no",
+     "result": "fail"
+    },
+    {
+     "date": "2011-03-01",
+     "motion": "Amendment 2",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "NC-S74-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S48",
+   "title": "Accelerate Cleanup of Industrial Properties",
+   "role": "sponsor",
+   "date": "2011-02-08",
+   "url": "https://legiscan.com/NC/bill/S48/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S48-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S41",
+   "title": "Honor Ronald Reagan's 100th Birthday",
+   "role": "sponsor",
+   "date": "2011-02-07",
+   "url": "https://legiscan.com/NC/bill/S41/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S41-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S37",
+   "title": "Eminent Domain",
+   "role": "sponsor",
+   "date": "2011-02-03",
+   "url": "https://legiscan.com/NC/bill/S37/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S37-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2011-2012 Session",
+   "year": "2011",
+   "identifier": "S23",
+   "title": "Protect Health Care Freedom",
+   "role": "sponsor",
+   "date": "2011-02-01",
+   "url": "https://legiscan.com/NC/bill/S23/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S23-2011"
+  },
+  {
+   "state": "NC",
+   "session": "2010 Session",
+   "year": "2010",
+   "identifier": "S866",
+   "title": "Retiring of State Flags",
+   "role": "sponsor",
+   "date": "2010-08-03",
+   "url": "https://legiscan.com/NC/bill/S866/2010",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S866-2010"
+  },
+  {
+   "state": "NC",
+   "session": "2010 Session",
+   "year": "2010",
+   "identifier": "S900",
+   "title": "Studies Act of 2010",
+   "role": "sponsor",
+   "date": "2010-07-22",
+   "url": "https://legiscan.com/NC/bill/S900/2010",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S900-2010"
+  },
+  {
+   "state": "NC",
+   "session": "2010 Session",
+   "year": "2010",
+   "identifier": "S1136",
+   "title": "Regulate Towing From Private Lots",
+   "role": "sponsor",
+   "date": "2010-07-21",
+   "url": "https://legiscan.com/NC/bill/S1136/2010",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S1136-2010"
+  },
+  {
+   "state": "NC",
+   "session": "2010 Session",
+   "year": "2010",
+   "identifier": "S1445",
+   "title": "Goldsboro-Wayne Municipal Airport/Changes",
+   "role": "sponsor",
+   "date": "2010-07-08",
+   "url": "https://legiscan.com/NC/bill/S1445/2010",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S1445-2010"
+  },
+  {
+   "state": "NC",
+   "session": "2010 Session",
+   "year": "2010",
+   "identifier": "S1096",
+   "title": "Honor Christopher Duffy Collins",
+   "role": "sponsor",
+   "date": "2010-06-15",
+   "url": "https://legiscan.com/NC/bill/S1096/2010",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S1096-2010"
+  },
+  {
+   "state": "NC",
+   "session": "2010 Session",
+   "year": "2010",
+   "identifier": "S1386",
+   "title": "Government Employees Port Benefits",
+   "role": "sponsor",
+   "date": "2010-05-25",
+   "url": "https://legiscan.com/NC/bill/S1386/2010",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S1386-2010"
+  },
+  {
+   "state": "NC",
+   "session": "2010 Session",
+   "year": "2010",
+   "identifier": "S1366",
+   "title": "Additional Payments on Delayed Refunds",
+   "role": "sponsor",
+   "date": "2010-05-24",
+   "url": "https://legiscan.com/NC/bill/S1366/2010",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S1366-2010"
+  },
+  {
+   "state": "NC",
+   "session": "2010 Session",
+   "year": "2010",
+   "identifier": "S1349",
+   "title": "Failure to Carry or Complete Alien Reg. Docs",
+   "role": "sponsor",
+   "date": "2010-05-20",
+   "url": "https://legiscan.com/NC/bill/S1349/2010",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S1349-2010"
+  },
+  {
+   "state": "NC",
+   "session": "2010 Session",
+   "year": "2010",
+   "identifier": "S1178",
+   "title": "No Felon as Sheriff",
+   "role": "sponsor",
+   "date": "2010-05-17",
+   "url": "https://legiscan.com/NC/bill/S1178/2010",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S1178-2010"
+  },
+  {
+   "state": "NC",
+   "session": "2010 Session",
+   "year": "2010",
+   "identifier": "S1134",
+   "title": "Protect Health Care Freedom",
+   "role": "sponsor",
+   "date": "2010-05-13",
+   "url": "https://legiscan.com/NC/bill/S1134/2010",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S1134-2010"
+  },
+  {
+   "state": "NC",
+   "session": "2010 Session",
+   "year": "2010",
+   "identifier": "S1155",
+   "title": "Reduce Corporate Income Tax",
+   "role": "sponsor",
+   "date": "2010-05-13",
+   "url": "https://legiscan.com/NC/bill/S1155/2010",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S1155-2010"
+  },
+  {
+   "state": "NC",
+   "session": "2010 Session",
+   "year": "2010",
+   "identifier": "S1156",
+   "title": "Defense of Marriage",
+   "role": "sponsor",
+   "date": "2010-05-13",
+   "url": "https://legiscan.com/NC/bill/S1156/2010",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S1156-2010"
+  },
+  {
+   "state": "NC",
+   "session": "2010 Session",
+   "year": "2010",
+   "identifier": "S1157",
+   "title": "10th Amendment/Health Reform",
+   "role": "sponsor",
+   "date": "2010-05-13",
+   "url": "https://legiscan.com/NC/bill/S1157/2010",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S1157-2010"
+  },
+  {
+   "state": "NC",
+   "session": "2009 Session",
+   "year": "2009",
+   "identifier": "S167",
+   "title": "No Smoking/Cell Phones on Prison Grounds.",
+   "role": "sponsor",
+   "date": "2009-08-28",
+   "url": "https://legiscan.com/NC/bill/S167/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S167-2009"
+  },
+  {
+   "state": "NC",
+   "session": "2009 Session",
+   "year": "2009",
+   "identifier": "S423",
+   "title": "Waive CDL Test Requirement for Military Pers.",
+   "role": "sponsor",
+   "date": "2009-08-26",
+   "url": "https://legiscan.com/NC/bill/S423/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S423-2009"
+  },
+  {
+   "state": "NC",
+   "session": "2009 Session",
+   "year": "2009",
+   "identifier": "S535",
+   "title": "Archer Lodge Incorporated.",
+   "role": "sponsor",
+   "date": "2009-08-11",
+   "url": "https://legiscan.com/NC/bill/S535/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S535-2009"
+  },
+  {
+   "state": "NC",
+   "session": "2009 Session",
+   "year": "2009",
+   "identifier": "S687",
+   "title": "Exempt Plumb'g Contractor/Well Contractr Reqs.",
+   "role": "sponsor",
+   "date": "2009-08-05",
+   "url": "https://legiscan.com/NC/bill/S687/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S687-2009"
+  },
+  {
+   "state": "NC",
+   "session": "2009 Session",
+   "year": "2009",
+   "identifier": "S1106",
+   "title": "Honor Vernon Malone.",
+   "role": "sponsor",
+   "date": "2009-07-13",
+   "url": "https://legiscan.com/NC/bill/S1106/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S1106-2009"
+  },
+  {
+   "state": "NC",
+   "session": "2009 Session",
+   "year": "2009",
+   "identifier": "S204",
+   "title": "Retired Nurses Return to Work.",
+   "role": "sponsor",
+   "date": "2009-06-19",
+   "url": "https://legiscan.com/NC/bill/S204/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S204-2009"
+  },
+  {
+   "state": "NC",
+   "session": "2009 Session",
+   "year": "2009",
+   "identifier": "S1103",
+   "title": "Honor Jesse Helms.",
+   "role": "sponsor",
+   "date": "2009-06-10",
+   "url": "https://legiscan.com/NC/bill/S1103/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S1103-2009"
+  },
+  {
+   "state": "NC",
+   "session": "2009 Session",
+   "year": "2009",
+   "identifier": "S376",
+   "title": "Honor Jim Long.",
+   "role": "sponsor",
+   "date": "2009-05-26",
+   "url": "https://legiscan.com/NC/bill/S376/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S376-2009"
+  },
+  {
+   "state": "NC",
+   "session": "2009 Session",
+   "year": "2009",
+   "identifier": "S1096",
+   "title": "Honor Christopher Duffy Collins.",
+   "role": "sponsor",
+   "date": "2009-04-02",
+   "url": "https://legiscan.com/NC/bill/S1096/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S1096-2009"
+  },
+  {
+   "state": "NC",
+   "session": "2009 Session",
+   "year": "2009",
+   "identifier": "S1095",
+   "title": "Honor John Hope Franklin.",
+   "role": "sponsor",
+   "date": "2009-04-01",
+   "url": "https://legiscan.com/NC/bill/S1095/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S1095-2009"
+  },
+  {
+   "state": "NC",
+   "session": "2009 Session",
+   "year": "2009",
+   "identifier": "S1052",
+   "title": "Limit General Fund Expenditures.",
+   "role": "sponsor",
+   "date": "2009-03-26",
+   "url": "https://legiscan.com/NC/bill/S1052/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S1052-2009"
+  },
+  {
+   "state": "NC",
+   "session": "2009 Session",
+   "year": "2009",
+   "identifier": "S866",
+   "title": "APA Rules: Increasing Costs Prohibition.",
+   "role": "sponsor",
+   "date": "2009-03-25",
+   "url": "https://legiscan.com/NC/bill/S866/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S866-2009"
+  },
+  {
+   "state": "NC",
+   "session": "2009 Session",
+   "year": "2009",
+   "identifier": "S899",
+   "title": "Freeze Lottery Proceeds.",
+   "role": "sponsor",
+   "date": "2009-03-25",
+   "url": "https://legiscan.com/NC/bill/S899/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S899-2009"
+  },
+  {
+   "state": "NC",
+   "session": "2009 Session",
+   "year": "2009",
+   "identifier": "S900",
+   "title": "Enable Registers of Deeds to Protect Identity.",
+   "role": "sponsor",
+   "date": "2009-03-25",
+   "url": "https://legiscan.com/NC/bill/S900/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S900-2009"
+  },
+  {
+   "state": "NC",
+   "session": "2009 Session",
+   "year": "2009",
+   "identifier": "S901",
+   "title": "Bifurcate Medical Malpractice Trials.",
+   "role": "sponsor",
+   "date": "2009-03-25",
+   "url": "https://legiscan.com/NC/bill/S901/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S901-2009"
+  },
+  {
+   "state": "NC",
+   "session": "2009 Session",
+   "year": "2009",
+   "identifier": "S902",
+   "title": "Medical Malpractice Settlement Reports.",
+   "role": "sponsor",
+   "date": "2009-03-25",
+   "url": "https://legiscan.com/NC/bill/S902/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S902-2009"
+  },
+  {
+   "state": "NC",
+   "session": "2009 Session",
+   "year": "2009",
+   "identifier": "S903",
+   "title": "Periodic Payments for Medical Malpractice.",
+   "role": "sponsor",
+   "date": "2009-03-25",
+   "url": "https://legiscan.com/NC/bill/S903/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S903-2009"
+  },
+  {
+   "state": "NC",
+   "session": "2009 Session",
+   "year": "2009",
+   "identifier": "S904",
+   "title": "Appeal Bond for Medical Malpractice.",
+   "role": "sponsor",
+   "date": "2009-03-25",
+   "url": "https://legiscan.com/NC/bill/S904/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S904-2009"
+  },
+  {
+   "state": "NC",
+   "session": "2009 Session",
+   "year": "2009",
+   "identifier": "S912",
+   "title": "Home Purchase Stimulus.",
+   "role": "sponsor",
+   "date": "2009-03-25",
+   "url": "https://legiscan.com/NC/bill/S912/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S912-2009"
+  },
+  {
+   "state": "NC",
+   "session": "2009 Session",
+   "year": "2009",
+   "identifier": "S941",
+   "title": "Eligibility Requirements/Public Assistance.",
+   "role": "sponsor",
+   "date": "2009-03-25",
+   "url": "https://legiscan.com/NC/bill/S941/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S941-2009"
+  },
+  {
+   "state": "NC",
+   "session": "2009 Session",
+   "year": "2009",
+   "identifier": "S942",
+   "title": "Civil Litigation Costs Reform Act of 2009.",
+   "role": "sponsor",
+   "date": "2009-03-25",
+   "url": "https://legiscan.com/NC/bill/S942/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S942-2009"
+  },
+  {
+   "state": "NC",
+   "session": "2009 Session",
+   "year": "2009",
+   "identifier": "S947",
+   "title": "No Standardized Testing Unless Req'd by Feds.",
+   "role": "sponsor",
+   "date": "2009-03-25",
+   "url": "https://legiscan.com/NC/bill/S947/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S947-2009"
+  },
+  {
+   "state": "NC",
+   "session": "2009 Session",
+   "year": "2009",
+   "identifier": "S991",
+   "title": "NC Military Business Center Funds.",
+   "role": "sponsor",
+   "date": "2009-03-25",
+   "url": "https://legiscan.com/NC/bill/S991/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S991-2009"
+  },
+  {
+   "state": "NC",
+   "session": "2009 Session",
+   "year": "2009",
+   "identifier": "S782",
+   "title": "Repeal Pistol/Crossbow Transfer Permit.",
+   "role": "sponsor",
+   "date": "2009-03-24",
+   "url": "https://legiscan.com/NC/bill/S782/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S782-2009"
+  },
+  {
+   "state": "NC",
+   "session": "2009 Session",
+   "year": "2009",
+   "identifier": "S813",
+   "title": "Larceny of Metals/Increase Penalty.",
+   "role": "sponsor",
+   "date": "2009-03-24",
+   "url": "https://legiscan.com/NC/bill/S813/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S813-2009"
+  },
+  {
+   "state": "NC",
+   "session": "2009 Session",
+   "year": "2009",
+   "identifier": "S818",
+   "title": "New or Existing Home Purchase Tax Credit.",
+   "role": "sponsor",
+   "date": "2009-03-24",
+   "url": "https://legiscan.com/NC/bill/S818/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S818-2009"
+  },
+  {
+   "state": "NC",
+   "session": "2009 Session",
+   "year": "2009",
+   "identifier": "S770",
+   "title": "Funds/Increase Aid to Public Libraries Fund.",
+   "role": "sponsor",
+   "date": "2009-03-23",
+   "url": "https://legiscan.com/NC/bill/S770/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S770-2009"
+  },
+  {
+   "state": "NC",
+   "session": "2009 Session",
+   "year": "2009",
+   "identifier": "S712",
+   "title": "State Surplus Property/ New Recipient.",
+   "role": "sponsor",
+   "date": "2009-03-19",
+   "url": "https://legiscan.com/NC/bill/S712/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S712-2009"
+  },
+  {
+   "state": "NC",
+   "session": "2009 Session",
+   "year": "2009",
+   "identifier": "S732",
+   "title": "Est. Study Comm./Early Childhood Programs.",
+   "role": "sponsor",
+   "date": "2009-03-19",
+   "url": "https://legiscan.com/NC/bill/S732/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S732-2009"
+  },
+  {
+   "state": "NC",
+   "session": "2009 Session",
+   "year": "2009",
+   "identifier": "S733",
+   "title": "SBE to Adopt Curriculum for \"Life 101.\"",
+   "role": "sponsor",
+   "date": "2009-03-19",
+   "url": "https://legiscan.com/NC/bill/S733/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S733-2009"
+  },
+  {
+   "state": "NC",
+   "session": "2009 Session",
+   "year": "2009",
+   "identifier": "S734",
+   "title": "Medical Malpractice Settlement Reports.",
+   "role": "sponsor",
+   "date": "2009-03-19",
+   "url": "https://legiscan.com/NC/bill/S734/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S734-2009"
+  },
+  {
+   "state": "NC",
+   "session": "2009 Session",
+   "year": "2009",
+   "identifier": "S736",
+   "title": "Friends of Camp Daniel Boone Special Plate.",
+   "role": "sponsor",
+   "date": "2009-03-19",
+   "url": "https://legiscan.com/NC/bill/S736/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S736-2009"
+  },
+  {
+   "state": "NC",
+   "session": "2009 Session",
+   "year": "2009",
+   "identifier": "S685",
+   "title": "Reduce Corporate Income Tax Rate.",
+   "role": "sponsor",
+   "date": "2009-03-18",
+   "url": "https://legiscan.com/NC/bill/S685/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S685-2009"
+  },
+  {
+   "state": "NC",
+   "session": "2009 Session",
+   "year": "2009",
+   "identifier": "S686",
+   "title": "Electronic Reporting of Abandoned Property.",
+   "role": "sponsor",
+   "date": "2009-03-18",
+   "url": "https://legiscan.com/NC/bill/S686/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S686-2009"
+  },
+  {
+   "state": "NC",
+   "session": "2009 Session",
+   "year": "2009",
+   "identifier": "S638",
+   "title": "Special Plate for Girl Scouts.",
+   "role": "sponsor",
+   "date": "2009-03-17",
+   "url": "https://legiscan.com/NC/bill/S638/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S638-2009"
+  },
+  {
+   "state": "NC",
+   "session": "2009 Session",
+   "year": "2009",
+   "identifier": "S593",
+   "title": "Honor Kay Yow.",
+   "role": "sponsor",
+   "date": "2009-03-12",
+   "url": "https://legiscan.com/NC/bill/S593/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S593-2009"
+  },
+  {
+   "state": "NC",
+   "session": "2009 Session",
+   "year": "2009",
+   "identifier": "S533",
+   "title": "Clayton/Electronic Notices.",
+   "role": "sponsor",
+   "date": "2009-03-11",
+   "url": "https://legiscan.com/NC/bill/S533/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S533-2009"
+  },
+  {
+   "state": "NC",
+   "session": "2010 Session",
+   "year": "2010",
+   "identifier": "S533",
+   "title": "Clayton/Electronic Notices",
+   "role": "sponsor",
+   "date": "2009-03-11",
+   "url": "https://legiscan.com/NC/bill/S533/2010",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S533-2010"
+  },
+  {
+   "state": "NC",
+   "session": "2009 Session",
+   "year": "2009",
+   "identifier": "S536",
+   "title": "Goldsboro Deannexation.",
+   "role": "sponsor",
+   "date": "2009-03-11",
+   "url": "https://legiscan.com/NC/bill/S536/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S536-2009"
+  },
+  {
+   "state": "NC",
+   "session": "2009 Session",
+   "year": "2009",
+   "identifier": "S582",
+   "title": "Armed Forces Expeditionary Medal/ Sp. Plate.",
+   "role": "sponsor",
+   "date": "2009-03-11",
+   "url": "https://legiscan.com/NC/bill/S582/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S582-2009"
+  },
+  {
+   "state": "NC",
+   "session": "2009 Session",
+   "year": "2009",
+   "identifier": "S502",
+   "title": "Special Plate/Old Hickory Boy Scout Council.",
+   "role": "sponsor",
+   "date": "2009-03-10",
+   "url": "https://legiscan.com/NC/bill/S502/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S502-2009"
+  },
+  {
+   "state": "NC",
+   "session": "2009 Session",
+   "year": "2009",
+   "identifier": "S146",
+   "title": "Honor Roger Bone.",
+   "role": "sponsor",
+   "date": "2009-03-09",
+   "url": "https://legiscan.com/NC/bill/S146/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S146-2009"
+  },
+  {
+   "state": "NC",
+   "session": "2009 Session",
+   "year": "2009",
+   "identifier": "S479",
+   "title": "Fremont Charter Rewrite.",
+   "role": "sponsor",
+   "date": "2009-03-09",
+   "url": "https://legiscan.com/NC/bill/S479/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S479-2009"
+  },
+  {
+   "state": "NC",
+   "session": "2009 Session",
+   "year": "2009",
+   "identifier": "S480",
+   "title": "Regulation of Golf Carts in Pikeville.",
+   "role": "sponsor",
+   "date": "2009-03-09",
+   "url": "https://legiscan.com/NC/bill/S480/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S480-2009"
+  },
+  {
+   "state": "NC",
+   "session": "2009 Session",
+   "year": "2009",
+   "identifier": "S494",
+   "title": "Annexation/Meaningful Services and Oversight.",
+   "role": "sponsor",
+   "date": "2009-03-09",
+   "url": "https://legiscan.com/NC/bill/S494/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S494-2009"
+  },
+  {
+   "state": "NC",
+   "session": "2009 Session",
+   "year": "2009",
+   "identifier": "S451",
+   "title": "Strengthen Driver Education.",
+   "role": "sponsor",
+   "date": "2009-03-05",
+   "url": "https://legiscan.com/NC/bill/S451/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S451-2009"
+  },
+  {
+   "state": "NC",
+   "session": "2009 Session",
+   "year": "2009",
+   "identifier": "S396",
+   "title": "Assignment of Twins to Charter Schools.",
+   "role": "sponsor",
+   "date": "2009-03-04",
+   "url": "https://legiscan.com/NC/bill/S396/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S396-2009"
+  },
+  {
+   "state": "NC",
+   "session": "2009 Session",
+   "year": "2009",
+   "identifier": "S397",
+   "title": "Increase Cap on Charter Schools.",
+   "role": "sponsor",
+   "date": "2009-03-04",
+   "url": "https://legiscan.com/NC/bill/S397/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S397-2009"
+  },
+  {
+   "state": "NC",
+   "session": "2009 Session",
+   "year": "2009",
+   "identifier": "S422",
+   "title": "First in Turf Special Plate.",
+   "role": "sponsor",
+   "date": "2009-03-04",
+   "url": "https://legiscan.com/NC/bill/S422/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S422-2009"
+  },
+  {
+   "state": "NC",
+   "session": "2009 Session",
+   "year": "2009",
+   "identifier": "S424",
+   "title": "Reorganize Schools with High Dropout Rate.",
+   "role": "sponsor",
+   "date": "2009-03-04",
+   "url": "https://legiscan.com/NC/bill/S424/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S424-2009"
+  },
+  {
+   "state": "NC",
+   "session": "2010 Session",
+   "year": "2010",
+   "identifier": "S424",
+   "title": "Reorganize Schools with High Dropout Rate",
+   "role": "sponsor",
+   "date": "2009-03-04",
+   "url": "https://legiscan.com/NC/bill/S424/2010",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S424-2010"
+  },
+  {
+   "state": "NC",
+   "session": "2009 Session",
+   "year": "2009",
+   "identifier": "S371",
+   "title": "Honor Richard John Matthews.",
+   "role": "sponsor",
+   "date": "2009-03-03",
+   "url": "https://legiscan.com/NC/bill/S371/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S371-2009"
+  },
+  {
+   "state": "NC",
+   "session": "2009 Session",
+   "year": "2009",
+   "identifier": "S373",
+   "title": "Funds for UNC Kidney Center.",
+   "role": "sponsor",
+   "date": "2009-03-03",
+   "url": "https://legiscan.com/NC/bill/S373/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S373-2009"
+  },
+  {
+   "state": "NC",
+   "session": "2009 Session",
+   "year": "2009",
+   "identifier": "S374",
+   "title": "Funds/Prevent Neural Tube Birth Defects.",
+   "role": "sponsor",
+   "date": "2009-03-03",
+   "url": "https://legiscan.com/NC/bill/S374/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S374-2009"
+  },
+  {
+   "state": "NC",
+   "session": "2009 Session",
+   "year": "2009",
+   "identifier": "S375",
+   "title": "Insurance/Cover Hearing Aids.",
+   "role": "sponsor",
+   "date": "2009-03-03",
+   "url": "https://legiscan.com/NC/bill/S375/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S375-2009"
+  },
+  {
+   "state": "NC",
+   "session": "2010 Session",
+   "year": "2010",
+   "identifier": "S375",
+   "title": "Insurance/Cover Hearing Aids",
+   "role": "sponsor",
+   "date": "2009-03-03",
+   "url": "https://legiscan.com/NC/bill/S375/2010",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S375-2010"
+  },
+  {
+   "state": "NC",
+   "session": "2009 Session",
+   "year": "2009",
+   "identifier": "S362",
+   "title": "Retired Teachers Return to Work.",
+   "role": "sponsor",
+   "date": "2009-03-02",
+   "url": "https://legiscan.com/NC/bill/S362/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S362-2009"
+  },
+  {
+   "state": "NC",
+   "session": "2009 Session",
+   "year": "2009",
+   "identifier": "S351",
+   "title": "No Felon as Sheriff.",
+   "role": "sponsor",
+   "date": "2009-02-26",
+   "url": "https://legiscan.com/NC/bill/S351/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S351-2009"
+  },
+  {
+   "state": "NC",
+   "session": "2009 Session",
+   "year": "2009",
+   "identifier": "S313",
+   "title": "Community College Sales Tax Refund.",
+   "role": "sponsor",
+   "date": "2009-02-25",
+   "url": "https://legiscan.com/NC/bill/S313/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S313-2009"
+  },
+  {
+   "state": "NC",
+   "session": "2009 Session",
+   "year": "2009",
+   "identifier": "S329",
+   "title": "Right to Hunt.",
+   "role": "sponsor",
+   "date": "2009-02-25",
+   "url": "https://legiscan.com/NC/bill/S329/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S329-2009"
+  },
+  {
+   "state": "NC",
+   "session": "2009 Session",
+   "year": "2009",
+   "identifier": "S298",
+   "title": "Military Wartime Veteran Special Plate Change.",
+   "role": "sponsor",
+   "date": "2009-02-24",
+   "url": "https://legiscan.com/NC/bill/S298/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S298-2009"
+  },
+  {
+   "state": "NC",
+   "session": "2010 Session",
+   "year": "2010",
+   "identifier": "S298",
+   "title": "Military Wartime Veteran Special Plate Change",
+   "role": "sponsor",
+   "date": "2009-02-24",
+   "url": "https://legiscan.com/NC/bill/S298/2010",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S298-2010"
+  },
+  {
+   "state": "NC",
+   "session": "2009 Session",
+   "year": "2009",
+   "identifier": "S299",
+   "title": "U.S. Navy Specialty Plate Change.",
+   "role": "sponsor",
+   "date": "2009-02-24",
+   "url": "https://legiscan.com/NC/bill/S299/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S299-2009"
+  },
+  {
+   "state": "NC",
+   "session": "2009 Session",
+   "year": "2009",
+   "identifier": "S272",
+   "title": "Defense of Marriage.",
+   "role": "sponsor",
+   "date": "2009-02-23",
+   "url": "https://legiscan.com/NC/bill/S272/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S272-2009"
+  },
+  {
+   "state": "NC",
+   "session": "2009 Session",
+   "year": "2009",
+   "identifier": "S242",
+   "title": "TANF Block Grant Funds/Boys & Girls Club.",
+   "role": "sponsor",
+   "date": "2009-02-19",
+   "url": "https://legiscan.com/NC/bill/S242/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S242-2009"
+  },
+  {
+   "state": "NC",
+   "session": "2009 Session",
+   "year": "2009",
+   "identifier": "S247",
+   "title": "Purple Heart Motorcycle Special Plate.",
+   "role": "sponsor",
+   "date": "2009-02-19",
+   "url": "https://legiscan.com/NC/bill/S247/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S247-2009"
+  },
+  {
+   "state": "NC",
+   "session": "2009 Session",
+   "year": "2009",
+   "identifier": "S259",
+   "title": "Interscholastic Sports Open to All Students.",
+   "role": "sponsor",
+   "date": "2009-02-19",
+   "url": "https://legiscan.com/NC/bill/S259/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S259-2009"
+  },
+  {
+   "state": "NC",
+   "session": "2009 Session",
+   "year": "2009",
+   "identifier": "S218",
+   "title": "Neighborhood Schools & Teacher Merit Pay.",
+   "role": "sponsor",
+   "date": "2009-02-18",
+   "url": "https://legiscan.com/NC/bill/S218/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S218-2009"
+  },
+  {
+   "state": "NC",
+   "session": "2009 Session",
+   "year": "2009",
+   "identifier": "S230",
+   "title": "Continue Rural Economic Transition Program.",
+   "role": "sponsor",
+   "date": "2009-02-18",
+   "url": "https://legiscan.com/NC/bill/S230/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S230-2009"
+  },
+  {
+   "state": "NC",
+   "session": "2009 Session",
+   "year": "2009",
+   "identifier": "S210",
+   "title": "\"Choose Life\" Special Plate.",
+   "role": "sponsor",
+   "date": "2009-02-17",
+   "url": "https://legiscan.com/NC/bill/S210/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S210-2009"
+  },
+  {
+   "state": "NC",
+   "session": "2009 Session",
+   "year": "2009",
+   "identifier": "S162",
+   "title": "NAACP's 100th Anniversary.",
+   "role": "sponsor",
+   "date": "2009-02-16",
+   "url": "https://legiscan.com/NC/bill/S162/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S162-2009"
+  },
+  {
+   "state": "NC",
+   "session": "2009 Session",
+   "year": "2009",
+   "identifier": "S182",
+   "title": "Honor Bob Scott.",
+   "role": "sponsor",
+   "date": "2009-02-16",
+   "url": "https://legiscan.com/NC/bill/S182/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S182-2009"
+  },
+  {
+   "state": "NC",
+   "session": "2009 Session",
+   "year": "2009",
+   "identifier": "S124",
+   "title": "Support Soccer Special Plate.",
+   "role": "sponsor",
+   "date": "2009-02-11",
+   "url": "https://legiscan.com/NC/bill/S124/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S124-2009"
+  },
+  {
+   "state": "NC",
+   "session": "2009 Session",
+   "year": "2009",
+   "identifier": "S150",
+   "title": "Presidential Primary in February.",
+   "role": "sponsor",
+   "date": "2009-02-11",
+   "url": "https://legiscan.com/NC/bill/S150/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S150-2009"
+  },
+  {
+   "state": "NC",
+   "session": "2009 Session",
+   "year": "2009",
+   "identifier": "S123",
+   "title": "Warrantless Searches/Probationers & Parolees.",
+   "role": "sponsor",
+   "date": "2009-02-10",
+   "url": "https://legiscan.com/NC/bill/S123/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S123-2009"
+  },
+  {
+   "state": "NC",
+   "session": "2009 Session",
+   "year": "2009",
+   "identifier": "S95",
+   "title": "Jury Duty Tax Deduction.",
+   "role": "sponsor",
+   "date": "2009-02-09",
+   "url": "https://legiscan.com/NC/bill/S95/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S95-2009"
+  },
+  {
+   "state": "NC",
+   "session": "2009 Session",
+   "year": "2009",
+   "identifier": "S82",
+   "title": "Graduated Matching Funds Based on Tier Status.",
+   "role": "sponsor",
+   "date": "2009-02-05",
+   "url": "https://legiscan.com/NC/bill/S82/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S82-2009"
+  },
+  {
+   "state": "NC",
+   "session": "2009 Session",
+   "year": "2009",
+   "identifier": "S46",
+   "title": "Internet Libel /Civil and Crim. Offense.",
+   "role": "sponsor",
+   "date": "2009-02-03",
+   "url": "https://legiscan.com/NC/bill/S46/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S46-2009"
+  },
+  {
+   "state": "NC",
+   "session": "2009 Session",
+   "year": "2009",
+   "identifier": "S23",
+   "title": "Restraint/Juvenile in Custody/Ct's Discretion.",
+   "role": "sponsor",
+   "date": "2009-02-02",
+   "url": "https://legiscan.com/NC/bill/S23/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S23-2009"
+  },
+  {
+   "state": "NC",
+   "session": "2009 Session",
+   "year": "2009",
+   "identifier": "S15",
+   "title": "Session Limits.",
+   "role": "sponsor",
+   "date": "2009-01-29",
+   "url": "https://legiscan.com/NC/bill/S15/2009",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "NC-S15-2009"
+  }
+ ]
+}

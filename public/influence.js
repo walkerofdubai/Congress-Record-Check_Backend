@@ -108,6 +108,23 @@ export function businessLoyalty(funders,party,tallies){
   return donorLoyalty((funders||[]).filter(f=>set.has(f.key)).map(f=>({...f,for:0})),party,tallies);
 }
 
+// A member's business funders when they have no reviewed donors (the basic profiles), in the shape of research.json
+// funderPos, from public/business-donors.json (scripts/build-business-donors.mjs): each business funder that gave to the
+// campaign this cycle (entry.groups {key: [PAC dollars, checks, routed dollars]}), with the saved roll calls it took a side
+// on next to their vote. groups: research.json groupPos; votes: research.json votes and hvotes.
+const CAST_YES=/^(Yea|Aye|Yes|Guilty)$/,CAST_NO=/^(Nay|No|Not Guilty)$/;
+export function bulkFunders(id,entry,groups,votes){
+  const byId=new Map((votes||[]).map(v=>[v.id,v])),out=[];
+  for(const g of groups||[]){
+    const m=entry?.groups?.[g.key];if(!m||!BUSINESS_FUNDERS.includes(g.key)||!((m[0]||0)+(m[2]||0)>0))continue;
+    const compared=[];
+    for(const q of g.positions||[]){const v=byId.get(q.voteId),cast=v?.pos?.[id];if(!cast||cast==='Not in office')continue;
+      compared.push({voteId:q.voteId,short:v.short,date:v.date,wanted:q.wanted,cast,match:CAST_YES.test(cast)?q.wanted==='Yea':CAST_NO.test(cast)?q.wanted==='Nay':null});}
+    out.push({key:g.key,org:g.org,pac:m[0]||0,pacN:m[1]||0,...(m[2]?{routed:m[2]}:{}),compared,bulk:true});
+  }
+  return out;
+}
+
 // Months: "2026-03" arithmetic.
 export const addMonths=(m,k)=>{let y=+m.slice(0,4),mo=+m.slice(5,7)-1+k;y+=Math.floor(mo/12);mo=((mo%12)+12)%12;return `${y}-${String(mo+1).padStart(2,'0')}`;};
 const sumMonths=(series,from,to)=>Object.entries(series).reduce((t,[m,v])=>m>=from&&m<=to?t+v:t,0);
@@ -144,11 +161,57 @@ export function positionChangeFlags(org,series,issues,changes,through){
 // bills the politician acted on.
 export const corp=v=>String(v||'').toLowerCase().replace(/\b(inc|corp|corporation|co|company|plc|ltd|llc|holdings|group|class [a-z]|common stock)\b\.?/g,'').replace(/[^a-z0-9]/g,'');
 // Trades in a donor's own company: [{org, trade}]. donors: [{org}].
+// A donor whose name is longer than the company's counts only when the company's whole name comes first, word for word,
+// and the next word is the kind that follows a company's name in a PAC's ("Southern Company" matches "Southern Company
+// Employees PAC", not "Southern Minnesota Beet Sugar Cooperative PAC"; "Intel" matches "Intel Corporation PAC", not
+// "Intelsat"; since Dec. 10, 2026: until then any donor whose letters began with the company's counted).
+const SUFFIX=new Set(['inc','incorporated','corp','corporation','co','company','plc','ltd','llc','lp','holdings','hldgs','group','sa','nv','ag','the']);
+const AFTER_NAME=new Set([...SUFFIX,'pac','political','employees','employee','federal','fund','committee','services','usa','us','international','intl','north','america','americas','good','better','citizens','stakeholders','public','voluntary','and','government']);
+const words=v=>String(v||'').toLowerCase().replace(/\([^)]*\)/g,' ').replace(/[.'’]/g,'').split(/[^a-z0-9]+/).filter(Boolean);
+// A traded company's name in words, without what follows it on a report: the share class, "common stock", the suffix.
+export function companyWords(v){
+  const w=words(v);
+  for(;;){const n=w.length;
+    if(n>=2&&w[n-2]==='class'&&/^[a-z]$/.test(w[n-1])){w.splice(n-2,2);continue;}
+    if(n>=2&&w[n-2]==='common'&&w[n-1]==='stock'){w.splice(n-2,2);continue;}
+    if(n>=2&&w[n-2]==='ordinary'&&w[n-1]==='shares'){w.splice(n-2,2);continue;}
+    if(n&&(SUFFIX.has(w[n-1])||w[n-1]==='class'||w[n-1]==='stock'||w[n-1]==='shares'||/^[a-z]$/.test(w[n-1])&&n>1)){w.pop();continue;}
+    return w;}
+}
+export function donorIsCompany(company,org){
+  const c=corp(company);if(c.length<3)return false;
+  if(corp(org)===c)return true;
+  const cw=companyWords(company),ow=words(org);
+  const key=cw.join('');if(key.length<5)return false;
+  // word for word, with spacing aside ("AMAZON COM INC" and "Amazon.com Services")
+  let got='';for(let i=0;i<ow.length-1;i++){got+=ow[i];if(got===key)return AFTER_NAME.has(ow[i+1]);if(got.length>=key.length)return false;}
+  return false;
+}
 export function tradesInDonors(trades,donors){
   const out=[];
-  for(const t of trades||[]){const c=corp(t.company||t.asset);if(c.length<3)continue;
-    for(const d of donors)if(corp(d.org)===c||(corp(d.org).startsWith(c)&&c.length>=5))out.push({org:d.org,donor:d,trade:t});}
+  for(const t of trades||[])for(const d of donors||[])if(donorIsCompany(t.company||t.asset,d.org))out.push({org:d.org,donor:d,trade:t});
   return out;
+}
+// The donors whose companies Trade Conflicts' donor part checks their trades against (since Dec. 10, 2026). A full
+// profile: the PACs on its reviewed filings (pac.rows) and the groups compared (funderPos). A basic profile has neither,
+// so until then the part counted no donor trades at all, as if none of their trades were in a donor's company; now it's
+// their business donors from the FEC's bulk files (public/business-donors.json: their 20 largest business PACs this
+// cycle, and the business funders on the list that gave). A basic profile that file doesn't list hasn't been read:
+// known false, and the donor part drops out of Trade Conflicts instead of counting as none (unknown is not none).
+// pacNames: research.json pacNames; bulk: public/business-donors.json; groups: research.json groupPos.
+export function tradeDonors(s,{pacNames=[],bulk=null,groups=[]}={}){
+  const named=list=>list.filter(d=>d.org);
+  if(!s?.basic)return {known:true,source:'reviewed',donors:named([...(s?.pac?.rows||[]).map(r=>({org:(pacNames||[])[r[0]]})),...(s?.funderPos||[]).map(g=>({org:g.org}))])};
+  const e=bulk?.people?.[s.id];
+  if(!e)return {known:false,source:null,donors:[],why:bulk?'Their business donors aren\'t in the FEC files read yet':'Their business donors haven\'t been read yet'};
+  const org=Object.fromEntries((groups||[]).map(g=>[g.key,g.org]));
+  const fromGroups=Object.entries(e.groups||{}).filter(([,m])=>(m?.[0]||0)+(m?.[2]||0)>0).map(([k])=>({org:org[k]||null}));
+  return {known:true,source:'bulk',donors:named([...(e.top||[]).map(([id])=>({org:bulk.names?.[id]||null})),...fromGroups])};
+}
+// Their trades marked inDonor (the breakdown's "In donor companies" row lists them) and how many there are.
+export function markDonorTrades(rows,donors){
+  const hit=new Set(tradesInDonors(rows,donors||[]).map(x=>x.trade));
+  return {rows:(rows||[]).map(r=>hit.has(r)?{...r,inDonor:true}:r),inDonors:hit.size};
 }
 // The stock timing flag: a trade in a donor that also had a stake in their decisions (took a public position on a vote,
 // positions > 0, or lobbied on a bill they acted on, stake: true).

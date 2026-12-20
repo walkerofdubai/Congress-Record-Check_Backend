@@ -21,6 +21,11 @@ export const PLACE_NAMES={...STATE_NAMES,DC:'District of Columbia',PR:'Puerto Ri
 export const isDelegate=state=>!STATE_NAMES[state];
 // A member's FEC candidate ID: the House one for their state, if congress-legislators lists it.
 export const houseFecId=x=>(x.id.fec||[]).filter(f=>f.startsWith('H')&&f.slice(2,4)===x.terms.at(-1).state).at(-1)||null;
+// The member's other House IDs in the same state. congress-legislators lists a member's IDs in no set order, so the one
+// houseFecId picks can be an old one their checks no longer go to (Kathy Castor: H6FL11134 picked, her 2026 checks under
+// H6FL11126; also McClintock, Schweikert, Amodei, Foster and Frankel, Dec. 10, 2026). The FEC bulk-file scripts read
+// every ID (scripts/build-corporate-pacs.mjs membersByCandidate), so none of their checks are missed.
+export const houseFecPast=x=>{const all=(x.id.fec||[]).filter(f=>f.startsWith('H')&&f.slice(2,4)===x.terms.at(-1).state),on=houseFecId(x);return all.filter(f=>f!==on);};
 // "GA-5", or "AK at large" for a state with one seat (district 0).
 export const seatOf=(state,district)=>Number(district)?`${state}-${Number(district)}`:`${state} at large`;
 
@@ -28,7 +33,7 @@ export function memberEntry(x,id,profiled){
   const t=x.terms.at(-1),house=x.terms.filter(s=>s.type==='rep');
   return {id,profiled,name:x.name.official_full||`${x.name.first} ${x.name.last}`,short:x.name.last,party:PARTY[t.party]||t.party?.[0]||null,
     state:t.state,stateName:PLACE_NAMES[t.state]||t.state,district:Number(t.district)||0,seat:seatOf(t.state,t.district),...(isDelegate(t.state)?{delegate:true}:{}),
-    bioguide:x.id.bioguide,since:house[0]?.start||t.start,termEnd:t.end,nextElection:nextElectionOf(t.end),site:t.url||null,fecCand:houseFecId(x)};
+    bioguide:x.id.bioguide,since:house[0]?.start||t.start,termEnd:t.end,nextElection:nextElectionOf(t.end),site:t.url||null,fecCand:houseFecId(x),...(houseFecPast(x).length?{fecCandPast:houseFecPast(x)}:{})};
 }
 
 // Adds the members without a profile to config.people, takes out the basic members who have left, and returns the

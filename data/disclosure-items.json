@@ -1,6 +1,6 @@
 {
  "about": "Every sitting member's (and each full profile's) latest annual financial disclosures as the refresh read them (src/schedules.mjs): earned income, positions held outside government, agreements, gifts and paid travel, from the newest two reports read. Written by npm run disclosures:export; matched by scripts/match-conflicts.mjs.",
- "built": "2026-12-03",
+ "built": "2026-12-20",
  "people": {
   "ossoff": {
    "name": "Jon Ossoff",
@@ -19,7 +19,7 @@
         1000
        ],
        "paidTo": "Spouse",
-       "text": "Spouse · Salary · Emory Healthcare Atlanta, GA · > $1,000 · n/a"
+       "text": "Spouse · Salary · Emory Healthcare Atlanta, GA · &gt; $1,000 · n/a"
       }
      ],
      "positions": [],
@@ -70,13 +70,13 @@
      "url": "https://efdsearch.senate.gov/search/view/annual/55f811f9-464f-4666-8560-f4bb7c06d284/",
      "income": [
       {
-       "source": "St. Martin&#x27;s Publishing Group New York, NY",
+       "source": "St. Martin's Publishing Group New York, NY",
        "type": "Other (Advance)",
        "amounts": [
         365500
        ],
        "paidTo": "Self",
-       "text": "Self · Other (Advance) · St. Martin&#x27;s Publishing Group New York, NY · $365,500.00 · n/a"
+       "text": "Self · Other (Advance) · St. Martin's Publishing Group New York, NY · $365,500.00 · n/a"
       },
       {
        "source": "Trinet HR III, Inc. Dublin, CA",
@@ -85,7 +85,7 @@
         1000
        ],
        "paidTo": "Spouse",
-       "text": "Spouse · Salary · Trinet HR III, Inc. Dublin, CA · > $1,000 · n/a"
+       "text": "Spouse · Salary · Trinet HR III, Inc. Dublin, CA · &gt; $1,000 · n/a"
       }
      ],
      "positions": [],
@@ -102,8 +102,8 @@
       },
       {
        "date": "Jun 2025",
-       "terms": "St. Martin&#x27;s Publishing Group New York, NY · Royalty Agreement · Advance and royalties based on customary and usual terms for book, \"Stand\".",
-       "text": "Jun 2025 · St. Martin&#x27;s Publishing Group New York, NY · Royalty Agreement · Advance and royalties based on customary and usual terms for book, \"Stand\". · n/a"
+       "terms": "St. Martin's Publishing Group New York, NY · Royalty Agreement · Advance and royalties based on customary and usual terms for book, \"Stand\".",
+       "text": "Jun 2025 · St. Martin's Publishing Group New York, NY · Royalty Agreement · Advance and royalties based on customary and usual terms for book, \"Stand\". · n/a"
       }
      ],
      "gifts": [],
@@ -150,7 +150,7 @@
         1000
        ],
        "paidTo": "Spouse",
-       "text": "Spouse · Salary · Liberty Media Corporation Englewood, CO · > $1,000 · n/a"
+       "text": "Spouse · Salary · Liberty Media Corporation Englewood, CO · &gt; $1,000 · n/a"
       },
       {
        "source": "Chipotle Mexican Grill, Inc. Newport Beach, CA",
@@ -159,7 +159,7 @@
         1000
        ],
        "paidTo": "Spouse",
-       "text": "Spouse · Board Compensation · Chipotle Mexican Grill, Inc. Newport Beach, CA · > $1,000 · n/a"
+       "text": "Spouse · Board Compensation · Chipotle Mexican Grill, Inc. Newport Beach, CA · &gt; $1,000 · n/a"
       },
       {
        "source": "Denver Employees Retirement Plan Denver, CO",
@@ -517,7 +517,7 @@
    "chamber": "S",
    "reports": [
     {
-     "year": 2025,
+     "year": 2026,
      "filed": "2026-08-13",
      "type": "annual",
      "url": "https://efdsearch.senate.gov/search/view/annual/458f098c-ecd2-4650-b5e3-3d6e1ae8f0f6/",
@@ -572,6 +572,52 @@
      ],
      "gifts": [],
      "travel": []
+    },
+    {
+     "year": 2025,
+     "filed": "2026-01-07",
+     "type": "annual",
+     "url": "https://efdsearch.senate.gov/search/view/annual/b83d44bf-3718-4171-956c-6379ea50cf76/",
+     "income": [
+      {
+       "source": "Maya Consulting LLC Austin, TX",
+       "type": "Self-Employment Income",
+       "amounts": [
+        83333.4
+       ],
+       "paidTo": "Self",
+       "text": "Self · Self-Employment Income · Maya Consulting LLC Austin, TX · $83,333.40 · n/a"
+      },
+      {
+       "source": "Texas House of Representatives Austin, TX",
+       "type": "Salary",
+       "amounts": [
+        13904.92
+       ],
+       "paidTo": "Self",
+       "text": "Self · Salary · Texas House of Representatives Austin, TX · $13,904.92 · n/a"
+      }
+     ],
+     "positions": [
+      {
+       "position": "Other (Member, Board of Directors)",
+       "org": "Breakthrough T1D Greater Austin Chapter (formerly JDRF) Austin, TX",
+       "text": "Jun 2024 to present · Other (Member, Board of Directors) · Breakthrough T1D Greater Austin Chapter (formerly JDRF) Austin, TX · Nonprofit Organization · n/a"
+      },
+      {
+       "position": "Other (Member of the Texas House of Representatives)",
+       "org": "Texas House of Representatives Austin, TX",
+       "text": "Nov 2018 to present · Other (Member of the Texas House of Representatives) · Texas House of Representatives Austin, TX · Other (State Representative) · n/a"
+      },
+      {
+       "position": "Consultant",
+       "org": "Maya Consulting LLC Austin, TX",
+       "text": "Sep 2019 to Oct 2025 · Consultant · Maya Consulting LLC Austin, TX · Other (Limited Liability Company) · n/a"
+      }
+     ],
+     "agreements": [],
+     "gifts": [],
+     "travel": []
     }
    ]
   },
@@ -580,7 +626,7 @@
    "chamber": "S",
    "reports": [
     {
-     "year": 2025,
+     "year": 2026,
      "filed": "2026-07-27",
      "type": "annual",
      "url": "https://efdsearch.senate.gov/search/view/annual/15ab1389-aa49-43b1-a8fe-6cafe0c30385/",
@@ -597,7 +643,7 @@
        "amounts": [
         1000
        ],
-       "text": "02/18/2025 · Speech · $1,000.00 · Corewell Health Grand Rapids, MI · Self · Debated in favor of physician activism at Oakland Univ. William Beaumont School of Medicine, but Corewell Health paid on the University&#x27;s behalf."
+       "text": "02/18/2025 · Speech · $1,000.00 · Corewell Health Grand Rapids, MI · Self · Debated in favor of physician activism at Oakland Univ. William Beaumont School of Medicine, but Corewell Health paid on the University's behalf."
       },
       {
        "source": "University of Michigan Ann Arbor, MI",
@@ -676,7 +722,7 @@
         1000
        ],
        "paidTo": "Spouse",
-       "text": "Spouse · Member Draw · Mind Work Psychiatry Ann Arbor, MI · > $1,000 · n/a"
+       "text": "Spouse · Member Draw · Mind Work Psychiatry Ann Arbor, MI · &gt; $1,000 · n/a"
       },
       {
        "source": "Oxford University Press New York, NY",
@@ -784,6 +830,294 @@
      ],
      "gifts": [],
      "travel": []
+    },
+    {
+     "year": 2025,
+     "filed": "2026-07-27",
+     "type": "annual",
+     "url": "https://efdsearch.senate.gov/search/view/annual/bc3f8f23-e9a3-4294-a459-52636204fb9f/",
+     "income": [
+      {
+       "source": "University of Michigan Ann Arbor, MI",
+       "amounts": [
+        1500
+       ],
+       "text": "02/15/2024 · Speech · $1,500.00 · University of Michigan Ann Arbor, MI · Self · n/a"
+      },
+      {
+       "source": "Boston College Chestnut Hill, MA",
+       "amounts": [
+        500
+       ],
+       "text": "03/13/2024 · Speech · $500.00 · Boston College Chestnut Hill, MA · Self · n/a"
+      },
+      {
+       "source": "Michigan Primary Care Association Lansing, MI",
+       "amounts": [
+        500
+       ],
+       "text": "05/15/2024 · Speech · $500.00 · Michigan Primary Care Association Lansing, MI · Self · n/a"
+      },
+      {
+       "source": "University of Michigan Ann Arbor, MI",
+       "amounts": [
+        750
+       ],
+       "text": "04/30/2024 · Speech · $750.00 · University of Michigan Ann Arbor, MI · Self · n/a"
+      },
+      {
+       "source": "American Medical Student Association Sterling, VA",
+       "amounts": [
+        5000
+       ],
+       "text": "08/06/2024 · Speech · $5,000.00 · American Medical Student Association Sterling, VA · Self · n/a"
+      },
+      {
+       "source": "Wisconsin Public Health Association Kimberly, WI",
+       "amounts": [
+        4500
+       ],
+       "text": "08/06/2024 · Speech · $4,500.00 · Wisconsin Public Health Association Kimberly, WI · Self · n/a"
+      },
+      {
+       "source": "Coalition of Kaiser Permanente Unions Washington, DC",
+       "amounts": [
+        11600
+       ],
+       "text": "09/13/2024 · Speech · $11,600.00 · Coalition of Kaiser Permanente Unions Washington, DC · Self · n/a"
+      },
+      {
+       "source": "University of Wisconsin Madison, WI",
+       "amounts": [
+        250
+       ],
+       "text": "10/22/2024 · Appearance · $250.00 · University of Wisconsin Madison, WI · Self · n/a"
+      },
+      {
+       "source": "League of Oregon Cities Salem, OR",
+       "amounts": [
+        13500
+       ],
+       "text": "11/15/2024 · Speech · $13,500.00 · League of Oregon Cities Salem, OR · Self · n/a"
+      },
+      {
+       "source": "League of Oregon Cities Salem, OR",
+       "amounts": [
+        380.87
+       ],
+       "text": "12/05/2024 · Speech · $380.87 · League of Oregon Cities Salem, OR · Self · n/a"
+      },
+      {
+       "source": "Corewell Health Grand Rapids, MI",
+       "amounts": [
+        1000
+       ],
+       "text": "02/18/2025 · Speech · $1,000.00 · Corewell Health Grand Rapids, MI · Self · Debated in favor of physician activism at Oakland Univ. William Beaumont School of Medicine, but Corewell Health paid on the University's behalf."
+      },
+      {
+       "source": "Brown University Providence, RI",
+       "amounts": [
+        1500
+       ],
+       "text": "02/14/2025 · Speech · $1,500.00 · Brown University Providence, RI · Self · n/a"
+      },
+      {
+       "source": "Ford Foundation New York, NY",
+       "amounts": [
+        5000
+       ],
+       "text": "11/27/2024 · Speech · $5,000.00 · Ford Foundation New York, NY · Self · n/a"
+      },
+      {
+       "source": "Crooked Media Los Angeles, CA",
+       "amounts": [
+        800
+       ],
+       "text": "04/05/2024 · Appearance · $800.00 · Crooked Media Los Angeles, CA · Self · n/a"
+      },
+      {
+       "source": "Crooked Media Los Angeles, CA",
+       "amounts": [
+        800
+       ],
+       "text": "05/14/2024 · Appearance · $800.00 · Crooked Media Los Angeles, CA · Self · n/a"
+      },
+      {
+       "source": "County of Wayne Detroit, MI",
+       "type": "Salary",
+       "amounts": [
+        278939.07
+       ],
+       "paidTo": "Self",
+       "text": "Self · Salary · County of Wayne Detroit, MI · $278,939.07 · n/a"
+      },
+      {
+       "source": "AME Higher LLC Detroit, MI",
+       "type": "Salary",
+       "amounts": [
+        56000
+       ],
+       "paidTo": "Self",
+       "text": "Self · Salary · AME Higher LLC Detroit, MI · $56,000.00 · n/a"
+      },
+      {
+       "source": "AME Higher LLC Detroit, MI",
+       "type": "Member Draw",
+       "amounts": [
+        6000
+       ],
+       "paidTo": "Self",
+       "text": "Self · Member Draw · AME Higher LLC Detroit, MI · $6,000.00 · n/a"
+      },
+      {
+       "source": "University of Michigan Ann Arbor, MI",
+       "type": "Salary",
+       "amounts": [
+        17508.73
+       ],
+       "paidTo": "Self",
+       "text": "Self · Salary · University of Michigan Ann Arbor, MI · $17,508.73 · n/a"
+      },
+      {
+       "source": "University of Michigan Ann Arbor, MI",
+       "type": "Salary",
+       "amounts": [
+        1000
+       ],
+       "paidTo": "Spouse",
+       "text": "Spouse · Salary · University of Michigan Ann Arbor, MI · &gt; $1,000 · n/a"
+      },
+      {
+       "source": "Mind Work Psychiatry LLC Ann Arbor, MI",
+       "type": "Member Draw",
+       "amounts": [
+        1000
+       ],
+       "paidTo": "Spouse",
+       "text": "Spouse · Member Draw · Mind Work Psychiatry LLC Ann Arbor, MI · &gt; $1,000 · n/a"
+      }
+     ],
+     "positions": [
+      {
+       "position": "Other (Owner)",
+       "org": "AME Higher LLC Detroit, MI",
+       "text": "Sep 2018 to present · Other (Owner) · AME Higher LLC Detroit, MI · Partnership · n/a"
+      },
+      {
+       "position": "Other (Owner)",
+       "org": "Incision Media LLC Detroit, MI",
+       "text": "Sep 2022 to present · Other (Owner) · Incision Media LLC Detroit, MI · Partnership · n/a"
+      },
+      {
+       "position": "Employee",
+       "org": "County of Wayne Dept. of Health, Human & Veterans Services Detroit, MI",
+       "text": "Mar 2023 to Apr 2025 · Employee · County of Wayne Dept. of Health, Human & Veterans Services Detroit, MI · Other (County Government) · n/a"
+      },
+      {
+       "position": "Consultant",
+       "org": "County of Wayne Dept. of Health, Human & Veterans Services Detroit, MI",
+       "text": "Dec 2022 to Apr 2023 · Consultant · County of Wayne Dept. of Health, Human & Veterans Services Detroit, MI · Other (County Government) · n/a"
+      },
+      {
+       "position": "Consultant",
+       "org": "County of Wayne Dept. of Health, Human & Veterans Services Detroit, MI",
+       "text": "Apr 2025 to present · Consultant · County of Wayne Dept. of Health, Human & Veterans Services Detroit, MI · Other (County Government) · n/a"
+      },
+      {
+       "position": "Employee",
+       "org": "University of Michigan, Gerald R. Ford School of Public Policy Ann Arbor, MI",
+       "text": "Aug 2021 to Apr 2025 · Employee · University of Michigan, Gerald R. Ford School of Public Policy Ann Arbor, MI · Educational Organization · n/a"
+      },
+      {
+       "position": "Other (Visiting Scholar)",
+       "org": "FXB Harvard School of Public Health Boston, MA",
+       "text": "Feb 2021 to present · Other (Visiting Scholar) · FXB Harvard School of Public Health Boston, MA · Educational Organization · n/a"
+      },
+      {
+       "position": "Other (Scholar in Residence)",
+       "org": "Wayne State University, Dept. of Criminal Justice Detroit, MI",
+       "text": "Feb 2019 to Apr 2025 · Other (Scholar in Residence) · Wayne State University, Dept. of Criminal Justice Detroit, MI · Educational Organization · n/a"
+      },
+      {
+       "position": "Other (Scholar in Residence)",
+       "org": "American University, School of Public Affairs Washington, DC",
+       "text": "Jan 2019 to Apr 2025 · Other (Scholar in Residence) · American University, School of Public Affairs Washington, DC · Educational Organization · n/a"
+      },
+      {
+       "position": "Other (Contributor)",
+       "org": "Turner Broadcasting System, Inc. Atlanta, GA",
+       "text": "Feb 2020 to Feb 2023 · Other (Contributor) · Turner Broadcasting System, Inc. Atlanta, GA · Corporation · n/a"
+      },
+      {
+       "position": "Other (Host/Executive Producer)",
+       "org": "Crooked Media Los Angeles, CA",
+       "text": "Sep 2019 to Apr 2024 · Other (Host/Executive Producer) · Crooked Media Los Angeles, CA · Corporation · n/a"
+      },
+      {
+       "position": "Other (Board Member)",
+       "org": "Columbia University, Vagelos College of Physicians & Surgeons Alumni Board New York, NY",
+       "text": "Aug 2023 to present · Other (Board Member) · Columbia University, Vagelos College of Physicians & Surgeons Alumni Board New York, NY · Educational Organization · n/a"
+      },
+      {
+       "position": "Other (Board Member)",
+       "org": "HealthChoice of Michigan Detroit, MI",
+       "text": "Mar 2023 to Apr 2025 · Other (Board Member) · HealthChoice of Michigan Detroit, MI · Other (State Government) · n/a"
+      },
+      {
+       "position": "Other (Advisory Board Member)",
+       "org": "Climate Power Washington, DC",
+       "text": "May 2020 to present · Other (Advisory Board Member) · Climate Power Washington, DC · Nonprofit Organization · n/a"
+      },
+      {
+       "position": "Other (Advisory Board Member)",
+       "org": "FrameWorks Institute Washington, DC",
+       "text": "May 2022 to Dec 2023 · Other (Advisory Board Member) · FrameWorks Institute Washington, DC · Nonprofit Organization · n/a"
+      },
+      {
+       "position": "Other (Board Member)",
+       "org": "Roosevelt Institute New York, NY",
+       "text": "Jan 2020 to Apr 2025 · Other (Board Member) · Roosevelt Institute New York, NY · Nonprofit Organization · n/a"
+      },
+      {
+       "position": "Partner",
+       "org": "Uptime USA Aggregator, LLC New York, NY",
+       "text": "May 2023 to present · Partner · Uptime USA Aggregator, LLC New York, NY · Partnership · n/a"
+      },
+      {
+       "position": "Other (Advisory Board Member)",
+       "org": "FrameWorks Institute Washington, DC",
+       "text": "Apr 2024 to present · Other (Advisory Board Member) · FrameWorks Institute Washington, DC · Nonprofit Organization · n/a"
+      }
+     ],
+     "agreements": [
+      {
+       "date": "Mar 2023",
+       "terms": "County of Wayne Detroit, MI · Continuing participation in an employee benefit plan · Continued participation in the Wayne County Defined Contribution 401(a) Plan.",
+       "text": "Mar 2023 · County of Wayne Detroit, MI · Continuing participation in an employee benefit plan · Continued participation in the Wayne County Defined Contribution 401(a) Plan. · n/a"
+      },
+      {
+       "date": "Dec 2022",
+       "terms": "County of Wanye Detroit, MI · Continuing participation in an employee benefit plan · Continued participation in the Wayne County FICA Alternative 457(b) Plan.",
+       "text": "Dec 2022 · County of Wanye Detroit, MI · Continuing participation in an employee benefit plan · Continued participation in the Wayne County FICA Alternative 457(b) Plan. · n/a"
+      },
+      {
+       "date": "Feb 2019",
+       "terms": "Oxford University Press USA New York, NY · Royalty Agreement · Income from book sales of \"Medicare for All\" will be used to cover the initial advance, after which time they will be paid directly to AME Higher LLC. Royalties are disbursed on a six-month basis.",
+       "text": "Feb 2019 · Oxford University Press USA New York, NY · Royalty Agreement · Income from book sales of \"Medicare for All\" will be used to cover the initial advance, after which time they will be paid directly to AME Higher LLC. Royalties are disbursed on a six-month basis. · n/a"
+      },
+      {
+       "date": "Feb 2019",
+       "terms": "Harry N. Abrams, Inc. New York, NY · Royalty Agreement · Income from book sales of \"Healing Politics\" will be used to cover the initial advance, after which time they will be paid directly to AME Higher LLC. Royalties are disbursed on a six-month basis.",
+       "text": "Feb 2019 · Harry N. Abrams, Inc. New York, NY · Royalty Agreement · Income from book sales of \"Healing Politics\" will be used to cover the initial advance, after which time they will be paid directly to AME Higher LLC. Royalties are disbursed on a six-month basis. · n/a"
+      },
+      {
+       "date": "May 2015",
+       "terms": "Oxford University Press USA New York, NY · Royalty Agreement · Income from book sales of \"Systems Science & Population Health\" are paid directly to AME Higher LLC. Royalties are disbursed on a six-month basis.",
+       "text": "May 2015 · Oxford University Press USA New York, NY · Royalty Agreement · Income from book sales of \"Systems Science & Population Health\" are paid directly to AME Higher LLC. Royalties are disbursed on a six-month basis. · n/a"
+      }
+     ],
+     "gifts": [],
+     "travel": []
     }
    ]
   },
@@ -819,7 +1153,7 @@
    "chamber": "S",
    "reports": [
     {
-     "year": 2025,
+     "year": 2026,
      "filed": "2026-08-13",
      "type": "annual",
      "url": "https://efdsearch.senate.gov/search/view/annual/3ad0667f-a89d-4a71-89d9-fef79ecf6c85/",
@@ -840,7 +1174,7 @@
         1000
        ],
        "paidTo": "Spouse",
-       "text": "Spouse · Salary · Leonard Dental Group Chicago, IL · > $1,000 · n/a"
+       "text": "Spouse · Salary · Leonard Dental Group Chicago, IL · &gt; $1,000 · n/a"
       },
       {
        "source": "Pure Dental Spa Chicago, IL",
@@ -849,7 +1183,7 @@
         1000
        ],
        "paidTo": "Spouse",
-       "text": "Spouse · Salary · Pure Dental Spa Chicago, IL · > $1,000 · n/a"
+       "text": "Spouse · Salary · Pure Dental Spa Chicago, IL · &gt; $1,000 · n/a"
       },
       {
        "source": "Cloud Dentistry Houston, TX",
@@ -858,7 +1192,7 @@
         1000
        ],
        "paidTo": "Spouse",
-       "text": "Spouse · Salary · Cloud Dentistry Houston, TX · > $1,000 · n/a"
+       "text": "Spouse · Salary · Cloud Dentistry Houston, TX · &gt; $1,000 · n/a"
       },
       {
        "source": "Kwikly Dentistry Minneapolis, MN",
@@ -867,7 +1201,7 @@
         1000
        ],
        "paidTo": "Spouse",
-       "text": "Spouse · Salary · Kwikly Dentistry Minneapolis, MN · > $1,000 · n/a"
+       "text": "Spouse · Salary · Kwikly Dentistry Minneapolis, MN · &gt; $1,000 · n/a"
       }
      ],
      "positions": [
@@ -880,6 +1214,88 @@
        "position": "Director",
        "org": "Ryan Martin Foundation Norwalk, CT",
        "text": "Jan 2010 to present · Director · Ryan Martin Foundation Norwalk, CT · Nonprofit Organization · n/a"
+      }
+     ],
+     "agreements": [],
+     "gifts": [],
+     "travel": []
+    },
+    {
+     "year": 2025,
+     "filed": "2025-12-10",
+     "type": "annual",
+     "url": "https://efdsearch.senate.gov/search/view/annual/8bf6b1ce-3113-4379-a246-c2e8deb9e6a8/",
+     "income": [
+      {
+       "source": "State of Iowa Des Moines, IA",
+       "type": "Salary",
+       "amounts": [
+        42412.65
+       ],
+       "paidTo": "Self",
+       "text": "Self · Salary · State of Iowa Des Moines, IA · $42,412.65 · n/a"
+      },
+      {
+       "source": "DoorDash Delivery San Francisco, CA",
+       "type": "Other (Self-employment Income)",
+       "amounts": [
+        1000
+       ],
+       "paidTo": "Spouse",
+       "text": "Spouse · Other (Self-employment Income) · DoorDash Delivery San Francisco, CA · &gt; $1,000 · n/a"
+      },
+      {
+       "source": "Heartland Dental LLC Effingham, IL",
+       "type": "Salary",
+       "amounts": [
+        1000
+       ],
+       "paidTo": "Spouse",
+       "text": "Spouse · Salary · Heartland Dental LLC Effingham, IL · &gt; $1,000 · n/a"
+      },
+      {
+       "source": "Kevin Galvin DMD PLLC Council Bluffs, IA",
+       "type": "Salary",
+       "amounts": [
+        1000
+       ],
+       "paidTo": "Spouse",
+       "text": "Spouse · Salary · Kevin Galvin DMD PLLC Council Bluffs, IA · &gt; $1,000 · n/a"
+      },
+      {
+       "source": "Leonard Dental Group Chicago, IL",
+       "type": "Salary",
+       "amounts": [
+        1000
+       ],
+       "paidTo": "Spouse",
+       "text": "Spouse · Salary · Leonard Dental Group Chicago, IL · &gt; $1,000 · n/a"
+      },
+      {
+       "source": "Pure Dental Spa Chicago, IL",
+       "type": "Salary",
+       "amounts": [
+        1000
+       ],
+       "paidTo": "Spouse",
+       "text": "Spouse · Salary · Pure Dental Spa Chicago, IL · &gt; $1,000 · n/a"
+      }
+     ],
+     "positions": [
+      {
+       "position": "Other (State Representative)",
+       "org": "State of Iowa Des Moines, IA",
+       "text": "Jan 2023 to present · Other (State Representative) · State of Iowa Des Moines, IA · Other (State Government) · n/a"
+      },
+      {
+       "position": "Director",
+       "org": "Ryan Martin Foundation Norwalk, CT",
+       "text": "Jan 2010 to present · Director · Ryan Martin Foundation Norwalk, CT · Nonprofit Organization · n/a"
+      },
+      {
+       "position": "Employee",
+       "org": "United Seating and Mobility LLC (d/b/a Numotion) Cape Girardeau, MO",
+       "text": "Jul 2019 to Jan 2023 · Employee · United Seating and Mobility LLC (d/b/a Numotion) Cape Girardeau, MO · Company · n/a"
       }
      ],
      "agreements": [],
@@ -1123,6 +1539,120 @@
    "chamber": "S",
    "reports": [
     {
+     "year": 2026,
+     "filed": "2026-08-13",
+     "type": "annual",
+     "url": "https://efdsearch.senate.gov/search/view/annual/b2bf65fc-b2ee-48ec-80e1-0c0a48f0cfb3/",
+     "income": [
+      {
+       "source": "Adler University Chicago, IL",
+       "amounts": [
+        1000
+       ],
+       "text": "02/07/2025 · Appearance · $1,000.00 · Adler University Chicago, IL · Spouse · n/a"
+      },
+      {
+       "source": "State of Illinois Springfield, IL",
+       "type": "Salary",
+       "amounts": [
+        253400
+       ],
+       "paidTo": "Self",
+       "text": "Self · Salary · State of Illinois Springfield, IL · $253,400.00 · Salary for January 2025 through May 2026"
+      },
+      {
+       "source": "State of Illinois Chicago, IL",
+       "type": "Salary",
+       "amounts": [
+        1000
+       ],
+       "paidTo": "Spouse",
+       "text": "Spouse · Salary · State of Illinois Chicago, IL · &gt; $1,000 · n/a"
+      }
+     ],
+     "positions": [
+      {
+       "position": "Proprietor",
+       "org": "JDS Mediation Services Inc Chicago, IL",
+       "text": "Aug 1995 to Mar 2026 · Proprietor · JDS Mediation Services Inc Chicago, IL · Firm · Not active since becoming Lieutenant Governor in 2019. Entity dissolved in March 2026."
+      },
+      {
+       "position": "Other (Lieutenant Governor)",
+       "org": "State of Illinois Springfield, IL",
+       "text": "Jan 2019 to present · Other (Lieutenant Governor) · State of Illinois Springfield, IL · Other (State Government) · n/a"
+      },
+      {
+       "position": "Officer",
+       "org": "Healing-Centered Illinois Task Force Springfield, IL",
+       "text": "Aug 2023 to Jan 2024 · Officer · Healing-Centered Illinois Task Force Springfield, IL · Other (State Government) · n/a"
+      },
+      {
+       "position": "Officer",
+       "org": "Rivers of Illinois Coordinating Council Springfield, IL",
+       "text": "Jan 2019 to present · Officer · Rivers of Illinois Coordinating Council Springfield, IL · Other (State Government) · n/a"
+      },
+      {
+       "position": "Officer",
+       "org": "Military Economic Development Committee Springfield, IL",
+       "text": "Jan 2019 to present · Officer · Military Economic Development Committee Springfield, IL · Other (State Government) · n/a"
+      },
+      {
+       "position": "Officer",
+       "org": "Illinois Council on Women and Girls Springfield, IL",
+       "text": "Jan 2019 to present · Officer · Illinois Council on Women and Girls Springfield, IL · Other (State Government) · n/a"
+      },
+      {
+       "position": "Officer",
+       "org": "Restore, Reinvest, Renew (R3) Board Springfield, IL",
+       "text": "Jan 2020 to present · Officer · Restore, Reinvest, Renew (R3) Board Springfield, IL · Other (State Government) · n/a"
+      },
+      {
+       "position": "Officer",
+       "org": "Governor's Rural Affairs Council Springfield, IL",
+       "text": "Jan 2019 to present · Officer · Governor's Rural Affairs Council Springfield, IL · Other (State Government) · n/a"
+      },
+      {
+       "position": "Officer",
+       "org": "Governor's Opioid Overdose Prevention and Recovery Steering Committee Springfield, IL",
+       "text": "Jan 2020 to present · Officer · Governor's Opioid Overdose Prevention and Recovery Steering Committee Springfield, IL · Other (State Government) · n/a"
+      },
+      {
+       "position": "Other (Ex officio executive committee member)",
+       "org": "National Lieutenant Governor's Association Covington, KY",
+       "text": "Aug 2023 to present · Other (Ex officio executive committee member) · National Lieutenant Governor's Association Covington, KY · Nonprofit Organization · n/a"
+      },
+      {
+       "position": "Other (Committee Chair)",
+       "org": "Council of State Governments Lexington, KY",
+       "text": "May 2023 to Dec 2024 · Other (Committee Chair) · Council of State Governments Lexington, KY · Nonprofit Organization · Interbranch Affairs Committee Co-Chair"
+      }
+     ],
+     "agreements": [
+      {
+       "date": "Jul 2011",
+       "terms": "Municipal Employees' Annuity and Benefit Fund of Chicago Chicago, IL · Continuing participation in an employee benefit plan · Continuing participation in defined benefit employee pension plan",
+       "text": "Jul 2011 · Municipal Employees' Annuity and Benefit Fund of Chicago Chicago, IL · Continuing participation in an employee benefit plan · Continuing participation in defined benefit employee pension plan · n/a"
+      },
+      {
+       "date": "Oct 2014",
+       "terms": "COUNTY EMPLOYEES' AND OFFICERS' ANNUITY AND BENEFIT FUND OF COOK COUNTY AND THE FOREST PRESERVE DISTRICT EMPLOYEES' ANNUITY AND BENEFIT FUND OF COOK COUNTY Chicago, IL · Continuing participation in an employee benefit plan · Continuing participation in defined benefit employee pension plan",
+       "text": "Oct 2014 · COUNTY EMPLOYEES' AND OFFICERS' ANNUITY AND BENEFIT FUND OF COOK COUNTY AND THE FOREST PRESERVE DISTRICT EMPLOYEES' ANNUITY AND BENEFIT FUND OF COOK COUNTY Chicago, IL · Continuing participation in an employee benefit plan · Continuing participation in defined benefit employee pension plan · n/a"
+      },
+      {
+       "date": "Aug 2025",
+       "terms": "General Assembly Retirement System (GARS) Springfield, IL · Continuing participation in an employee benefit plan · Continuing participation in defined benefit employee pension plan",
+       "text": "Aug 2025 · General Assembly Retirement System (GARS) Springfield, IL · Continuing participation in an employee benefit plan · Continuing participation in defined benefit employee pension plan · n/a"
+      },
+      {
+       "date": "Nov 2018",
+       "terms": "State Universities Retirement System (SURS) of Illinois Champaign, IL · Continuing participation in an employee benefit plan · Continuing participation in a defined contribution employee plan",
+       "text": "Nov 2018 · State Universities Retirement System (SURS) of Illinois Champaign, IL · Continuing participation in an employee benefit plan · Continuing participation in a defined contribution employee plan · n/a"
+      }
+     ],
+     "gifts": [],
+     "travel": []
+    },
+    {
      "year": 2025,
      "filed": "2026-08-13",
      "type": "annual",
@@ -1364,7 +1894,7 @@
    "chamber": "S",
    "reports": [
     {
-     "year": 2025,
+     "year": 2026,
      "filed": "2026-05-03",
      "type": "annual",
      "url": "https://efdsearch.senate.gov/search/view/annual/cfb54c78-6034-41ee-8fb7-aa8739531e92/",
@@ -1606,18 +2136,18 @@
       },
       {
        "position": "Trustee",
-       "org": "2001 Grandchildren&#x27;s Trust FBO Eleanor Elaine Ricketts Omaha, NE",
-       "text": "Dec 2001 to present · Trustee · 2001 Grandchildren&#x27;s Trust FBO Eleanor Elaine Ricketts Omaha, NE · Trust · n/a"
+       "org": "2001 Grandchildren's Trust FBO Eleanor Elaine Ricketts Omaha, NE",
+       "text": "Dec 2001 to present · Trustee · 2001 Grandchildren's Trust FBO Eleanor Elaine Ricketts Omaha, NE · Trust · n/a"
       },
       {
        "position": "Trustee",
-       "org": "2001 Grandchildren&#x27;s Trust FBO Margot Elizabeth Ricketts Omaha, NE",
-       "text": "Dec 2001 to present · Trustee · 2001 Grandchildren&#x27;s Trust FBO Margot Elizabeth Ricketts Omaha, NE · Trust · n/a"
+       "org": "2001 Grandchildren's Trust FBO Margot Elizabeth Ricketts Omaha, NE",
+       "text": "Dec 2001 to present · Trustee · 2001 Grandchildren's Trust FBO Margot Elizabeth Ricketts Omaha, NE · Trust · n/a"
       },
       {
        "position": "Trustee",
-       "org": "2001 Grandchildren&#x27;s Trust FBO Roscoe Rollins Ricketts Omaha, NE",
-       "text": "Dec 2001 to present · Trustee · 2001 Grandchildren&#x27;s Trust FBO Roscoe Rollins Ricketts Omaha, NE · Trust · n/a"
+       "org": "2001 Grandchildren's Trust FBO Roscoe Rollins Ricketts Omaha, NE",
+       "text": "Dec 2001 to present · Trustee · 2001 Grandchildren's Trust FBO Roscoe Rollins Ricketts Omaha, NE · Trust · n/a"
       },
       {
        "position": "Trustee",
@@ -1800,7 +2330,7 @@
    "chamber": "S",
    "reports": [
     {
-     "year": 2025,
+     "year": 2026,
      "filed": "2026-10-05",
      "type": "annual",
      "url": "https://efdsearch.senate.gov/search/view/annual/da9df3ca-15dc-49a9-8058-f0bb42764a26/",
@@ -1848,7 +2378,7 @@
         1000
        ],
        "paidTo": "Spouse",
-       "text": "Spouse · Salary · State of Maine Augusta, ME · > $1,000 · n/a"
+       "text": "Spouse · Salary · State of Maine Augusta, ME · &gt; $1,000 · n/a"
       },
       {
        "source": "Rula Mental Health Santa Clara, CA",
@@ -1857,7 +2387,7 @@
         1000
        ],
        "paidTo": "Spouse",
-       "text": "Spouse · Self-Employment Income · Rula Mental Health Santa Clara, CA · > $1,000 · n/a"
+       "text": "Spouse · Self-Employment Income · Rula Mental Health Santa Clara, CA · &gt; $1,000 · n/a"
       },
       {
        "source": "Amwell Boston, MA",
@@ -1866,7 +2396,7 @@
         1000
        ],
        "paidTo": "Spouse",
-       "text": "Spouse · Self-Employment Income · Amwell Boston, MA · > $1,000 · n/a"
+       "text": "Spouse · Self-Employment Income · Amwell Boston, MA · &gt; $1,000 · n/a"
       }
      ],
      "positions": [
@@ -1928,7 +2458,7 @@
    "chamber": "S",
    "reports": [
     {
-     "year": 2025,
+     "year": 2026,
      "filed": "2026-07-20",
      "type": "annual",
      "url": "https://efdsearch.senate.gov/search/view/annual/85441785-8302-4682-81ab-a7e0571ebbea/",
@@ -2009,7 +2539,7 @@
    "chamber": "S",
    "reports": [
     {
-     "year": 2025,
+     "year": 2026,
      "filed": "2026-06-30",
      "type": "annual",
      "url": "https://efdsearch.senate.gov/search/view/annual/179a5420-811c-45f3-a6ca-bcb78c39cfd7/",
@@ -2044,7 +2574,7 @@
         1000
        ],
        "paidTo": "Spouse",
-       "text": "Spouse · Salary · Johnson County Community College Overland Park, KS · > $1,000 · n/a"
+       "text": "Spouse · Salary · Johnson County Community College Overland Park, KS · &gt; $1,000 · n/a"
       },
       {
        "source": "Church of the Resurrection Leawood, Kansas",
@@ -2114,8 +2644,8 @@
       },
       {
        "date": "Dec 2024",
-       "terms": "The United Methodist Publishing House Nashville, TN · Royalty Agreement · Advance and royalties based on customary and usual terms for book, “The Holy Spirit: God&#x27;s Presence and Power at Work in Us”",
-       "text": "Dec 2024 · The United Methodist Publishing House Nashville, TN · Royalty Agreement · Advance and royalties based on customary and usual terms for book, “The Holy Spirit: God&#x27;s Presence and Power at Work in Us” · n/a"
+       "terms": "The United Methodist Publishing House Nashville, TN · Royalty Agreement · Advance and royalties based on customary and usual terms for book, “The Holy Spirit: God's Presence and Power at Work in Us”",
+       "text": "Dec 2024 · The United Methodist Publishing House Nashville, TN · Royalty Agreement · Advance and royalties based on customary and usual terms for book, “The Holy Spirit: God's Presence and Power at Work in Us” · n/a"
       },
       {
        "date": "May 2025",
@@ -2179,8 +2709,8 @@
       },
       {
        "date": "Aug 2007",
-       "terms": "The United Methodist Publishing House Nashville, TN · Royalty Agreement · Advance and royalties based on customary and usual terms for book, “Christianity&#x27;s Family Tree: What Other Christians Believe and Why.”",
-       "text": "Aug 2007 · The United Methodist Publishing House Nashville, TN · Royalty Agreement · Advance and royalties based on customary and usual terms for book, “Christianity&#x27;s Family Tree: What Other Christians Believe and Why.” · n/a"
+       "terms": "The United Methodist Publishing House Nashville, TN · Royalty Agreement · Advance and royalties based on customary and usual terms for book, “Christianity's Family Tree: What Other Christians Believe and Why.”",
+       "text": "Aug 2007 · The United Methodist Publishing House Nashville, TN · Royalty Agreement · Advance and royalties based on customary and usual terms for book, “Christianity's Family Tree: What Other Christians Believe and Why.” · n/a"
       },
       {
        "date": "Jan 2013",
@@ -2189,8 +2719,8 @@
       },
       {
        "date": "Jan 2011",
-       "terms": "The United Methodist Publishing House Nashville, TN · Royalty Agreement · Royalties based on customary and usual terms for book, “Making Sense of God&#x27;s Will.\"",
-       "text": "Jan 2011 · The United Methodist Publishing House Nashville, TN · Royalty Agreement · Royalties based on customary and usual terms for book, “Making Sense of God&#x27;s Will.\" · n/a"
+       "terms": "The United Methodist Publishing House Nashville, TN · Royalty Agreement · Royalties based on customary and usual terms for book, “Making Sense of God's Will.\"",
+       "text": "Jan 2011 · The United Methodist Publishing House Nashville, TN · Royalty Agreement · Royalties based on customary and usual terms for book, “Making Sense of God's Will.\" · n/a"
       },
       {
        "date": "Sep 2011",
@@ -2673,7 +3203,7 @@
    "chamber": "S",
    "reports": [
     {
-     "year": 2025,
+     "year": 2026,
      "filed": "2026-05-15",
      "type": "annual",
      "url": "https://efdsearch.senate.gov/search/view/annual/1e978b2e-d509-48cb-994c-51a45cc4896d/",
@@ -2694,7 +3224,7 @@
         1000
        ],
        "paidTo": "Spouse",
-       "text": "Spouse · Salary · Potter Property Management LLC Starkville, MS · > $1,000 · n/a"
+       "text": "Spouse · Salary · Potter Property Management LLC Starkville, MS · &gt; $1,000 · n/a"
       },
       {
        "source": "Lowndes County Columbus, MS",
@@ -2726,6 +3256,61 @@
      "agreements": [],
      "gifts": [],
      "travel": []
+    },
+    {
+     "year": 2025,
+     "filed": "2025-12-03",
+     "type": "annual",
+     "url": "https://efdsearch.senate.gov/search/view/annual/e760c1bb-ce2d-44d8-817c-8f6fe1ee702f/",
+     "income": [
+      {
+       "source": "State of Mississippi Jackson, MS",
+       "type": "Salary",
+       "amounts": [
+        224169.73
+       ],
+       "paidTo": "Self",
+       "text": "Self · Salary · State of Mississippi Jackson, MS · $224,169.73 · n/a"
+      },
+      {
+       "source": "Potter Property Management LLC Starkville, MS",
+       "type": "Salary",
+       "amounts": [
+        1000
+       ],
+       "paidTo": "Spouse",
+       "text": "Spouse · Salary · Potter Property Management LLC Starkville, MS · &gt; $1,000 · n/a"
+      },
+      {
+       "source": "Lowndes County Columbus, MS",
+       "type": "Salary",
+       "amounts": [
+        11000
+       ],
+       "paidTo": "Self",
+       "text": "Self · Salary · Lowndes County Columbus, MS · $11,000.00 · n/a"
+      }
+     ],
+     "positions": [
+      {
+       "position": "Other (District Attorney)",
+       "org": "State of Mississippi Columbus, MS",
+       "text": "Jan 2016 to present · Other (District Attorney) · State of Mississippi Columbus, MS · Other (State office) · n/a"
+      },
+      {
+       "position": "Other (District Attorney)",
+       "org": "Lowndes County Columbus, MS",
+       "text": "Jan 2016 to present · Other (District Attorney) · Lowndes County Columbus, MS · Other (State Office) · n/a"
+      },
+      {
+       "position": "Other (Managing Member)",
+       "org": "Parkside Properties, LLC Columbus, MS",
+       "text": "Jan 2019 to present · Other (Managing Member) · Parkside Properties, LLC Columbus, MS · Other (Limited Liability Company) · n/a"
+      }
+     ],
+     "agreements": [],
+     "gifts": [],
+     "travel": []
     }
    ]
   },
@@ -2734,7 +3319,7 @@
    "chamber": "S",
    "reports": [
     {
-     "year": 2025,
+     "year": 2026,
      "filed": "2026-05-09",
      "type": "annual",
      "url": "https://efdsearch.senate.gov/search/view/annual/b48781aa-b8ac-440b-a242-173e87bb29e9/",
@@ -2812,13 +3397,173 @@
      "positions": [
       {
        "position": "Employee",
-       "org": "Children&#x27;s National Medical Center Washington, DC",
-       "text": "Aug 2023 to present · Employee · Children&#x27;s National Medical Center Washington, DC · Nonprofit Organization · n/a"
+       "org": "Children's National Medical Center Washington, DC",
+       "text": "Aug 2023 to present · Employee · Children's National Medical Center Washington, DC · Nonprofit Organization · n/a"
       },
       {
        "position": "Consultant",
        "org": "Everytown for Gun Safety New York, NY",
        "text": "May 2023 to May 2025 · Consultant · Everytown for Gun Safety New York, NY · Nonprofit Organization · n/a"
+      },
+      {
+       "position": "Consultant",
+       "org": "The Arena Charleston, SC",
+       "text": "Jun 2024 to Nov 2024 · Consultant · The Arena Charleston, SC · Company · n/a"
+      }
+     ],
+     "agreements": [],
+     "gifts": [],
+     "travel": []
+    },
+    {
+     "year": 2025,
+     "filed": "2025-12-04",
+     "type": "annual",
+     "url": "https://efdsearch.senate.gov/search/view/annual/5588e6c6-6475-41e1-ac2e-3c0e0392f47c/",
+     "income": [
+      {
+       "source": "University of Pittsburgh Medical Center Pittsburgh, PA",
+       "amounts": [
+        615.86
+       ],
+       "text": "07/31/2025 · Speech · $615.86 · University of Pittsburgh Medical Center Pittsburgh, PA · Self · n/a"
+      },
+      {
+       "source": "Pediatric Academic Societies The Woodlands, TX",
+       "amounts": [
+        736.08
+       ],
+       "text": "06/13/2025 · Speech · $736.08 · Pediatric Academic Societies The Woodlands, TX · Self · n/a"
+      },
+      {
+       "source": "First Presbyterian Church of Hilton Head Hilton Head, SC",
+       "amounts": [
+        651.2
+       ],
+       "text": "02/24/2025 · Speech · $651.20 · First Presbyterian Church of Hilton Head Hilton Head, SC · Self · n/a"
+      },
+      {
+       "source": "Twig Association Rochester, NY",
+       "amounts": [
+        430.95
+       ],
+       "text": "12/09/2024 · Speech · $430.95 · Twig Association Rochester, NY · Self · n/a"
+      },
+      {
+       "source": "Weill Cornell Medical Center New York, NY",
+       "amounts": [
+        664.98
+       ],
+       "text": "12/09/2024 · Speech · $664.98 · Weill Cornell Medical Center New York, NY · Self · n/a"
+      },
+      {
+       "source": "Corewell Health Grand Rapids, MI",
+       "amounts": [
+        488.85
+       ],
+       "text": "12/04/2024 · Speech · $488.85 · Corewell Health Grand Rapids, MI · Self · n/a"
+      },
+      {
+       "source": "Twig Association Rochester, NY",
+       "amounts": [
+        2000
+       ],
+       "text": "10/29/2024 · Speech · $2,000.00 · Twig Association Rochester, NY · Self · n/a"
+      },
+      {
+       "source": "Corewell Health Grand Rapids, MI",
+       "amounts": [
+        1000
+       ],
+       "text": "10/25/2024 · Speech · $1,000.00 · Corewell Health Grand Rapids, MI · Self · n/a"
+      },
+      {
+       "source": "Academic Pediatric Association McLean, VA",
+       "amounts": [
+        3681.61
+       ],
+       "text": "10/22/2024 · Speech · $3,681.61 · Academic Pediatric Association McLean, VA · Self · n/a"
+      },
+      {
+       "source": "American Academy of Pediatrics Itasca, IL",
+       "amounts": [
+        600
+       ],
+       "text": "09/30/2024 · Speech · $600.00 · American Academy of Pediatrics Itasca, IL · Self · n/a"
+      },
+      {
+       "source": "Missouri AAP Jefferson City, MO",
+       "amounts": [
+        500
+       ],
+       "text": "05/20/2024 · Speech · $500.00 · Missouri AAP Jefferson City, MO · Self · n/a"
+      },
+      {
+       "source": "Children's Mercy Hospital Kansas City, MO",
+       "amounts": [
+        750
+       ],
+       "text": "04/15/2024 · Speech · $750.00 · Children's Mercy Hospital Kansas City, MO · Self · n/a"
+      },
+      {
+       "source": "Maine AAP Manchester, ME",
+       "amounts": [
+        4739.76
+       ],
+       "text": "04/05/2025 · Speech · $4,739.76 · Maine AAP Manchester, ME · Self · n/a"
+      },
+      {
+       "source": "Everytown for Gun Safety Action Fund New York, NY",
+       "type": "Self-Employment Income",
+       "amounts": [
+        35000
+       ],
+       "paidTo": "Self",
+       "text": "Self · Self-Employment Income · Everytown for Gun Safety Action Fund New York, NY · $35,000.00 · n/a"
+      },
+      {
+       "source": "Everytown for Gun Safety Support Fund New York, NY",
+       "type": "Self-Employment Income",
+       "amounts": [
+        95631
+       ],
+       "paidTo": "Self",
+       "text": "Self · Self-Employment Income · Everytown for Gun Safety Support Fund New York, NY · $95,631.00 · n/a"
+      },
+      {
+       "source": "The Arena Charleston, SC",
+       "type": "Self-Employment Income",
+       "amounts": [
+        16194
+       ],
+       "paidTo": "Self",
+       "text": "Self · Self-Employment Income · The Arena Charleston, SC · $16,194.00 · n/a"
+      },
+      {
+       "source": "Childrens National Medical Center Washington, DC",
+       "type": "Salary",
+       "amounts": [
+        97000
+       ],
+       "paidTo": "Self",
+       "text": "Self · Salary · Childrens National Medical Center Washington, DC · $97,000.00 · n/a"
+      }
+     ],
+     "positions": [
+      {
+       "position": "Employee",
+       "org": "Children's National Medical Center Washington, DC",
+       "text": "Aug 2023 to present · Employee · Children's National Medical Center Washington, DC · Nonprofit Organization · n/a"
+      },
+      {
+       "position": "Employee",
+       "org": "Medical University of South Carolina Charleston, SC",
+       "text": "Jan 2023 to Jun 2023 · Employee · Medical University of South Carolina Charleston, SC · Nonprofit Organization · n/a"
+      },
+      {
+       "position": "Consultant",
+       "org": "Everytown for Gun Safety NY, NY",
+       "text": "May 2023 to May 2025 · Consultant · Everytown for Gun Safety NY, NY · Nonprofit Organization · n/a"
       },
       {
        "position": "Consultant",
@@ -4272,7 +5017,7 @@
         1000
        ],
        "paidTo": "Spouse",
-       "text": "Spouse · Salary · Fine Geddie and Associates, LLC Montgomery, AL · > $1,000 · n/a"
+       "text": "Spouse · Salary · Fine Geddie and Associates, LLC Montgomery, AL · &gt; $1,000 · n/a"
       }
      ],
      "positions": [],
@@ -4562,7 +5307,7 @@
         1000
        ],
        "paidTo": "Spouse",
-       "text": "Spouse · Member Draw · SLG Solutions McLean, Virginia · > $1,000 · n/a"
+       "text": "Spouse · Member Draw · SLG Solutions McLean, Virginia · &gt; $1,000 · n/a"
       },
       {
        "source": "TBC Books LLC Little Rock, Arkansas",
@@ -4634,23 +5379,23 @@
      "agreements": [
       {
        "date": "Feb 2018",
-       "terms": "Harper Collins New York, NY · Royalty Agreement · Publishing agreement to receive royalty payments consistent with usual and customary publishing terms. The book is entitled, \"Sacred Duty: A Soldier&#x27;s Tour at Arlington National Cemetery\"",
-       "text": "Feb 2018 · Harper Collins New York, NY · Royalty Agreement · Publishing agreement to receive royalty payments consistent with usual and customary publishing terms. The book is entitled, \"Sacred Duty: A Soldier&#x27;s Tour at Arlington National Cemetery\" · n/a"
+       "terms": "Harper Collins New York, NY · Royalty Agreement · Publishing agreement to receive royalty payments consistent with usual and customary publishing terms. The book is entitled, \"Sacred Duty: A Soldier's Tour at Arlington National Cemetery\"",
+       "text": "Feb 2018 · Harper Collins New York, NY · Royalty Agreement · Publishing agreement to receive royalty payments consistent with usual and customary publishing terms. The book is entitled, \"Sacred Duty: A Soldier's Tour at Arlington National Cemetery\" · n/a"
       },
       {
        "date": "Feb 2022",
-       "terms": "Grand Central Publishing New York, NY · Royalty Agreement · Publishing agreement to receive royalty payments consistent with usual and customary publishing terms. The book is entitled, \"Only the Strong: Reversing the Left&#x27;s Plot to Sabotage American Power.\"",
-       "text": "Feb 2022 · Grand Central Publishing New York, NY · Royalty Agreement · Publishing agreement to receive royalty payments consistent with usual and customary publishing terms. The book is entitled, \"Only the Strong: Reversing the Left&#x27;s Plot to Sabotage American Power.\" · n/a"
+       "terms": "Grand Central Publishing New York, NY · Royalty Agreement · Publishing agreement to receive royalty payments consistent with usual and customary publishing terms. The book is entitled, \"Only the Strong: Reversing the Left's Plot to Sabotage American Power.\"",
+       "text": "Feb 2022 · Grand Central Publishing New York, NY · Royalty Agreement · Publishing agreement to receive royalty payments consistent with usual and customary publishing terms. The book is entitled, \"Only the Strong: Reversing the Left's Plot to Sabotage American Power.\" · n/a"
       },
       {
        "date": "Feb 2024",
-       "terms": "Harper Collins New York, NY · Royalty Agreement · Publishing agreement to receive royalty payments consistent with usual and customary publishing terms. The book is entitled, \"Seven Things You Can&#x27;t Say About China.\"",
-       "text": "Feb 2024 · Harper Collins New York, NY · Royalty Agreement · Publishing agreement to receive royalty payments consistent with usual and customary publishing terms. The book is entitled, \"Seven Things You Can&#x27;t Say About China.\" · n/a"
+       "terms": "Harper Collins New York, NY · Royalty Agreement · Publishing agreement to receive royalty payments consistent with usual and customary publishing terms. The book is entitled, \"Seven Things You Can't Say About China.\"",
+       "text": "Feb 2024 · Harper Collins New York, NY · Royalty Agreement · Publishing agreement to receive royalty payments consistent with usual and customary publishing terms. The book is entitled, \"Seven Things You Can't Say About China.\" · n/a"
       },
       {
        "date": "Dec 2025",
-       "terms": "Harper Collins New York, NY · Royalty Agreement · Publishing agreement to receive royalty payments consistent with usual and customary publishing terms. The books are entitled, \"Seven Things You Can&#x27;t Say About the Left\" and \"Untitled Third Book in Seven Things Series.\"",
-       "text": "Dec 2025 · Harper Collins New York, NY · Royalty Agreement · Publishing agreement to receive royalty payments consistent with usual and customary publishing terms. The books are entitled, \"Seven Things You Can&#x27;t Say About the Left\" and \"Untitled Third Book in Seven Things Series.\" · n/a"
+       "terms": "Harper Collins New York, NY · Royalty Agreement · Publishing agreement to receive royalty payments consistent with usual and customary publishing terms. The books are entitled, \"Seven Things You Can't Say About the Left\" and \"Untitled Third Book in Seven Things Series.\"",
+       "text": "Dec 2025 · Harper Collins New York, NY · Royalty Agreement · Publishing agreement to receive royalty payments consistent with usual and customary publishing terms. The books are entitled, \"Seven Things You Can't Say About the Left\" and \"Untitled Third Book in Seven Things Series.\" · n/a"
       }
      ],
      "gifts": [],
@@ -4741,7 +5486,7 @@
         1000
        ],
        "paidTo": "Spouse",
-       "text": "Spouse · Salary · Adelanto Health Care Ventures (AHCV) Austin, TX · > $1,000 · n/a"
+       "text": "Spouse · Salary · Adelanto Health Care Ventures (AHCV) Austin, TX · &gt; $1,000 · n/a"
       },
       {
        "source": "Simon & Schuster LLC New York, NY",
@@ -4827,7 +5572,7 @@
         1000
        ],
        "paidTo": "Spouse",
-       "text": "Spouse · Salary · Giffords Washington, DC · > $1,000 · n/a"
+       "text": "Spouse · Salary · Giffords Washington, DC · &gt; $1,000 · n/a"
       },
       {
        "source": "AudioEye, Inc. Tucson, AZ",
@@ -4836,7 +5581,7 @@
         1000
        ],
        "paidTo": "Spouse",
-       "text": "Spouse · Other (Consulting) · AudioEye, Inc. Tucson, AZ · > $1,000 · n/a"
+       "text": "Spouse · Other (Consulting) · AudioEye, Inc. Tucson, AZ · &gt; $1,000 · n/a"
       }
      ],
      "positions": [
@@ -4894,8 +5639,8 @@
       },
       {
        "date": "Mar 2025",
-       "terms": "Simon & Schuster, Inc. New York, NY · Royalty Agreement · Agreement to receive book advance and royalty payments based on usual and customary terms for the publication of the book titled, \"Dr. Atticus Orbit&#x27;s Guide to Becoming an Astronaut.\"",
-       "text": "Mar 2025 · Simon & Schuster, Inc. New York, NY · Royalty Agreement · Agreement to receive book advance and royalty payments based on usual and customary terms for the publication of the book titled, \"Dr. Atticus Orbit&#x27;s Guide to Becoming an Astronaut.\" · n/a"
+       "terms": "Simon & Schuster, Inc. New York, NY · Royalty Agreement · Agreement to receive book advance and royalty payments based on usual and customary terms for the publication of the book titled, \"Dr. Atticus Orbit's Guide to Becoming an Astronaut.\"",
+       "text": "Mar 2025 · Simon & Schuster, Inc. New York, NY · Royalty Agreement · Agreement to receive book advance and royalty payments based on usual and customary terms for the publication of the book titled, \"Dr. Atticus Orbit's Guide to Becoming an Astronaut.\" · n/a"
       }
      ],
      "gifts": [],
@@ -5025,7 +5770,7 @@
         1000
        ],
        "paidTo": "Spouse",
-       "text": "Spouse · Salary · In-Home Supportive Services Los Angeles, CA · > $1,000 · n/a"
+       "text": "Spouse · Salary · In-Home Supportive Services Los Angeles, CA · &gt; $1,000 · n/a"
       }
      ],
      "positions": [
@@ -5122,7 +5867,7 @@
         1000
        ],
        "paidTo": "Spouse",
-       "text": "Spouse · Other (Inherited IRA distribution) · UBS Financial Services Inc. Weehawken, NJ · > $1,000 · n/a"
+       "text": "Spouse · Other (Inherited IRA distribution) · UBS Financial Services Inc. Weehawken, NJ · &gt; $1,000 · n/a"
       },
       {
        "source": "Naborforce Richmond, VA",
@@ -5131,7 +5876,7 @@
         1000
        ],
        "paidTo": "Spouse",
-       "text": "Spouse · Wages · Naborforce Richmond, VA · > $1,000 · n/a"
+       "text": "Spouse · Wages · Naborforce Richmond, VA · &gt; $1,000 · n/a"
       },
       {
        "source": "Penguin Random House New York, NY",
@@ -5252,7 +5997,7 @@
         1000
        ],
        "paidTo": "Spouse",
-       "text": "Spouse · Salary · University of Denver Law School Denver, CO · > $1,000 · n/a"
+       "text": "Spouse · Salary · University of Denver Law School Denver, CO · &gt; $1,000 · n/a"
       },
       {
        "source": "Raymond James Trust Company of New Hampshire St. Petersburg, FL",
@@ -5273,8 +6018,8 @@
       },
       {
        "date": "Jul 2005",
-       "terms": "Colorado Public Employees&#x27; Retirement Association Denver, CO · Continuing participation in an employee benefit plan · Defined benefit retirement plan",
-       "text": "Jul 2005 · Colorado Public Employees&#x27; Retirement Association Denver, CO · Continuing participation in an employee benefit plan · Defined benefit retirement plan · n/a"
+       "terms": "Colorado Public Employees' Retirement Association Denver, CO · Continuing participation in an employee benefit plan · Defined benefit retirement plan",
+       "text": "Jul 2005 · Colorado Public Employees' Retirement Association Denver, CO · Continuing participation in an employee benefit plan · Defined benefit retirement plan · n/a"
       },
       {
        "date": "Nov 2018",
@@ -5443,18 +6188,18 @@
       },
       {
        "position": "Trustee",
-       "org": "Grandma Sally&#x27;s Expand Your Horizon Trust for John C Coons Wilmington, DE",
-       "text": "Oct 2012 to present · Trustee · Grandma Sally&#x27;s Expand Your Horizon Trust for John C Coons Wilmington, DE · Other (Irrevocable Trust) · n/a"
+       "org": "Grandma Sally's Expand Your Horizon Trust for John C Coons Wilmington, DE",
+       "text": "Oct 2012 to present · Trustee · Grandma Sally's Expand Your Horizon Trust for John C Coons Wilmington, DE · Other (Irrevocable Trust) · n/a"
       },
       {
        "position": "Trustee",
-       "org": "Grandma Sally&#x27;s Expand Your Horizon Trust for Margaret C Coons Wilmington, DE",
-       "text": "Oct 2012 to present · Trustee · Grandma Sally&#x27;s Expand Your Horizon Trust for Margaret C Coons Wilmington, DE · Other (Irrevocable Trust) · n/a"
+       "org": "Grandma Sally's Expand Your Horizon Trust for Margaret C Coons Wilmington, DE",
+       "text": "Oct 2012 to present · Trustee · Grandma Sally's Expand Your Horizon Trust for Margaret C Coons Wilmington, DE · Other (Irrevocable Trust) · n/a"
       },
       {
        "position": "Trustee",
-       "org": "Grandma Sally&#x27;s Expand Your Horizon Trust for Michael A Coons Wilmington, DE",
-       "text": "Oct 2012 to present · Trustee · Grandma Sally&#x27;s Expand Your Horizon Trust for Michael A Coons Wilmington, DE · Other (Irrevocable Trust) · n/a"
+       "org": "Grandma Sally's Expand Your Horizon Trust for Michael A Coons Wilmington, DE",
+       "text": "Oct 2012 to present · Trustee · Grandma Sally's Expand Your Horizon Trust for Michael A Coons Wilmington, DE · Other (Irrevocable Trust) · n/a"
       },
       {
        "position": "Other (Co-Trustee)",
@@ -5678,7 +6423,7 @@
         1000
        ],
        "paidTo": "Spouse",
-       "text": "Spouse · Salary · City of Plant City Plant City, FL · > $1,000 · n/a"
+       "text": "Spouse · Salary · City of Plant City Plant City, FL · &gt; $1,000 · n/a"
       }
      ],
      "positions": [
@@ -5797,11 +6542,11 @@
        "text": "06/21/2025 · Speech · $2,000.00 · NAACP of Buffalo Buffalo, NY · A Charity · n/a"
       },
       {
-       "source": "Tabernacle, Martha&#x27;s Vineyard Oak Bluffs, Massachusetts",
+       "source": "Tabernacle, Martha's Vineyard Oak Bluffs, Massachusetts",
        "amounts": [
         2000
        ],
-       "text": "08/10/2025 · Speech · $2,000.00 · Tabernacle, Martha&#x27;s Vineyard Oak Bluffs, Massachusetts · A Charity · n/a"
+       "text": "08/10/2025 · Speech · $2,000.00 · Tabernacle, Martha's Vineyard Oak Bluffs, Massachusetts · A Charity · n/a"
       },
       {
        "source": "Howard University Washington, DC",
@@ -5843,7 +6588,7 @@
        "amounts": [
         0
        ],
-       "text": "01/25/2025 to 01/26/2025 · Self · Outside activity · Atlanta to Chicago and return · Flight, Hotel, Ground Transportation · Trinity United Church of Christ Chicago, IL · This travel was part of Senator Warnock&#x27;s speaking engagement at Trinity United Church of Christ and is unrelated to his position in the Senate."
+       "text": "01/25/2025 to 01/26/2025 · Self · Outside activity · Atlanta to Chicago and return · Flight, Hotel, Ground Transportation · Trinity United Church of Christ Chicago, IL · This travel was part of Senator Warnock's speaking engagement at Trinity United Church of Christ and is unrelated to his position in the Senate."
       },
       {
        "source": "Oakdale Covenant Church Chicago, IL",
@@ -5851,7 +6596,7 @@
        "amounts": [
         0
        ],
-       "text": "03/22/2025 to 03/23/2025 · Self · Outside activity · Atlanta to Chicago and return · Flights, Hotel, Ground Transportation · Oakdale Covenant Church Chicago, IL · This travel was part of Senator Warnock&#x27;s speaking engagement at Oakdale Covenant Church and is unrelated to his position in the Senate."
+       "text": "03/22/2025 to 03/23/2025 · Self · Outside activity · Atlanta to Chicago and return · Flights, Hotel, Ground Transportation · Oakdale Covenant Church Chicago, IL · This travel was part of Senator Warnock's speaking engagement at Oakdale Covenant Church and is unrelated to his position in the Senate."
       },
       {
        "source": "The Imani School Houston, TX",
@@ -5859,7 +6604,7 @@
        "amounts": [
         0
        ],
-       "text": "04/25/2025 to 04/26/2025 · Self · Outside activity · Atlanta to Houston and Houston to Washington, DC · Flights, Hotel, Ground Transportation · The Imani School Houston, TX · This travel was part of Senator Warnock&#x27;s speaking engagement at The Imani School and is unrelated to his position in the Senate."
+       "text": "04/25/2025 to 04/26/2025 · Self · Outside activity · Atlanta to Houston and Houston to Washington, DC · Flights, Hotel, Ground Transportation · The Imani School Houston, TX · This travel was part of Senator Warnock's speaking engagement at The Imani School and is unrelated to his position in the Senate."
       },
       {
        "source": "NAACP of Buffalo Buffalo, NY",
@@ -5867,7 +6612,7 @@
        "amounts": [
         0
        ],
-       "text": "06/21/2025 to 06/22/2025 · Self · Outside activity · Atlanta to Buffalo and return · Flights, Ground Transportation · NAACP of Buffalo Buffalo, NY · This travel was part of Senator Warnock&#x27;s speaking engagement at the NAACP of Buffalo&#x27;s awards gala and is unrelated to his position in the Senate."
+       "text": "06/21/2025 to 06/22/2025 · Self · Outside activity · Atlanta to Buffalo and return · Flights, Ground Transportation · NAACP of Buffalo Buffalo, NY · This travel was part of Senator Warnock's speaking engagement at the NAACP of Buffalo's awards gala and is unrelated to his position in the Senate."
       },
       {
        "source": "Triumph Church Detroit, MI",
@@ -5875,7 +6620,7 @@
        "amounts": [
         0
        ],
-       "text": "07/05/2025 to 07/06/2025 · Self · Outside activity · Washington, DC to Detroit and return · Flights, Hotel, Ground Transportation · Triumph Church Detroit, MI · This travel was part of Senator Warnock&#x27;s speaking engagement at Triumph Church and is unrelated to his position in the Senate."
+       "text": "07/05/2025 to 07/06/2025 · Self · Outside activity · Washington, DC to Detroit and return · Flights, Hotel, Ground Transportation · Triumph Church Detroit, MI · This travel was part of Senator Warnock's speaking engagement at Triumph Church and is unrelated to his position in the Senate."
       },
       {
        "source": "Ebenezer Bapist Church Atlanta, GA",
@@ -5883,7 +6628,7 @@
        "amounts": [
         0
        ],
-       "text": "08/21/2025 to 08/28/2025 · Self · Outside activity · Atlanta to Monrovia, Liberia and return · Flights, Hotel, Ground Transportation · Ebenezer Bapist Church Atlanta, GA · This travel was part of Senator Warnock&#x27;s position as Senior Pastor of Ebenezer Baptist Church and is unrelated to his position in the Senate."
+       "text": "08/21/2025 to 08/28/2025 · Self · Outside activity · Atlanta to Monrovia, Liberia and return · Flights, Hotel, Ground Transportation · Ebenezer Bapist Church Atlanta, GA · This travel was part of Senator Warnock's position as Senior Pastor of Ebenezer Baptist Church and is unrelated to his position in the Senate."
       },
       {
        "source": "Third Baptist Church of San Francisco San Francisco, CA",
@@ -5891,7 +6636,7 @@
        "amounts": [
         0
        ],
-       "text": "09/19/2025 to 09/20/2025 · Self · Outside activity · San Francisco to Atlanta · Flight, Hotel · Third Baptist Church of San Francisco San Francisco, CA · This travel was part of Senator Warnock&#x27;s speaking engagement at Third Baptist Church and is unrelated to his position in the Senate."
+       "text": "09/19/2025 to 09/20/2025 · Self · Outside activity · San Francisco to Atlanta · Flight, Hotel · Third Baptist Church of San Francisco San Francisco, CA · This travel was part of Senator Warnock's speaking engagement at Third Baptist Church and is unrelated to his position in the Senate."
       },
       {
        "source": "Marsh Chapel at Boston University Boston, MA",
@@ -5907,7 +6652,7 @@
        "amounts": [
         0
        ],
-       "text": "12/04/2025 to 12/06/2025 · Self · Outside activity · Washington, DC to Charlotte, NC and Charlotte, NC to Atlanta, GA · Flights, Hotel · St. Paul Baptist Church Charlotte, NC · This travel was part of Senator Warnock&#x27;s speaking engagement at St. Paul Baptist Church and is unrelated to his position in the Senate."
+       "text": "12/04/2025 to 12/06/2025 · Self · Outside activity · Washington, DC to Charlotte, NC and Charlotte, NC to Atlanta, GA · Flights, Hotel · St. Paul Baptist Church Charlotte, NC · This travel was part of Senator Warnock's speaking engagement at St. Paul Baptist Church and is unrelated to his position in the Senate."
       }
      ],
      "positions": [
@@ -5930,8 +6675,8 @@
       },
       {
        "date": "Jun 2023",
-       "terms": "Penguin Random House LLC New York, NY · Royalty Agreement · Book agreement based on customary and usual terms for two books, \"We&#x27;re in This Together: Leo&#x27;s Lunch Box\" and \"We&#x27;re All In This Together 2.\"",
-       "text": "Jun 2023 · Penguin Random House LLC New York, NY · Royalty Agreement · Book agreement based on customary and usual terms for two books, \"We&#x27;re in This Together: Leo&#x27;s Lunch Box\" and \"We&#x27;re All In This Together 2.\" · n/a"
+       "terms": "Penguin Random House LLC New York, NY · Royalty Agreement · Book agreement based on customary and usual terms for two books, \"We're in This Together: Leo's Lunch Box\" and \"We're All In This Together 2.\"",
+       "text": "Jun 2023 · Penguin Random House LLC New York, NY · Royalty Agreement · Book agreement based on customary and usual terms for two books, \"We're in This Together: Leo's Lunch Box\" and \"We're All In This Together 2.\" · n/a"
       },
       {
        "date": "Aug 2024",
@@ -6197,13 +6942,13 @@
      "url": "https://efdsearch.senate.gov/search/view/annual/563efdcb-07c4-41c1-90d7-b26f808d9dad/",
      "income": [
       {
-       "source": "Employees&#x27; Retirement System of the State of Hawaii HONOLULU, HAWAII",
+       "source": "Employees' Retirement System of the State of Hawaii HONOLULU, HAWAII",
        "type": "Pension",
        "amounts": [
         58783.08
        ],
        "paidTo": "Self",
-       "text": "Self · Pension · Employees&#x27; Retirement System of the State of Hawaii HONOLULU, HAWAII · $58,783.08 · n/a"
+       "text": "Self · Pension · Employees' Retirement System of the State of Hawaii HONOLULU, HAWAII · $58,783.08 · n/a"
       },
       {
        "source": "Pershing LLC Honolulu, HI",
@@ -6221,7 +6966,7 @@
         1000
        ],
        "paidTo": "Spouse",
-       "text": "Spouse · Other (IRA required minimum distribution) · Wells Fargo Clearing Services Honolulu, HI · > $1,000 · n/a"
+       "text": "Spouse · Other (IRA required minimum distribution) · Wells Fargo Clearing Services Honolulu, HI · &gt; $1,000 · n/a"
       },
       {
        "source": "Pershing LLC Honolulu, HI",
@@ -6230,7 +6975,7 @@
         1000
        ],
        "paidTo": "Spouse",
-       "text": "Spouse · Other (IRA required minimum distribution) · Pershing LLC Honolulu, HI · > $1,000 · n/a"
+       "text": "Spouse · Other (IRA required minimum distribution) · Pershing LLC Honolulu, HI · &gt; $1,000 · n/a"
       },
       {
        "source": "Former Members of Congress Washington, District of Columbia",
@@ -6328,13 +7073,13 @@
      "url": "https://efdsearch.senate.gov/search/view/annual/4fde18b9-6e75-4517-87f2-a623802662d2/",
      "income": [
       {
-       "source": "Employee&#x27;s Retirement System of the State of Hawaii Honolulu, HI",
+       "source": "Employee's Retirement System of the State of Hawaii Honolulu, HI",
        "type": "Pension",
        "amounts": [
         43295.52
        ],
        "paidTo": "Self",
-       "text": "Self · Pension · Employee&#x27;s Retirement System of the State of Hawaii Honolulu, HI · $43,295.52 · n/a"
+       "text": "Self · Pension · Employee's Retirement System of the State of Hawaii Honolulu, HI · $43,295.52 · n/a"
       },
       {
        "source": "Schatz Collaborative LLC Honolulu, HI",
@@ -6343,7 +7088,7 @@
         1000
        ],
        "paidTo": "Spouse",
-       "text": "Spouse · Self-Employment Income · Schatz Collaborative LLC Honolulu, HI · > $1,000 · n/a"
+       "text": "Spouse · Self-Employment Income · Schatz Collaborative LLC Honolulu, HI · &gt; $1,000 · n/a"
       },
       {
        "source": "Move Sales, Inc. (Realtor.com) Westlake Village, CA",
@@ -6352,7 +7097,7 @@
         1000
        ],
        "paidTo": "Spouse",
-       "text": "Spouse · Self-Employment Income · Move Sales, Inc. (Realtor.com) Westlake Village, CA · > $1,000 · n/a"
+       "text": "Spouse · Self-Employment Income · Move Sales, Inc. (Realtor.com) Westlake Village, CA · &gt; $1,000 · n/a"
       }
      ],
      "positions": [],
@@ -6456,8 +7201,8 @@
      "agreements": [
       {
        "date": "Jan 2002",
-       "terms": "Iowa Public Employees&#x27; Retirement System Des Moines, IA · Continuing participation in an employee benefit plan · This is a retirement benefits plan that will pay retirement benefits upon eligibility and includes disability benefits and preretirement death benefits.",
-       "text": "Jan 2002 · Iowa Public Employees&#x27; Retirement System Des Moines, IA · Continuing participation in an employee benefit plan · This is a retirement benefits plan that will pay retirement benefits upon eligibility and includes disability benefits and preretirement death benefits. · n/a"
+       "terms": "Iowa Public Employees' Retirement System Des Moines, IA · Continuing participation in an employee benefit plan · This is a retirement benefits plan that will pay retirement benefits upon eligibility and includes disability benefits and preretirement death benefits.",
+       "text": "Jan 2002 · Iowa Public Employees' Retirement System Des Moines, IA · Continuing participation in an employee benefit plan · This is a retirement benefits plan that will pay retirement benefits upon eligibility and includes disability benefits and preretirement death benefits. · n/a"
       },
       {
        "date": "Nov 2019",
@@ -6509,7 +7254,7 @@
         1000
        ],
        "paidTo": "Spouse",
-       "text": "Spouse · Retirement · Raymond James Trust Co NH Custodian IRA St Petersburg, FL · > $1,000 · n/a"
+       "text": "Spouse · Retirement · Raymond James Trust Co NH Custodian IRA St Petersburg, FL · &gt; $1,000 · n/a"
       },
       {
        "source": "Raymond James Trust Co NH Custodian SEP IRA St Petersburg, FL",
@@ -6587,7 +7332,7 @@
         1000
        ],
        "paidTo": "Spouse",
-       "text": "Spouse · Wages · Crapo Victory Committee Washington, DC · > $1,000 · n/a"
+       "text": "Spouse · Wages · Crapo Victory Committee Washington, DC · &gt; $1,000 · n/a"
       }
      ],
      "positions": [
@@ -6964,7 +7709,7 @@
         1000
        ],
        "paidTo": "Spouse",
-       "text": "Spouse · Salary · Family Policy Alliance Foundation Colorado Springs, CO · > $1,000 · n/a"
+       "text": "Spouse · Salary · Family Policy Alliance Foundation Colorado Springs, CO · &gt; $1,000 · n/a"
       }
      ],
      "positions": [],
@@ -7024,7 +7769,7 @@
         1000
        ],
        "paidTo": "Spouse",
-       "text": "Spouse · Salary · Bloomington Shuttle Service Bloomington, IN · > $1,000 · n/a"
+       "text": "Spouse · Salary · Bloomington Shuttle Service Bloomington, IN · &gt; $1,000 · n/a"
       },
       {
        "source": "Johnson County Prosecutors Office Franklin, Indiana",
@@ -7033,7 +7778,7 @@
         1000
        ],
        "paidTo": "Spouse",
-       "text": "Spouse · Salary · Johnson County Prosecutors Office Franklin, Indiana · > $1,000 · n/a"
+       "text": "Spouse · Salary · Johnson County Prosecutors Office Franklin, Indiana · &gt; $1,000 · n/a"
       },
       {
        "source": "McNeelyLaw Shelbyville, IN",
@@ -7042,7 +7787,7 @@
         1000
        ],
        "paidTo": "Spouse",
-       "text": "Spouse · Salary · McNeelyLaw Shelbyville, IN · > $1,000 · n/a"
+       "text": "Spouse · Salary · McNeelyLaw Shelbyville, IN · &gt; $1,000 · n/a"
       }
      ],
      "positions": [],
@@ -7325,7 +8070,7 @@
         1000
        ],
        "paidTo": "Spouse",
-       "text": "Spouse · Self-Employment Income · X CORP Bastrop, tx · > $1,000 · n/a"
+       "text": "Spouse · Self-Employment Income · X CORP Bastrop, tx · &gt; $1,000 · n/a"
       },
       {
        "source": "SKYHORSE PUBLISHING INC NEW YORK, NY",
@@ -7334,7 +8079,7 @@
         1000
        ],
        "paidTo": "Spouse",
-       "text": "Spouse · Royalties · SKYHORSE PUBLISHING INC NEW YORK, NY · > $1,000 · n/a"
+       "text": "Spouse · Royalties · SKYHORSE PUBLISHING INC NEW YORK, NY · &gt; $1,000 · n/a"
       }
      ],
      "positions": [
@@ -7595,7 +8340,7 @@
         1000
        ],
        "paidTo": "Spouse",
-       "text": "Spouse · Retirement · Charles Schwab IRA Westlake, TX · > $1,000 · n/a"
+       "text": "Spouse · Retirement · Charles Schwab IRA Westlake, TX · &gt; $1,000 · n/a"
       }
      ],
      "positions": [
@@ -7801,7 +8546,7 @@
         1000
        ],
        "paidTo": "Spouse",
-       "text": "Spouse · Retirement · Fidelity SEP IRA Albuquerque, New Mexico · > $1,000 · Mandatory Distribution"
+       "text": "Spouse · Retirement · Fidelity SEP IRA Albuquerque, New Mexico · &gt; $1,000 · Mandatory Distribution"
       },
       {
        "source": "TIAA Administrative Services Charlotte, North Carolina",
@@ -7810,7 +8555,7 @@
         1000
        ],
        "paidTo": "Spouse",
-       "text": "Spouse · Retirement · TIAA Administrative Services Charlotte, North Carolina · > $1,000 · Mandatory distribution"
+       "text": "Spouse · Retirement · TIAA Administrative Services Charlotte, North Carolina · &gt; $1,000 · Mandatory distribution"
       },
       {
        "source": "U.S. Public Health Service (U.S. Coast Guard) Topeka, Kansas",
@@ -7819,7 +8564,7 @@
         1000
        ],
        "paidTo": "Spouse",
-       "text": "Spouse · Pension · U.S. Public Health Service (U.S. Coast Guard) Topeka, Kansas · > $1,000 · n/a"
+       "text": "Spouse · Pension · U.S. Public Health Service (U.S. Coast Guard) Topeka, Kansas · &gt; $1,000 · n/a"
       },
       {
        "source": "Global Health Institute, LLC Chevy Chase, Maryland",
@@ -7828,7 +8573,7 @@
         1000
        ],
        "paidTo": "Spouse",
-       "text": "Spouse · Salary · Global Health Institute, LLC Chevy Chase, Maryland · > $1,000 · Health education and medical services"
+       "text": "Spouse · Salary · Global Health Institute, LLC Chevy Chase, Maryland · &gt; $1,000 · Health education and medical services"
       }
      ],
      "positions": [],
@@ -7873,7 +8618,7 @@
         1000
        ],
        "paidTo": "Spouse",
-       "text": "Spouse · Salary · Harvard University Cambridge, MA · > $1,000 · n/a"
+       "text": "Spouse · Salary · Harvard University Cambridge, MA · &gt; $1,000 · n/a"
       },
       {
        "source": "TIAA Administration Services LLC Charlotte, NC",
@@ -7882,7 +8627,7 @@
         1000
        ],
        "paidTo": "Spouse",
-       "text": "Spouse · Retirement · TIAA Administration Services LLC Charlotte, NC · > $1,000 · n/a"
+       "text": "Spouse · Retirement · TIAA Administration Services LLC Charlotte, NC · &gt; $1,000 · n/a"
       }
      ],
      "positions": [],
@@ -8150,7 +8895,7 @@
         1000
        ],
        "paidTo": "Spouse",
-       "text": "Spouse · Member Draw · Meaningful Impact Consulting LLC Bloomfield Twp, MI · > $1,000 · n/a"
+       "text": "Spouse · Member Draw · Meaningful Impact Consulting LLC Bloomfield Twp, MI · &gt; $1,000 · n/a"
       },
       {
        "source": "Metropolitan Life Insurance Co Lexington, KY",
@@ -8304,7 +9049,7 @@
         1000
        ],
        "paidTo": "Spouse",
-       "text": "Spouse · Salary · State of Maryland (University of Baltimore) Annapolis, MD · > $1,000 · n/a"
+       "text": "Spouse · Salary · State of Maryland (University of Baltimore) Annapolis, MD · &gt; $1,000 · n/a"
       },
       {
        "source": "Georgetown University Washington, DC",
@@ -8313,7 +9058,7 @@
         1000
        ],
        "paidTo": "Spouse",
-       "text": "Spouse · Salary · Georgetown University Washington, DC · > $1,000 · n/a"
+       "text": "Spouse · Salary · Georgetown University Washington, DC · &gt; $1,000 · n/a"
       },
       {
        "source": "Penguin Random House, LLC (c/o Bertelsmann Global Business Services) Westminster, MD",
@@ -8331,7 +9076,7 @@
         1000
        ],
        "paidTo": "Spouse",
-       "text": "Spouse · Salary · Stinson LLP Minneapolis, MN · > $1,000 · n/a"
+       "text": "Spouse · Salary · Stinson LLP Minneapolis, MN · &gt; $1,000 · n/a"
       }
      ],
      "positions": [],
@@ -8343,18 +9088,18 @@
       },
       {
        "date": "Feb 2015",
-       "terms": "Henry Holt and Company, LLC (Publisher) and N. S. Bienstock, Inc. (Author&#x27;s Agent) New York, NY · Royalty Agreement · Publishing agreement with Henry Holt and Company, LLC (Henry Holt) to receive book royalties consistent with usual and customary publishing terms. In August 2015 Henry Holt published “The Senator Next Door: A Memoir from the Heartland” by Amy Klobuchar. The payment/book royalties were reported in the 2015 annual report. The University of Minnesota Press has acquired certain paperback rights to this book. The University of Minnesota Press issued a new edition of \"The Senator Next Door\" in 2019.",
-       "text": "Feb 2015 · Henry Holt and Company, LLC (Publisher) and N. S. Bienstock, Inc. (Author&#x27;s Agent) New York, NY · Royalty Agreement · Publishing agreement with Henry Holt and Company, LLC (Henry Holt) to receive book royalties consistent with usual and customary publishing terms. In August 2015 Henry Holt published “The Senator Next Door: A Memoir from the Heartland” by Amy Klobuchar. The payment/book royalties were reported in the 2015 annual report. The University of Minnesota Press has acquired certain paperback rights to this book. The University of Minnesota Press issued a new edition of \"The Senator Next Door\" in 2019. · n/a"
+       "terms": "Henry Holt and Company, LLC (Publisher) and N. S. Bienstock, Inc. (Author's Agent) New York, NY · Royalty Agreement · Publishing agreement with Henry Holt and Company, LLC (Henry Holt) to receive book royalties consistent with usual and customary publishing terms. In August 2015 Henry Holt published “The Senator Next Door: A Memoir from the Heartland” by Amy Klobuchar. The payment/book royalties were reported in the 2015 annual report. The University of Minnesota Press has acquired certain paperback rights to this book. The University of Minnesota Press issued a new edition of \"The Senator Next Door\" in 2019.",
+       "text": "Feb 2015 · Henry Holt and Company, LLC (Publisher) and N. S. Bienstock, Inc. (Author's Agent) New York, NY · Royalty Agreement · Publishing agreement with Henry Holt and Company, LLC (Henry Holt) to receive book royalties consistent with usual and customary publishing terms. In August 2015 Henry Holt published “The Senator Next Door: A Memoir from the Heartland” by Amy Klobuchar. The payment/book royalties were reported in the 2015 annual report. The University of Minnesota Press has acquired certain paperback rights to this book. The University of Minnesota Press issued a new edition of \"The Senator Next Door\" in 2019. · n/a"
       },
       {
        "date": "Feb 2018",
-       "terms": "The Knopf Doubleday Publishing Group (Publisher) (Author&#x27;s Agent: United Talent Agency LLC/Paul Fedorko) New York, NY · Royalty Agreement · Publishing agreement with The Knopf Doubleday Publishing Group (Publisher), a division of Penguin Random House, LLC, to receive book royalties consistent with usual and customary publishing terms. Author&#x27;s agent: United Talent Agency LLC, 888 Seventh Avenue, 7th Floor, New York, NY 10106/Paul Fedorko (The Paul Fedorko Agency, 85 East End Avenue, New York, NY 10028). The contract pertains to \"Antitrust: Taking on Monopoly Power from the Gilded Age to the Digital Age.\"",
-       "text": "Feb 2018 · The Knopf Doubleday Publishing Group (Publisher) (Author&#x27;s Agent: United Talent Agency LLC/Paul Fedorko) New York, NY · Royalty Agreement · Publishing agreement with The Knopf Doubleday Publishing Group (Publisher), a division of Penguin Random House, LLC, to receive book royalties consistent with usual and customary publishing terms. Author&#x27;s agent: United Talent Agency LLC, 888 Seventh Avenue, 7th Floor, New York, NY 10106/Paul Fedorko (The Paul Fedorko Agency, 85 East End Avenue, New York, NY 10028). The contract pertains to \"Antitrust: Taking on Monopoly Power from the Gilded Age to the Digital Age.\" · A paperback of the \"Antitrust\" was published in 2022 by Vintage Books, an imprint of The Knopf Doubleday Publishing Group."
+       "terms": "The Knopf Doubleday Publishing Group (Publisher) (Author's Agent: United Talent Agency LLC/Paul Fedorko) New York, NY · Royalty Agreement · Publishing agreement with The Knopf Doubleday Publishing Group (Publisher), a division of Penguin Random House, LLC, to receive book royalties consistent with usual and customary publishing terms. Author's agent: United Talent Agency LLC, 888 Seventh Avenue, 7th Floor, New York, NY 10106/Paul Fedorko (The Paul Fedorko Agency, 85 East End Avenue, New York, NY 10028). The contract pertains to \"Antitrust: Taking on Monopoly Power from the Gilded Age to the Digital Age.\"",
+       "text": "Feb 2018 · The Knopf Doubleday Publishing Group (Publisher) (Author's Agent: United Talent Agency LLC/Paul Fedorko) New York, NY · Royalty Agreement · Publishing agreement with The Knopf Doubleday Publishing Group (Publisher), a division of Penguin Random House, LLC, to receive book royalties consistent with usual and customary publishing terms. Author's agent: United Talent Agency LLC, 888 Seventh Avenue, 7th Floor, New York, NY 10106/Paul Fedorko (The Paul Fedorko Agency, 85 East End Avenue, New York, NY 10028). The contract pertains to \"Antitrust: Taking on Monopoly Power from the Gilded Age to the Digital Age.\" · A paperback of the \"Antitrust\" was published in 2022 by Vintage Books, an imprint of The Knopf Doubleday Publishing Group."
       },
       {
        "date": "Feb 2022",
-       "terms": "St. Martin&#x27;s Publishing Group New York, NY · Royalty Agreement · Publishing agreement with St. Martin&#x27;s Publishing Group to receive book royalties consistent with usual and customary publishing terms. Author&#x27;s agent: Robert Barnett, Williams & Connolly LLP, 725 12th Street NW, Washington, DC 20005. The contract pertains to \"The Joy of Politics: Surviving Cancer, a Campaign, a Pandemic, an Insurrection, and Life&#x27;s Other Unexpected Curveballs.\"",
-       "text": "Feb 2022 · St. Martin&#x27;s Publishing Group New York, NY · Royalty Agreement · Publishing agreement with St. Martin&#x27;s Publishing Group to receive book royalties consistent with usual and customary publishing terms. Author&#x27;s agent: Robert Barnett, Williams & Connolly LLP, 725 12th Street NW, Washington, DC 20005. The contract pertains to \"The Joy of Politics: Surviving Cancer, a Campaign, a Pandemic, an Insurrection, and Life&#x27;s Other Unexpected Curveballs.\" · The University of Minnesota Press acquired the rights to publish a paperback version of \"The Joy of Politics\" and that paperback has been published."
+       "terms": "St. Martin's Publishing Group New York, NY · Royalty Agreement · Publishing agreement with St. Martin's Publishing Group to receive book royalties consistent with usual and customary publishing terms. Author's agent: Robert Barnett, Williams & Connolly LLP, 725 12th Street NW, Washington, DC 20005. The contract pertains to \"The Joy of Politics: Surviving Cancer, a Campaign, a Pandemic, an Insurrection, and Life's Other Unexpected Curveballs.\"",
+       "text": "Feb 2022 · St. Martin's Publishing Group New York, NY · Royalty Agreement · Publishing agreement with St. Martin's Publishing Group to receive book royalties consistent with usual and customary publishing terms. Author's agent: Robert Barnett, Williams & Connolly LLP, 725 12th Street NW, Washington, DC 20005. The contract pertains to \"The Joy of Politics: Surviving Cancer, a Campaign, a Pandemic, an Insurrection, and Life's Other Unexpected Curveballs.\" · The University of Minnesota Press acquired the rights to publish a paperback version of \"The Joy of Politics\" and that paperback has been published."
       }
      ],
      "gifts": [],
@@ -8455,7 +9200,7 @@
         1000
        ],
        "paidTo": "Spouse",
-       "text": "Spouse · Other (IRA Distribution) · Charles Schwab & Co., Inc. Minneapolis, MN · > $1,000 · n/a"
+       "text": "Spouse · Other (IRA Distribution) · Charles Schwab & Co., Inc. Minneapolis, MN · &gt; $1,000 · n/a"
       },
       {
        "source": "Maher Live Inc. Burbank, CA",
@@ -8582,16 +9327,16 @@
         1000
        ],
        "paidTo": "Spouse",
-       "text": "Spouse · Salary · Alliance Defending Freedom Scottsdale, AZ · > $1,000 · n/a"
+       "text": "Spouse · Salary · Alliance Defending Freedom Scottsdale, AZ · &gt; $1,000 · n/a"
       },
       {
-       "source": "God&#x27;s World Publications Inc. Asheville, NC",
+       "source": "God's World Publications Inc. Asheville, NC",
        "type": "Other (Columnist fees)",
        "amounts": [
         1000
        ],
        "paidTo": "Spouse",
-       "text": "Spouse · Other (Columnist fees) · God&#x27;s World Publications Inc. Asheville, NC · > $1,000 · n/a"
+       "text": "Spouse · Other (Columnist fees) · God's World Publications Inc. Asheville, NC · &gt; $1,000 · n/a"
       },
       {
        "source": "Regent University Virginia Beach, VA",
@@ -8600,7 +9345,7 @@
         1000
        ],
        "paidTo": "Spouse",
-       "text": "Spouse · Wages · Regent University Virginia Beach, VA · > $1,000 · n/a"
+       "text": "Spouse · Wages · Regent University Virginia Beach, VA · &gt; $1,000 · n/a"
       },
       {
        "source": "Dr. James Dobson Family Institute Colorado Springs, CO",
@@ -8609,7 +9354,7 @@
         1000
        ],
        "paidTo": "Spouse",
-       "text": "Spouse · Wages · Dr. James Dobson Family Institute Colorado Springs, CO · > $1,000 · n/a"
+       "text": "Spouse · Wages · Dr. James Dobson Family Institute Colorado Springs, CO · &gt; $1,000 · n/a"
       },
       {
        "source": "Guidepoint Global LLC New York, NY",
@@ -8618,7 +9363,7 @@
         1000
        ],
        "paidTo": "Spouse",
-       "text": "Spouse · Wages · Guidepoint Global LLC New York, NY · > $1,000 · n/a"
+       "text": "Spouse · Wages · Guidepoint Global LLC New York, NY · &gt; $1,000 · n/a"
       }
      ],
      "positions": [],
@@ -8760,7 +9505,7 @@
         1000
        ],
        "paidTo": "Spouse",
-       "text": "Spouse · Self-Employment Income · GOLDIE CO LLC Glendale, Missouri · > $1,000 · n/a"
+       "text": "Spouse · Self-Employment Income · GOLDIE CO LLC Glendale, Missouri · &gt; $1,000 · n/a"
       },
       {
        "source": "Diversified Structure Solutions LLC St. Louis, Missouri",
@@ -8769,7 +9514,7 @@
         1000
        ],
        "paidTo": "Spouse",
-       "text": "Spouse · Salary · Diversified Structure Solutions LLC St. Louis, Missouri · > $1,000 · n/a"
+       "text": "Spouse · Salary · Diversified Structure Solutions LLC St. Louis, Missouri · &gt; $1,000 · n/a"
       },
       {
        "source": "Broadside Books thru Javelin Group, LLC Alexandria, Virginia",
@@ -8884,7 +9629,7 @@
         1000
        ],
        "paidTo": "Spouse",
-       "text": "Spouse · Salary · Vision to Learn Los Angeles, CA · > $1,000 · n/a"
+       "text": "Spouse · Salary · Vision to Learn Los Angeles, CA · &gt; $1,000 · n/a"
       },
       {
        "source": "Public Employees Retirement System Jackson, Mississippi",
@@ -8893,7 +9638,7 @@
         1000
        ],
        "paidTo": "Spouse",
-       "text": "Spouse · Retirement · Public Employees Retirement System Jackson, Mississippi · > $1,000 · n/a"
+       "text": "Spouse · Retirement · Public Employees Retirement System Jackson, Mississippi · &gt; $1,000 · n/a"
       },
       {
        "source": "MS Supplemental Legislative Jackson, MS",
@@ -8915,13 +9660,13 @@
      "agreements": [
       {
        "date": "May 1973",
-       "terms": "Public Employee&#x27;s Retirement System of Mississippi Jackson, MS · Continuing participation in an employee benefit plan · Pension plan provided by State of Mississippi for state employment. Receives monthly distributions.",
-       "text": "May 1973 · Public Employee&#x27;s Retirement System of Mississippi Jackson, MS · Continuing participation in an employee benefit plan · Pension plan provided by State of Mississippi for state employment. Receives monthly distributions. · n/a"
+       "terms": "Public Employee's Retirement System of Mississippi Jackson, MS · Continuing participation in an employee benefit plan · Pension plan provided by State of Mississippi for state employment. Receives monthly distributions.",
+       "text": "May 1973 · Public Employee's Retirement System of Mississippi Jackson, MS · Continuing participation in an employee benefit plan · Pension plan provided by State of Mississippi for state employment. Receives monthly distributions. · n/a"
       },
       {
        "date": "May 1973",
-       "terms": "Public Employee&#x27;s Retirement System of Mississippi Jackson, MS · Continuing participation in an employee benefit plan · Supplemental pension plan provided by State of Mississippi for state employment. Receives monthly distribution.",
-       "text": "May 1973 · Public Employee&#x27;s Retirement System of Mississippi Jackson, MS · Continuing participation in an employee benefit plan · Supplemental pension plan provided by State of Mississippi for state employment. Receives monthly distribution. · n/a"
+       "terms": "Public Employee's Retirement System of Mississippi Jackson, MS · Continuing participation in an employee benefit plan · Supplemental pension plan provided by State of Mississippi for state employment. Receives monthly distribution.",
+       "text": "May 1973 · Public Employee's Retirement System of Mississippi Jackson, MS · Continuing participation in an employee benefit plan · Supplemental pension plan provided by State of Mississippi for state employment. Receives monthly distribution. · n/a"
       }
      ],
      "gifts": [],
@@ -9093,8 +9838,8 @@
       },
       {
        "position": "Other (LLC Manager)",
-       "org": "Carmen&#x27;s Farms, LLC Bozeman, MT",
-       "text": "Jun 2018 to present · Other (LLC Manager) · Carmen&#x27;s Farms, LLC Bozeman, MT · Other (Limited Liability Company) · n/a"
+       "org": "Carmen's Farms, LLC Bozeman, MT",
+       "text": "Jun 2018 to present · Other (LLC Manager) · Carmen's Farms, LLC Bozeman, MT · Other (Limited Liability Company) · n/a"
       },
       {
        "position": "Other (LLC Manager)",
@@ -9343,7 +10088,7 @@
         1000
        ],
        "paidTo": "Spouse",
-       "text": "Spouse · Partnership Distributions · Budd Hope LLC Winston Salem, NC · > $1,000 · n/a"
+       "text": "Spouse · Partnership Distributions · Budd Hope LLC Winston Salem, NC · &gt; $1,000 · n/a"
       }
      ],
      "positions": [
@@ -9453,7 +10198,7 @@
         1000
        ],
        "paidTo": "Spouse",
-       "text": "Spouse · Salary · Allent Tate Realtors Davidson, NC · > $1,000 · n/a"
+       "text": "Spouse · Salary · Allent Tate Realtors Davidson, NC · &gt; $1,000 · n/a"
       }
      ],
      "positions": [],
@@ -9538,7 +10283,7 @@
         1000
        ],
        "paidTo": "Spouse",
-       "text": "Spouse · Salary · Cramer For Congress Bismarck, ND · > $1,000 · n/a"
+       "text": "Spouse · Salary · Cramer For Congress Bismarck, ND · &gt; $1,000 · n/a"
       }
      ],
      "positions": [
@@ -9706,7 +10451,7 @@
         1000
        ],
        "paidTo": "Spouse",
-       "text": "Spouse · Salary · School Year Abroad, Inc. North Andover, MA · > $1,000 · n/a"
+       "text": "Spouse · Salary · School Year Abroad, Inc. North Andover, MA · &gt; $1,000 · n/a"
       }
      ],
      "positions": [
@@ -9778,7 +10523,7 @@
         1000
        ],
        "paidTo": "Spouse",
-       "text": "Spouse · Self-Employment Income · Shaheen & Gordon Dover, NH · > $1,000 · n/a"
+       "text": "Spouse · Self-Employment Income · Shaheen & Gordon Dover, NH · &gt; $1,000 · n/a"
       },
       {
        "source": "NH Retirement System Concord, NH",
@@ -9787,7 +10532,7 @@
         1000
        ],
        "paidTo": "Spouse",
-       "text": "Spouse · Pension · NH Retirement System Concord, NH · > $1,000 · n/a"
+       "text": "Spouse · Pension · NH Retirement System Concord, NH · &gt; $1,000 · n/a"
       },
       {
        "source": "Emerald Group LLC Madbury, NH",
@@ -9796,7 +10541,7 @@
         1000
        ],
        "paidTo": "Spouse",
-       "text": "Spouse · Self-Employment Income · Emerald Group LLC Madbury, NH · > $1,000 · n/a"
+       "text": "Spouse · Self-Employment Income · Emerald Group LLC Madbury, NH · &gt; $1,000 · n/a"
       },
       {
        "source": "Raymond James - IRA St. Petersburg, FL",
@@ -9805,7 +10550,7 @@
         1000
        ],
        "paidTo": "Spouse",
-       "text": "Spouse · Other (Required Minimum Distribution) · Raymond James - IRA St. Petersburg, FL · > $1,000 · n/a"
+       "text": "Spouse · Other (Required Minimum Distribution) · Raymond James - IRA St. Petersburg, FL · &gt; $1,000 · n/a"
       }
      ],
      "positions": [],
@@ -9889,7 +10634,7 @@
         1000
        ],
        "paidTo": "Spouse",
-       "text": "Spouse · Salary · Vanguard Malvern, PA · > $1,000 · n/a"
+       "text": "Spouse · Salary · Vanguard Malvern, PA · &gt; $1,000 · n/a"
       }
      ],
      "positions": [],
@@ -9937,7 +10682,7 @@
         1000
        ],
        "paidTo": "Spouse",
-       "text": "Spouse · Salary · Meow Wolf, Inc. Santa Fe, NM · > $1,000 · n/a"
+       "text": "Spouse · Salary · Meow Wolf, Inc. Santa Fe, NM · &gt; $1,000 · n/a"
       },
       {
        "source": "New Mexico Manufacturing Extension Partnership (New Mexico MEP) Albuquerque, NM",
@@ -9946,7 +10691,7 @@
         1000
        ],
        "paidTo": "Spouse",
-       "text": "Spouse · Other (Consulting fees) · New Mexico Manufacturing Extension Partnership (New Mexico MEP) Albuquerque, NM · > $1,000 · n/a"
+       "text": "Spouse · Other (Consulting fees) · New Mexico Manufacturing Extension Partnership (New Mexico MEP) Albuquerque, NM · &gt; $1,000 · n/a"
       }
      ],
      "positions": [],
@@ -10087,8 +10832,8 @@
       },
       {
        "date": "Oct 2017",
-       "terms": "Penguin Random House Children&#x27;s Books New York City, NY · Royalty Agreement · The agreement is to receive an advance and royalties based on usual and customary terms for the publication of a children&#x27;s book.",
-       "text": "Oct 2017 · Penguin Random House Children&#x27;s Books New York City, NY · Royalty Agreement · The agreement is to receive an advance and royalties based on usual and customary terms for the publication of a children&#x27;s book. · n/a"
+       "terms": "Penguin Random House Children's Books New York City, NY · Royalty Agreement · The agreement is to receive an advance and royalties based on usual and customary terms for the publication of a children's book.",
+       "text": "Oct 2017 · Penguin Random House Children's Books New York City, NY · Royalty Agreement · The agreement is to receive an advance and royalties based on usual and customary terms for the publication of a children's book. · n/a"
       }
      ],
      "gifts": [],
@@ -10144,7 +10889,7 @@
         1000
        ],
        "paidTo": "Spouse",
-       "text": "Spouse · Salary · The New York Public Library New York, NY · > $1,000 · n/a"
+       "text": "Spouse · Salary · The New York Public Library New York, NY · &gt; $1,000 · n/a"
       }
      ],
      "positions": [
@@ -10328,8 +11073,8 @@
      "agreements": [
       {
        "date": "Jan 2019",
-       "terms": "Champ Titles Inc. Cleveland, OH · Continuing participation in an employee benefit plan · Continuing participation in former employer&#x27;s retirement plan. Neither filer nor former employer contributing to the plan.",
-       "text": "Jan 2019 · Champ Titles Inc. Cleveland, OH · Continuing participation in an employee benefit plan · Continuing participation in former employer&#x27;s retirement plan. Neither filer nor former employer contributing to the plan. · n/a"
+       "terms": "Champ Titles Inc. Cleveland, OH · Continuing participation in an employee benefit plan · Continuing participation in former employer's retirement plan. Neither filer nor former employer contributing to the plan.",
+       "text": "Jan 2019 · Champ Titles Inc. Cleveland, OH · Continuing participation in an employee benefit plan · Continuing participation in former employer's retirement plan. Neither filer nor former employer contributing to the plan. · n/a"
       }
      ],
      "gifts": [],
@@ -10650,7 +11395,7 @@
    "chamber": "S",
    "reports": [
     {
-     "year": 2025,
+     "year": 2026,
      "filed": "2026-07-21",
      "type": "annual",
      "url": "https://efdsearch.senate.gov/search/view/annual/37264946-5291-4f15-aea8-c23453c027c3/",
@@ -10749,7 +11494,7 @@
         1000
        ],
        "paidTo": "Spouse",
-       "text": "Spouse · Self-Employment Income · Speech Language Pathology Services Edmond, OK · > $1,000 · n/a"
+       "text": "Spouse · Self-Employment Income · Speech Language Pathology Services Edmond, OK · &gt; $1,000 · n/a"
       },
       {
        "source": "Grace Place Baptist Church Oklahoma City, OK",
@@ -11172,7 +11917,7 @@
         1000
        ],
        "paidTo": "Spouse",
-       "text": "Spouse · Salary · For Good PGH Braddock, PA · > $1,000 · n/a"
+       "text": "Spouse · Salary · For Good PGH Braddock, PA · &gt; $1,000 · n/a"
       },
       {
        "source": "Penguin Random House New York, NY",
@@ -11266,7 +12011,7 @@
         1000
        ],
        "paidTo": "Spouse",
-       "text": "Spouse · Salary · BDT & MSD PARTNERS New York, NY · > $1,000 · n/a"
+       "text": "Spouse · Salary · BDT & MSD PARTNERS New York, NY · &gt; $1,000 · n/a"
       },
       {
        "source": "Exxon Mobil Corporation Houston, Texas",
@@ -11275,7 +12020,7 @@
         1000
        ],
        "paidTo": "Spouse",
-       "text": "Spouse · Board Compensation · Exxon Mobil Corporation Houston, Texas · > $1,000 · n/a"
+       "text": "Spouse · Board Compensation · Exxon Mobil Corporation Houston, Texas · &gt; $1,000 · n/a"
       },
       {
        "source": "META Menlo Park, CA",
@@ -11284,7 +12029,7 @@
         1000
        ],
        "paidTo": "Spouse",
-       "text": "Spouse · Board Compensation · META Menlo Park, CA · > $1,000 · n/a"
+       "text": "Spouse · Board Compensation · META Menlo Park, CA · &gt; $1,000 · n/a"
       },
       {
        "source": "META Menlo Park, CA",
@@ -11293,7 +12038,7 @@
         1000
        ],
        "paidTo": "Spouse",
-       "text": "Spouse · Other (Consulting) · META Menlo Park, CA · > $1,000 · n/a"
+       "text": "Spouse · Other (Consulting) · META Menlo Park, CA · &gt; $1,000 · n/a"
       },
       {
        "source": "CAA Los Angeles, CA",
@@ -11302,7 +12047,7 @@
         1000
        ],
        "paidTo": "Spouse",
-       "text": "Spouse · Royalties (Book proceeds) · CAA Los Angeles, CA · > $1,000 · Book proceeds"
+       "text": "Spouse · Royalties (Book proceeds) · CAA Los Angeles, CA · &gt; $1,000 · Book proceeds"
       }
      ],
      "positions": [
@@ -11469,7 +12214,7 @@
         1000
        ],
        "paidTo": "Spouse",
-       "text": "Spouse · Self-Employment Income · Ocean Conservancy Washington, DC · > $1,000 · n/a"
+       "text": "Spouse · Self-Employment Income · Ocean Conservancy Washington, DC · &gt; $1,000 · n/a"
       }
      ],
      "positions": [],
@@ -11567,7 +12312,7 @@
         1000
        ],
        "paidTo": "Spouse",
-       "text": "Spouse · Wages · MEB LLC CHARLESTON, SC · > $1,000 · n/a"
+       "text": "Spouse · Wages · MEB LLC CHARLESTON, SC · &gt; $1,000 · n/a"
       },
       {
        "source": "SC RETIREMENT SYSTEM COLUMBIA, SC",
@@ -11809,7 +12554,7 @@
         1000
        ],
        "paidTo": "Spouse",
-       "text": "Spouse · Wages · Sanford Sioux Falls, SD · > $1,000 · n/a"
+       "text": "Spouse · Wages · Sanford Sioux Falls, SD · &gt; $1,000 · n/a"
       }
      ],
      "positions": [],
@@ -11872,7 +12617,7 @@
         1000
        ],
        "paidTo": "Spouse",
-       "text": "Spouse · Salary · Strategic Sales Tactics Inc Brentwood, TN · > $1,000 · n/a"
+       "text": "Spouse · Salary · Strategic Sales Tactics Inc Brentwood, TN · &gt; $1,000 · n/a"
       }
      ],
      "positions": [],
@@ -11969,7 +12714,7 @@
         1000
        ],
        "paidTo": "Spouse",
-       "text": "Spouse · Other (Retirement Plans Defined Benefit Pension Plan) · Employees Retirement System of Texas Austin, TEXAS (TX) · > $1,000 · n/a"
+       "text": "Spouse · Other (Retirement Plans Defined Benefit Pension Plan) · Employees Retirement System of Texas Austin, TEXAS (TX) · &gt; $1,000 · n/a"
       },
       {
        "source": "Judicial Retirement System of Texas (Formerly Employees Retirement System of Texas) Austin, TEXAS (TX)",
@@ -12014,7 +12759,7 @@
         1000
        ],
        "paidTo": "Spouse",
-       "text": "Spouse · Other (IRA Distribution) · UBS SEP-IRA Weehawken, NEW JERSEY · > $1,000 · n/a"
+       "text": "Spouse · Other (IRA Distribution) · UBS SEP-IRA Weehawken, NEW JERSEY · &gt; $1,000 · n/a"
       }
      ],
      "positions": [
@@ -12179,7 +12924,7 @@
         1000
        ],
        "paidTo": "Spouse",
-       "text": "Spouse · Salary · Goldman Sachs and Co Jersey City, NJ · > $1,000 · n/a"
+       "text": "Spouse · Salary · Goldman Sachs and Co Jersey City, NJ · &gt; $1,000 · n/a"
       },
       {
        "source": "Penguin Random House through Javelin Group, LLC. Alexandria, VA",
@@ -12349,8 +13094,8 @@
       },
       {
        "position": "Other (Board of Advisors)",
-       "org": "America&#x27;s Freedom Festival Provo, UT",
-       "text": "Jan 2018 to Dec 2024 · Other (Board of Advisors) · America&#x27;s Freedom Festival Provo, UT · Nonprofit Organization · n/a"
+       "org": "America's Freedom Festival Provo, UT",
+       "text": "Jan 2018 to Dec 2024 · Other (Board of Advisors) · America's Freedom Festival Provo, UT · Nonprofit Organization · n/a"
       }
      ],
      "agreements": [],
@@ -12413,7 +13158,7 @@
         1000
        ],
        "paidTo": "Spouse",
-       "text": "Spouse · Self-Employment Income · Self Employed Provo, UT · > $1,000 · n/a"
+       "text": "Spouse · Self-Employment Income · Self Employed Provo, UT · &gt; $1,000 · n/a"
       }
      ],
      "positions": [],
@@ -12552,7 +13297,7 @@
         1000
        ],
        "paidTo": "Spouse",
-       "text": "Spouse · Other (Teaching and Administrative) · George Mason University Fairfax, VA · > $1,000 · n/a"
+       "text": "Spouse · Other (Teaching and Administrative) · George Mason University Fairfax, VA · &gt; $1,000 · n/a"
       },
       {
        "source": "Virginia Retirement System Richmond, VA",
@@ -12570,7 +13315,7 @@
         1000
        ],
        "paidTo": "Spouse",
-       "text": "Spouse · Retirement · Virginia Retirement System Richmond, VA · > $1,000 · n/a"
+       "text": "Spouse · Retirement · Virginia Retirement System Richmond, VA · &gt; $1,000 · n/a"
       },
       {
        "source": "Gonzaga University Spokane, WA",
@@ -12746,7 +13491,7 @@
         1000
        ],
        "paidTo": "Spouse",
-       "text": "Spouse · Retirement · TIAA-CREF New York, NY · > $1,000 · n/a"
+       "text": "Spouse · Retirement · TIAA-CREF New York, NY · &gt; $1,000 · n/a"
       },
       {
        "source": "VALIC Houston, TX",
@@ -12755,7 +13500,7 @@
         1000
        ],
        "paidTo": "Spouse",
-       "text": "Spouse · Retirement · VALIC Houston, TX · > $1,000 · n/a"
+       "text": "Spouse · Retirement · VALIC Houston, TX · &gt; $1,000 · n/a"
       },
       {
        "source": "Robert Tressell Organizing Committee Dublin, Ireland",
@@ -12794,8 +13539,8 @@
       },
       {
        "date": "Jul 2016",
-       "terms": "Macmillan - St. Martin&#x27;s Press New York, NY · Royalty Agreement · Contract with St. Martin&#x27;s Press to write \"Our Revolution: A Future To Believe In\" that was published in November 2016.",
-       "text": "Jul 2016 · Macmillan - St. Martin&#x27;s Press New York, NY · Royalty Agreement · Contract with St. Martin&#x27;s Press to write \"Our Revolution: A Future To Believe In\" that was published in November 2016. · n/a"
+       "terms": "Macmillan - St. Martin's Press New York, NY · Royalty Agreement · Contract with St. Martin's Press to write \"Our Revolution: A Future To Believe In\" that was published in November 2016.",
+       "text": "Jul 2016 · Macmillan - St. Martin's Press New York, NY · Royalty Agreement · Contract with St. Martin's Press to write \"Our Revolution: A Future To Believe In\" that was published in November 2016. · n/a"
       },
       {
        "date": "Aug 2016",
@@ -12809,13 +13554,13 @@
       },
       {
        "date": "Feb 2017",
-       "terms": "Macmillan - St. Martin&#x27;s Press, LLC New York, NY · Royalty Agreement · Contract with St. Martin&#x27;s Press to write \"Where Do We Go From Here?\"",
-       "text": "Feb 2017 · Macmillan - St. Martin&#x27;s Press, LLC New York, NY · Royalty Agreement · Contract with St. Martin&#x27;s Press to write \"Where Do We Go From Here?\" · n/a"
+       "terms": "Macmillan - St. Martin's Press, LLC New York, NY · Royalty Agreement · Contract with St. Martin's Press to write \"Where Do We Go From Here?\"",
+       "text": "Feb 2017 · Macmillan - St. Martin's Press, LLC New York, NY · Royalty Agreement · Contract with St. Martin's Press to write \"Where Do We Go From Here?\" · n/a"
       },
       {
        "date": "May 2020",
-       "terms": "Penguin Random House LLC Alexandria, VA · Royalty Agreement · Contract with Penguin Random House to write \"It&#x27;s Okay To Be Angry About Capitalism\"",
-       "text": "May 2020 · Penguin Random House LLC Alexandria, VA · Royalty Agreement · Contract with Penguin Random House to write \"It&#x27;s Okay To Be Angry About Capitalism\" · n/a"
+       "terms": "Penguin Random House LLC Alexandria, VA · Royalty Agreement · Contract with Penguin Random House to write \"It's Okay To Be Angry About Capitalism\"",
+       "text": "May 2020 · Penguin Random House LLC Alexandria, VA · Royalty Agreement · Contract with Penguin Random House to write \"It's Okay To Be Angry About Capitalism\" · n/a"
       },
       {
        "date": "Jul 2025",
@@ -12944,7 +13689,7 @@
         1000
        ],
        "paidTo": "Spouse",
-       "text": "Spouse · Salary · State of Vermont, Public Utility Commission Montpelier, VT · > $1,000 · n/a"
+       "text": "Spouse · Salary · State of Vermont, Public Utility Commission Montpelier, VT · &gt; $1,000 · n/a"
       },
       {
        "source": "John Hancock Life Insurance Co. Boston, MA",
@@ -12953,7 +13698,7 @@
         1000
        ],
        "paidTo": "Spouse",
-       "text": "Spouse · Pension · John Hancock Life Insurance Co. Boston, MA · > $1,000 · n/a"
+       "text": "Spouse · Pension · John Hancock Life Insurance Co. Boston, MA · &gt; $1,000 · n/a"
       },
       {
        "source": "Fidelity Investements Albuquerque, NM",
@@ -12962,7 +13707,7 @@
         1000
        ],
        "paidTo": "Spouse",
-       "text": "Spouse · Other (Required Minimum Distribution) · Fidelity Investements Albuquerque, NM · > $1,000 · n/a"
+       "text": "Spouse · Other (Required Minimum Distribution) · Fidelity Investements Albuquerque, NM · &gt; $1,000 · n/a"
       }
      ],
      "positions": [],
@@ -13095,7 +13840,7 @@
         1000
        ],
        "paidTo": "Spouse",
-       "text": "Spouse · Retirement · Fidelity Investments Boston, MA · > $1,000 · n/a"
+       "text": "Spouse · Retirement · Fidelity Investments Boston, MA · &gt; $1,000 · n/a"
       },
       {
        "source": "J P Morgan Chase New York City, NY",
@@ -13292,7 +14037,7 @@
         1000
        ],
        "paidTo": "Spouse",
-       "text": "Spouse · Pension · Citigroup New York, NY · > $1,000 · n/a"
+       "text": "Spouse · Pension · Citigroup New York, NY · &gt; $1,000 · n/a"
       },
       {
        "source": "United Bankshares, Inc. Charleston, WV",
@@ -13301,7 +14046,7 @@
         1000
        ],
        "paidTo": "Spouse",
-       "text": "Spouse · Board Compensation · United Bankshares, Inc. Charleston, WV · > $1,000 · n/a"
+       "text": "Spouse · Board Compensation · United Bankshares, Inc. Charleston, WV · &gt; $1,000 · n/a"
       },
       {
        "source": "Shelley M Capito Bene IRA Charleston, WV",
@@ -13319,7 +14064,7 @@
         1000
        ],
        "paidTo": "Spouse",
-       "text": "Spouse · Retirement · Wells Fargo IRAs Denver, CO · > $1,000 · n/a"
+       "text": "Spouse · Retirement · Wells Fargo IRAs Denver, CO · &gt; $1,000 · n/a"
       },
       {
        "source": "Belle Meade Associates New York, NY",
@@ -13328,7 +14073,7 @@
         1000
        ],
        "paidTo": "Spouse",
-       "text": "Spouse · Other (IRA Distribution) · Belle Meade Associates New York, NY · > $1,000 · n/a"
+       "text": "Spouse · Other (IRA Distribution) · Belle Meade Associates New York, NY · &gt; $1,000 · n/a"
       },
       {
        "source": "WV Public Employees Retirement System Charleston, WV",
@@ -26926,17 +27671,16 @@
    "reports": [
     {
      "year": 2025,
-     "filed": "2026-07-14",
-     "type": "O",
-     "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10078334.pdf",
+     "filed": "2026-12-01",
+     "type": "A",
+     "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10082731.pdf",
      "income": [
       {
-       "source": "Commonwealth of Massachusetts",
-       "type": "Pension",
+       "source": "Focus Partners IRA - Spouse RMD",
        "amounts": [
-        116073.84
+        null
        ],
-       "text": "Commonwealth of Massachusetts Pension RMD $116,073.84"
+       "text": "Focus Partners IRA - Spouse RMD N/A"
       },
       {
        "source": "US Airways",
@@ -26947,18 +27691,19 @@
        "text": "US Airways Retirement Plan Spouse RMD N/A"
       },
       {
+       "source": "Commonwealth of Massachusetts",
+       "type": "Pension",
+       "amounts": [
+        116073.84
+       ],
+       "text": "Commonwealth of Massachusetts Pension RMD $116,073.84"
+      },
+      {
        "source": "Focus Partners IRA - Self RMD",
        "amounts": [
         293310
        ],
        "text": "Focus Partners IRA - Self RMD $293,310.00"
-      },
-      {
-       "source": "Focus Partners IRA - Spouse RMD",
-       "amounts": [
-        null
-       ],
-       "text": "Focus Partners IRA - Spouse RMD N/A"
       }
      ],
      "positions": [
@@ -26980,9 +27725,9 @@
     },
     {
      "year": 2024,
-     "filed": "2025-05-15",
-     "type": "O",
-     "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2024/10066140.pdf",
+     "filed": "2026-12-01",
+     "type": "A",
+     "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2024/10081500.pdf",
      "income": [
       {
        "source": "Commonwealth of Massachusetts retirement plan",
@@ -43418,6 +44163,86 @@
        "to": "02/24/2024",
        "itinerary": "St. Croix, USVI - Doha, Qatar - Washington, DC",
        "text": "State of Qatar 02/19/2024 02/24/2024 St. Croix, USVI - Doha, Qatar - Washington, DC 0"
+      }
+     ]
+    }
+   ]
+  },
+  "balint": {
+   "name": "Becca Balint",
+   "chamber": "H",
+   "reports": [
+    {
+     "year": 2025,
+     "filed": "2026-04-30",
+     "type": "O",
+     "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075825.pdf",
+     "income": [
+      {
+       "source": "Brattleboro Retreat",
+       "type": "Spouse Salary",
+       "amounts": [
+        null
+       ],
+       "text": "Brattleboro Retreat Spouse Salary N/A"
+      },
+      {
+       "source": "Arc Benders Circus Opera LLC Spouse self-employment income",
+       "amounts": [
+        null
+       ],
+       "text": "Arc Benders Circus Opera LLC Spouse self-employment income N/A"
+      }
+     ],
+     "positions": [],
+     "agreements": [
+      {
+       "date": "June 2019",
+       "terms": "Vermont State Teachers' Retirement System Defined benefit plan that provides service retirement benefits.",
+       "text": "June 2019 Vermont State Teachers' Retirement System Defined benefit plan that provides service retirement benefits."
+      }
+     ],
+     "gifts": [],
+     "travel": []
+    },
+    {
+     "year": 2024,
+     "filed": "2025-05-06",
+     "type": "O",
+     "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2024/10066161.pdf",
+     "income": [
+      {
+       "source": "Brattleboro Retreat",
+       "type": "Spouse Salary",
+       "amounts": [
+        null
+       ],
+       "text": "Brattleboro Retreat Spouse Salary N/A"
+      },
+      {
+       "source": "Arc Benders Circus Opera LLC Spouse self-employment income",
+       "amounts": [
+        null
+       ],
+       "text": "Arc Benders Circus Opera LLC Spouse self-employment income N/A"
+      }
+     ],
+     "positions": [],
+     "agreements": [
+      {
+       "date": "June 2019",
+       "terms": "Vermont State Teachers' Retirement System Defined benefit plan that provides service retirement benefits.",
+       "text": "June 2019 Vermont State Teachers' Retirement System Defined benefit plan that provides service retirement benefits."
+      }
+     ],
+     "gifts": [],
+     "travel": [
+      {
+       "source": "J Street Education Fund",
+       "from": "02/17/2024",
+       "to": "02/23/2024",
+       "itinerary": "Washington, DC - Tel Aviv - Hartford",
+       "text": "J Street Education Fund 02/17/2024 02/23/2024 Washington, DC - Tel Aviv - Hartford 0"
       }
      ]
     }

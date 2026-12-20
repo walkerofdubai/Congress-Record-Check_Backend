@@ -18,6 +18,10 @@ const fold=s=>String(s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase(
 export function claimantIs(claimant,person){
   const c=` ${fold(claimant)} `,sur=fold(surnameOf(person)),first=fold(String(person?.name||'').split(/\s+/)[0]),short=fold(person?.short);
   if(!sur||!c.includes(` ${sur} `))return false;
+  // A generational suffix the person's own name doesn't carry is someone else: "Donald Trump Jr." isn't Donald J. Trump
+  // (Dec. 10, 2026). A claimant without one still counts: Angus S. King, Jr. is checked as "Angus King".
+  const suffix=x=>(x.match(/ (jr|sr|ii|iii|iv) /)||[])[1]||null,cs=suffix(c);
+  if(cs&&cs!==suffix(` ${fold(person?.name)} `))return false;
   return [first,short].filter(n=>n&&n!==sur).some(n=>c.includes(` ${n} `));
 }
 // Each person's own fact-checked claims from the database's rows ([{subject, payload}]), newest first.

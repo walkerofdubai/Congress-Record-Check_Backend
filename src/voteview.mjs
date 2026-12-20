@@ -30,10 +30,22 @@ export function csvRows(text){
 // One Congress's three files for a chamber (Senate by default; "H" for the House), parsed. The refresh keeps them for six
 // hours, so the votes of one Congress share a single download.
 const KEEP=6*60*60_000,cache=new Map();
-export async function voteviewFiles(congress,env={},chamber='S'){
+// A whole-file download is far bigger than the 20-second default of requestSource (a House votes file runs to tens of
+// megabytes), so it gets 3 minutes a try and 4 tries, waiting 5, 15 and 45 seconds between them, for a timeout, a dropped
+// connection or a 5xx/429 (since Dec. 19, 2026: the "bills" job failed on "The operation was aborted due to timeout").
+// A refusal that won't change (403, 404, an unapproved source) is not retried.
+export const DOWNLOAD={timeout:180_000,tries:4,wait:5000};
+const retryable=e=>e?.name==='TimeoutError'||e?.name==='AbortError'||/timeout|timed out|aborted|fetch failed|ECONN|ETIMEDOUT|socket|network/i.test(String(e?.message||e?.cause?.message||''))||e?.statusCode===429||e?.statusCode>=500;
+export async function downloadFile(url,env,{timeout=DOWNLOAD.timeout,tries=DOWNLOAD.tries,wait=DOWNLOAD.wait,sleep=ms=>new Promise(z=>setTimeout(z,ms))}={}){
+  for(let i=1;;i++){
+    try{return await requestSource(url,env,{as:'text',maxChars:40_000_000,timeout});}
+    catch(e){if(i>=tries||!retryable(e))throw e;await sleep(wait*3**(i-1));}
+  }
+}
+export async function voteviewFiles(congress,env={},chamber='S',opts={}){
   const key=`${chamber}${congress}`,hit=cache.get(key);if(hit&&Date.now()-hit.at<KEEP&&!env.fetch)return hit.files;
   const files={};
-  for(const kind of ['rollcalls','members','votes'])files[kind]=csvRows(await requestSource(`${VOTEVIEW}/${kind}/${key}_${kind}.csv`,env,{as:'text',maxChars:40_000_000}));
+  for(const kind of ['rollcalls','members','votes'])files[kind]=csvRows(await downloadFile(`${VOTEVIEW}/${kind}/${key}_${kind}.csv`,env,opts));
   if(!env.fetch)cache.set(key,{at:Date.now(),files});
   return files;
 }

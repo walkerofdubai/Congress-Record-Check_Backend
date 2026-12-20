@@ -37,7 +37,7 @@ test('a chamber\'s chart: a dot for each seat, linked to the profile, colored by
   assert.equal((c.svg.match(/<circle/g)||[]).length,100);assert.equal((c.svg.match(/<a href="#/g)||[]).length,100);
   assert.deepEqual(c.counts,{took:1,none:1,waiting:98,vacant:0});
   assert.deepEqual(c.parties,[['D',45],['I',2],['R',53]]);
-  assert.match(c.svg,new RegExp(`<a href="#collins" tabindex="-1"><circle[^>]*fill="${SEAT_COLORS.took}"><title>Susan M\\. Collins \\(R-ME\\): took corporate PAC money this cycle</title>`));
+  assert.match(c.svg,new RegExp(`<a href="#collins" tabindex="-1"[^>]*><circle[^>]*fill="${SEAT_COLORS.took}"><title>Susan M\\. Collins \\(R-ME\\): took corporate PAC money this cycle</title>`));
   assert.match(c.svg,/stroke-dasharray="3 3"/);assert.match(c.svg,/>100<\/text>/);
   // The House: 435 seats for the voting members (delegates left off), the rest hollow.
   const voting=house.members.filter(x=>!TERRITORIES.has(x.state)),h=seatChart(voting,{total:435,rows:12,r0:66,r1:168,dot:4.3,label:'House',statusOf:()=>'waiting'});
@@ -80,7 +80,7 @@ test('the charts show each chamber from Jan. 3, 2027: the newly elected in their
   assert.equal(tookShare(c.counts),'50%','not counted as read');
   const app=fs.readFileSync(new URL('../public/app.js',import.meta.url),'utf8');
   assert.match(app,/function nextChambers\(\)/);assert.match(app,/of=c=>every\.filter\(s=>nextOf\(s\)===c&&!\(c==='H'&&TERRITORIES\.has\(s\.state\)\)\)/,'the House and Senate from Jan. 3');
-  assert.match(app,/label:'House',statusOf,says,lost:houseLost,pending\}/);
+  assert.match(app,/label:'House',statusOf,says,lost:houseLost,pending,...shadeOpts\}/);
   // The bulk files read the newly elected too, a sitting member's own ID first.
   const byCand=membersByCandidate({senators:[{id:'pappas',fecCand:'H6NH01990'}]},{members:[]},[{id:'carl',fecCand:'H0AL01055'},{id:'pappasdup',fecCand:'H6NH01990'},{id:'nofec'}]);
   assert.deepEqual([...byCand],[['H6NH01990','pappas'],['H0AL01055','carl']]);

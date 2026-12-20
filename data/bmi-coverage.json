@@ -1,0 +1,52 @@
+{
+ "about": "What each senator's and House member's Big Money Independence grade still waits on, from the records of the computer that runs npm start (npm run bmi:why -- --save, monthly on autopilot). who: their ids on this site. A member can wait on more than one thing.",
+ "built": "2026-12-11",
+ "members": 495,
+ "senators": 94,
+ "house": 401,
+ "ready": 470,
+ "waiting": 25,
+ "waits": [
+  {
+   "why": "annual disclosure not read yet",
+   "senators": 6,
+   "house": 12,
+   "who": [
+    "bluntrochester",
+    "vanhollen",
+    "king",
+    "cortezmasto",
+    "hagerty",
+    "justice",
+    "hill",
+    "khanna",
+    "correa",
+    "steube",
+    "mcbath",
+    "feenstra",
+    "craig",
+    "pou",
+    "ellzey",
+    "fletcher",
+    "vindman",
+    "griffith"
+   ],
+   "count": 18
+  },
+  {
+   "why": "PAC money not sorted by type (FEC bulk files)",
+   "senators": 3,
+   "house": 4,
+   "who": [
+    "smith",
+    "armstrong",
+    "sanders",
+    "blair",
+    "zinke",
+    "watsoncoleman",
+    "jjohnson"
+   ],
+   "count": 7
+  }
+ ]
+}

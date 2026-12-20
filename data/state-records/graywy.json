@@ -1,0 +1,7292 @@
+{
+ "about": "The state legislature bills this person sponsored or cosponsored, with their votes on them, from Open States and LegiScan as the local refresh collected them, and (with --legiscan, since Dec. 2, 2026) the other bills on the issue questions they voted on (role null), with the votes that decided them. Written by npm run state:export (scripts/export-state-records.mjs); matched to the alignment questions with npm run state:acts.",
+ "person": "graywy",
+ "name": "Chuck Gray",
+ "built": "2026-12-17",
+ "counts": {
+  "bills": 335,
+  "votes": 446
+ },
+ "bills": [
+  {
+   "state": "WY",
+   "session": "2022 General Session",
+   "year": "2022",
+   "identifier": "HB0105",
+   "title": "Severance tax reduction-coal.",
+   "role": "sponsor",
+   "date": "2022-03-21",
+   "url": "https://legiscan.com/WY/bill/HB0105/2022",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2022-02-17",
+     "motion": "Introduced and Referred to H03 - Revenue 44-15-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2022-02-22",
+     "motion": "H03 - Revenue:Recommend Do Pass 7-2-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2022-03-01",
+     "motion": "3rd Reading:Passed 40-19-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2022-03-10",
+     "motion": "Concur:Failed 23-36-1-0-0",
+     "option": "yes",
+     "result": "fail"
+    },
+    {
+     "date": "2022-03-11",
+     "motion": "Adopted HB0105JC001: 46-12-2-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB0105-2022"
+  },
+  {
+   "state": "WY",
+   "session": "2022 General Session",
+   "year": "2022",
+   "identifier": "HB0092",
+   "title": "Abortion prohibition-supreme court decision.",
+   "role": "sponsor",
+   "date": "2022-03-15",
+   "url": "https://legiscan.com/WY/bill/HB0092/2022",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2022-02-17",
+     "motion": "Introduced and Referred to H10 - Labor 42-17-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2022-03-01",
+     "motion": "3rd Reading:Passed 43-16-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2022-03-10",
+     "motion": "Concur:Passed 45-14-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB0092-2022"
+  },
+  {
+   "state": "WY",
+   "session": "2022 General Session",
+   "year": "2022",
+   "identifier": "HB0109",
+   "title": "Property tax acquisition value study.",
+   "role": "sponsor",
+   "date": "2022-03-11",
+   "url": "https://legiscan.com/WY/bill/HB0109/2022",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2022-02-17",
+     "motion": "Introduced and Referred to H03 - Revenue 42-17-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2022-02-22",
+     "motion": "H03 - Revenue:Recommend Amend and Do Pass 6-3-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB0109-2022"
+  },
+  {
+   "state": "WY",
+   "session": "2022 General Session",
+   "year": "2022",
+   "identifier": "HB 131",
+   "title": "Nuclear power generation and storage-amendments.",
+   "role": null,
+   "date": "2022-03-11",
+   "url": "https://www.wyoleg.gov/Legislation/2022/HB0131",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2022-03-01",
+     "motion": "3rd Reading:Passed 45-14-1-0-0",
+     "option": "no",
+     "result": "pass"
+    },
+    {
+     "date": "2022-03-11",
+     "motion": "Concur:Passed 43-15-2-0-0",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB131-2022"
+  },
+  {
+   "state": "WY",
+   "session": "2022 General Session",
+   "year": "2022",
+   "identifier": "SF0108",
+   "title": "Social credit scores-use prohibited.",
+   "role": "sponsor",
+   "date": "2022-03-11",
+   "url": "https://legiscan.com/WY/bill/SF0108/2022",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WY-SF0108-2022"
+  },
+  {
+   "state": "WY",
+   "session": "2022 General Session",
+   "year": "2022",
+   "identifier": "HB 10",
+   "title": "Tribal reference amendments.",
+   "role": null,
+   "date": "2022-03-10",
+   "url": "https://www.wyoleg.gov/Legislation/2022/HB0010",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2022-02-28",
+     "motion": "3rd Reading:Passed 59-0-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2022-03-10",
+     "motion": "Concur:Passed 59-0-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB10-2022"
+  },
+  {
+   "state": "WY",
+   "session": "2022 General Session",
+   "year": "2022",
+   "identifier": "SF 55",
+   "title": "Insurance sandbox.",
+   "role": null,
+   "date": "2022-03-10",
+   "url": "https://www.wyoleg.gov/Legislation/2022/SF0055",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2022-03-10",
+     "motion": "3rd Reading:Passed 31-28-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-SF55-2022"
+  },
+  {
+   "state": "WY",
+   "session": "2022 General Session",
+   "year": "2022",
+   "identifier": "SF 101",
+   "title": "Epinephrine and naloxone administration authority.",
+   "role": null,
+   "date": "2022-03-09",
+   "url": "https://www.wyoleg.gov/Legislation/2022/SF0101",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2022-03-09",
+     "motion": "3rd Reading:Passed 56-2-2-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-SF101-2022"
+  },
+  {
+   "state": "WY",
+   "session": "2022 General Session",
+   "year": "2022",
+   "identifier": "SF 102",
+   "title": "Second Amendment Protection Act.",
+   "role": null,
+   "date": "2022-03-09",
+   "url": "https://www.wyoleg.gov/Legislation/2022/SF0102",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2022-03-09",
+     "motion": "3rd Reading:Passed 43-15-2-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-SF102-2022"
+  },
+  {
+   "state": "WY",
+   "session": "2022 General Session",
+   "year": "2022",
+   "identifier": "HB0147",
+   "title": "Annual cash based budget development.",
+   "role": "sponsor",
+   "date": "2022-03-08",
+   "url": "https://legiscan.com/WY/bill/HB0147/2022",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2022-02-18",
+     "motion": "Introduced and Referred to H03 - Revenue 49-11-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2022-02-25",
+     "motion": "H03 - Revenue:Recommend Amend and Do Pass 6-3-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2022-03-01",
+     "motion": "3rd Reading:Passed 35-22-3-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB0147-2022"
+  },
+  {
+   "state": "WY",
+   "session": "2022 General Session",
+   "year": "2022",
+   "identifier": "SF0051",
+   "title": "Fairness in women's sports act.",
+   "role": "sponsor",
+   "date": "2022-03-08",
+   "url": "https://legiscan.com/WY/bill/SF0051/2022",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2022-03-07",
+     "motion": "Pursuant to HR 4-5 (a)(b) Failed by Roll Call 21-37-2-0-0",
+     "option": "yes",
+     "result": "fail"
+    }
+   ],
+   "key": "WY-SF0051-2022"
+  },
+  {
+   "state": "WY",
+   "session": "2022 General Session",
+   "year": "2022",
+   "identifier": "SF0083",
+   "title": "Prohibiting chemical abortions.",
+   "role": "sponsor",
+   "date": "2022-03-08",
+   "url": "https://legiscan.com/WY/bill/SF0083/2022",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WY-SF0083-2022"
+  },
+  {
+   "state": "WY",
+   "session": "2022 General Session",
+   "year": "2022",
+   "identifier": "SF0097",
+   "title": "Change in party affiliation.",
+   "role": "sponsor",
+   "date": "2022-03-08",
+   "url": "https://legiscan.com/WY/bill/SF0097/2022",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WY-SF0097-2022"
+  },
+  {
+   "state": "WY",
+   "session": "2022 General Session",
+   "year": "2022",
+   "identifier": "SF 47",
+   "title": "Carbon storage and sequestration-liability.",
+   "role": null,
+   "date": "2022-03-08",
+   "url": "https://www.wyoleg.gov/Legislation/2022/SF0047",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2022-03-08",
+     "motion": "3rd Reading:Passed 43-13-4-0-0",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-SF47-2022"
+  },
+  {
+   "state": "WY",
+   "session": "2022 General Session",
+   "year": "2022",
+   "identifier": "HB 52",
+   "title": "Timeline to prepare and process absentee ballots.",
+   "role": null,
+   "date": "2022-03-07",
+   "url": "https://www.wyoleg.gov/Legislation/2022/HB0052",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2022-02-24",
+     "motion": "3rd Reading:Passed 46-13-1-0-0",
+     "option": "no",
+     "result": "pass"
+    },
+    {
+     "date": "2022-03-07",
+     "motion": "Concur:Passed 47-12-1-0-0",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB52-2022"
+  },
+  {
+   "state": "WY",
+   "session": "2022 General Session",
+   "year": "2022",
+   "identifier": "SF 35",
+   "title": "Electric vehicle charging stations-regulation exemption.",
+   "role": null,
+   "date": "2022-03-04",
+   "url": "https://www.wyoleg.gov/Legislation/2022/SF0035",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2022-03-04",
+     "motion": "3rd Reading:Passed 54-0-5-0-1",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-SF35-2022"
+  },
+  {
+   "state": "WY",
+   "session": "2022 General Session",
+   "year": "2022",
+   "identifier": "SF 23",
+   "title": "Nursing home administrators.",
+   "role": null,
+   "date": "2022-03-02",
+   "url": "https://www.wyoleg.gov/Legislation/2022/SF0023",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2022-03-02",
+     "motion": "3rd Reading:Passed 59-0-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-SF23-2022"
+  },
+  {
+   "state": "WY",
+   "session": "2022 General Session",
+   "year": "2022",
+   "identifier": "SF 29",
+   "title": "Liability for governmental healthcare providers-amendment.",
+   "role": null,
+   "date": "2022-03-02",
+   "url": "https://www.wyoleg.gov/Legislation/2022/SF0029",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2022-03-02",
+     "motion": "3rd Reading:Passed 42-17-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-SF29-2022"
+  },
+  {
+   "state": "WY",
+   "session": "2022 General Session",
+   "year": "2022",
+   "identifier": "SF 31",
+   "title": "Absenteeism and truancy.",
+   "role": null,
+   "date": "2022-03-02",
+   "url": "https://www.wyoleg.gov/Legislation/2022/SF0031",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2022-03-02",
+     "motion": "3rd Reading:Passed 31-28-1-0-0",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-SF31-2022"
+  },
+  {
+   "state": "WY",
+   "session": "2022 General Session",
+   "year": "2022",
+   "identifier": "HB 83",
+   "title": "Protection of parental rights-application.",
+   "role": null,
+   "date": "2022-03-01",
+   "url": "https://www.wyoleg.gov/Legislation/2022/HB0083",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2022-03-01",
+     "motion": "3rd Reading:Passed 38-21-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB83-2022"
+  },
+  {
+   "state": "WY",
+   "session": "2022 General Session",
+   "year": "2022",
+   "identifier": "HB 76",
+   "title": "Single office real estate brokers-licensing requirements.",
+   "role": null,
+   "date": "2022-02-28",
+   "url": "https://www.wyoleg.gov/Legislation/2022/HB0076",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2022-02-28",
+     "motion": "3rd Reading:Passed 59-0-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB76-2022"
+  },
+  {
+   "state": "WY",
+   "session": "2022 General Session",
+   "year": "2022",
+   "identifier": "HB 82",
+   "title": "Military discharge and benefits.",
+   "role": null,
+   "date": "2022-02-28",
+   "url": "https://www.wyoleg.gov/Legislation/2022/HB0082",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2022-02-28",
+     "motion": "3rd Reading:Passed 58-1-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB82-2022"
+  },
+  {
+   "state": "WY",
+   "session": "2022 General Session",
+   "year": "2022",
+   "identifier": "HB0149",
+   "title": "Human life equality-prohibiting discriminatory abortions.",
+   "role": "sponsor",
+   "date": "2022-02-25",
+   "url": "https://legiscan.com/WY/bill/HB0149/2022",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2022-02-18",
+     "motion": "Introduced and Referred to H10 - Labor 46-14-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB0149-2022"
+  },
+  {
+   "state": "WY",
+   "session": "2022 General Session",
+   "year": "2022",
+   "identifier": "HB 86",
+   "title": "Genetic data privacy-amendments.",
+   "role": null,
+   "date": "2022-02-24",
+   "url": "https://www.wyoleg.gov/Legislation/2022/HB0086",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2022-02-24",
+     "motion": "3rd Reading:Passed 59-0-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB86-2022"
+  },
+  {
+   "state": "WY",
+   "session": "2022 General Session",
+   "year": "2022",
+   "identifier": "HJ 1",
+   "title": "Supreme court justices and district judges-retirement.",
+   "role": null,
+   "date": "2022-02-24",
+   "url": "https://www.wyoleg.gov/Legislation/2022/HJ0001",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2022-02-24",
+     "motion": "3rd Reading:Passed 54-5-1-0-0",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HJ1-2022"
+  },
+  {
+   "state": "WY",
+   "session": "2022 General Session",
+   "year": "2022",
+   "identifier": "HB 30",
+   "title": "School finance-increasing cash reserves.",
+   "role": null,
+   "date": "2022-02-21",
+   "url": "https://www.wyoleg.gov/Legislation/2022/HB0030",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2022-02-21",
+     "motion": "3rd Reading:Passed 46-10-4-0-0",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB30-2022"
+  },
+  {
+   "state": "WY",
+   "session": "2022 General Session",
+   "year": "2022",
+   "identifier": "HB0074",
+   "title": "Runoff elections.",
+   "role": "sponsor",
+   "date": "2022-02-18",
+   "url": "https://legiscan.com/WY/bill/HB0074/2022",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WY-HB0074-2022"
+  },
+  {
+   "state": "WY",
+   "session": "2022 General Session",
+   "year": "2022",
+   "identifier": "HB0098",
+   "title": "Property tax appeals-revisions.",
+   "role": "sponsor",
+   "date": "2022-02-18",
+   "url": "https://legiscan.com/WY/bill/HB0098/2022",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WY-HB0098-2022"
+  },
+  {
+   "state": "WY",
+   "session": "2022 General Session",
+   "year": "2022",
+   "identifier": "HB0099",
+   "title": "President Donald J. Trump Highway.",
+   "role": "sponsor",
+   "date": "2022-02-18",
+   "url": "https://legiscan.com/WY/bill/HB0099/2022",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WY-HB0099-2022"
+  },
+  {
+   "state": "WY",
+   "session": "2022 General Session",
+   "year": "2022",
+   "identifier": "HB0118",
+   "title": "Prohibiting mask discrimination for COVID-19.",
+   "role": "sponsor",
+   "date": "2022-02-18",
+   "url": "https://legiscan.com/WY/bill/HB0118/2022",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2022-02-18",
+     "motion": "Pursuant to HR 4-6 Failed by Roll Call 23-36-1-0-0",
+     "option": "yes",
+     "result": "fail"
+    }
+   ],
+   "key": "WY-HB0118-2022"
+  },
+  {
+   "state": "WY",
+   "session": "2022 General Session",
+   "year": "2022",
+   "identifier": "HB0121",
+   "title": "Ban on COVID-19 vaccine passports.",
+   "role": "sponsor",
+   "date": "2022-02-18",
+   "url": "https://legiscan.com/WY/bill/HB0121/2022",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WY-HB0121-2022"
+  },
+  {
+   "state": "WY",
+   "session": "2022 General Session",
+   "year": "2022",
+   "identifier": "HB0153",
+   "title": "President Donald J. Trump Honorary Highway-designation.",
+   "role": "sponsor",
+   "date": "2022-02-18",
+   "url": "https://legiscan.com/WY/bill/HB0153/2022",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-03-19",
+     "motion": "COW:Rescind original vote pursuant to HR 11-5 Passed 21-23-16",
+     "option": "no",
+     "result": "fail"
+    }
+   ],
+   "key": "WY-HB0153-2022"
+  },
+  {
+   "state": "WY",
+   "session": "2022 General Session",
+   "year": "2022",
+   "identifier": "HB0155",
+   "title": "Automated traffic law enforcement-prohibition.",
+   "role": "sponsor",
+   "date": "2022-02-18",
+   "url": "https://legiscan.com/WY/bill/HB0155/2022",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WY-HB0155-2022"
+  },
+  {
+   "state": "WY",
+   "session": "2022 General Session",
+   "year": "2022",
+   "identifier": "HB 133",
+   "title": "Second Amendment Preservation Act-2.",
+   "role": null,
+   "date": "2022-02-18",
+   "url": "https://www.wyoleg.gov/Legislation/2022/HB0133",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2022-02-18",
+     "motion": "Pursuant to HR 4-6 Passed by Roll Call 32-28-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB133-2022"
+  },
+  {
+   "state": "WY",
+   "session": "2022 General Session",
+   "year": "2022",
+   "identifier": "HB0097",
+   "title": "Ban on teaching and training critical race theory.",
+   "role": "sponsor",
+   "date": "2022-02-17",
+   "url": "https://legiscan.com/WY/bill/HB0097/2022",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2022-02-17",
+     "motion": "Failed Introduction 35-24-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB0097-2022"
+  },
+  {
+   "state": "WY",
+   "session": "2022 General Session",
+   "year": "2022",
+   "identifier": "HB 7",
+   "title": "Commercial vehicle driving disqualification.",
+   "role": null,
+   "date": "2022-02-17",
+   "url": "https://www.wyoleg.gov/Legislation/2022/HB0007",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2022-02-17",
+     "motion": "3rd Reading:Passed 59-0-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB7-2022"
+  },
+  {
+   "state": "WY",
+   "session": "2022 General Session",
+   "year": "2022",
+   "identifier": "HJ0003",
+   "title": "Runoff elections-constitutional amendment.",
+   "role": "sponsor",
+   "date": "2022-02-17",
+   "url": "https://legiscan.com/WY/bill/HJ0003/2022",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2022-02-17",
+     "motion": "Failed Introduction 29-30-1-0-0",
+     "option": "yes",
+     "result": "fail"
+    }
+   ],
+   "key": "WY-HJ0003-2022"
+  },
+  {
+   "state": "WY",
+   "session": "2021 Special Session",
+   "year": "2021",
+   "identifier": "HB 1002",
+   "title": "Federal COVID vaccine mandates-prohibition and remedies-2.",
+   "role": null,
+   "date": "2021-11-03",
+   "url": "https://www.wyoleg.gov/Legislation/2021/HB1002?specialSessionValue=1",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-10-29",
+     "motion": "3rd Reading:Passed 41-14-5-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2021-11-03",
+     "motion": "Concur:Failed 11-47-2-0-0",
+     "option": "yes",
+     "result": "fail"
+    }
+   ],
+   "key": "WY-HB1002-2021"
+  },
+  {
+   "state": "WY",
+   "session": "2021 Special Session",
+   "year": "2021",
+   "identifier": "HB1003",
+   "title": "COVID-19 discriminatory practices-prohibition-2.",
+   "role": "sponsor",
+   "date": "2021-11-03",
+   "url": "https://legiscan.com/WY/bill/HB1003/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WY-HB1003-2021"
+  },
+  {
+   "state": "WY",
+   "session": "2021 Special Session",
+   "year": "2021",
+   "identifier": "HB1004",
+   "title": "COVID-19 vaccinations-employer prohibition.",
+   "role": "sponsor",
+   "date": "2021-11-03",
+   "url": "https://legiscan.com/WY/bill/HB1004/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WY-HB1004-2021"
+  },
+  {
+   "state": "WY",
+   "session": "2021 Special Session",
+   "year": "2021",
+   "identifier": "SF1004",
+   "title": "COVID-19 vaccinations-employer prohibition-2.",
+   "role": "sponsor",
+   "date": "2021-11-03",
+   "url": "https://legiscan.com/WY/bill/SF1004/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WY-SF1004-2021"
+  },
+  {
+   "state": "WY",
+   "session": "2021 Special Session",
+   "year": "2021",
+   "identifier": "HB 1001",
+   "title": "COVID-19 vaccine employer mandates.",
+   "role": null,
+   "date": "2021-10-29",
+   "url": "https://www.wyoleg.gov/Legislation/2021/HB1001?specialSessionValue=1",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-10-29",
+     "motion": "3rd Reading:Passed 38-20-2-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB1001-2021"
+  },
+  {
+   "state": "WY",
+   "session": "2021 Special Session",
+   "year": "2021",
+   "identifier": "SF1003",
+   "title": "COVID-19 discriminatory practices-prohibition.",
+   "role": "sponsor",
+   "date": "2021-10-26",
+   "url": "https://legiscan.com/WY/bill/SF1003/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WY-SF1003-2021"
+  },
+  {
+   "state": "WY",
+   "session": "2021 General Session",
+   "year": "2021",
+   "identifier": "HB0036",
+   "title": "Management council membership.",
+   "role": "sponsor",
+   "date": "2021-04-14",
+   "url": "https://legiscan.com/WY/bill/HB0036/2021",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-03-10",
+     "motion": "H12 - Rules:Recommend Do Pass 10-3-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2021-03-24",
+     "motion": "3rd Reading:Passed 51-9-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2021-04-06",
+     "motion": "Concur:Failed 10-47-3-0-0",
+     "option": "yes",
+     "result": "fail"
+    },
+    {
+     "date": "2021-04-07",
+     "motion": "Did Not Adopt HB0036JC001: 19-36-5-0-0",
+     "option": "yes",
+     "result": "fail"
+    },
+    {
+     "date": "2021-04-07",
+     "motion": "Adopted HB0036JC002: 42-9-9-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB0036-2021"
+  },
+  {
+   "state": "WY",
+   "session": "2021 General Session",
+   "year": "2021",
+   "identifier": "SF0085",
+   "title": "Property tax-reporting and exemption.",
+   "role": "sponsor",
+   "date": "2021-04-14",
+   "url": "https://legiscan.com/WY/bill/SF0085/2021",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-03-25",
+     "motion": "H03 - Revenue:Recommend Do Pass 9-0-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2021-04-02",
+     "motion": "3rd Reading:Passed 35-24-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-SF0085-2021"
+  },
+  {
+   "state": "WY",
+   "session": "2021 General Session",
+   "year": "2021",
+   "identifier": "HB0253",
+   "title": "Higher education-ban on funding for abortions.",
+   "role": "sponsor",
+   "date": "2021-04-12",
+   "url": "https://legiscan.com/WY/bill/HB0253/2021",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-03-24",
+     "motion": "3rd Reading:Passed 48-11-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2021-04-06",
+     "motion": "Concur:Passed 47-10-3-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB0253-2021"
+  },
+  {
+   "state": "WY",
+   "session": "2021 General Session",
+   "year": "2021",
+   "identifier": "HB0056",
+   "title": "Public health orders-2.",
+   "role": "sponsor",
+   "date": "2021-04-07",
+   "url": "https://legiscan.com/WY/bill/HB0056/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WY-HB0056-2021"
+  },
+  {
+   "state": "WY",
+   "session": "2021 General Session",
+   "year": "2021",
+   "identifier": "HB0072",
+   "title": "Transfer of water and sewer district operations.",
+   "role": "sponsor",
+   "date": "2021-04-07",
+   "url": "https://legiscan.com/WY/bill/HB0072/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WY-HB0072-2021"
+  },
+  {
+   "state": "WY",
+   "session": "2021 General Session",
+   "year": "2021",
+   "identifier": "HB0074",
+   "title": "Elected officials-removal.",
+   "role": "sponsor",
+   "date": "2021-04-07",
+   "url": "https://legiscan.com/WY/bill/HB0074/2021",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2020-02-27",
+     "motion": "3rd Reading:Passed 52-6-2-0-0",
+     "option": "no",
+     "result": "pass"
+    },
+    {
+     "date": "2020-03-10",
+     "motion": "Concur:Passed 56-3-1-0-0",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB0074-2021"
+  },
+  {
+   "state": "WY",
+   "session": "2021 General Session",
+   "year": "2021",
+   "identifier": "HB0077",
+   "title": "School district reorganization.",
+   "role": "sponsor",
+   "date": "2021-04-07",
+   "url": "https://legiscan.com/WY/bill/HB0077/2021",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2020-02-26",
+     "motion": "3rd Reading:Passed 50-9-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB0077-2021"
+  },
+  {
+   "state": "WY",
+   "session": "2021 General Session",
+   "year": "2021",
+   "identifier": "HB0098",
+   "title": "Public health orders-reforms.",
+   "role": "sponsor",
+   "date": "2021-04-07",
+   "url": "https://legiscan.com/WY/bill/HB0098/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WY-HB0098-2021"
+  },
+  {
+   "state": "WY",
+   "session": "2021 General Session",
+   "year": "2021",
+   "identifier": "HB0106",
+   "title": "Wyoming education options act.",
+   "role": "sponsor",
+   "date": "2021-04-07",
+   "url": "https://legiscan.com/WY/bill/HB0106/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WY-HB0106-2021"
+  },
+  {
+   "state": "WY",
+   "session": "2021 General Session",
+   "year": "2021",
+   "identifier": "HB0110",
+   "title": "Wyoming business council-promotion of low taxes.",
+   "role": "sponsor",
+   "date": "2021-04-07",
+   "url": "https://legiscan.com/WY/bill/HB0110/2021",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-03-05",
+     "motion": "H09 - Minerals:Do Pass Failed 4-4-1-0-0",
+     "option": "yes",
+     "result": "fail"
+    }
+   ],
+   "key": "WY-HB0110-2021"
+  },
+  {
+   "state": "WY",
+   "session": "2021 General Session",
+   "year": "2021",
+   "identifier": "HB0124",
+   "title": "Second Amendment Preservation Act-2.",
+   "role": "sponsor",
+   "date": "2021-04-07",
+   "url": "https://legiscan.com/WY/bill/HB0124/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WY-HB0124-2021"
+  },
+  {
+   "state": "WY",
+   "session": "2021 General Session",
+   "year": "2021",
+   "identifier": "HB0155",
+   "title": "Electric generation-reliability.",
+   "role": "sponsor",
+   "date": "2021-04-07",
+   "url": "https://legiscan.com/WY/bill/HB0155/2021",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-03-19",
+     "motion": "H09 - Minerals:Recommend Amend and Do Pass 8-1-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2021-03-24",
+     "motion": "3rd Reading:Passed 50-10-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB0155-2021"
+  },
+  {
+   "state": "WY",
+   "session": "2021 General Session",
+   "year": "2021",
+   "identifier": "HB0186",
+   "title": "Automated traffic law enforcement-prohibition.",
+   "role": "sponsor",
+   "date": "2021-04-07",
+   "url": "https://legiscan.com/WY/bill/HB0186/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WY-HB0186-2021"
+  },
+  {
+   "state": "WY",
+   "session": "2021 General Session",
+   "year": "2021",
+   "identifier": "HB0226",
+   "title": "Permanent mineral trust fund investment in specie.",
+   "role": "sponsor",
+   "date": "2021-04-07",
+   "url": "https://legiscan.com/WY/bill/HB0226/2021",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-03-18",
+     "motion": "H03 - Revenue:Do Pass Failed 4-5-0-0-0",
+     "option": "yes",
+     "result": "fail"
+    }
+   ],
+   "key": "WY-HB0226-2021"
+  },
+  {
+   "state": "WY",
+   "session": "2021 General Session",
+   "year": "2021",
+   "identifier": "HB0250",
+   "title": "Ban on sanctuary cities and counties.",
+   "role": "sponsor",
+   "date": "2021-04-07",
+   "url": "https://legiscan.com/WY/bill/HB0250/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WY-HB0250-2021"
+  },
+  {
+   "state": "WY",
+   "session": "2021 General Session",
+   "year": "2021",
+   "identifier": "HB0257",
+   "title": "Coal fired power plant closure moratorium.",
+   "role": "sponsor",
+   "date": "2021-04-07",
+   "url": "https://legiscan.com/WY/bill/HB0257/2021",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-03-19",
+     "motion": "H09 - Minerals:Do Pass Failed 3-6-0-0-0",
+     "option": "yes",
+     "result": "fail"
+    }
+   ],
+   "key": "WY-HB0257-2021"
+  },
+  {
+   "state": "WY",
+   "session": "2021 General Session",
+   "year": "2021",
+   "identifier": "SF0065",
+   "title": "Government waste, fraud and abuse.",
+   "role": "sponsor",
+   "date": "2021-04-07",
+   "url": "https://legiscan.com/WY/bill/SF0065/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WY-SF0065-2021"
+  },
+  {
+   "state": "WY",
+   "session": "2021 General Session",
+   "year": "2021",
+   "identifier": "SF0086",
+   "title": "Attorney general-elected official.",
+   "role": "sponsor",
+   "date": "2021-04-07",
+   "url": "https://legiscan.com/WY/bill/SF0086/2021",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2022-03-10",
+     "motion": "3rd Reading:Passed 51-8-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-SF0086-2021"
+  },
+  {
+   "state": "WY",
+   "session": "2021 General Session",
+   "year": "2021",
+   "identifier": "SF0094",
+   "title": "Prohibiting coerced vaccinations.",
+   "role": "sponsor",
+   "date": "2021-04-07",
+   "url": "https://legiscan.com/WY/bill/SF0094/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WY-SF0094-2021"
+  },
+  {
+   "state": "WY",
+   "session": "2021 General Session",
+   "year": "2021",
+   "identifier": "SF0095",
+   "title": "Election of state health officer.",
+   "role": "sponsor",
+   "date": "2021-04-07",
+   "url": "https://legiscan.com/WY/bill/SF0095/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WY-SF0095-2021"
+  },
+  {
+   "state": "WY",
+   "session": "2021 General Session",
+   "year": "2021",
+   "identifier": "SF0134",
+   "title": "Lodging tax-exemption for residents.",
+   "role": "sponsor",
+   "date": "2021-04-07",
+   "url": "https://legiscan.com/WY/bill/SF0134/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WY-SF0134-2021"
+  },
+  {
+   "state": "WY",
+   "session": "2021 General Session",
+   "year": "2021",
+   "identifier": "SJ0001",
+   "title": "Taxes to voters.",
+   "role": "sponsor",
+   "date": "2021-04-07",
+   "url": "https://legiscan.com/WY/bill/SJ0001/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WY-SJ0001-2021"
+  },
+  {
+   "state": "WY",
+   "session": "2021 General Session",
+   "year": "2021",
+   "identifier": "HB0075",
+   "title": "Voter identification.",
+   "role": "sponsor",
+   "date": "2021-04-06",
+   "url": "https://legiscan.com/WY/bill/HB0075/2021",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-03-03",
+     "motion": "3rd Reading:Passed 51-9-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2021-04-01",
+     "motion": "Concur:Passed 51-8-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB0075-2021"
+  },
+  {
+   "state": "WY",
+   "session": "2021 General Session",
+   "year": "2021",
+   "identifier": "HB0116",
+   "title": "Concealed carry-residency requirement-2.",
+   "role": "sponsor",
+   "date": "2021-04-06",
+   "url": "https://legiscan.com/WY/bill/HB0116/2021",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-03-17",
+     "motion": "3rd Reading:Passed 56-4-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB0116-2021"
+  },
+  {
+   "state": "WY",
+   "session": "2021 General Session",
+   "year": "2021",
+   "identifier": "HB0207",
+   "title": "Coal fired generation facility closures-litigation funding.",
+   "role": "sponsor",
+   "date": "2021-04-06",
+   "url": "https://legiscan.com/WY/bill/HB0207/2021",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-03-17",
+     "motion": "H09 - Minerals:Recommend Amend and Do Pass 9-0-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2021-03-22",
+     "motion": "3rd Reading:Passed 53-7-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2021-04-01",
+     "motion": "Concur:Passed 36-24-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB0207-2021"
+  },
+  {
+   "state": "WY",
+   "session": "2021 General Session",
+   "year": "2021",
+   "identifier": "HB 158",
+   "title": "Local land use planning and zoning.",
+   "role": null,
+   "date": "2021-04-06",
+   "url": "https://www.wyoleg.gov/Legislation/2021/HB0158",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-03-23",
+     "motion": "3rd Reading:Passed 35-24-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2021-04-06",
+     "motion": "Concur:Failed 9-48-3-0-0",
+     "option": "yes",
+     "result": "fail"
+    }
+   ],
+   "key": "WY-HB158-2021"
+  },
+  {
+   "state": "WY",
+   "session": "2021 General Session",
+   "year": "2021",
+   "identifier": "HB 173",
+   "title": "School finance funding-2.",
+   "role": null,
+   "date": "2021-04-06",
+   "url": "https://www.wyoleg.gov/Legislation/2021/HB0173",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-03-23",
+     "motion": "3rd Reading:Passed 41-19-0-0-0",
+     "option": "no",
+     "result": "pass"
+    },
+    {
+     "date": "2021-04-06",
+     "motion": "Concur:Failed 19-38-3-0-0",
+     "option": "yes",
+     "result": "fail"
+    }
+   ],
+   "key": "WY-HB173-2021"
+  },
+  {
+   "state": "WY",
+   "session": "2021 General Session",
+   "year": "2021",
+   "identifier": "SF0034",
+   "title": "Born alive infant-means of care.",
+   "role": "sponsor",
+   "date": "2021-04-06",
+   "url": "https://legiscan.com/WY/bill/SF0034/2021",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-04-02",
+     "motion": "3rd Reading:Passed 48-11-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-SF0034-2021"
+  },
+  {
+   "state": "WY",
+   "session": "2021 General Session",
+   "year": "2021",
+   "identifier": "SF0096",
+   "title": "Homicide amendments.",
+   "role": "sponsor",
+   "date": "2021-04-06",
+   "url": "https://legiscan.com/WY/bill/SF0096/2021",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-03-31",
+     "motion": "3rd Reading:Passed 50-9-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-SF0096-2021"
+  },
+  {
+   "state": "WY",
+   "session": "2021 General Session",
+   "year": "2021",
+   "identifier": "SF0136",
+   "title": "Public service commission considerations.",
+   "role": "sponsor",
+   "date": "2021-04-06",
+   "url": "https://legiscan.com/WY/bill/SF0136/2021",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-03-24",
+     "motion": "H09 - Minerals:Recommend Amend and Do Pass 9-0-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2021-03-31",
+     "motion": "3rd Reading:Passed 57-3-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-SF0136-2021"
+  },
+  {
+   "state": "WY",
+   "session": "2021 General Session",
+   "year": "2021",
+   "identifier": "HB0095",
+   "title": "Game road kill.",
+   "role": "sponsor",
+   "date": "2021-04-05",
+   "url": "https://legiscan.com/WY/bill/HB0095/2021",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-03-05",
+     "motion": "3rd Reading:Passed 35-24-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2021-03-31",
+     "motion": "Concur:Passed 44-16-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB0095-2021"
+  },
+  {
+   "state": "WY",
+   "session": "2021 General Session",
+   "year": "2021",
+   "identifier": "HB0163",
+   "title": "Federal congressional elections-residency.",
+   "role": "sponsor",
+   "date": "2021-04-02",
+   "url": "https://legiscan.com/WY/bill/HB0163/2021",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-03-17",
+     "motion": "3rd Reading:Passed 57-3-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2021-03-17",
+     "motion": "3rd Reading:Passed 58-2-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2021-04-06",
+     "motion": "Concur:Passed 57-0-3-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB0163-2021"
+  },
+  {
+   "state": "WY",
+   "session": "2021 General Session",
+   "year": "2021",
+   "identifier": "SF 130",
+   "title": "Charter schools.",
+   "role": null,
+   "date": "2021-04-02",
+   "url": "https://www.wyoleg.gov/Legislation/2021/SF0130",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-04-02",
+     "motion": "3rd Reading:Passed 44-12-4-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-SF130-2021"
+  },
+  {
+   "state": "WY",
+   "session": "2021 General Session",
+   "year": "2021",
+   "identifier": "SF 141",
+   "title": "Business entities-representation in detainer cases.",
+   "role": null,
+   "date": "2021-04-02",
+   "url": "https://www.wyoleg.gov/Legislation/2021/SF0141",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-04-02",
+     "motion": "3rd Reading:Pursuant to HR 7-7 Accelerated to 3rd Reading 58-1-1-0-0",
+     "option": "no",
+     "result": "pass"
+    },
+    {
+     "date": "2021-04-02",
+     "motion": "3rd Reading:Passed 44-15-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-SF141-2021"
+  },
+  {
+   "state": "WY",
+   "session": "2021 General Session",
+   "year": "2021",
+   "identifier": "SF 68",
+   "title": "Absenteeism in public schools.",
+   "role": null,
+   "date": "2021-04-02",
+   "url": "https://www.wyoleg.gov/Legislation/2021/SF0068",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-04-02",
+     "motion": "3rd Reading:Pursuant to HR 7-7 Accelerated to 3rd Reading 58-1-1-0-0",
+     "option": "no",
+     "result": "pass"
+    },
+    {
+     "date": "2021-04-02",
+     "motion": "3rd Reading:Passed 57-2-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-SF68-2021"
+  },
+  {
+   "state": "WY",
+   "session": "2021 General Session",
+   "year": "2021",
+   "identifier": "HJ 9",
+   "title": "Local government investment in equities.",
+   "role": null,
+   "date": "2021-04-01",
+   "url": "https://www.wyoleg.gov/Legislation/2021/HJ0009",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-03-23",
+     "motion": "3rd Reading:Passed 43-16-1-0-0",
+     "option": "no",
+     "result": "pass"
+    },
+    {
+     "date": "2021-04-01",
+     "motion": "Concur:Passed 46-13-1-0-0",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HJ9-2021"
+  },
+  {
+   "state": "WY",
+   "session": "2021 General Session",
+   "year": "2021",
+   "identifier": "SF0100",
+   "title": "Internet freedom-prohibiting discrimination.",
+   "role": "sponsor",
+   "date": "2021-04-01",
+   "url": "https://legiscan.com/WY/bill/SF0100/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WY-SF0100-2021"
+  },
+  {
+   "state": "WY",
+   "session": "2021 General Session",
+   "year": "2021",
+   "identifier": "SF 126",
+   "title": "Real estate subdivisions-easement requirements.",
+   "role": null,
+   "date": "2021-04-01",
+   "url": "https://www.wyoleg.gov/Legislation/2021/SF0126",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-04-01",
+     "motion": "3rd Reading:Passed 60-0-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-SF126-2021"
+  },
+  {
+   "state": "WY",
+   "session": "2021 General Session",
+   "year": "2021",
+   "identifier": "HB 38",
+   "title": "Community behavioral health-priority populations.",
+   "role": null,
+   "date": "2021-03-31",
+   "url": "https://www.wyoleg.gov/Legislation/2021/HB0038",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-03-04",
+     "motion": "3rd Reading:Passed 37-22-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2021-03-31",
+     "motion": "Concur:Passed 41-19-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB38-2021"
+  },
+  {
+   "state": "WY",
+   "session": "2021 General Session",
+   "year": "2021",
+   "identifier": "SF 19",
+   "title": "Public health emergencies-immunity amendments.",
+   "role": null,
+   "date": "2021-03-31",
+   "url": "https://www.wyoleg.gov/Legislation/2021/SF0019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-03-31",
+     "motion": "3rd Reading:Passed 38-22-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-SF19-2021"
+  },
+  {
+   "state": "WY",
+   "session": "2021 General Session",
+   "year": "2021",
+   "identifier": "HB0046",
+   "title": "Crime of bestiality.",
+   "role": "sponsor",
+   "date": "2021-03-30",
+   "url": "https://legiscan.com/WY/bill/HB0046/2021",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-03-08",
+     "motion": "3rd Reading:Passed 60-0-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB0046-2021"
+  },
+  {
+   "state": "WY",
+   "session": "2021 General Session",
+   "year": "2021",
+   "identifier": "HB0118",
+   "title": "Food freedom act amendments.",
+   "role": "sponsor",
+   "date": "2021-03-30",
+   "url": "https://legiscan.com/WY/bill/HB0118/2021",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-03-08",
+     "motion": "3rd Reading:Passed 55-5-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB0118-2021"
+  },
+  {
+   "state": "WY",
+   "session": "2021 General Session",
+   "year": "2021",
+   "identifier": "SF 124",
+   "title": "Defending Wyoming business-trade and commerce amendments.",
+   "role": null,
+   "date": "2021-03-30",
+   "url": "https://www.wyoleg.gov/Legislation/2021/SF0124",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-03-30",
+     "motion": "3rd Reading:Passed 59-1-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-SF124-2021"
+  },
+  {
+   "state": "WY",
+   "session": "2021 General Session",
+   "year": "2021",
+   "identifier": "SF 119",
+   "title": "Investment of state permanent funds.",
+   "role": null,
+   "date": "2021-03-29",
+   "url": "https://www.wyoleg.gov/Legislation/2021/SF0119",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-03-29",
+     "motion": "3rd Reading:Passed 56-4-0-0-0",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-SF119-2021"
+  },
+  {
+   "state": "WY",
+   "session": "2021 General Session",
+   "year": "2021",
+   "identifier": "SF 120",
+   "title": "Investment of state non-permanent funds.",
+   "role": null,
+   "date": "2021-03-29",
+   "url": "https://www.wyoleg.gov/Legislation/2021/SF0120",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-03-29",
+     "motion": "3rd Reading:Passed 48-12-0-0-0",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-SF120-2021"
+  },
+  {
+   "state": "WY",
+   "session": "2021 General Session",
+   "year": "2021",
+   "identifier": "SF 36",
+   "title": "For-profit public benefit corporations.",
+   "role": null,
+   "date": "2021-03-29",
+   "url": "https://www.wyoleg.gov/Legislation/2021/SF0036",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-03-29",
+     "motion": "3rd Reading:Failed 19-41-0-0-0",
+     "option": "no",
+     "result": "fail"
+    }
+   ],
+   "key": "WY-SF36-2021"
+  },
+  {
+   "state": "WY",
+   "session": "2021 General Session",
+   "year": "2021",
+   "identifier": "SF 39",
+   "title": "Digital identity.",
+   "role": null,
+   "date": "2021-03-29",
+   "url": "https://www.wyoleg.gov/Legislation/2021/SF0039",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-03-29",
+     "motion": "3rd Reading:Passed 48-11-1-0-0",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-SF39-2021"
+  },
+  {
+   "state": "WY",
+   "session": "2021 General Session",
+   "year": "2021",
+   "identifier": "SF 52",
+   "title": "Insurance-mental health and substance use parity.",
+   "role": null,
+   "date": "2021-03-29",
+   "url": "https://www.wyoleg.gov/Legislation/2021/SF0052",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-03-29",
+     "motion": "3rd Reading:Passed 55-4-1-0-0",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-SF52-2021"
+  },
+  {
+   "state": "WY",
+   "session": "2021 General Session",
+   "year": "2021",
+   "identifier": "SF 56",
+   "title": "Wyoming gaming commission-modifications and corrections.",
+   "role": null,
+   "date": "2021-03-29",
+   "url": "https://www.wyoleg.gov/Legislation/2021/SF0056",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-03-29",
+     "motion": "3rd Reading:Passed 46-14-0-0-0",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-SF56-2021"
+  },
+  {
+   "state": "WY",
+   "session": "2021 General Session",
+   "year": "2021",
+   "identifier": "SF 79",
+   "title": "Medicaid billing for school-based services.",
+   "role": null,
+   "date": "2021-03-29",
+   "url": "https://www.wyoleg.gov/Legislation/2021/SF0079",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-03-29",
+     "motion": "3rd Reading:Passed 55-5-0-0-0",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-SF79-2021"
+  },
+  {
+   "state": "WY",
+   "session": "2021 General Session",
+   "year": "2021",
+   "identifier": "HB 49",
+   "title": "Agency fee revisions.",
+   "role": null,
+   "date": "2021-03-26",
+   "url": "https://www.wyoleg.gov/Legislation/2021/HB0049",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-02-04",
+     "motion": "3rd Reading:Passed 40-18-2-0-0",
+     "option": "no",
+     "result": "pass"
+    },
+    {
+     "date": "2021-03-26",
+     "motion": "Concur:Failed 4-56-0-0-0",
+     "option": "no",
+     "result": "fail"
+    }
+   ],
+   "key": "WY-HB49-2021"
+  },
+  {
+   "state": "WY",
+   "session": "2021 General Session",
+   "year": "2021",
+   "identifier": "HB 57",
+   "title": "Advance enrollment.",
+   "role": null,
+   "date": "2021-03-26",
+   "url": "https://www.wyoleg.gov/Legislation/2021/HB0057",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-03-03",
+     "motion": "3rd Reading:Passed 60-0-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2021-03-26",
+     "motion": "Concur:Passed 60-0-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB57-2021"
+  },
+  {
+   "state": "WY",
+   "session": "2021 General Session",
+   "year": "2021",
+   "identifier": "HB0161",
+   "title": "Human life equality-prohibiting discriminatory abortions.",
+   "role": "sponsor",
+   "date": "2021-03-24",
+   "url": "https://legiscan.com/WY/bill/HB0161/2021",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-03-24",
+     "motion": "3rd Reading:Passed 53-7-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB0161-2021"
+  },
+  {
+   "state": "WY",
+   "session": "2021 General Session",
+   "year": "2021",
+   "identifier": "HB 162",
+   "title": "Medical treatment opportunity act.",
+   "role": null,
+   "date": "2021-03-24",
+   "url": "https://www.wyoleg.gov/Legislation/2021/HB0162",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-03-24",
+     "motion": "3rd Reading:Passed 32-28-0-0-0",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB162-2021"
+  },
+  {
+   "state": "WY",
+   "session": "2021 General Session",
+   "year": "2021",
+   "identifier": "HB 247",
+   "title": "Law enforcement hiring practices.",
+   "role": null,
+   "date": "2021-03-24",
+   "url": "https://www.wyoleg.gov/Legislation/2021/HB0247",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-03-24",
+     "motion": "3rd Reading:Failed 20-40-0-0-0",
+     "option": "no",
+     "result": "fail"
+    },
+    {
+     "date": "2021-03-24",
+     "motion": "3rd Reading:Passed 31-24-5-0-0",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB247-2021"
+  },
+  {
+   "state": "WY",
+   "session": "2021 General Session",
+   "year": "2021",
+   "identifier": "SF0081",
+   "title": "Second Amendment Preservation Act.",
+   "role": "sponsor",
+   "date": "2021-03-24",
+   "url": "https://legiscan.com/WY/bill/SF0081/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WY-SF0081-2021"
+  },
+  {
+   "state": "WY",
+   "session": "2021 General Session",
+   "year": "2021",
+   "identifier": "HB 142",
+   "title": "Commercial filing system update.",
+   "role": null,
+   "date": "2021-03-23",
+   "url": "https://www.wyoleg.gov/Legislation/2021/HB0142",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-03-23",
+     "motion": "3rd Reading:Passed 37-22-1-0-0",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB142-2021"
+  },
+  {
+   "state": "WY",
+   "session": "2021 General Session",
+   "year": "2021",
+   "identifier": "HJ 11",
+   "title": "State sovereignty impacted by federal actions.",
+   "role": null,
+   "date": "2021-03-23",
+   "url": "https://www.wyoleg.gov/Legislation/2021/HJ0011",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-03-23",
+     "motion": "3rd Reading:Passed 56-3-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HJ11-2021"
+  },
+  {
+   "state": "WY",
+   "session": "2021 General Session",
+   "year": "2021",
+   "identifier": "HB 115",
+   "title": "Big or trophy game animal-minimum hunting age.",
+   "role": null,
+   "date": "2021-03-19",
+   "url": "https://www.wyoleg.gov/Legislation/2021/HB0115",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-03-19",
+     "motion": "3rd Reading:Passed 57-3-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB115-2021"
+  },
+  {
+   "state": "WY",
+   "session": "2021 General Session",
+   "year": "2021",
+   "identifier": "SF0133",
+   "title": "Prohibiting abortifacients and chemical abortions.",
+   "role": "sponsor",
+   "date": "2021-03-19",
+   "url": "https://legiscan.com/WY/bill/SF0133/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WY-SF0133-2021"
+  },
+  {
+   "state": "WY",
+   "session": "2021 General Session",
+   "year": "2021",
+   "identifier": "SF0147",
+   "title": "Management council authority and legislative committees.",
+   "role": "sponsor",
+   "date": "2021-03-18",
+   "url": "https://legiscan.com/WY/bill/SF0147/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WY-SF0147-2021"
+  },
+  {
+   "state": "WY",
+   "session": "2021 General Session",
+   "year": "2021",
+   "identifier": "HB 144",
+   "title": "Electric vehicle fee updates.",
+   "role": null,
+   "date": "2021-03-17",
+   "url": "https://www.wyoleg.gov/Legislation/2021/HB0144",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-03-17",
+     "motion": "3rd Reading:Passed 57-3-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB144-2021"
+  },
+  {
+   "state": "WY",
+   "session": "2021 General Session",
+   "year": "2021",
+   "identifier": "HB 212",
+   "title": "Expungement for restoration of rights.",
+   "role": null,
+   "date": "2021-03-17",
+   "url": "https://www.wyoleg.gov/Legislation/2021/HB0212",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-03-17",
+     "motion": "3rd Reading:Passed 41-19-0-0-0",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB212-2021"
+  },
+  {
+   "state": "WY",
+   "session": "2021 General Session",
+   "year": "2021",
+   "identifier": "HB 96",
+   "title": "Treatment of animals.",
+   "role": null,
+   "date": "2021-03-17",
+   "url": "https://www.wyoleg.gov/Legislation/2021/HB0096",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-03-17",
+     "motion": "3rd Reading:Passed 51-9-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB96-2021"
+  },
+  {
+   "state": "WY",
+   "session": "2021 General Session",
+   "year": "2021",
+   "identifier": "HB 1",
+   "title": "General government appropriations-2.",
+   "role": null,
+   "date": "2021-03-12",
+   "url": "https://www.wyoleg.gov/Legislation/2021/HB0001",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-03-12",
+     "motion": "3rd Reading:Passed 49-10-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB1-2021"
+  },
+  {
+   "state": "WY",
+   "session": "2021 General Session",
+   "year": "2021",
+   "identifier": "HB0070",
+   "title": "Abortion-informed consent.",
+   "role": "sponsor",
+   "date": "2021-03-04",
+   "url": "https://legiscan.com/WY/bill/HB0070/2021",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2022-02-18",
+     "motion": "3rd Reading:Passed 59-1-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB0070-2021"
+  },
+  {
+   "state": "WY",
+   "session": "2021 General Session",
+   "year": "2021",
+   "identifier": "HB0134",
+   "title": "Human heartbeat protection act.",
+   "role": "sponsor",
+   "date": "2021-03-04",
+   "url": "https://legiscan.com/WY/bill/HB0134/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WY-HB0134-2021"
+  },
+  {
+   "state": "WY",
+   "session": "2021 General Session",
+   "year": "2021",
+   "identifier": "HB 43",
+   "title": "Digital assets-amendments.",
+   "role": null,
+   "date": "2021-03-03",
+   "url": "https://www.wyoleg.gov/Legislation/2021/HB0043",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-03-03",
+     "motion": "3rd Reading:Passed 48-12-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB43-2021"
+  },
+  {
+   "state": "WY",
+   "session": "2021 General Session",
+   "year": "2021",
+   "identifier": "HB0143",
+   "title": "Municipal services-recovery actions.",
+   "role": "sponsor",
+   "date": "2021-03-02",
+   "url": "https://legiscan.com/WY/bill/HB0143/2021",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-03-19",
+     "motion": "COW:Failed 23-30-7-0-0",
+     "option": "yes",
+     "result": "fail"
+    },
+    {
+     "date": "2021-03-19",
+     "motion": "COW:Rescind original vote pursuant to HR 11-5 Passed 21-23-16",
+     "option": "no",
+     "result": "fail"
+    }
+   ],
+   "key": "WY-HB0143-2021"
+  },
+  {
+   "state": "WY",
+   "session": "2021 General Session",
+   "year": "2021",
+   "identifier": "HB0099",
+   "title": "Property tax increase limit-2.",
+   "role": "sponsor",
+   "date": "2021-02-04",
+   "url": "https://legiscan.com/WY/bill/HB0099/2021",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-03-01",
+     "motion": "H03 - Revenue:Recommend Amend and Do Pass 7-0-0-2-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB0099-2021"
+  },
+  {
+   "state": "WY",
+   "session": "2021 General Session",
+   "year": "2021",
+   "identifier": "HB 9",
+   "title": "Short time compensation program.",
+   "role": null,
+   "date": "2021-02-04",
+   "url": "https://www.wyoleg.gov/Legislation/2021/HB0009",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-01-29",
+     "motion": "3rd Reading:Passed 58-1-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2021-02-04",
+     "motion": "Concur:Passed 58-0-2-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB9-2021"
+  },
+  {
+   "state": "WY",
+   "session": "2021 General Session",
+   "year": "2021",
+   "identifier": "SF 18",
+   "title": "Universal occupational licensure.",
+   "role": null,
+   "date": "2021-02-04",
+   "url": "https://www.wyoleg.gov/Legislation/2021/SF0018",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-02-04",
+     "motion": "Pursuant to HR 7-7 Accelerated to 3rd Reading 58-2-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2021-02-04",
+     "motion": "Pursuant to HR 7-7 Accelerated to 3rd Reading 58-2-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2021-02-04",
+     "motion": "3rd Reading:Passed 59-0-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-SF18-2021"
+  },
+  {
+   "state": "WY",
+   "session": "2021 General Session",
+   "year": "2021",
+   "identifier": "SF 41",
+   "title": "Tax lien enforcement-amendments.",
+   "role": null,
+   "date": "2021-02-03",
+   "url": "https://www.wyoleg.gov/Legislation/2021/SF0041",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-02-03",
+     "motion": "3rd Reading:Passed 59-0-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-SF41-2021"
+  },
+  {
+   "state": "WY",
+   "session": "2021 General Session",
+   "year": "2021",
+   "identifier": "HB 4",
+   "title": "Mental health professions practice act-amendments.",
+   "role": null,
+   "date": "2021-02-01",
+   "url": "https://www.wyoleg.gov/Legislation/2021/HB0004",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-02-01",
+     "motion": "3rd Reading:Passed 60-0-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB4-2021"
+  },
+  {
+   "state": "WY",
+   "session": "2021 General Session",
+   "year": "2021",
+   "identifier": "HB 3",
+   "title": "Certified addictions practitioners-certification amendments.",
+   "role": null,
+   "date": "2021-01-29",
+   "url": "https://www.wyoleg.gov/Legislation/2021/HB0003",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-01-29",
+     "motion": "3rd Reading:Passed 52-7-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB3-2021"
+  },
+  {
+   "state": "WY",
+   "session": "2021 General Session",
+   "year": "2021",
+   "identifier": "HB 48",
+   "title": "Community juvenile services block grant program.",
+   "role": null,
+   "date": "2021-01-29",
+   "url": "https://www.wyoleg.gov/Legislation/2021/HB0048",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-01-29",
+     "motion": "3rd Reading:Passed 54-5-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB48-2021"
+  },
+  {
+   "state": "WY",
+   "session": "2021 General Session",
+   "year": "2021",
+   "identifier": "HB 6",
+   "title": "Trust company amendments.",
+   "role": null,
+   "date": "2021-01-29",
+   "url": "https://www.wyoleg.gov/Legislation/2021/HB0006",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-01-29",
+     "motion": "3rd Reading:Passed 59-0-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB6-2021"
+  },
+  {
+   "state": "WY",
+   "session": "2021 General Session",
+   "year": "2021",
+   "identifier": "HB0117",
+   "title": "Repeal gun free zones and preemption amendments-3.",
+   "role": "sponsor",
+   "date": null,
+   "url": "https://legiscan.com/WY/bill/HB0117/2021",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2022-02-28",
+     "motion": "3rd Reading:Passed 56-3-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2022-03-08",
+     "motion": "Concur:Passed 52-6-2-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB0117-2021"
+  },
+  {
+   "state": "WY",
+   "session": "2021 General Session",
+   "year": "2021",
+   "identifier": "HB0178",
+   "title": "Voter registration requirements.",
+   "role": "sponsor",
+   "date": null,
+   "url": "https://legiscan.com/WY/bill/HB0178/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WY-HB0178-2021"
+  },
+  {
+   "state": "WY",
+   "session": "2021 General Session",
+   "year": "2021",
+   "identifier": "HB0194",
+   "title": "Ballot harvesting.",
+   "role": "sponsor",
+   "date": null,
+   "url": "https://legiscan.com/WY/bill/HB0194/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WY-HB0194-2021"
+  },
+  {
+   "state": "WY",
+   "session": "2021 General Session",
+   "year": "2021",
+   "identifier": "HB0208",
+   "title": "Defend the guard act.",
+   "role": "sponsor",
+   "date": null,
+   "url": "https://legiscan.com/WY/bill/HB0208/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WY-HB0208-2021"
+  },
+  {
+   "state": "WY",
+   "session": "2021 General Session",
+   "year": "2021",
+   "identifier": "HB0235",
+   "title": "Human life protection act.",
+   "role": "sponsor",
+   "date": null,
+   "url": "https://legiscan.com/WY/bill/HB0235/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WY-HB0235-2021"
+  },
+  {
+   "state": "WY",
+   "session": "2021 General Session",
+   "year": "2021",
+   "identifier": "HB0238",
+   "title": "Elected attorney general-2.",
+   "role": "sponsor",
+   "date": null,
+   "url": "https://legiscan.com/WY/bill/HB0238/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WY-HB0238-2021"
+  },
+  {
+   "state": "WY",
+   "session": "2021 General Session",
+   "year": "2021",
+   "identifier": "HB0260",
+   "title": "Illegal presidential EOs-review.",
+   "role": "sponsor",
+   "date": null,
+   "url": "https://legiscan.com/WY/bill/HB0260/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WY-HB0260-2021"
+  },
+  {
+   "state": "WY",
+   "session": "2021 General Session",
+   "year": "2021",
+   "identifier": "HJ0002",
+   "title": "Board of medicine-improper enforcement actions.",
+   "role": "sponsor",
+   "date": null,
+   "url": "https://legiscan.com/WY/bill/HJ0002/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WY-HJ0002-2021"
+  },
+  {
+   "state": "WY",
+   "session": "2021 General Session",
+   "year": "2021",
+   "identifier": "HJ0004",
+   "title": "Recall of state elected officials-constitutional amendment.",
+   "role": "sponsor",
+   "date": null,
+   "url": "https://legiscan.com/WY/bill/HJ0004/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WY-HJ0004-2021"
+  },
+  {
+   "state": "WY",
+   "session": "2021 General Session",
+   "year": "2021",
+   "identifier": "HJ0010",
+   "title": "Term limits-state elected officials.",
+   "role": "sponsor",
+   "date": null,
+   "url": "https://legiscan.com/WY/bill/HJ0010/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WY-HJ0010-2021"
+  },
+  {
+   "state": "WY",
+   "session": "2021 General Session",
+   "year": "2021",
+   "identifier": "HJ0015",
+   "title": "Taxpayer's bill of rights and taxpayer standing.",
+   "role": "sponsor",
+   "date": null,
+   "url": "https://legiscan.com/WY/bill/HJ0015/2021",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WY-HJ0015-2021"
+  },
+  {
+   "state": "WY",
+   "session": "2020 Budget Session",
+   "year": "2020",
+   "identifier": "SF0097",
+   "title": "Born alive infant-means of care.",
+   "role": "sponsor",
+   "date": "2020-03-30",
+   "url": "https://legiscan.com/WY/bill/SF0097/2020",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2020-03-06",
+     "motion": "H01 - Judiciary:Recommend Do Pass 6-3-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2020-03-11",
+     "motion": "Amendment failed 17-43-0-0-0",
+     "option": "no",
+     "result": "fail"
+    },
+    {
+     "date": "2020-03-11",
+     "motion": "Amendment failed 21-39-0-0-0",
+     "option": "no",
+     "result": "fail"
+    },
+    {
+     "date": "2020-03-11",
+     "motion": "3rd Reading:Passed 44-16-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-SF0097-2020"
+  },
+  {
+   "state": "WY",
+   "session": "2020 Budget Session",
+   "year": "2020",
+   "identifier": "HB0113",
+   "title": "Importation of prescription drugs-study.",
+   "role": "sponsor",
+   "date": "2020-03-12",
+   "url": "https://legiscan.com/WY/bill/HB0113/2020",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2020-02-12",
+     "motion": "Introduced and Referred to H10 - Labor 59-0-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2020-02-26",
+     "motion": "3rd Reading:Passed 59-0-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2020-03-06",
+     "motion": "Concur:Passed 55-3-2-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB0113-2020"
+  },
+  {
+   "state": "WY",
+   "session": "2020 Budget Session",
+   "year": "2020",
+   "identifier": "HB0118",
+   "title": "Second Amendment Preservation Act.",
+   "role": "sponsor",
+   "date": "2020-03-11",
+   "url": "https://legiscan.com/WY/bill/HB0118/2020",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2020-02-11",
+     "motion": "Introduced and Referred to H01 - Judiciary 45-13-2-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2020-02-24",
+     "motion": "H01 - Judiciary:Recommend Amend and Do Pass 7-2-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2020-02-27",
+     "motion": "3rd Reading:Passed 49-9-2-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB0118-2020"
+  },
+  {
+   "state": "WY",
+   "session": "2020 Budget Session",
+   "year": "2020",
+   "identifier": "HB0197",
+   "title": "Abortion-48 hour waiting period.",
+   "role": "sponsor",
+   "date": "2020-03-11",
+   "url": "https://legiscan.com/WY/bill/HB0197/2020",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2020-02-13",
+     "motion": "Introduced and Referred to H01 - Judiciary 43-16-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2020-02-20",
+     "motion": "H01 - Judiciary:Recommend Do Pass 6-3-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2020-02-28",
+     "motion": "3rd Reading:Passed 39-17-4-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB0197-2020"
+  },
+  {
+   "state": "WY",
+   "session": "2020 Budget Session",
+   "year": "2020",
+   "identifier": "HB0209",
+   "title": "Change in party affiliation.",
+   "role": "sponsor",
+   "date": "2020-03-11",
+   "url": "https://legiscan.com/WY/bill/HB0209/2020",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2020-02-14",
+     "motion": "Introduced and Referred to H07 - Corporations 40-17-3-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2020-02-28",
+     "motion": "3rd Reading:Passed 44-14-2-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB0209-2020"
+  },
+  {
+   "state": "WY",
+   "session": "2020 Budget Session",
+   "year": "2020",
+   "identifier": "HB 126",
+   "title": "Emergency call location information.",
+   "role": null,
+   "date": "2020-03-11",
+   "url": "https://www.wyoleg.gov/Legislation/2020/HB0126",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2020-02-26",
+     "motion": "3rd Reading:Passed 54-5-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2020-03-11",
+     "motion": "Concur:Passed 55-4-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB126-2020"
+  },
+  {
+   "state": "WY",
+   "session": "2020 Budget Session",
+   "year": "2020",
+   "identifier": "HB 127",
+   "title": "Prohibition of female genital mutilation.",
+   "role": null,
+   "date": "2020-03-11",
+   "url": "https://www.wyoleg.gov/Legislation/2020/HB0127",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2020-02-27",
+     "motion": "3rd Reading:Passed 58-0-2-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2020-03-11",
+     "motion": "Concur:Passed 59-1-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB127-2020"
+  },
+  {
+   "state": "WY",
+   "session": "2020 Budget Session",
+   "year": "2020",
+   "identifier": "HB 200",
+   "title": "Reliable and dispatchable low-carbon energy standards.",
+   "role": null,
+   "date": "2020-03-11",
+   "url": "https://www.wyoleg.gov/Legislation/2020/HB0200",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2020-02-28",
+     "motion": "3rd Reading:Passed 39-19-2-0-0",
+     "option": "no",
+     "result": "pass"
+    },
+    {
+     "date": "2020-03-11",
+     "motion": "Concur:Passed 41-18-1-0-0",
+     "option": "no",
+     "result": "pass"
+    },
+    {
+     "date": "2020-03-11",
+     "motion": "Concur:Passed 41-18-1-0-0",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB200-2020"
+  },
+  {
+   "state": "WY",
+   "session": "2020 Budget Session",
+   "year": "2020",
+   "identifier": "HB 27",
+   "title": "Select committee on blockchain, technology and innovation.",
+   "role": null,
+   "date": "2020-03-11",
+   "url": "https://www.wyoleg.gov/Legislation/2020/HB0027",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2020-02-18",
+     "motion": "3rd Reading:Passed 53-6-1-0-0",
+     "option": "no",
+     "result": "pass"
+    },
+    {
+     "date": "2020-03-11",
+     "motion": "Concur:Passed 50-9-1-0-0",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB27-2020"
+  },
+  {
+   "state": "WY",
+   "session": "2020 Budget Session",
+   "year": "2020",
+   "identifier": "SF0104",
+   "title": "Management council membership.",
+   "role": "sponsor",
+   "date": "2020-03-11",
+   "url": "https://legiscan.com/WY/bill/SF0104/2020",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-02-26",
+     "motion": "3rd Reading:Passed 55-4-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-SF0104-2020"
+  },
+  {
+   "state": "WY",
+   "session": "2020 Budget Session",
+   "year": "2020",
+   "identifier": "SF0131",
+   "title": "Human heartbeat protection act.",
+   "role": "sponsor",
+   "date": "2020-03-11",
+   "url": "https://legiscan.com/WY/bill/SF0131/2020",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WY-SF0131-2020"
+  },
+  {
+   "state": "WY",
+   "session": "2020 Budget Session",
+   "year": "2020",
+   "identifier": "SF 42",
+   "title": "Nicotine products–age verification and shipping.",
+   "role": null,
+   "date": "2020-03-11",
+   "url": "https://www.wyoleg.gov/Legislation/2020/SF0042",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2020-03-11",
+     "motion": "3rd Reading:Passed 44-15-1-0-0",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-SF42-2020"
+  },
+  {
+   "state": "WY",
+   "session": "2020 Budget Session",
+   "year": "2020",
+   "identifier": "SF 87",
+   "title": "Audiology and speech-language pathology compact.",
+   "role": null,
+   "date": "2020-03-11",
+   "url": "https://www.wyoleg.gov/Legislation/2020/SF0087",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2020-03-11",
+     "motion": "3rd Reading:Passed 45-15-0-0-0",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-SF87-2020"
+  },
+  {
+   "state": "WY",
+   "session": "2020 Budget Session",
+   "year": "2020",
+   "identifier": "HB 164",
+   "title": "Investment of public funds.",
+   "role": null,
+   "date": "2020-03-10",
+   "url": "https://www.wyoleg.gov/Legislation/2020/HB0164",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2020-02-18",
+     "motion": "3rd Reading:Passed 54-5-1-0-0",
+     "option": "no",
+     "result": "pass"
+    },
+    {
+     "date": "2020-03-10",
+     "motion": "Concur:Passed 35-24-1-0-0",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB164-2020"
+  },
+  {
+   "state": "WY",
+   "session": "2020 Budget Session",
+   "year": "2020",
+   "identifier": "HB 31",
+   "title": "Criminal justice-mental health-substance use programming.",
+   "role": null,
+   "date": "2020-03-10",
+   "url": "https://www.wyoleg.gov/Legislation/2020/HB0031",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2020-02-21",
+     "motion": "3rd Reading:Passed 58-2-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2020-03-10",
+     "motion": "Concur:Passed 45-14-1-0-0",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB31-2020"
+  },
+  {
+   "state": "WY",
+   "session": "2020 Budget Session",
+   "year": "2020",
+   "identifier": "HB 40",
+   "title": "School finance - model recalibration.",
+   "role": null,
+   "date": "2020-03-10",
+   "url": "https://www.wyoleg.gov/Legislation/2020/HB0040",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2020-02-25",
+     "motion": "3rd Reading:Passed 54-5-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2020-03-10",
+     "motion": "Concur:Failed 12-47-1-0-0",
+     "option": "yes",
+     "result": "fail"
+    }
+   ],
+   "key": "WY-HB40-2020"
+  },
+  {
+   "state": "WY",
+   "session": "2020 Budget Session",
+   "year": "2020",
+   "identifier": "HB 119",
+   "title": "Medicaid billing for school-based services.",
+   "role": null,
+   "date": "2020-03-09",
+   "url": "https://www.wyoleg.gov/Legislation/2020/HB0119",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2020-02-24",
+     "motion": "3rd Reading:Passed 47-11-2-0-0",
+     "option": "no",
+     "result": "pass"
+    },
+    {
+     "date": "2020-03-09",
+     "motion": "Concur:Passed 44-14-2-0-0",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB119-2020"
+  },
+  {
+   "state": "WY",
+   "session": "2020 Budget Session",
+   "year": "2020",
+   "identifier": "HB 21",
+   "title": "Insurance investments-digital assets.",
+   "role": null,
+   "date": "2020-03-06",
+   "url": "https://www.wyoleg.gov/Legislation/2020/HB0021",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2020-02-14",
+     "motion": "3rd Reading:Passed 59-1-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2020-03-06",
+     "motion": "Concur:Passed 58-0-2-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB21-2020"
+  },
+  {
+   "state": "WY",
+   "session": "2020 Budget Session",
+   "year": "2020",
+   "identifier": "SF 122",
+   "title": "Public utilities-liability exemption.",
+   "role": null,
+   "date": "2020-03-06",
+   "url": "https://www.wyoleg.gov/Legislation/2020/SF0122",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2020-03-06",
+     "motion": "3rd Reading:Passed 37-21-2-0-0",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-SF122-2020"
+  },
+  {
+   "state": "WY",
+   "session": "2020 Budget Session",
+   "year": "2020",
+   "identifier": "SF 62",
+   "title": "Appraisal management companies-amendments.",
+   "role": null,
+   "date": "2020-03-06",
+   "url": "https://www.wyoleg.gov/Legislation/2020/SF0062",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2020-03-06",
+     "motion": "3rd Reading:Passed 57-1-2-0-0",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-SF62-2020"
+  },
+  {
+   "state": "WY",
+   "session": "2020 Budget Session",
+   "year": "2020",
+   "identifier": "SF 7",
+   "title": "School buildings and facilities-lease reimbursements.",
+   "role": null,
+   "date": "2020-03-06",
+   "url": "https://www.wyoleg.gov/Legislation/2020/SF0007",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2020-03-06",
+     "motion": "3rd Reading:Passed 51-7-2-0-0",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-SF7-2020"
+  },
+  {
+   "state": "WY",
+   "session": "2020 Budget Session",
+   "year": "2020",
+   "identifier": "HB 16",
+   "title": "Consolidation of theft crimes.",
+   "role": null,
+   "date": "2020-03-05",
+   "url": "https://www.wyoleg.gov/Legislation/2020/HB0016",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2020-02-17",
+     "motion": "3rd Reading:Passed 53-6-1-0-0",
+     "option": "no",
+     "result": "pass"
+    },
+    {
+     "date": "2020-03-05",
+     "motion": "Concur:Failed 23-37-0-0-0",
+     "option": "yes",
+     "result": "fail"
+    }
+   ],
+   "key": "WY-HB16-2020"
+  },
+  {
+   "state": "WY",
+   "session": "2020 Budget Session",
+   "year": "2020",
+   "identifier": "SF 47",
+   "title": "Digital assets-statutory amendments.",
+   "role": null,
+   "date": "2020-03-05",
+   "url": "https://www.wyoleg.gov/Legislation/2020/SF0047",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2020-03-05",
+     "motion": "3rd Reading:Passed 59-1-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-SF47-2020"
+  },
+  {
+   "state": "WY",
+   "session": "2020 Budget Session",
+   "year": "2020",
+   "identifier": "SF 8",
+   "title": "Missing and murdered indigenous persons-agency cooperation.",
+   "role": null,
+   "date": "2020-03-04",
+   "url": "https://www.wyoleg.gov/Legislation/2020/SF0008",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2020-03-04",
+     "motion": "3rd Reading:Passed 59-1-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-SF8-2020"
+  },
+  {
+   "state": "WY",
+   "session": "2020 Budget Session",
+   "year": "2020",
+   "identifier": "SF0070",
+   "title": "Government abuse, fraud and waste reporting.",
+   "role": "sponsor",
+   "date": "2020-02-27",
+   "url": "https://legiscan.com/WY/bill/SF0070/2020",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WY-SF0070-2020"
+  },
+  {
+   "state": "WY",
+   "session": "2020 Budget Session",
+   "year": "2020",
+   "identifier": "HB 129",
+   "title": "Reclamation of surface coal mines-turbine blades.",
+   "role": null,
+   "date": "2020-02-26",
+   "url": "https://www.wyoleg.gov/Legislation/2020/HB0129",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2020-02-26",
+     "motion": "3rd Reading:Passed 56-3-1-0-0",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB129-2020"
+  },
+  {
+   "state": "WY",
+   "session": "2020 Budget Session",
+   "year": "2020",
+   "identifier": "HB 160",
+   "title": "Background checks-state treasurer's office.",
+   "role": null,
+   "date": "2020-02-19",
+   "url": "https://www.wyoleg.gov/Legislation/2020/HB0160",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2020-02-19",
+     "motion": "3rd Reading:Passed 52-6-2-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB160-2020"
+  },
+  {
+   "state": "WY",
+   "session": "2020 Budget Session",
+   "year": "2020",
+   "identifier": "HB 8",
+   "title": "Digital expression protection.",
+   "role": null,
+   "date": "2020-02-19",
+   "url": "https://www.wyoleg.gov/Legislation/2020/HB0008",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2020-02-19",
+     "motion": "3rd Reading:Passed 32-26-2-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2020-02-19",
+     "motion": "3rd Reading:Passed 32-26-2-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB8-2020"
+  },
+  {
+   "state": "WY",
+   "session": "2020 Budget Session",
+   "year": "2020",
+   "identifier": "HB 28",
+   "title": "Firearm regulation.",
+   "role": null,
+   "date": "2020-02-18",
+   "url": "https://www.wyoleg.gov/Legislation/2020/HB0028",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2020-02-18",
+     "motion": "3rd Reading:Passed 55-4-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB28-2020"
+  },
+  {
+   "state": "WY",
+   "session": "2020 Budget Session",
+   "year": "2020",
+   "identifier": "HB 94",
+   "title": "Budget modifications-executive.",
+   "role": null,
+   "date": "2020-02-17",
+   "url": "https://www.wyoleg.gov/Legislation/2020/HB0094",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2020-02-17",
+     "motion": "3rd Reading:Passed 58-0-2-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB94-2020"
+  },
+  {
+   "state": "WY",
+   "session": "2020 Budget Session",
+   "year": "2020",
+   "identifier": "HB 26",
+   "title": "Tribal ID for voting.",
+   "role": null,
+   "date": "2020-02-14",
+   "url": "https://www.wyoleg.gov/Legislation/2020/HB0026",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2020-02-14",
+     "motion": "3rd Reading:Passed 58-2-0-0-0",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB26-2020"
+  },
+  {
+   "state": "WY",
+   "session": "2020 Budget Session",
+   "year": "2020",
+   "identifier": "HB0083",
+   "title": "UW board of trustees-selection by electorate.",
+   "role": "sponsor",
+   "date": null,
+   "url": "https://legiscan.com/WY/bill/HB0083/2020",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2020-02-12",
+     "motion": "Failed Introduction 16-43-1-0-0",
+     "option": "yes",
+     "result": "fail"
+    }
+   ],
+   "key": "WY-HB0083-2020"
+  },
+  {
+   "state": "WY",
+   "session": "2020 Budget Session",
+   "year": "2020",
+   "identifier": "HB0108",
+   "title": "Ban on sanctuary cities and counties.",
+   "role": "sponsor",
+   "date": null,
+   "url": "https://legiscan.com/WY/bill/HB0108/2020",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2020-02-13",
+     "motion": "Failed Introduction 36-24-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB0108-2020"
+  },
+  {
+   "state": "WY",
+   "session": "2020 Budget Session",
+   "year": "2020",
+   "identifier": "HB0121",
+   "title": "Legislative committees-interim topics.",
+   "role": "sponsor",
+   "date": null,
+   "url": "https://legiscan.com/WY/bill/HB0121/2020",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WY-HB0121-2020"
+  },
+  {
+   "state": "WY",
+   "session": "2020 Budget Session",
+   "year": "2020",
+   "identifier": "HB0167",
+   "title": "Voter fraud-prevention.",
+   "role": "sponsor",
+   "date": null,
+   "url": "https://legiscan.com/WY/bill/HB0167/2020",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WY-HB0167-2020"
+  },
+  {
+   "state": "WY",
+   "session": "2020 Budget Session",
+   "year": "2020",
+   "identifier": "HB0180",
+   "title": "Repeal gun free zones and preemption amendments-2.",
+   "role": "sponsor",
+   "date": null,
+   "url": "https://legiscan.com/WY/bill/HB0180/2020",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WY-HB0180-2020"
+  },
+  {
+   "state": "WY",
+   "session": "2020 Budget Session",
+   "year": "2020",
+   "identifier": "HB0223",
+   "title": "Underground public utility facilities-excavation.",
+   "role": "sponsor",
+   "date": null,
+   "url": "https://legiscan.com/WY/bill/HB0223/2020",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WY-HB0223-2020"
+  },
+  {
+   "state": "WY",
+   "session": "2020 Budget Session",
+   "year": "2020",
+   "identifier": "HJ0002",
+   "title": "Taxpayer's bill of rights.",
+   "role": "sponsor",
+   "date": null,
+   "url": "https://legiscan.com/WY/bill/HJ0002/2020",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-01-24",
+     "motion": "3rd Reading:Passed 45-12-3-0-0",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HJ0002-2020"
+  },
+  {
+   "state": "WY",
+   "session": "2020 Budget Session",
+   "year": "2020",
+   "identifier": "SF0088",
+   "title": "Repeal gun free zones and preemption amendments.",
+   "role": "sponsor",
+   "date": null,
+   "url": "https://legiscan.com/WY/bill/SF0088/2020",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WY-SF0088-2020"
+  },
+  {
+   "state": "WY",
+   "session": "2020 Budget Session",
+   "year": "2020",
+   "identifier": "SF0101",
+   "title": "Vehicle registration fees.",
+   "role": "sponsor",
+   "date": null,
+   "url": "https://legiscan.com/WY/bill/SF0101/2020",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WY-SF0101-2020"
+  },
+  {
+   "state": "WY",
+   "session": "2020 Budget Session",
+   "year": "2020",
+   "identifier": "SF0109",
+   "title": "Attorney general-elected official.",
+   "role": "sponsor",
+   "date": null,
+   "url": "https://legiscan.com/WY/bill/SF0109/2020",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WY-SF0109-2020"
+  },
+  {
+   "state": "WY",
+   "session": "2020 Budget Session",
+   "year": "2020",
+   "identifier": "SJ0002",
+   "title": "General session appropriations-constitutional amendment.",
+   "role": "sponsor",
+   "date": null,
+   "url": "https://legiscan.com/WY/bill/SJ0002/2020",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WY-SJ0002-2020"
+  },
+  {
+   "state": "WY",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "HB0251",
+   "title": "Coal export terminal litigation.",
+   "role": "sponsor",
+   "date": "2019-03-18",
+   "url": "https://legiscan.com/WY/bill/HB0251/2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-01-29",
+     "motion": "H01 - Judiciary:Recommend Amend and Do Pass 7-2-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-02-06",
+     "motion": "3rd Reading:Passed 49-10-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-02-26",
+     "motion": "Concur:Passed 50-8-2-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB0251-2019"
+  },
+  {
+   "state": "WY",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "HB0148",
+   "title": "State offices-contract transparency.",
+   "role": "sponsor",
+   "date": "2019-03-15",
+   "url": "https://legiscan.com/WY/bill/HB0148/2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-01-29",
+     "motion": "3rd Reading:Passed 58-1-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-02-25",
+     "motion": "Concur:Passed 57-1-2-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB0148-2019"
+  },
+  {
+   "state": "WY",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "SF0111",
+   "title": "Community colleges-bachelor of applied science programs.",
+   "role": "sponsor",
+   "date": "2019-03-15",
+   "url": "https://legiscan.com/WY/bill/SF0111/2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-02-27",
+     "motion": "3rd Reading:Passed 51-8-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-SF0111-2019"
+  },
+  {
+   "state": "WY",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "HB0103",
+   "title": "Reporting of abortions.",
+   "role": "sponsor",
+   "date": "2019-03-08",
+   "url": "https://legiscan.com/WY/bill/HB0103/2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-02-06",
+     "motion": "3rd Reading:Passed 38-21-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-02-26",
+     "motion": "Concur:Passed 46-12-2-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB0103-2019"
+  },
+  {
+   "state": "WY",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "HB0183",
+   "title": "Repeal gun free zones and preemption amendments-2.",
+   "role": "sponsor",
+   "date": "2019-02-27",
+   "url": "https://legiscan.com/WY/bill/HB0183/2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-01-31",
+     "motion": ":Recall from Committee failed Pursuant to HR 5-6 24-32-4-0-0",
+     "option": "yes",
+     "result": "fail"
+    }
+   ],
+   "key": "WY-HB0183-2019"
+  },
+  {
+   "state": "WY",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "HB0217",
+   "title": "Wyoming camping act.",
+   "role": "sponsor",
+   "date": "2019-02-27",
+   "url": "https://legiscan.com/WY/bill/HB0217/2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2020-02-26",
+     "motion": "3rd Reading:Passed 38-21-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB0217-2019"
+  },
+  {
+   "state": "WY",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "HB0224",
+   "title": "Split estates-applicability of procedures.",
+   "role": "sponsor",
+   "date": "2019-02-27",
+   "url": "https://legiscan.com/WY/bill/HB0224/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WY-HB0224-2019"
+  },
+  {
+   "state": "WY",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "HB0229",
+   "title": "Payment processor-state government.",
+   "role": "sponsor",
+   "date": "2019-02-27",
+   "url": "https://legiscan.com/WY/bill/HB0229/2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-02-05",
+     "motion": "3rd Reading:Passed 59-1-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB0229-2019"
+  },
+  {
+   "state": "WY",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "HB0312",
+   "title": "State board of barbers and cosmetology.",
+   "role": "sponsor",
+   "date": "2019-02-27",
+   "url": "https://legiscan.com/WY/bill/HB0312/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WY-HB0312-2019"
+  },
+  {
+   "state": "WY",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "HB 1",
+   "title": "General government appropriations.",
+   "role": null,
+   "date": "2019-02-27",
+   "url": "https://www.wyoleg.gov/Legislation/2019/HB0001",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-01-31",
+     "motion": "3rd Reading:Passed 41-15-4-0-0",
+     "option": "no",
+     "result": "pass"
+    },
+    {
+     "date": "2019-02-27",
+     "motion": "Line Item Veto Override 44-15-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-02-27",
+     "motion": "Line Item Veto Override 56-3-1-0-0",
+     "option": "no",
+     "result": "pass"
+    },
+    {
+     "date": "2019-02-27",
+     "motion": "Line Item Veto Override 52-7-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-02-27",
+     "motion": "Line Item Veto Override 43-16-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB1-2019"
+  },
+  {
+   "state": "WY",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "SF0119",
+   "title": "State spending transparency.",
+   "role": "sponsor",
+   "date": "2019-02-27",
+   "url": "https://legiscan.com/WY/bill/SF0119/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WY-SF0119-2019"
+  },
+  {
+   "state": "WY",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "SF0160",
+   "title": "Change in political party affiliation-2.",
+   "role": "sponsor",
+   "date": "2019-02-27",
+   "url": "https://legiscan.com/WY/bill/SF0160/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WY-SF0160-2019"
+  },
+  {
+   "state": "WY",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "SF 144",
+   "title": "Medicaid and SNAP eligibility requirements.",
+   "role": null,
+   "date": "2019-02-27",
+   "url": "https://www.wyoleg.gov/Legislation/2019/SF0144",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-02-22",
+     "motion": "COW:Passed 30-28-2-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-02-27",
+     "motion": "3rd Reading:Failed 20-39-1-0-0",
+     "option": "yes",
+     "result": "fail"
+    }
+   ],
+   "key": "WY-SF144-2019"
+  },
+  {
+   "state": "WY",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "HB0140",
+   "title": "Abortion-48 hour waiting period.",
+   "role": "sponsor",
+   "date": "2019-02-26",
+   "url": "https://legiscan.com/WY/bill/HB0140/2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-01-22",
+     "motion": "H01 - Judiciary:Recommend Do Pass 6-3-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-02-01",
+     "motion": "3rd Reading:Passed 36-22-2-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB0140-2019"
+  },
+  {
+   "state": "WY",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "HB 107",
+   "title": "Sexual assault parental rights.",
+   "role": null,
+   "date": "2019-02-26",
+   "url": "https://www.wyoleg.gov/Legislation/2019/HB0107",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-02-06",
+     "motion": "3rd Reading:Passed 54-5-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-02-26",
+     "motion": "Concur:Failed 24-35-1-0-0",
+     "option": "yes",
+     "result": "fail"
+    }
+   ],
+   "key": "WY-HB107-2019"
+  },
+  {
+   "state": "WY",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "HB 194",
+   "title": "Air ambulance coverage-Medicaid.",
+   "role": null,
+   "date": "2019-02-26",
+   "url": "https://www.wyoleg.gov/Legislation/2019/HB0194",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-02-06",
+     "motion": "3rd Reading:Passed 42-17-1-0-0",
+     "option": "no",
+     "result": "pass"
+    },
+    {
+     "date": "2019-02-26",
+     "motion": "Concur:Passed 54-4-2-0-0",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB194-2019"
+  },
+  {
+   "state": "WY",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "HB 236",
+   "title": "Wyoming Statutory Foundation Act.",
+   "role": null,
+   "date": "2019-02-26",
+   "url": "https://www.wyoleg.gov/Legislation/2019/HB0236",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-02-06",
+     "motion": "3rd Reading:Passed 56-3-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-02-26",
+     "motion": "Concur:Passed 57-1-2-0-0",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB236-2019"
+  },
+  {
+   "state": "WY",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "HB 290",
+   "title": "Property redemption.",
+   "role": null,
+   "date": "2019-02-26",
+   "url": "https://www.wyoleg.gov/Legislation/2019/HB0290",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-02-06",
+     "motion": "3rd Reading:Passed 59-0-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-02-26",
+     "motion": "Concur:Passed 56-3-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB290-2019"
+  },
+  {
+   "state": "WY",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "SF0135",
+   "title": "Limitation on nursing home beds-repeal.",
+   "role": "sponsor",
+   "date": "2019-02-26",
+   "url": "https://legiscan.com/WY/bill/SF0135/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WY-SF0135-2019"
+  },
+  {
+   "state": "WY",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "SF0152",
+   "title": "Transparency in legislative budgeting act.",
+   "role": "sponsor",
+   "date": "2019-02-26",
+   "url": "https://legiscan.com/WY/bill/SF0152/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WY-SF0152-2019"
+  },
+  {
+   "state": "WY",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "SF 149",
+   "title": "Capitol complex oversight.",
+   "role": null,
+   "date": "2019-02-26",
+   "url": "https://www.wyoleg.gov/Legislation/2019/SF0149",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-02-26",
+     "motion": "3rd Reading:Passed 53-6-1-0-0",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-SF149-2019"
+  },
+  {
+   "state": "WY",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "SF 150",
+   "title": "Health care innovation.",
+   "role": null,
+   "date": "2019-02-26",
+   "url": "https://www.wyoleg.gov/Legislation/2019/SF0150",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-02-26",
+     "motion": "3rd Reading:Passed 51-8-1-0-0",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-SF150-2019"
+  },
+  {
+   "state": "WY",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "SF 156",
+   "title": "Medical digital innovation sandbox.",
+   "role": null,
+   "date": "2019-02-26",
+   "url": "https://www.wyoleg.gov/Legislation/2019/SF0156",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-02-26",
+     "motion": "3rd Reading:Passed 59-0-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-SF156-2019"
+  },
+  {
+   "state": "WY",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "HB 62",
+   "title": "Wyoming Utility Token Act-property amendments.",
+   "role": null,
+   "date": "2019-02-25",
+   "url": "https://www.wyoleg.gov/Legislation/2019/HB0062",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-01-18",
+     "motion": "3rd Reading:Passed 58-2-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-02-25",
+     "motion": "Concur:Passed 58-0-2-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB62-2019"
+  },
+  {
+   "state": "WY",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "SF 146",
+   "title": "Medicaid expansion study.",
+   "role": null,
+   "date": "2019-02-25",
+   "url": "https://www.wyoleg.gov/Legislation/2019/SF0146",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-02-25",
+     "motion": "3rd Reading:Failed 28-31-1-0-0",
+     "option": "no",
+     "result": "fail"
+    }
+   ],
+   "key": "WY-SF146-2019"
+  },
+  {
+   "state": "WY",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "SF 49",
+   "title": "County zoning authority-private schools.",
+   "role": null,
+   "date": "2019-02-25",
+   "url": "https://www.wyoleg.gov/Legislation/2019/SF0049",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-02-25",
+     "motion": "3rd Reading:Passed 33-26-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-SF49-2019"
+  },
+  {
+   "state": "WY",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "SF 66",
+   "title": "Livestock enforcement-reimbursement.",
+   "role": null,
+   "date": "2019-02-25",
+   "url": "https://www.wyoleg.gov/Legislation/2019/SF0066",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-02-25",
+     "motion": "3rd Reading:Passed 51-8-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-SF66-2019"
+  },
+  {
+   "state": "WY",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "HB 308",
+   "title": "Modernizing and balancing Wyoming's school funding streams.",
+   "role": null,
+   "date": "2019-02-22",
+   "url": "https://www.wyoleg.gov/Legislation/2019/HB0308",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-02-06",
+     "motion": "3rd Reading:Passed 50-9-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-02-22",
+     "motion": "Concur:Failed 1-58-1-0-0",
+     "option": "no",
+     "result": "fail"
+    }
+   ],
+   "key": "WY-HB308-2019"
+  },
+  {
+   "state": "WY",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "HB 166",
+   "title": "Electric vehicle fee.",
+   "role": null,
+   "date": "2019-02-21",
+   "url": "https://www.wyoleg.gov/Legislation/2019/HB0166",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-02-01",
+     "motion": "3rd Reading:Passed 32-25-3-0-0",
+     "option": "no",
+     "result": "pass"
+    },
+    {
+     "date": "2019-02-21",
+     "motion": "Concur:Passed 44-14-2-0-0",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB166-2019"
+  },
+  {
+   "state": "WY",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "HB 257",
+   "title": "Clubhouse-based psychosocial rehabilitation programs.",
+   "role": null,
+   "date": "2019-02-21",
+   "url": "https://www.wyoleg.gov/Legislation/2019/HB0257",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-02-05",
+     "motion": "3rd Reading:Passed 59-1-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-02-21",
+     "motion": "Concur:Passed 58-0-2-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB257-2019"
+  },
+  {
+   "state": "WY",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "HB 70",
+   "title": "Commercial filing system.",
+   "role": null,
+   "date": "2019-02-19",
+   "url": "https://www.wyoleg.gov/Legislation/2019/HB0070",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-01-29",
+     "motion": "3rd Reading:Passed 31-28-1-0-0",
+     "option": "no",
+     "result": "pass"
+    },
+    {
+     "date": "2019-02-19",
+     "motion": "Concur:Passed 58-1-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB70-2019"
+  },
+  {
+   "state": "WY",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "SF 85",
+   "title": "Wyoming Medicaid Fraud Control Act.",
+   "role": null,
+   "date": "2019-02-19",
+   "url": "https://www.wyoleg.gov/Legislation/2019/SF0085",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-02-19",
+     "motion": "3rd Reading:Passed 59-0-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-SF85-2019"
+  },
+  {
+   "state": "WY",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "SF 80",
+   "title": "Passing stopped school bus-recorded images.",
+   "role": null,
+   "date": "2019-02-15",
+   "url": "https://www.wyoleg.gov/Legislation/2019/SF0080",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-02-15",
+     "motion": "3rd Reading:Passed 36-20-4-0-0",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-SF80-2019"
+  },
+  {
+   "state": "WY",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "HB 57",
+   "title": "Financial technology sandbox.",
+   "role": null,
+   "date": "2019-02-14",
+   "url": "https://www.wyoleg.gov/Legislation/2019/HB0057",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-01-16",
+     "motion": "3rd Reading:Passed 57-1-2-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-02-14",
+     "motion": "Concur:Passed 57-0-3-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB57-2019"
+  },
+  {
+   "state": "WY",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "SF 125",
+   "title": "Digital assets-existing law.",
+   "role": null,
+   "date": "2019-02-14",
+   "url": "https://www.wyoleg.gov/Legislation/2019/SF0125",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-02-14",
+     "motion": "3rd Reading:Passed 54-2-4-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-SF125-2019"
+  },
+  {
+   "state": "WY",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "SF 127",
+   "title": "Felony fleeing or eluding police.",
+   "role": null,
+   "date": "2019-02-14",
+   "url": "https://www.wyoleg.gov/Legislation/2019/SF0127",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-02-14",
+     "motion": "3rd Reading:Passed 35-21-4-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-SF127-2019"
+  },
+  {
+   "state": "WY",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "SF 78",
+   "title": "Archaeological human burial sites.",
+   "role": null,
+   "date": "2019-02-13",
+   "url": "https://www.wyoleg.gov/Legislation/2019/SF0078",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-02-13",
+     "motion": "3rd Reading:Passed 58-0-2-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-SF78-2019"
+  },
+  {
+   "state": "WY",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "SF 43",
+   "title": "Hathaway scholarship eligibility.",
+   "role": null,
+   "date": "2019-02-12",
+   "url": "https://www.wyoleg.gov/Legislation/2019/SF0043",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-02-12",
+     "motion": "3rd Reading:Passed 57-1-2-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-SF43-2019"
+  },
+  {
+   "state": "WY",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "SF 19",
+   "title": "Telecommunications act-amendments.",
+   "role": null,
+   "date": "2019-02-07",
+   "url": "https://www.wyoleg.gov/Legislation/2019/SF0019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-02-07",
+     "motion": "3rd Reading:Passed 58-1-1-0-0",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-SF19-2019"
+  },
+  {
+   "state": "WY",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "HB0106",
+   "title": "Party affiliation changes.",
+   "role": "sponsor",
+   "date": "2019-02-06",
+   "url": "https://legiscan.com/WY/bill/HB0106/2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-02-06",
+     "motion": "3rd Reading:Passed 41-18-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB0106-2019"
+  },
+  {
+   "state": "WY",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "HB0311",
+   "title": "Child support-substantial contributions.",
+   "role": "sponsor",
+   "date": "2019-02-05",
+   "url": "https://legiscan.com/WY/bill/HB0311/2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-01-31",
+     "motion": "H01 - Judiciary:Recommend Amend and Do Pass 6-1-2-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-02-05",
+     "motion": "3rd Reading:Passed 46-14-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB0311-2019"
+  },
+  {
+   "state": "WY",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "HB 211",
+   "title": "Mental health and substance use coverage parity.",
+   "role": null,
+   "date": "2019-02-05",
+   "url": "https://www.wyoleg.gov/Legislation/2019/HB0211",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-02-05",
+     "motion": "3rd Reading:Passed 48-12-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB211-2019"
+  },
+  {
+   "state": "WY",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "HB 291",
+   "title": "Alcoholic beverages-licensing authority powers.",
+   "role": null,
+   "date": "2019-02-05",
+   "url": "https://www.wyoleg.gov/Legislation/2019/HB0291",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-02-05",
+     "motion": "3rd Reading:Passed 52-8-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB291-2019"
+  },
+  {
+   "state": "WY",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "HB 85",
+   "title": "State health reinsurance program.",
+   "role": null,
+   "date": "2019-02-04",
+   "url": "https://www.wyoleg.gov/Legislation/2019/HB0085",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-02-04",
+     "motion": "3rd Reading:Passed 55-2-3-0-0",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB85-2019"
+  },
+  {
+   "state": "WY",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "HB 145",
+   "title": "Death penalty repeal-2.",
+   "role": null,
+   "date": "2019-02-01",
+   "url": "https://www.wyoleg.gov/Legislation/2019/HB0145",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-02-01",
+     "motion": "3rd Reading:Passed 36-21-3-0-0",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB145-2019"
+  },
+  {
+   "state": "WY",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "HB 157",
+   "title": "Termination of parental rights-standing.",
+   "role": null,
+   "date": "2019-02-01",
+   "url": "https://www.wyoleg.gov/Legislation/2019/HB0157",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-02-01",
+     "motion": "3rd Reading:Passed 44-11-5-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-02-01",
+     "motion": "3rd Reading:Passed 44-11-5-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-02-01",
+     "motion": "3rd Reading:Passed 44-11-5-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB157-2019"
+  },
+  {
+   "state": "WY",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "HB0264",
+   "title": "Governance of boxing.",
+   "role": "sponsor",
+   "date": "2019-01-28",
+   "url": "https://legiscan.com/WY/bill/HB0264/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WY-HB0264-2019"
+  },
+  {
+   "state": "WY",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "HB0174",
+   "title": "Wyoming Sound Money Trust Act.",
+   "role": "sponsor",
+   "date": "2019-01-23",
+   "url": "https://legiscan.com/WY/bill/HB0174/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WY-HB0174-2019"
+  },
+  {
+   "state": "WY",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "HB 61",
+   "title": "Series LLCs-naming and fees.",
+   "role": null,
+   "date": "2019-01-23",
+   "url": "https://www.wyoleg.gov/Legislation/2019/HB0061",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-01-23",
+     "motion": "3rd Reading:Failed 3-54-3-0-0",
+     "option": "no",
+     "result": "fail"
+    }
+   ],
+   "key": "WY-HB61-2019"
+  },
+  {
+   "state": "WY",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "HB 75",
+   "title": "Background check requirements-professional licensure.",
+   "role": null,
+   "date": "2019-01-23",
+   "url": "https://www.wyoleg.gov/Legislation/2019/HB0075",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-01-23",
+     "motion": "3rd Reading:Passed 39-18-3-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB75-2019"
+  },
+  {
+   "state": "WY",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "SF0128",
+   "title": "Unborn victims of violence act.",
+   "role": "sponsor",
+   "date": "2019-01-23",
+   "url": "https://legiscan.com/WY/bill/SF0128/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WY-SF0128-2019"
+  },
+  {
+   "state": "WY",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "HB0153",
+   "title": "Public reports-state spending and revenues.",
+   "role": "sponsor",
+   "date": "2019-01-22",
+   "url": "https://legiscan.com/WY/bill/HB0153/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WY-HB0153-2019"
+  },
+  {
+   "state": "WY",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "HB0192",
+   "title": "Voter fraud prevention.",
+   "role": "sponsor",
+   "date": "2019-01-18",
+   "url": "https://legiscan.com/WY/bill/HB0192/2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-02-04",
+     "motion": "COW:Passed 30-29-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-02-04",
+     "motion": "COW:Passed 30-29-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-02-04",
+     "motion": "COW:Failed 30-29-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-02-06",
+     "motion": "3rd Reading:Failed 29-30-1-0-0",
+     "option": "yes",
+     "result": "fail"
+    }
+   ],
+   "key": "WY-HB0192-2019"
+  },
+  {
+   "state": "WY",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "HB 45",
+   "title": "Crime victim compensation eligibility clarification.",
+   "role": null,
+   "date": "2019-01-18",
+   "url": "https://www.wyoleg.gov/Legislation/2019/HB0045",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-01-18",
+     "motion": "3rd Reading:Passed 60-0-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB45-2019"
+  },
+  {
+   "state": "WY",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "HB 71",
+   "title": "Equal pay-penalties.",
+   "role": null,
+   "date": "2019-01-18",
+   "url": "https://www.wyoleg.gov/Legislation/2019/HB0071",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-01-18",
+     "motion": "3rd Reading:Passed 58-2-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB71-2019"
+  },
+  {
+   "state": "WY",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "HB 90",
+   "title": "Community college police officer retirement.",
+   "role": null,
+   "date": "2019-01-18",
+   "url": "https://www.wyoleg.gov/Legislation/2019/HB0090",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-01-18",
+     "motion": "3rd Reading:Passed 53-7-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB90-2019"
+  },
+  {
+   "state": "WY",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "SF0098",
+   "title": "Wyoming Budget Stabilization Act-2.",
+   "role": "sponsor",
+   "date": "2019-01-18",
+   "url": "https://legiscan.com/WY/bill/SF0098/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WY-SF0098-2019"
+  },
+  {
+   "state": "WY",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "SF0105",
+   "title": "Procurement pricing transparency.",
+   "role": "sponsor",
+   "date": "2019-01-18",
+   "url": "https://legiscan.com/WY/bill/SF0105/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WY-SF0105-2019"
+  },
+  {
+   "state": "WY",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "HB0128",
+   "title": "Senior property tax exemption.",
+   "role": "sponsor",
+   "date": "2019-01-17",
+   "url": "https://legiscan.com/WY/bill/HB0128/2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-01-24",
+     "motion": "COW:Failed 20-37-3-0-0",
+     "option": "yes",
+     "result": "fail"
+    }
+   ],
+   "key": "WY-HB0128-2019"
+  },
+  {
+   "state": "WY",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "HB 43",
+   "title": "Midwife services-Medicaid.",
+   "role": null,
+   "date": "2019-01-17",
+   "url": "https://www.wyoleg.gov/Legislation/2019/HB0043",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-01-17",
+     "motion": "3rd Reading:Passed 58-2-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB43-2019"
+  },
+  {
+   "state": "WY",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "HB 5",
+   "title": "Medicaid benefit recovery-estates.",
+   "role": null,
+   "date": "2019-01-17",
+   "url": "https://www.wyoleg.gov/Legislation/2019/HB0005",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-01-17",
+     "motion": "3rd Reading:Passed 60-0-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB5-2019"
+  },
+  {
+   "state": "WY",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "HB0172",
+   "title": "Wyoming Budget Stabilization Act.",
+   "role": "sponsor",
+   "date": "2019-01-16",
+   "url": "https://legiscan.com/WY/bill/HB0172/2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2020-02-26",
+     "motion": "3rd Reading:Passed 58-1-1-0-0",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB0172-2019"
+  },
+  {
+   "state": "WY",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "HB0105",
+   "title": "Municipal services recovery actions.",
+   "role": "sponsor",
+   "date": "2019-01-15",
+   "url": "https://legiscan.com/WY/bill/HB0105/2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-02-01",
+     "motion": "3rd Reading:Failed 24-34-2-0-0",
+     "option": "yes",
+     "result": "fail"
+    }
+   ],
+   "key": "WY-HB0105-2019"
+  },
+  {
+   "state": "WY",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "HB0122",
+   "title": "Citizen standing.",
+   "role": "sponsor",
+   "date": "2019-01-15",
+   "url": "https://legiscan.com/WY/bill/HB0122/2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-01-18",
+     "motion": "H01 - Judiciary:Recommend Amend and Do Pass 5-4-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-01-23",
+     "motion": "COW:Failed 17-39-4-0-0",
+     "option": "yes",
+     "result": "fail"
+    }
+   ],
+   "key": "WY-HB0122-2019"
+  },
+  {
+   "state": "WY",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "HB0151",
+   "title": "Ban on sanctuary cities and counties.",
+   "role": "sponsor",
+   "date": "2019-01-15",
+   "url": "https://legiscan.com/WY/bill/HB0151/2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-01-30",
+     "motion": "COW:Failed 22-36-2-0-0",
+     "option": "yes",
+     "result": "fail"
+    }
+   ],
+   "key": "WY-HB0151-2019"
+  },
+  {
+   "state": "WY",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "HB 4",
+   "title": "Recordation of judgments and orders.",
+   "role": null,
+   "date": "2019-01-14",
+   "url": "https://www.wyoleg.gov/Legislation/2019/HB0004",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-01-14",
+     "motion": "3rd Reading:Passed 59-0-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB4-2019"
+  },
+  {
+   "state": "WY",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "SF0075",
+   "title": "Repeal gun free zones and preemption amendments.",
+   "role": "sponsor",
+   "date": "2019-01-11",
+   "url": "https://legiscan.com/WY/bill/SF0075/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WY-SF0075-2019"
+  },
+  {
+   "state": "WY",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "SF0079",
+   "title": "Employee group insurance-local governments.",
+   "role": "sponsor",
+   "date": "2019-01-11",
+   "url": "https://legiscan.com/WY/bill/SF0079/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WY-SF0079-2019"
+  },
+  {
+   "state": "WY",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "SF0032",
+   "title": "Change in political party affiliation.",
+   "role": "sponsor",
+   "date": "2019-01-10",
+   "url": "https://legiscan.com/WY/bill/SF0032/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WY-SF0032-2019"
+  },
+  {
+   "state": "WY",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "HB0121",
+   "title": "Vacancies in office.",
+   "role": "sponsor",
+   "date": null,
+   "url": "https://legiscan.com/WY/bill/HB0121/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WY-HB0121-2019"
+  },
+  {
+   "state": "WY",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "HB0213",
+   "title": "Management council membership.",
+   "role": "sponsor",
+   "date": null,
+   "url": "https://legiscan.com/WY/bill/HB0213/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WY-HB0213-2019"
+  },
+  {
+   "state": "WY",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "HB0302",
+   "title": "Abortion-penalty for failure to inform.",
+   "role": "sponsor",
+   "date": null,
+   "url": "https://legiscan.com/WY/bill/HB0302/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WY-HB0302-2019"
+  },
+  {
+   "state": "WY",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "HJ0003",
+   "title": "Supreme court justices-senate confirmation.",
+   "role": "sponsor",
+   "date": null,
+   "url": "https://legiscan.com/WY/bill/HJ0003/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WY-HJ0003-2019"
+  },
+  {
+   "state": "WY",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "HJ0004",
+   "title": "Term limits-statewide elected officials.",
+   "role": "sponsor",
+   "date": null,
+   "url": "https://legiscan.com/WY/bill/HJ0004/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WY-HJ0004-2019"
+  },
+  {
+   "state": "WY",
+   "session": "2019 Regular Session",
+   "year": "2019",
+   "identifier": "HJ0009",
+   "title": "Permanent ban on state income tax.",
+   "role": "sponsor",
+   "date": null,
+   "url": "https://legiscan.com/WY/bill/HJ0009/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WY-HJ0009-2019"
+  },
+  {
+   "state": "WY",
+   "session": "2018 Budget Session",
+   "year": "2018",
+   "identifier": "HB0103",
+   "title": "Wyoming Legal Tender Act.",
+   "role": "sponsor",
+   "date": "2018-03-14",
+   "url": "https://legiscan.com/WY/bill/HB0103/2018",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-02-15",
+     "motion": "Introduced and Referred to H09 - Minerals 48-11-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2018-02-20",
+     "motion": "H09 - Minerals:Recommend Amend and Do Pass 8-1-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2018-02-27",
+     "motion": "3rd Reading:Passed 44-14-2-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2018-03-08",
+     "motion": "Concur:Passed 55-5-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB0103-2018"
+  },
+  {
+   "state": "WY",
+   "session": "2018 Budget Session",
+   "year": "2018",
+   "identifier": "HB0168",
+   "title": "Stand your ground-2.",
+   "role": "sponsor",
+   "date": "2018-03-14",
+   "url": "https://legiscan.com/WY/bill/HB0168/2018",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-02-15",
+     "motion": "Introduced and Referred to H01 - Judiciary 51-8-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2018-02-28",
+     "motion": "3rd Reading:Passed 47-11-2-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2018-03-02",
+     "motion": "Introduced and Referred to H01 - Judiciary 51-8-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2018-03-02",
+     "motion": "3rd Reading:Passed 47-11-2-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2018-03-10",
+     "motion": "Concur:Passed 49-11-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2018-03-11",
+     "motion": "Introduced and Referred to H01 - Judiciary 51-8-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2018-03-11",
+     "motion": "3rd Reading:Passed 47-11-2-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2018-03-11",
+     "motion": "Concur:Passed 49-11-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB0168-2018"
+  },
+  {
+   "state": "WY",
+   "session": "2018 Budget Session",
+   "year": "2018",
+   "identifier": "HB 119",
+   "title": "Genetic information privacy.",
+   "role": null,
+   "date": "2018-03-09",
+   "url": "http://www.wyoleg.gov/2018/Digest/HB0119.pdf",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-02-27",
+     "motion": "3rd Reading:Passed 58-0-2-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2018-03-09",
+     "motion": "Concur:Passed 60-0-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB119-2018"
+  },
+  {
+   "state": "WY",
+   "session": "2018 Budget Session",
+   "year": "2018",
+   "identifier": "HB 86",
+   "title": "Medicaid birth cost recovery.",
+   "role": null,
+   "date": "2018-03-09",
+   "url": "http://www.wyoleg.gov/2018/Digest/HB0086.pdf",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-02-27",
+     "motion": "3rd Reading:Passed 38-19-3-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2018-03-09",
+     "motion": "Concur:Passed 38-22-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB86-2018"
+  },
+  {
+   "state": "WY",
+   "session": "2018 Budget Session",
+   "year": "2018",
+   "identifier": "HB 93",
+   "title": "Speeding fines amendments-2.",
+   "role": null,
+   "date": "2018-03-09",
+   "url": "http://www.wyoleg.gov/2018/Digest/HB0093.pdf",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-02-27",
+     "motion": "3rd Reading:Passed 54-4-2-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2018-02-28",
+     "motion": "3rd Reading:Passed 54-4-2-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2018-03-09",
+     "motion": "Concur:Passed 58-2-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB93-2018"
+  },
+  {
+   "state": "WY",
+   "session": "2018 Budget Session",
+   "year": "2018",
+   "identifier": "SF0071",
+   "title": "Stand your ground.",
+   "role": "sponsor",
+   "date": "2018-03-09",
+   "url": "https://legiscan.com/WY/bill/SF0071/2018",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-03-10",
+     "motion": "3rd Reading:Passed 51-9-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-SF0071-2018"
+  },
+  {
+   "state": "WY",
+   "session": "2018 Budget Session",
+   "year": "2018",
+   "identifier": "SF 36",
+   "title": "Veterans tuition program limits.",
+   "role": null,
+   "date": "2018-03-08",
+   "url": "http://www.wyoleg.gov/2018/Digest/SF0036.pdf",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-03-08",
+     "motion": "3rd Reading:Passed 55-4-1-0-0",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-SF36-2018"
+  },
+  {
+   "state": "WY",
+   "session": "2018 Budget Session",
+   "year": "2018",
+   "identifier": "SF 57",
+   "title": "Board of law examiners appointment-supreme  court rules.",
+   "role": null,
+   "date": "2018-03-08",
+   "url": "http://www.wyoleg.gov/2018/Digest/SF0057.pdf",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-03-08",
+     "motion": "3rd Reading:Passed 58-1-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-SF57-2018"
+  },
+  {
+   "state": "WY",
+   "session": "2018 Budget Session",
+   "year": "2018",
+   "identifier": "HB0108",
+   "title": "Estelle Reel.",
+   "role": "sponsor",
+   "date": "2018-03-07",
+   "url": "https://legiscan.com/WY/bill/HB0108/2018",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-02-15",
+     "motion": "Introduced and Referred to H04 - Education 51-8-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2018-02-27",
+     "motion": "3rd Reading:Passed 46-11-3-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2018-03-01",
+     "motion": "Introduced and Referred to H04 - Education 51-8-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2018-03-01",
+     "motion": "3rd Reading:Passed 46-11-3-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB0108-2018"
+  },
+  {
+   "state": "WY",
+   "session": "2018 Budget Session",
+   "year": "2018",
+   "identifier": "SF 113",
+   "title": "Community development districts.",
+   "role": null,
+   "date": "2018-03-07",
+   "url": "http://www.wyoleg.gov/2018/Digest/SF0113.pdf",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-03-07",
+     "motion": "3rd Reading:Failed 19-40-1-0-0",
+     "option": "no",
+     "result": "fail"
+    }
+   ],
+   "key": "WY-SF113-2018"
+  },
+  {
+   "state": "WY",
+   "session": "2018 Budget Session",
+   "year": "2018",
+   "identifier": "SF 21",
+   "title": "Required reports in adoptions.",
+   "role": null,
+   "date": "2018-03-05",
+   "url": "http://www.wyoleg.gov/2018/Digest/SF0021.pdf",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-03-05",
+     "motion": "3rd Reading:Passed 58-0-2-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-SF21-2018"
+  },
+  {
+   "state": "WY",
+   "session": "2018 Budget Session",
+   "year": "2018",
+   "identifier": "SF 25",
+   "title": "Corrections exception to defense of habitation  law.",
+   "role": null,
+   "date": "2018-03-05",
+   "url": "http://www.wyoleg.gov/2018/Digest/SF0025.pdf",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-03-05",
+     "motion": "3rd Reading:Passed 32-26-2-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-SF25-2018"
+  },
+  {
+   "state": "WY",
+   "session": "2018 Budget Session",
+   "year": "2018",
+   "identifier": "SF 26",
+   "title": "Nationwide multistate licensing system-  collection agencies.",
+   "role": null,
+   "date": "2018-03-05",
+   "url": "http://www.wyoleg.gov/2018/Digest/SF0026.pdf",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-03-05",
+     "motion": "3rd Reading:Passed 50-8-2-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-SF26-2018"
+  },
+  {
+   "state": "WY",
+   "session": "2018 Budget Session",
+   "year": "2018",
+   "identifier": "HB 10",
+   "title": "Worker's compensation-extraterritorial  reciprocity.",
+   "role": null,
+   "date": "2018-02-27",
+   "url": "http://www.wyoleg.gov/2018/Digest/HB0010.pdf",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-02-27",
+     "motion": "3rd Reading:Passed 58-0-2-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB10-2018"
+  },
+  {
+   "state": "WY",
+   "session": "2018 Budget Session",
+   "year": "2018",
+   "identifier": "HB 135",
+   "title": "Housing authorities.",
+   "role": null,
+   "date": "2018-02-27",
+   "url": "http://www.wyoleg.gov/2018/Digest/HB0135.pdf",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-02-27",
+     "motion": "3rd Reading:Failed 25-32-3-0-0",
+     "option": "no",
+     "result": "fail"
+    }
+   ],
+   "key": "WY-HB135-2018"
+  },
+  {
+   "state": "WY",
+   "session": "2018 Budget Session",
+   "year": "2018",
+   "identifier": "HB 152",
+   "title": "Wind energy equipment storage.",
+   "role": null,
+   "date": "2018-02-27",
+   "url": "http://www.wyoleg.gov/2018/Digest/HB0152.pdf",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-02-27",
+     "motion": "3rd Reading:Passed 53-5-2-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB152-2018"
+  },
+  {
+   "state": "WY",
+   "session": "2018 Budget Session",
+   "year": "2018",
+   "identifier": "HB 191",
+   "title": "Termination of parental rights-child support  obligation.",
+   "role": null,
+   "date": "2018-02-27",
+   "url": "http://www.wyoleg.gov/2018/Digest/HB0191.pdf",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-02-27",
+     "motion": "3rd Reading:Passed 58-0-2-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB191-2018"
+  },
+  {
+   "state": "WY",
+   "session": "2018 Budget Session",
+   "year": "2018",
+   "identifier": "HB 26",
+   "title": "Post-conviction relief.",
+   "role": null,
+   "date": "2018-02-27",
+   "url": "http://www.wyoleg.gov/2018/Digest/HB0026.pdf",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-02-27",
+     "motion": "3rd Reading:Passed 58-0-2-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB26-2018"
+  },
+  {
+   "state": "WY",
+   "session": "2018 Budget Session",
+   "year": "2018",
+   "identifier": "SF0097",
+   "title": "Medicaid and SNAP-eligibility requirements-2.",
+   "role": "sponsor",
+   "date": "2018-02-27",
+   "url": "https://legiscan.com/WY/bill/SF0097/2018",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WY-SF0097-2018"
+  },
+  {
+   "state": "WY",
+   "session": "2018 Budget Session",
+   "year": "2018",
+   "identifier": "HB 19",
+   "title": "Wyoming Money Transmitter Act-virtual currency  exemption.",
+   "role": null,
+   "date": "2018-02-19",
+   "url": "http://www.wyoleg.gov/2018/Digest/HB0019.pdf",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-02-19",
+     "motion": "3rd Reading:Passed 60-0-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB19-2018"
+  },
+  {
+   "state": "WY",
+   "session": "2018 Budget Session",
+   "year": "2018",
+   "identifier": "HB0083",
+   "title": "School superintendent salary.",
+   "role": "sponsor",
+   "date": null,
+   "url": "https://legiscan.com/WY/bill/HB0083/2018",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WY-HB0083-2018"
+  },
+  {
+   "state": "WY",
+   "session": "2018 Budget Session",
+   "year": "2018",
+   "identifier": "HB0105",
+   "title": "Prohibition on sanctuary cities and counties.",
+   "role": "sponsor",
+   "date": null,
+   "url": "https://legiscan.com/WY/bill/HB0105/2018",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-02-14",
+     "motion": "Failed Introduction 33-26-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB0105-2018"
+  },
+  {
+   "state": "WY",
+   "session": "2018 Budget Session",
+   "year": "2018",
+   "identifier": "HB0123",
+   "title": "Coal export terminal litigation.",
+   "role": "sponsor",
+   "date": null,
+   "url": "https://legiscan.com/WY/bill/HB0123/2018",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-02-15",
+     "motion": "Failed Introduction 39-20-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB0123-2018"
+  },
+  {
+   "state": "WY",
+   "session": "2018 Budget Session",
+   "year": "2018",
+   "identifier": "HB0124",
+   "title": "Health care transparency act.",
+   "role": "sponsor",
+   "date": null,
+   "url": "https://legiscan.com/WY/bill/HB0124/2018",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-02-14",
+     "motion": "Failed Introduction 30-30-0-0-0",
+     "option": "yes",
+     "result": "fail"
+    }
+   ],
+   "key": "WY-HB0124-2018"
+  },
+  {
+   "state": "WY",
+   "session": "2018 Budget Session",
+   "year": "2018",
+   "identifier": "HB0134",
+   "title": "Chicken Freedom Act.",
+   "role": "sponsor",
+   "date": null,
+   "url": "https://legiscan.com/WY/bill/HB0134/2018",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-02-15",
+     "motion": "Failed Introduction 32-27-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB0134-2018"
+  },
+  {
+   "state": "WY",
+   "session": "2018 Budget Session",
+   "year": "2018",
+   "identifier": "HB0137",
+   "title": "Wyoming Higher Education Free Speech  Protection Act.",
+   "role": "sponsor",
+   "date": null,
+   "url": "https://legiscan.com/WY/bill/HB0137/2018",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WY-HB0137-2018"
+  },
+  {
+   "state": "WY",
+   "session": "2018 Budget Session",
+   "year": "2018",
+   "identifier": "HB0160",
+   "title": "Recall of elected municipal officials.",
+   "role": "sponsor",
+   "date": null,
+   "url": "https://legiscan.com/WY/bill/HB0160/2018",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-02-15",
+     "motion": "Failed Introduction 22-37-1-0-0",
+     "option": "yes",
+     "result": "fail"
+    }
+   ],
+   "key": "WY-HB0160-2018"
+  },
+  {
+   "state": "WY",
+   "session": "2018 Budget Session",
+   "year": "2018",
+   "identifier": "HB0161",
+   "title": "Public reports-state spending and revenues.",
+   "role": "sponsor",
+   "date": null,
+   "url": "https://legiscan.com/WY/bill/HB0161/2018",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WY-HB0161-2018"
+  },
+  {
+   "state": "WY",
+   "session": "2018 Budget Session",
+   "year": "2018",
+   "identifier": "HJ0001",
+   "title": "Pornography as a public health crisis.",
+   "role": "sponsor",
+   "date": null,
+   "url": "https://legiscan.com/WY/bill/HJ0001/2018",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WY-HJ0001-2018"
+  },
+  {
+   "state": "WY",
+   "session": "2018 Budget Session",
+   "year": "2018",
+   "identifier": "HJ0006",
+   "title": "Term limits.",
+   "role": "sponsor",
+   "date": null,
+   "url": "https://legiscan.com/WY/bill/HJ0006/2018",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WY-HJ0006-2018"
+  },
+  {
+   "state": "WY",
+   "session": "2018 Budget Session",
+   "year": "2018",
+   "identifier": "HJ0007",
+   "title": "Taxpayer's bill of rights.",
+   "role": "sponsor",
+   "date": null,
+   "url": "https://legiscan.com/WY/bill/HJ0007/2018",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WY-HJ0007-2018"
+  },
+  {
+   "state": "WY",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HB0116",
+   "title": "Abortion amendments.",
+   "role": "sponsor",
+   "date": "2017-03-10",
+   "url": "https://legiscan.com/WY/bill/HB0116/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-02-03",
+     "motion": "3rd Reading:Passed 48-11-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-03-01",
+     "motion": "Concur:Passed 48-12-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-02-03",
+     "motion": "3rd Reading:Passed 48-11-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-03-01",
+     "motion": "Concur:Passed 48-12-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB0116-2017"
+  },
+  {
+   "state": "WY",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HB0153",
+   "title": "Parental rights.",
+   "role": "sponsor",
+   "date": "2017-03-10",
+   "url": "https://legiscan.com/WY/bill/HB0153/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-01-23",
+     "motion": "H09 - Minerals:Recommend Do Pass 9-0-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-01-27",
+     "motion": "3rd Reading:Passed 50-7-3-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-03-01",
+     "motion": "Concur:Passed 53-7-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-01-23",
+     "motion": "H09 - Minerals:Recommend Do Pass 9-0-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-01-27",
+     "motion": "3rd Reading:Passed 50-7-3-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-03-01",
+     "motion": "Concur:Passed 53-7-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-01-23",
+     "motion": "H09 - Minerals:Recommend Do Pass 9-0-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-01-27",
+     "motion": "3rd Reading:Passed 50-7-3-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-03-01",
+     "motion": "Concur:Passed 53-7-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB0153-2017"
+  },
+  {
+   "state": "WY",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HB0182",
+   "title": "Abortion–ultrasound information.",
+   "role": "sponsor",
+   "date": "2017-03-10",
+   "url": "https://legiscan.com/WY/bill/HB0182/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-02-03",
+     "motion": "3rd Reading:Passed 41-17-2-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-02-28",
+     "motion": "Concur:Passed 47-12-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-02-03",
+     "motion": "3rd Reading:Passed 41-17-2-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-02-28",
+     "motion": "Concur:Passed 47-12-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB0182-2017"
+  },
+  {
+   "state": "WY",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HB0220",
+   "title": "Ad    valorem      taxation-liens       on      mineral  production.",
+   "role": "sponsor",
+   "date": "2017-03-06",
+   "url": "https://legiscan.com/WY/bill/HB0220/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-02-01",
+     "motion": "3rd Reading:Passed 60-0-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-02-01",
+     "motion": "3rd Reading:Passed 60-0-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB0220-2017"
+  },
+  {
+   "state": "WY",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "SF0115",
+   "title": "Malicious cruelty to animals.",
+   "role": "sponsor",
+   "date": "2017-03-06",
+   "url": "https://legiscan.com/WY/bill/SF0115/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-02-28",
+     "motion": "3rd Reading:Passed 59-1-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-02-28",
+     "motion": "3rd Reading:Passed 59-1-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-SF0115-2017"
+  },
+  {
+   "state": "WY",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HB 236",
+   "title": "School finance-omnibus education funding.",
+   "role": null,
+   "date": "2017-03-03",
+   "url": "http://legisweb.state.wy.us/2017/Digest/HB0236.pdf",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-02-03",
+     "motion": "COW:Passed",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-02-03",
+     "motion": "COW:Passed",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-02-06",
+     "motion": "2nd Reading:Passed",
+     "option": "no",
+     "result": "pass"
+    },
+    {
+     "date": "2017-02-07",
+     "motion": "3rd Reading:Passed 43-16-1-0-0",
+     "option": "no",
+     "result": "pass"
+    },
+    {
+     "date": "2017-02-03",
+     "motion": "COW:Passed",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-02-03",
+     "motion": "COW:Passed",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-02-06",
+     "motion": "2nd Reading:Passed",
+     "option": "no",
+     "result": "pass"
+    },
+    {
+     "date": "2017-02-07",
+     "motion": "3rd Reading:Passed 43-16-1-0-0",
+     "option": "no",
+     "result": "pass"
+    },
+    {
+     "date": "2017-03-03",
+     "motion": "Concur:Failed 9-51-0-0-0",
+     "option": "yes",
+     "result": "fail"
+    },
+    {
+     "date": "2017-02-03",
+     "motion": "COW:Passed",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-02-03",
+     "motion": "COW:Passed",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-02-06",
+     "motion": "2nd Reading:Passed",
+     "option": "no",
+     "result": "pass"
+    },
+    {
+     "date": "2017-03-03",
+     "motion": "Concur:Failed 9-51-0-0-0",
+     "option": "yes",
+     "result": "fail"
+    }
+   ],
+   "key": "WY-HB236-2017"
+  },
+  {
+   "state": "WY",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HB 197",
+   "title": "Marihuana and THC products policy reform act.",
+   "role": null,
+   "date": "2017-03-02",
+   "url": "http://legisweb.state.wy.us/2017/Digest/HB0197.pdf",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-02-03",
+     "motion": "3rd Reading:Passed 52-6-2-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-03-02",
+     "motion": "Concur:Failed 28-30-2-0-0",
+     "option": "yes",
+     "result": "fail"
+    },
+    {
+     "date": "2017-02-03",
+     "motion": "3rd Reading:Passed 52-6-2-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-03-02",
+     "motion": "Concur:Failed 28-30-2-0-0",
+     "option": "yes",
+     "result": "fail"
+    }
+   ],
+   "key": "WY-HB197-2017"
+  },
+  {
+   "state": "WY",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HB 230",
+   "title": "Hemp farming.",
+   "role": null,
+   "date": "2017-03-02",
+   "url": "http://legisweb.state.wy.us/2017/Digest/HB0230.pdf",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-02-06",
+     "motion": "3rd Reading:Passed 52-6-2-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-03-02",
+     "motion": "Concur:Passed 53-5-2-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-02-06",
+     "motion": "3rd Reading:Passed 52-6-2-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-03-02",
+     "motion": "Concur:Passed 53-5-2-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB230-2017"
+  },
+  {
+   "state": "WY",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HB 76",
+   "title": "American Indian education program.",
+   "role": null,
+   "date": "2017-03-02",
+   "url": "http://legisweb.state.wy.us/2017/Digest/HB0076.pdf",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-01-30",
+     "motion": "3rd Reading:Passed 49-11-0-0-0",
+     "option": "no",
+     "result": "pass"
+    },
+    {
+     "date": "2017-01-30",
+     "motion": "3rd Reading:Passed 49-11-0-0-0",
+     "option": "no",
+     "result": "pass"
+    },
+    {
+     "date": "2017-03-02",
+     "motion": "Concur:Failed 8-48-4-0-0",
+     "option": "no",
+     "result": "fail"
+    },
+    {
+     "date": "2017-01-30",
+     "motion": "3rd Reading:Passed 49-11-0-0-0",
+     "option": "no",
+     "result": "pass"
+    },
+    {
+     "date": "2017-03-02",
+     "motion": "Concur:Failed 8-48-4-0-0",
+     "option": "no",
+     "result": "fail"
+    }
+   ],
+   "key": "WY-HB76-2017"
+  },
+  {
+   "state": "WY",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "SF 142",
+   "title": "Community mental health contract program.",
+   "role": null,
+   "date": "2017-03-02",
+   "url": "http://legisweb.state.wy.us/2017/Digest/SF0142.pdf",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-02",
+     "motion": "3rd Reading:Passed 59-1-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-03-02",
+     "motion": "3rd Reading:Passed 59-1-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-03-02",
+     "motion": "3rd Reading:Passed 59-1-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-SF142-2017"
+  },
+  {
+   "state": "WY",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HB 241",
+   "title": "Background checks-interstate compacts.",
+   "role": null,
+   "date": "2017-02-28",
+   "url": "http://legisweb.state.wy.us/2017/Digest/HB0241.pdf",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-02-06",
+     "motion": "3rd Reading:Passed 56-2-2-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-02-28",
+     "motion": "Concur:Passed 52-7-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB241-2017"
+  },
+  {
+   "state": "WY",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "SF0128",
+   "title": "Attorney general.",
+   "role": "sponsor",
+   "date": "2017-02-28",
+   "url": "https://legiscan.com/WY/bill/SF0128/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WY-SF0128-2017"
+  },
+  {
+   "state": "WY",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HB 159",
+   "title": "Homeless minors.",
+   "role": null,
+   "date": "2017-02-27",
+   "url": "http://legisweb.state.wy.us/2017/Digest/HB0159.pdf",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-01-30",
+     "motion": "3rd Reading:Failed 30-30-0-0-0",
+     "option": "no",
+     "result": "fail"
+    },
+    {
+     "date": "2017-01-31",
+     "motion": "3rd Reading:Passed 35-25-0-0-0",
+     "option": "no",
+     "result": "pass"
+    },
+    {
+     "date": "2017-02-27",
+     "motion": "Concur:Failed 29-31-0-0-0",
+     "option": "no",
+     "result": "fail"
+    },
+    {
+     "date": "2017-01-30",
+     "motion": "3rd Reading:Failed 30-30-0-0-0",
+     "option": "no",
+     "result": "fail"
+    },
+    {
+     "date": "2017-01-31",
+     "motion": "3rd Reading:Passed 35-25-0-0-0",
+     "option": "no",
+     "result": "pass"
+    },
+    {
+     "date": "2017-02-27",
+     "motion": "Concur:Failed 29-31-0-0-0",
+     "option": "no",
+     "result": "fail"
+    }
+   ],
+   "key": "WY-HB159-2017"
+  },
+  {
+   "state": "WY",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HB 80",
+   "title": "Transportation network companies.",
+   "role": null,
+   "date": "2017-02-27",
+   "url": "http://legisweb.state.wy.us/2017/Digest/HB0080.pdf",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-01-24",
+     "motion": "3rd Reading:Passed 52-6-2-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-02-27",
+     "motion": "Concur:Passed 36-24-0-0-0",
+     "option": "no",
+     "result": "pass"
+    },
+    {
+     "date": "2017-01-24",
+     "motion": "3rd Reading:Passed 52-6-2-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-02-27",
+     "motion": "Concur:Passed 36-24-0-0-0",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB80-2017"
+  },
+  {
+   "state": "WY",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HB 231",
+   "title": "Firearm   possession-allow         felons     antique  firearms.",
+   "role": null,
+   "date": "2017-02-24",
+   "url": "http://legisweb.state.wy.us/2017/Digest/HB0231.pdf",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-02-03",
+     "motion": "3rd Reading:Passed 57-2-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-02-24",
+     "motion": "Concur:Failed 29-31-0-0-0",
+     "option": "no",
+     "result": "fail"
+    },
+    {
+     "date": "2017-02-03",
+     "motion": "3rd Reading:Passed 57-2-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB231-2017"
+  },
+  {
+   "state": "WY",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "SF 42",
+   "title": "Opiate overdose emergency treatment.",
+   "role": null,
+   "date": "2017-02-24",
+   "url": "http://legisweb.state.wy.us/2017/Digest/SF0042.pdf",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-02-24",
+     "motion": "3rd Reading:Passed 57-0-3-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-02-24",
+     "motion": "3rd Reading:Passed 57-0-3-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-SF42-2017"
+  },
+  {
+   "state": "WY",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HB 79",
+   "title": "State funds equity investments pool.",
+   "role": null,
+   "date": "2017-02-22",
+   "url": "http://legisweb.state.wy.us/2017/Digest/HB0079.pdf",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-02-06",
+     "motion": "3rd Reading:Passed 52-6-2-0-0",
+     "option": "no",
+     "result": "pass"
+    },
+    {
+     "date": "2017-02-06",
+     "motion": "3rd Reading:Passed 52-6-2-0-0",
+     "option": "no",
+     "result": "pass"
+    },
+    {
+     "date": "2017-02-22",
+     "motion": "Concur:Passed 48-12-0-0-0",
+     "option": "no",
+     "result": "pass"
+    },
+    {
+     "date": "2017-02-06",
+     "motion": "3rd Reading:Passed 52-6-2-0-0",
+     "option": "no",
+     "result": "pass"
+    },
+    {
+     "date": "2017-02-22",
+     "motion": "Concur:Passed 48-12-0-0-0",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB79-2017"
+  },
+  {
+   "state": "WY",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "SF 63",
+   "title": "Department      of      family       services-statutory  amendments.",
+   "role": null,
+   "date": "2017-02-22",
+   "url": "http://legisweb.state.wy.us/2017/Digest/SF0063.pdf",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-02-22",
+     "motion": "3rd Reading:Passed 59-1-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-02-22",
+     "motion": "3rd Reading:Passed 59-1-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-SF63-2017"
+  },
+  {
+   "state": "WY",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "SF 102",
+   "title": "Board of county commissioners designee-zoning  certificates.",
+   "role": null,
+   "date": "2017-02-21",
+   "url": "http://legisweb.state.wy.us/2017/Digest/SF0102.pdf",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-02-21",
+     "motion": "3rd Reading:Passed 56-4-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-02-21",
+     "motion": "3rd Reading:Passed 56-4-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-SF102-2017"
+  },
+  {
+   "state": "WY",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HB 113",
+   "title": "Medicaid waiver program-military personnel.",
+   "role": null,
+   "date": "2017-02-15",
+   "url": "http://legisweb.state.wy.us/2017/Digest/HB0113.pdf",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-01-30",
+     "motion": "3rd Reading:Passed 60-0-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-01-30",
+     "motion": "3rd Reading:Passed 60-0-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-02-15",
+     "motion": "Concur:Failed 0-59-1-0-0",
+     "option": "no",
+     "result": "fail"
+    },
+    {
+     "date": "2017-01-30",
+     "motion": "3rd Reading:Passed 60-0-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-02-15",
+     "motion": "Concur:Failed 0-59-1-0-0",
+     "option": "no",
+     "result": "fail"
+    }
+   ],
+   "key": "WY-HB113-2017"
+  },
+  {
+   "state": "WY",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "SF 41",
+   "title": "Enterprise technology services amendments.",
+   "role": null,
+   "date": "2017-02-15",
+   "url": "http://legisweb.state.wy.us/2017/Digest/SF0041.pdf",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-02-15",
+     "motion": "3rd Reading:Passed 58-1-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-02-15",
+     "motion": "3rd Reading:Passed 58-1-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-SF41-2017"
+  },
+  {
+   "state": "WY",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "SF 43",
+   "title": "Alcoholic beverages revisions.",
+   "role": null,
+   "date": "2017-02-15",
+   "url": "http://legisweb.state.wy.us/2017/Digest/SF0043.pdf",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-02-15",
+     "motion": "3rd Reading:Passed 51-8-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-02-15",
+     "motion": "3rd Reading:Passed 51-8-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-SF43-2017"
+  },
+  {
+   "state": "WY",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "SF 31",
+   "title": "Genetic information privacy.",
+   "role": null,
+   "date": "2017-02-14",
+   "url": "http://legisweb.state.wy.us/2017/Digest/SF0031.pdf",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-02-14",
+     "motion": "3rd Reading:Passed 53-7-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-02-14",
+     "motion": "3rd Reading:Passed 53-7-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-SF31-2017"
+  },
+  {
+   "state": "WY",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HB 222",
+   "title": "Background   checks-access        to    federal      tax  information.",
+   "role": null,
+   "date": "2017-02-06",
+   "url": "http://legisweb.state.wy.us/2017/Digest/HB0222.pdf",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-02-06",
+     "motion": "3rd Reading:Passed 57-1-2-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-02-06",
+     "motion": "3rd Reading:Passed 57-1-2-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB222-2017"
+  },
+  {
+   "state": "WY",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HB0006",
+   "title": "H.B. No. 0106        Change in party affiliation.",
+   "role": "sponsor",
+   "date": "2017-02-03",
+   "url": "https://legiscan.com/WY/bill/HB0006/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-01-17",
+     "motion": "3rd Reading:Passed 59-0-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-02-03",
+     "motion": "3rd Reading:Passed 34-25-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB0006-2017"
+  },
+  {
+   "state": "WY",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HB0106",
+   "title": "Change in party affiliation.",
+   "role": "sponsor",
+   "date": "2017-02-03",
+   "url": "https://legiscan.com/WY/bill/HB0106/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-02-03",
+     "motion": "3rd Reading:Passed 34-25-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-02-03",
+     "motion": "3rd Reading:Passed 34-25-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB0106-2017"
+  },
+  {
+   "state": "WY",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HB0132",
+   "title": "Reporting of abortions.",
+   "role": "sponsor",
+   "date": "2017-02-03",
+   "url": "https://legiscan.com/WY/bill/HB0132/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WY-HB0132-2017"
+  },
+  {
+   "state": "WY",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HB0206",
+   "title": "Asset forfeiture.",
+   "role": "sponsor",
+   "date": "2017-02-03",
+   "url": "https://legiscan.com/WY/bill/HB0206/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WY-HB0206-2017"
+  },
+  {
+   "state": "WY",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HB0207",
+   "title": "Restrictions on public benefits.",
+   "role": "sponsor",
+   "date": "2017-02-03",
+   "url": "https://legiscan.com/WY/bill/HB0207/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WY-HB0207-2017"
+  },
+  {
+   "state": "WY",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HB0251",
+   "title": "Taxpayer protection act.",
+   "role": "sponsor",
+   "date": "2017-02-03",
+   "url": "https://legiscan.com/WY/bill/HB0251/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WY-HB0251-2017"
+  },
+  {
+   "state": "WY",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HB 250",
+   "title": "Public health statutory amendments.",
+   "role": null,
+   "date": "2017-02-03",
+   "url": "http://legisweb.state.wy.us/2017/Digest/HB0250.pdf",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-02-03",
+     "motion": "3rd Reading:Passed 43-15-2-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-02-03",
+     "motion": "3rd Reading:Passed 43-15-2-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB250-2017"
+  },
+  {
+   "state": "WY",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HJ 8",
+   "title": "Federal responsibility              for   American   Indian  health care.",
+   "role": null,
+   "date": "2017-02-02",
+   "url": "http://legisweb.state.wy.us/2017/Digest/HJ0008.pdf",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-02-02",
+     "motion": "3rd Reading:Passed 58-1-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-02-02",
+     "motion": "3rd Reading:Passed 58-1-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HJ8-2017"
+  },
+  {
+   "state": "WY",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HB0279",
+   "title": "Wyoming    anti       boycott,      divestment         and  sanctions.",
+   "role": "sponsor",
+   "date": "2017-02-01",
+   "url": "https://legiscan.com/WY/bill/HB0279/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WY-HB0279-2017"
+  },
+  {
+   "state": "WY",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HB 128",
+   "title": "Tribal license plates.",
+   "role": null,
+   "date": "2017-02-01",
+   "url": "http://legisweb.state.wy.us/2017/Digest/HB0128.pdf",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-02-01",
+     "motion": "3rd Reading:Passed 45-15-0-0-0",
+     "option": "no",
+     "result": "pass"
+    },
+    {
+     "date": "2017-02-01",
+     "motion": "3rd Reading:Passed 45-15-0-0-0",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB128-2017"
+  },
+  {
+   "state": "WY",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HB 144",
+   "title": "New trial based on actual innocence.",
+   "role": null,
+   "date": "2017-01-31",
+   "url": "http://legisweb.state.wy.us/2017/Digest/HB0144.pdf",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-01-31",
+     "motion": "3rd Reading:Passed 60-0-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB144-2017"
+  },
+  {
+   "state": "WY",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HB 163",
+   "title": "Elections-recount deposits.",
+   "role": null,
+   "date": "2017-01-31",
+   "url": "http://legisweb.state.wy.us/2017/Digest/HB0163.pdf",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-01-31",
+     "motion": "3rd Reading:Passed 37-23-0-0-0",
+     "option": "no",
+     "result": "pass"
+    },
+    {
+     "date": "2017-01-31",
+     "motion": "3rd Reading:Passed 37-23-0-0-0",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB163-2017"
+  },
+  {
+   "state": "WY",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HB 211",
+   "title": "Developmental preschool payment calculations-  amendments.",
+   "role": null,
+   "date": "2017-01-31",
+   "url": "http://legisweb.state.wy.us/2017/Digest/HB0211.pdf",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-01-31",
+     "motion": "3rd Reading:Passed 60-0-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB211-2017"
+  },
+  {
+   "state": "WY",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HB 46",
+   "title": "Permanent absentee voter status.",
+   "role": null,
+   "date": "2017-01-31",
+   "url": "http://legisweb.state.wy.us/2017/Digest/HB0046.pdf",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-01-31",
+     "motion": "3rd Reading:Failed 11-49-0-0-0",
+     "option": "no",
+     "result": "fail"
+    },
+    {
+     "date": "2017-01-31",
+     "motion": "3rd Reading:Failed 11-49-0-0-0",
+     "option": "no",
+     "result": "fail"
+    }
+   ],
+   "key": "WY-HB46-2017"
+  },
+  {
+   "state": "WY",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HB 186",
+   "title": "Improvement and service districts-services.",
+   "role": null,
+   "date": "2017-01-30",
+   "url": "http://legisweb.state.wy.us/2017/Digest/HB0186.pdf",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-01-30",
+     "motion": "3rd Reading:Passed 60-0-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-01-30",
+     "motion": "3rd Reading:Passed 60-0-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-01-30",
+     "motion": "3rd Reading:Passed 60-0-0-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB186-2017"
+  },
+  {
+   "state": "WY",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HB0228",
+   "title": "Tax credit education savings accounts.",
+   "role": "sponsor",
+   "date": "2017-01-27",
+   "url": "https://legiscan.com/WY/bill/HB0228/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WY-HB0228-2017"
+  },
+  {
+   "state": "WY",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HB 52",
+   "title": "Governmental    immunity-cooperative               public  transportation.",
+   "role": null,
+   "date": "2017-01-26",
+   "url": "http://legisweb.state.wy.us/2017/Digest/HB0052.pdf",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-01-26",
+     "motion": "3rd Reading:Passed 36-22-2-0-0",
+     "option": "no",
+     "result": "pass"
+    },
+    {
+     "date": "2017-01-26",
+     "motion": "3rd Reading:Passed 36-22-2-0-0",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB52-2017"
+  },
+  {
+   "state": "WY",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HB 75",
+   "title": "Automatic restoration of the right to vote.",
+   "role": null,
+   "date": "2017-01-26",
+   "url": "http://legisweb.state.wy.us/2017/Digest/HB0075.pdf",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-01-26",
+     "motion": "3rd Reading:Passed 41-17-2-0-0",
+     "option": "no",
+     "result": "pass"
+    },
+    {
+     "date": "2017-01-26",
+     "motion": "3rd Reading:Passed 41-17-2-0-0",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB75-2017"
+  },
+  {
+   "state": "WY",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HB0208",
+   "title": "Attorney general-elected official.",
+   "role": "sponsor",
+   "date": "2017-01-25",
+   "url": "https://legiscan.com/WY/bill/HB0208/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-02-03",
+     "motion": "H:DO PASS FAILED in Accordance with House Rule 5-4:   3-6-0-0-0",
+     "option": "yes",
+     "result": "fail"
+    },
+    {
+     "date": "2017-02-03",
+     "motion": "H:DO PASS FAILED in Accordance with House Rule 5-4:   3-6-0-",
+     "option": "yes",
+     "result": "fail"
+    }
+   ],
+   "key": "WY-HB0208-2017"
+  },
+  {
+   "state": "WY",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HB0224",
+   "title": "Supplemental budget requests-limitations.",
+   "role": "sponsor",
+   "date": "2017-01-25",
+   "url": "https://legiscan.com/WY/bill/HB0224/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WY-HB0224-2017"
+  },
+  {
+   "state": "WY",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HB 88",
+   "title": "Background checks-enterprise technology  services.",
+   "role": null,
+   "date": "2017-01-24",
+   "url": "http://legisweb.state.wy.us/2017/Digest/HB0088.pdf",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-01-24",
+     "motion": "3rd Reading:Passed 59-0-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB88-2017"
+  },
+  {
+   "state": "WY",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HB 142",
+   "title": "Governmental immunity-waiver for health care  facilities.",
+   "role": null,
+   "date": "2017-01-23",
+   "url": "http://legisweb.state.wy.us/2017/Digest/HB0142.pdf",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-01-23",
+     "motion": "3rd Reading:Passed 57-2-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-01-23",
+     "motion": "3rd Reading:Passed 57-2-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB142-2017"
+  },
+  {
+   "state": "WY",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HB 92",
+   "title": "Payment of wages upon termination-time limits.",
+   "role": null,
+   "date": "2017-01-23",
+   "url": "http://legisweb.state.wy.us/2017/Digest/HB0092.pdf",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-01-23",
+     "motion": "3rd Reading:Passed 58-0-2-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-01-23",
+     "motion": "3rd Reading:Passed 58-0-2-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB92-2017"
+  },
+  {
+   "state": "WY",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HB0174",
+   "title": "Game road kill.",
+   "role": "sponsor",
+   "date": "2017-01-20",
+   "url": "https://legiscan.com/WY/bill/HB0174/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-01-25",
+     "motion": "Recalled from Committee Pursuant to House Rule 5-6: 34-22-4-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-02-01",
+     "motion": "COW:Failed 23-35-2-0-0",
+     "option": "yes",
+     "result": "fail"
+    },
+    {
+     "date": "2017-01-25",
+     "motion": "Recalled from Committee Pursuant to House Rule 5-6: 34-22-",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-02-01",
+     "motion": "COW:Failed 23-35-2-0-0",
+     "option": "yes",
+     "result": "fail"
+    }
+   ],
+   "key": "WY-HB0174-2017"
+  },
+  {
+   "state": "WY",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HB 8",
+   "title": "Student data privacy, security and transparency.",
+   "role": null,
+   "date": "2017-01-20",
+   "url": "http://legisweb.state.wy.us/2017/Digest/HB0008.pdf",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-01-20",
+     "motion": "3rd Reading:Passed 59-0-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-01-20",
+     "motion": "3rd Reading:Passed 59-0-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB8-2017"
+  },
+  {
+   "state": "WY",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HB0167",
+   "title": "Photo ID voting requirement.",
+   "role": "sponsor",
+   "date": "2017-01-19",
+   "url": "https://legiscan.com/WY/bill/HB0167/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "WY-HB0167-2017"
+  },
+  {
+   "state": "WY",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HJ 2",
+   "title": "Balanced budget amendment-resolution.",
+   "role": null,
+   "date": "2017-01-19",
+   "url": "http://legisweb.state.wy.us/2017/Digest/HJ0002.pdf",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-01-18",
+     "motion": "2nd Reading:Passed",
+     "option": "yes",
+     "result": "fail"
+    },
+    {
+     "date": "2017-01-19",
+     "motion": "3rd Reading:Passed 35-23-2-0-0",
+     "option": "no",
+     "result": "pass"
+    },
+    {
+     "date": "2017-01-18",
+     "motion": "2nd Reading:Passed",
+     "option": "yes",
+     "result": "fail"
+    },
+    {
+     "date": "2017-01-19",
+     "motion": "3rd Reading:Passed 35-23-2-0-0",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HJ2-2017"
+  },
+  {
+   "state": "WY",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HB 9",
+   "title": "Student ownership and privacy rights.",
+   "role": null,
+   "date": "2017-01-18",
+   "url": "http://legisweb.state.wy.us/2017/Digest/HB0009.pdf",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-01-18",
+     "motion": "3rd Reading:Passed 58-0-2-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB9-2017"
+  },
+  {
+   "state": "WY",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HB0146",
+   "title": "State   funds-prohibit     investment       in    Iran     and  Cuba.",
+   "role": "sponsor",
+   "date": "2017-01-17",
+   "url": "https://legiscan.com/WY/bill/HB0146/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-02-27",
+     "motion": "3rd Reading:Passed 56-2-2-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB0146-2017"
+  },
+  {
+   "state": "WY",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HB0147",
+   "title": "Release   of      arrested    persons      under        the  influence.",
+   "role": "sponsor",
+   "date": "2017-01-17",
+   "url": "https://legiscan.com/WY/bill/HB0147/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-01-23",
+     "motion": "COW:Failed 14-45-1-0-0",
+     "option": "yes",
+     "result": "fail"
+    },
+    {
+     "date": "2017-01-23",
+     "motion": "COW:Failed 14-45-1-0-0",
+     "option": "yes",
+     "result": "fail"
+    }
+   ],
+   "key": "WY-HB0147-2017"
+  },
+  {
+   "state": "WY",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "HB 4",
+   "title": "NRC agreement state amendments.",
+   "role": null,
+   "date": "2017-01-16",
+   "url": "http://legisweb.state.wy.us/2017/Digest/HB0004.pdf",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-01-16",
+     "motion": "3rd Reading:Passed 59-0-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-01-16",
+     "motion": "3rd Reading:Passed 59-0-1-0-0",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-HB4-2017"
+  },
+  {
+   "state": "WY",
+   "session": "2017 Regular Session",
+   "year": "2017",
+   "identifier": "SF0083",
+   "title": "State spending and revenues-public reports.",
+   "role": "sponsor",
+   "date": "2017-01-13",
+   "url": "https://legiscan.com/WY/bill/SF0083/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-03-08",
+     "motion": "3rd Reading:Passed 57-2-1-0-0",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "WY-SF0083-2017"
+  }
+ ]
+}

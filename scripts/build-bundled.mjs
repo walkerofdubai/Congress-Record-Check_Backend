@@ -69,6 +69,14 @@ const dollars=n=>`$${Math.round(n).toLocaleString('en-US')}`;
 // How far each search goes: pages of each cycle's list of who gave (100 committees a page), pages of one committee's
 // payments to the campaign in a cycle (100 a page), and how many other possible conduits are read from each list.
 export const LIMITS={recipients:5,conduit:200,found:10};
+// Closed cycles (all but this one and the one before it) read in full are not read again for this many days, unless
+// --all-cycles is given: their reports almost never change, and each read spends the key's hourly allowance.
+export const CLOSED_REREAD_DAYS=30;
+export const closedCycles=(allCycles,current)=>allCycles.filter(c=>c<current-2);
+// Which closed cycles to skip for one person: read in full within CLOSED_REREAD_DAYS (read: {cycle: 'YYYY-MM-DD'}).
+export function cyclesToSkip(allCycles,current,read={},today=new Date()){
+  return closedCycles(allCycles,current).filter(c=>{const d=Date.parse(read[c]);return Number.isFinite(d)&&today-d>=0&&today-d<CLOSED_REREAD_DAYS*86400000;});
+}
 // Every page of an FEC list, up to max pages: {rows, capped}. capped: the FEC had more after the last page read. A
 // cursor list (Schedule B) can only show it has ended with an empty page, so after max pages one more is asked for, and
 // it is capped only if that page has rows.
@@ -94,21 +102,26 @@ export function conduitsToRead(gave,known,limit=LIMITS.found){
 // short), listed (cycle lists read), complete}. complete only when nothing failed and no limit cut anything short. A
 // read that failed or was cut short keeps the earlier saved total (prev); with none saved, a cut-short total is kept
 // marked partial (a lower bound). names gets the name of each committee found.
-export async function searchPerson(p,{get,groups,known,allCycles,current,prev={},names={},limits=LIMITS}){
+// skipCycles (since Dec. 18, 2026): closed cycles read in full recently, not read again; their totals are carried from prev.
+export async function searchPerson(p,{get,groups,known,allCycles,current,prev={},names={},limits=LIMITS,skipCycles=[]}){
   const entries={},failed=[],capped=[];let listed=0;
   const cycles=cyclesOf(p).length?cyclesOf(p):[current];
+  // A cycle the person's own totals are added from is always read, so the sums never lose a part.
+  const skip=new Set([...skipCycles].filter(c=>!cycles.includes(c)&&c!==current&&allCycles.includes(c)));
   // First, who sent the campaign money in each cycle (null when that list couldn't be read).
   const gave={};
   for(const cycle of allCycles){
+    if(skip.has(cycle))continue;
     try{const r=await readPages(get,recipientURL(p.fecCmte,cycle),limits.recipients);gave[cycle]=givers(r.rows);listed++;
       if(r.capped)capped.push(`the committees that gave in ${cycle}: more than ${limits.recipients*100}, the rest not read`);}
     catch(e){gave[cycle]=null;failed.push(`the committees that gave in ${cycle}: ${e.message}`);}
   }
   // A committee's payments to the campaign are read for a cycle it gave in (every cycle when that list is missing; the
   // groups always in the current cycle, as before).
-  const read=async(conduits,always)=>{
+  const read=async(conduits,always,key)=>{
     const byCycle={},rows=[];let cut=false;
     for(const cycle of allCycles){
+      if(skip.has(cycle)){const was=prev[key]?.byCycle?.[cycle];if(was)byCycle[cycle]=was;continue;}
       const list=gave[cycle],there=!list||conduits.some(c=>list.some(g=>g.committee===c));
       if(!there&&!(always&&cycles.includes(cycle)))continue;
       const got=[];
@@ -128,13 +141,19 @@ export async function searchPerson(p,{get,groups,known,allCycles,current,prev={}
   };
   // A read that failed partway would save a partial total (or none), so the earlier saved total is kept instead.
   const fail=(key,label,e)=>{const was=prev[key];failed.push(`${label}: ${e.message}${was?` (kept the earlier ${dollars(was.routed)})`:' (none saved before)'}`);if(was)entries[key]=was;};
-  for(const g of groups){try{save(g.key,g.org,await read(g.conduits,true));}catch(e){fail(g.key,g.org,e);}}
+  for(const g of groups){try{save(g.key,g.org,await read(g.conduits,true,g.key));}catch(e){fail(g.key,g.org,e);}}
   // Every other committee that might be forwarding gifts to the campaign, from those lists.
   const {found,skipped}=conduitsToRead(gave,known,limits.found);
   for(const [cmte,name] of found){
     const key=`fec:${cmte}`;
-    try{const r=await read([cmte],false);save(key,name||cmte,r);if(entries[key])names[key]=name||cmte;}
+    try{const r=await read([cmte],false,key);save(key,name||cmte,r);if(entries[key])names[key]=name||cmte;}
     catch(e){fail(key,name||cmte,e);}
+  }
+  // A committee found only on a closed cycle's list (not read this time) keeps what those cycles had; this cycle's part is 0.
+  if(skip.size)for(const [key,was] of Object.entries(prev)){
+    if(!key.startsWith('fec:')||entries[key]||skipped.has(key.slice(4)))continue;
+    const byCycle=Object.fromEntries(Object.entries(was.byCycle||{}).filter(([c])=>skip.has(Number(c))));
+    if(Object.keys(byCycle).length)entries[key]={routed:0,n:0,direct:0,byMonth:{},cycles,byCycle,src:was.src};
   }
   if(skipped.size){
     capped.push(`${skipped.size} more committee${skipped.size===1?'':'s'} that may forward gifts, past the ${limits.found} read from each cycle's list: ${[...skipped.values()].slice(0,5).join(', ')}${skipped.size>5?' …':''}`);
@@ -166,7 +185,7 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
   const since=Number(config.historyFrom)||2016,current=Number(config.cycle)||2026,arg=k=>process.argv.includes(k)?process.argv[process.argv.indexOf(k)+1]:null;
   const only=arg('--only')?.split(',')||null,allCycles=[];for(let y=current;y>=since+since%2;y-=2)allCycles.push(y);
   const limits={...LIMITS,found:Math.max(1,Math.floor(Number(arg('--max-found'))||LIMITS.found))};
-  const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+  const allCyclesFlag=process.argv.includes('--all-cycles'),today=new Date(),todayStr=today.toISOString().slice(0,10),sleep=ms=>new Promise(r=>setTimeout(r,ms));
   // Each request is tried up to three times (the FEC turns away bursts and sometimes times out), with a pause between;
   // past the key's hourly limit (HTTP 429), it waits a minute at a time and goes on.
   let requests=0;
@@ -177,15 +196,29 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
   const groups=(data.groupPos||[]).filter(g=>g.conduits?.length),known=new Set(groups.flatMap(g=>g.conduits)),out={};
   // Who was searched completely (every cycle's list of who gave read in full, and every committee's gifts read in full):
   // their Earmarks part isn't marked partial. A run with --only keeps everyone else's as it was.
-  const complete={...(data.bundled?.listed||{})},incomplete=[];
-  let listed=0;
+  const complete={...(data.bundled?.listed||{})},incomplete=[],readOn={...(data.bundled?.read||{})},done=[];
+  let listed=0,skippedReads=0;
+  // Saved after each person (since Dec. 18, 2026), into the file as it is now, so a run the autopilot stops at its time
+  // limit keeps what it read, and nothing another job wrote to research.json meanwhile is lost.
+  const save=async final=>{
+    const now=JSON.parse(await fs.readFile(file,'utf8')),people={...before};
+    for(const id of done){if(out[id])people[id]=out[id];else delete people[id];}
+    if(final)for(const id of Object.keys(people))if(!(id in out)&&!(only&&!only.includes(id)))delete people[id];
+    now.bundled={...(now.bundled||{}),...(final?{asOf:new Date().toISOString().slice(0,10),conduits:Object.fromEntries(groups.map(g=>[g.key,g.conduits])),discovered,cycles:allCycles}:{}),names,listed:{...complete},read:readOn,people};
+    await fs.writeFile(file,JSON.stringify(now,null,2));
+  };
   for(const p of people(data)){
     if(!p.fecCmte)continue;
     if(only&&!only.includes(p.id)){if(before[p.id])out[p.id]=before[p.id];continue;}
-    const r=await searchPerson(p,{get,groups,known,allCycles,current,prev:before[p.id]||{},names,limits});
+    const skipCycles=allCyclesFlag?[]:cyclesToSkip(allCycles,current,readOn[p.id],today);skippedReads+=skipCycles.length;
+    const r=await searchPerson(p,{get,groups,known,allCycles,current,prev:before[p.id]||{},names,limits,skipCycles});
+    // A person searched completely has every closed cycle read as of today, except those carried over.
+    if(r.complete)readOn[p.id]={...(readOn[p.id]||{}),...Object.fromEntries(closedCycles(allCycles,current).filter(c=>!skipCycles.includes(c)).map(c=>[c,todayStr]))};
+    done.push(p.id);
     listed+=r.listed;if(Object.keys(r.entries).length)out[p.id]=r.entries;
     kept.push(...r.failed.map(m=>`${p.id} · ${m}`));cut.push(...r.capped.map(m=>`${p.id} · ${m}`));
     if(r.complete)complete[p.id]=true;else{delete complete[p.id];incomplete.push(p.id);}
+    if(!process.argv.includes('--check'))await save(false);
     const mine=out[p.id];if(mine)console.log(`${p.id}: ${Object.entries(mine).map(([k,v])=>`${names[k]||k} $${Math.round(v.routed).toLocaleString()} this cycle (${Object.keys(v.byCycle||{}).length} cycle${Object.keys(v.byCycle||{}).length===1?'':'s'})`).join(', ')}`);
   }
   // A check against the one total researched by hand (Booker through AIPAC's PAC, from Sludge's reading of the filings).
@@ -199,11 +232,9 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
   // Every group counts as found for everyone only when everyone with a campaign committee was searched completely.
   const discovered=people(data).filter(p=>p.fecCmte).every(p=>complete[p.id]);
   if(!listed)console.log('\nThe FEC\'s totals by recipient couldn\'t be read, so only the 5 groups were read; the Earmarks part stays marked partial.');
-  console.log(`\n${requests.toLocaleString()} FEC requests.`);
+  console.log(`\n${requests.toLocaleString()} FEC requests${skippedReads?` (${skippedReads} closed-cycle read${skippedReads===1?'':'s'} skipped, read in full within the last ${CLOSED_REREAD_DAYS} days; --all-cycles reads them again)`:''}.`);
   if(!process.argv.includes('--check')){
-    data.bundled={asOf:new Date().toISOString().slice(0,10),conduits:Object.fromEntries(groups.map(g=>[g.key,g.conduits])),names,
-      discovered,listed:complete,cycles:allCycles,people:out};
-    await fs.writeFile(file,JSON.stringify(data,null,2));
+    await save(true);
     console.log('\nWrote "bundled" to public/research.json. Now run node scripts/build-funders.mjs, review the changes, and commit.');
   }
 }

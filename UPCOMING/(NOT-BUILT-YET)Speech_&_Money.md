@@ -1,4 +1,4 @@
-# How Public Ledger would connect dark money to speeches
+# How CivicTrace would connect dark money to speeches
 
 **Status:** Upcoming idea. Not built.
 **Last updated:** Dec. 2, 2026

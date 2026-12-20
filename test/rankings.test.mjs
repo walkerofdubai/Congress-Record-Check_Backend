@@ -74,3 +74,11 @@ test('Effectiveness (Shows Up before Nov. 29, 2026) ranks attendance-only grades
   assert.match(html,/ranked on their own/);
   assert.doesNotMatch(rankingsHTML(rows,{key:'word'}),/data-filter="basis"/);
 });
+
+test('the graded count says how it splits between the boxes, so it adds up with "See all (n)"',()=>{
+  const rows=[...Array.from({length:23},(_,i)=>row(`g${i}`,{word:100})),row('low',{word:41.7})];
+  const html=rankingsHTML(rows,{key:'word'});
+  assert.match(html,/24 people graded: 23 at 70% or higher, 1 under\./);assert.match(html,/See all \(23\)/);
+  assert.match(rankingsHTML(rows.slice(0,5),{key:'word'}),/5 people graded\. Ties/,'no split when one box is empty');
+  assert.match(rankingsHTML([row('l',{ideology:-50}),row('c',{ideology:50})],{key:'ideology'}),/2 people graded or placed\. Ties/);
+});

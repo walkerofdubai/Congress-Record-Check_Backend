@@ -2,10 +2,10 @@
  "about": "The state legislature bills this person sponsored or cosponsored, with their votes on them, from Open States and LegiScan as the local refresh collected them, and (with --legiscan, since Dec. 2, 2026) the other bills on the issue questions they voted on (role null), with the votes that decided them. Written by npm run state:export (scripts/export-state-records.mjs); matched to the alignment questions with npm run state:acts.",
  "person": "rutinel",
  "name": "Manny Rutinel",
- "built": "2026-12-03",
+ "built": "2026-12-11",
  "counts": {
-  "bills": 889,
-  "votes": 1864
+  "bills": 914,
+  "votes": 1903
  },
  "bills": [
   {
@@ -3988,6 +3988,82 @@
    "state": "CO",
    "session": "2026 Regular Session",
    "year": "2026",
+   "identifier": "HB 1255",
+   "title": "Social Media Duty to Report & Search Warrants",
+   "role": null,
+   "date": "2026-05-13",
+   "url": "https://leg.colorado.gov/bills/HB26-1255",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2026-05-04",
+     "motion": "House: Third Reading Bill",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2026-05-13",
+     "motion": "House: Senate Amendments Concur",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2026-05-13",
+     "motion": "House: Senate Amendments Repass",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CO-HB1255-2026"
+  },
+  {
+   "state": "CO",
+   "session": "2026 Regular Session",
+   "year": "2026",
+   "identifier": "HB 1418",
+   "title": "Online Add-on Transaction Fee Youth Service Enterprise",
+   "role": null,
+   "date": "2026-05-13",
+   "url": "https://leg.colorado.gov/bills/HB26-1418",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2026-05-07",
+     "motion": "House: Third Reading Amd (l.030)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2026-05-07",
+     "motion": "House: Third Reading Bill",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2026-05-07",
+     "motion": "House: Third Reading Perm",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2026-05-13",
+     "motion": "House: Senate Amendments Concur",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2026-05-13",
+     "motion": "House: Senate Amendments Repass",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CO-HB1418-2026"
+  },
+  {
+   "state": "CO",
+   "session": "2026 Regular Session",
+   "year": "2026",
    "identifier": "HJR1032",
    "title": "Notify Governor of Adjournment",
    "role": "cosponsor",
@@ -4099,6 +4175,26 @@
     }
    ],
    "key": "CO-SB135-2026"
+  },
+  {
+   "state": "CO",
+   "session": "2026 Regular Session",
+   "year": "2026",
+   "identifier": "SB 188",
+   "title": "Residential Treatment for Members in Colorado Department of Human Services Custody",
+   "role": null,
+   "date": "2026-05-12",
+   "url": "https://leg.colorado.gov/bills/SB26-188",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2026-05-12",
+     "motion": "House: Third Reading Bill",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CO-SB188-2026"
   },
   {
    "state": "CO",
@@ -4900,6 +4996,44 @@
    "state": "CO",
    "session": "2026 Regular Session",
    "year": "2026",
+   "identifier": "HB 1312",
+   "title": "Peace Officers Standards & Training Board Changes",
+   "role": null,
+   "date": "2026-05-04",
+   "url": "https://leg.colorado.gov/bills/HB26-1312",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2026-04-21",
+     "motion": "House: Third Reading Bill",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2026-05-04",
+     "motion": "House: Senate Amendments Concur",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2026-05-04",
+     "motion": "House: Senate Amendments Repass",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2026-05-04",
+     "motion": "House: Senate Amendments Repass",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CO-HB1312-2026"
+  },
+  {
+   "state": "CO",
+   "session": "2026 Regular Session",
+   "year": "2026",
    "identifier": "SB105",
    "title": "County Executive Officer Disclosures",
    "role": "cosponsor",
@@ -5072,6 +5206,26 @@
    "state": "CO",
    "session": "2026 Regular Session",
    "year": "2026",
+   "identifier": "HB 1206",
+   "title": "Improved Funding to Support Development",
+   "role": null,
+   "date": "2026-04-28",
+   "url": "https://leg.colorado.gov/bills/HB26-1206",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2026-04-28",
+     "motion": "House: Third Reading Bill",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CO-HB1206-2026"
+  },
+  {
+   "state": "CO",
+   "session": "2026 Regular Session",
+   "year": "2026",
    "identifier": "HB 1409",
    "title": "Marijuana Tax Cash Fund Distributions",
    "role": null,
@@ -5093,6 +5247,32 @@
     }
    ],
    "key": "CO-HB1409-2026"
+  },
+  {
+   "state": "CO",
+   "session": "2026 Regular Session",
+   "year": "2026",
+   "identifier": "HB 1412",
+   "title": "Department of Health Care Policy & Financing Statistical Sampling & Extrapolation",
+   "role": null,
+   "date": "2026-04-28",
+   "url": "https://leg.colorado.gov/bills/HB26-1412",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2026-04-11",
+     "motion": "House: Third Reading Bill",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2026-04-28",
+     "motion": "House: Conference Committee Report Repass",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CO-HB1412-2026"
   },
   {
    "state": "CO",
@@ -6864,6 +7044,26 @@
     }
    ],
    "key": "CO-SJR015-2026"
+  },
+  {
+   "state": "CO",
+   "session": "2026 Regular Session",
+   "year": "2026",
+   "identifier": "HB 1191",
+   "title": "Examination of School District Records",
+   "role": null,
+   "date": "2026-03-11",
+   "url": "https://leg.colorado.gov/bills/HB26-1191",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2026-03-11",
+     "motion": "House: Third Reading Bill",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CO-HB1191-2026"
   },
   {
    "state": "CO",
@@ -11386,6 +11586,38 @@
    "state": "CO",
    "session": "2025 Regular Session",
    "year": "2025",
+   "identifier": "HB 1094",
+   "title": "Pharmacy Benefit Manager Practices",
+   "role": null,
+   "date": "2025-05-07",
+   "url": "https://leg.colorado.gov/bills/hb25-1094",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-03-17",
+     "motion": "House: Third Reading Bill",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2025-05-07",
+     "motion": "House: Senate Amendments Concur",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2025-05-07",
+     "motion": "House: Senate Amendments Repass",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CO-HB1094-2025"
+  },
+  {
+   "state": "CO",
+   "session": "2025 Regular Session",
+   "year": "2025",
    "identifier": "HB 1209",
    "title": "Marijuana Regulation Streamline",
    "role": null,
@@ -11407,6 +11639,38 @@
     }
    ],
    "key": "CO-HB1209-2025"
+  },
+  {
+   "state": "CO",
+   "session": "2025 Regular Session",
+   "year": "2025",
+   "identifier": "HB 1267",
+   "title": "Support for Statewide Energy Strategies",
+   "role": null,
+   "date": "2025-05-07",
+   "url": "https://leg.colorado.gov/bills/hb25-1267",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-04-21",
+     "motion": "House: Third Reading Bill",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2025-05-07",
+     "motion": "House: Senate Amendments Concur",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2025-05-07",
+     "motion": "House: Senate Amendments Repass",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CO-HB1267-2025"
   },
   {
    "state": "CO",
@@ -11484,50 +11748,6 @@
    "state": "CO",
    "session": "2025 Regular Session",
    "year": "2025",
-   "identifier": "HB 1312",
-   "title": "Legal Protections for Transgender Individuals",
-   "role": null,
-   "date": "2025-05-06",
-   "url": "https://leg.colorado.gov/bills/hb25-1312",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2025-04-06",
-     "motion": "House: Third Reading Bill",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2025-04-06",
-     "motion": "House: Third Reading Bill",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2025-04-06",
-     "motion": "House: Third Reading Prev ?",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2025-05-06",
-     "motion": "House: Senate Amendments Concur",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2025-05-06",
-     "motion": "House: Senate Amendments Repass",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "CO-HB1312-2025"
-  },
-  {
-   "state": "CO",
-   "session": "2025 Regular Session",
-   "year": "2025",
    "identifier": "HJR1026",
    "title": "Designate Representative Hugh McKean Memorial Highway",
    "role": "cosponsor",
@@ -11588,6 +11808,26 @@
    "state": "CO",
    "session": "2025 Regular Session",
    "year": "2025",
+   "identifier": "SB 71",
+   "title": "Prohibit Restrictions on 340B Drugs",
+   "role": null,
+   "date": "2025-05-06",
+   "url": "https://leg.colorado.gov/bills/sb25-071",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-06",
+     "motion": "House: Third Reading Bill",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CO-SB71-2025"
+  },
+  {
+   "state": "CO",
+   "session": "2025 Regular Session",
+   "year": "2025",
    "identifier": "SB125",
    "title": "Rule Review Bill",
    "role": "cosponsor",
@@ -11643,6 +11883,46 @@
     }
    ],
    "key": "CO-SB191-2025"
+  },
+  {
+   "state": "CO",
+   "session": "2025 Regular Session",
+   "year": "2025",
+   "identifier": "SB 320",
+   "title": "Commercial Motor Vehicle Transportation",
+   "role": null,
+   "date": "2025-05-05",
+   "url": "https://leg.colorado.gov/bills/sb25-320",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-05",
+     "motion": "House: Third Reading Bill",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CO-SB320-2025"
+  },
+  {
+   "state": "CO",
+   "session": "2025 Regular Session",
+   "year": "2025",
+   "identifier": "SB 295",
+   "title": "Transfer Proposition KK Money ARPA Cash Fund",
+   "role": null,
+   "date": "2025-05-03",
+   "url": "https://leg.colorado.gov/bills/sb25-295",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-03",
+     "motion": "House: Third Reading Bill",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CO-SB295-2025"
   },
   {
    "state": "CO",
@@ -11848,6 +12128,26 @@
    "state": "CO",
    "session": "2025 Regular Session",
    "year": "2025",
+   "identifier": "SB 307",
+   "title": "Decarbonization Tax Credits Administration Cash Fund",
+   "role": null,
+   "date": "2025-05-01",
+   "url": "https://leg.colorado.gov/bills/sb25-307",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-05-01",
+     "motion": "House: Third Reading Bill",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CO-SB307-2025"
+  },
+  {
+   "state": "CO",
+   "session": "2025 Regular Session",
+   "year": "2025",
    "identifier": "SB178",
    "title": "Colorado K-5 Social & Emotional Health Pilot Program",
    "role": "cosponsor",
@@ -11948,6 +12248,26 @@
    "state": "CO",
    "session": "2025 Regular Session",
    "year": "2025",
+   "identifier": "HB 1326",
+   "title": "Updating Safety Net Provider Terminology",
+   "role": null,
+   "date": "2025-04-28",
+   "url": "https://leg.colorado.gov/bills/hb25-1326",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-04-28",
+     "motion": "House: Third Reading Bill",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CO-HB1326-2025"
+  },
+  {
+   "state": "CO",
+   "session": "2025 Regular Session",
+   "year": "2025",
    "identifier": "SB223",
    "title": "Mill Levy Equalization & Institute Charter Schools",
    "role": "cosponsor",
@@ -11963,6 +12283,26 @@
     }
    ],
    "key": "CO-SB223-2025"
+  },
+  {
+   "state": "CO",
+   "session": "2025 Regular Session",
+   "year": "2025",
+   "identifier": "SB 147",
+   "title": "Modify Board Management Public Employees' Retirement Association",
+   "role": null,
+   "date": "2025-04-25",
+   "url": "https://leg.colorado.gov/bills/sb25-147",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2025-04-25",
+     "motion": "House: Third Reading Bill",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CO-SB147-2025"
   },
   {
    "state": "CO",
@@ -20216,6 +20556,46 @@
    "state": "CO",
    "session": "2024 Regular Session",
    "year": "2024",
+   "identifier": "SB 16",
+   "title": "Tax Credits for Contributions via Intermediaries",
+   "role": null,
+   "date": "2024-05-07",
+   "url": "https://leg.colorado.gov/bills/sb24-016",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2024-05-07",
+     "motion": "House: Third Reading Bill",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CO-SB16-2024"
+  },
+  {
+   "state": "CO",
+   "session": "2024 Regular Session",
+   "year": "2024",
+   "identifier": "SB 207",
+   "title": "Access to Distributed Generation",
+   "role": null,
+   "date": "2024-05-07",
+   "url": "https://leg.colorado.gov/bills/sb24-207",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2024-05-07",
+     "motion": "House: Third Reading Bill",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CO-SB207-2024"
+  },
+  {
+   "state": "CO",
+   "session": "2024 Regular Session",
+   "year": "2024",
    "identifier": "SB 76",
    "title": "Streamline Marijuana Regulation",
    "role": null,
@@ -20312,6 +20692,26 @@
    "state": "CO",
    "session": "2024 Regular Session",
    "year": "2024",
+   "identifier": "SB 209",
+   "title": "Pharmacy Practice Act",
+   "role": null,
+   "date": "2024-05-05",
+   "url": "https://leg.colorado.gov/bills/sb24-209",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2024-05-05",
+     "motion": "House: Third Reading Bill",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CO-SB209-2024"
+  },
+  {
+   "state": "CO",
+   "session": "2024 Regular Session",
+   "year": "2024",
    "identifier": "SB 224",
    "title": "Mitigate Future State Technology Debt",
    "role": null,
@@ -20327,6 +20727,38 @@
     }
    ],
    "key": "CO-SB224-2024"
+  },
+  {
+   "state": "CO",
+   "session": "2024 Regular Session",
+   "year": "2024",
+   "identifier": "HB 1371",
+   "title": "More Uniform Local Massage Facilities Regulation",
+   "role": null,
+   "date": "2024-05-04",
+   "url": "https://leg.colorado.gov/bills/hb24-1371",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2024-04-25",
+     "motion": "House: Third Reading Bill",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2024-05-04",
+     "motion": "House: Senate Amendments Concur",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2024-05-04",
+     "motion": "House: Senate Amendments Repass",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CO-HB1371-2024"
   },
   {
    "state": "CO",
@@ -21106,6 +21538,26 @@
     }
    ],
    "key": "CO-HB1430-2024"
+  },
+  {
+   "state": "CO",
+   "session": "2024 Regular Session",
+   "year": "2024",
+   "identifier": "HB 1365",
+   "title": "Opportunity Now Grants & Tax Credit",
+   "role": null,
+   "date": "2024-04-26",
+   "url": "https://leg.colorado.gov/bills/hb24-1365",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2024-04-26",
+     "motion": "House: Third Reading Bill",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CO-HB1365-2024"
   },
   {
    "state": "CO",
@@ -21984,6 +22436,26 @@
    "state": "CO",
    "session": "2024 Regular Session",
    "year": "2024",
+   "identifier": "HB 1111",
+   "title": "Adopt Cosmetology Licensure Compact",
+   "role": null,
+   "date": "2024-04-08",
+   "url": "https://leg.colorado.gov/bills/hb24-1111",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2024-04-08",
+     "motion": "House: Third Reading Bill",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CO-HB1111-2024"
+  },
+  {
+   "state": "CO",
+   "session": "2024 Regular Session",
+   "year": "2024",
    "identifier": "SB 176",
    "title": "Update Medicaid Member Terminology",
    "role": null,
@@ -22210,6 +22682,46 @@
    "state": "CO",
    "session": "2024 Regular Session",
    "year": "2024",
+   "identifier": "HB 1394",
+   "title": "Mill Levy Equalization",
+   "role": null,
+   "date": "2024-04-01",
+   "url": "https://leg.colorado.gov/bills/hb24-1394",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2024-04-01",
+     "motion": "House: Third Reading Bill",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CO-HB1394-2024"
+  },
+  {
+   "state": "CO",
+   "session": "2024 Regular Session",
+   "year": "2024",
+   "identifier": "HB 1395",
+   "title": "Public School Capital Construction Assistance Fund Transfer Date",
+   "role": null,
+   "date": "2024-04-01",
+   "url": "https://leg.colorado.gov/bills/hb24-1395",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2024-04-01",
+     "motion": "House: Third Reading Bill",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CO-HB1395-2024"
+  },
+  {
+   "state": "CO",
+   "session": "2024 Regular Session",
+   "year": "2024",
    "identifier": "HB 1405",
    "title": "Higher Education Special Education Services Funding Medicaid Match",
    "role": null,
@@ -22225,6 +22737,58 @@
     }
    ],
    "key": "CO-HB1405-2024"
+  },
+  {
+   "state": "CO",
+   "session": "2024 Regular Session",
+   "year": "2024",
+   "identifier": "HB 1419",
+   "title": "Transfer to Stationary Sources Control Fund",
+   "role": null,
+   "date": "2024-04-01",
+   "url": "https://leg.colorado.gov/bills/hb24-1419",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2024-04-01",
+     "motion": "House: Third Reading Bill",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CO-HB1419-2024"
+  },
+  {
+   "state": "CO",
+   "session": "2024 Regular Session",
+   "year": "2024",
+   "identifier": "HB 1056",
+   "title": "Issuance of Treasurer's Deeds",
+   "role": null,
+   "date": "2024-03-28",
+   "url": "https://leg.colorado.gov/bills/hb24-1056",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2024-02-28",
+     "motion": "House: Third Reading Bill",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2024-03-28",
+     "motion": "House: Senate Amendments Concur",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2024-03-28",
+     "motion": "House: Senate Amendments Repass",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CO-HB1056-2024"
   },
   {
    "state": "CO",
@@ -22257,6 +22821,26 @@
     }
    ],
    "key": "CO-HJR1020-2024"
+  },
+  {
+   "state": "CO",
+   "session": "2024 Regular Session",
+   "year": "2024",
+   "identifier": "SB 56",
+   "title": "Out-of-State Snowmobile Permit & Search Rescue Fee",
+   "role": null,
+   "date": "2024-03-25",
+   "url": "https://leg.colorado.gov/bills/sb24-056",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2024-03-25",
+     "motion": "House: Third Reading Bill",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CO-SB56-2024"
   },
   {
    "state": "CO",

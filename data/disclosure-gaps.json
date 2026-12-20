@@ -1,0 +1,471 @@
+{
+ "about": "Sitting members with no financial disclosure read yet, and why (scripts/disclosure-gaps.mjs). Nothing here changes a score.",
+ "built": "2026-12-18",
+ "counts": {
+  "scanned": 25,
+  "senate": 8,
+  "readable": 11
+ },
+ "people": [
+  {
+   "id": "gonzalez",
+   "name": "Vicente Gonzalez",
+   "chamber": "H",
+   "state": "TX",
+   "why": "scanned",
+   "note": "Filed as a scanned image with no text; it has to be read from the page images",
+   "doc": "9116230",
+   "year": 2025,
+   "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/9116230.pdf"
+  },
+  {
+   "id": "blumenthal",
+   "name": "Richard Blumenthal",
+   "chamber": "S",
+   "state": "CT",
+   "why": "senate",
+   "note": "Senate eFD is read in batches of 30 pages a day; this is the backlog"
+  },
+  {
+   "id": "bluntrochester",
+   "name": "Lisa Blunt Rochester",
+   "chamber": "S",
+   "state": "DE",
+   "why": "senate",
+   "note": "Senate eFD is read in batches of 30 pages a day; this is the backlog"
+  },
+  {
+   "id": "durbin",
+   "name": "Richard J. Durbin",
+   "chamber": "S",
+   "state": "IL",
+   "why": "senate",
+   "note": "Senate eFD is read in batches of 30 pages a day; this is the backlog"
+  },
+  {
+   "id": "vanhollen",
+   "name": "Chris Van Hollen",
+   "chamber": "S",
+   "state": "MD",
+   "why": "senate",
+   "note": "Senate eFD is read in batches of 30 pages a day; this is the backlog"
+  },
+  {
+   "id": "king",
+   "name": "Angus S. King, Jr.",
+   "chamber": "S",
+   "state": "ME",
+   "why": "senate",
+   "note": "Senate eFD is read in batches of 30 pages a day; this is the backlog"
+  },
+  {
+   "id": "cortezmasto",
+   "name": "Catherine Cortez Masto",
+   "chamber": "S",
+   "state": "NV",
+   "why": "senate",
+   "note": "Senate eFD is read in batches of 30 pages a day; this is the backlog"
+  },
+  {
+   "id": "hagerty",
+   "name": "Bill Hagerty",
+   "chamber": "S",
+   "state": "TN",
+   "why": "senate",
+   "note": "Senate eFD is read in batches of 30 pages a day; this is the backlog"
+  },
+  {
+   "id": "justice",
+   "name": "James C. Justice",
+   "chamber": "S",
+   "state": "WV",
+   "why": "senate",
+   "note": "Senate eFD is read in batches of 30 pages a day; this is the backlog"
+  },
+  {
+   "id": "mrogers",
+   "name": "Mike Rogers",
+   "chamber": "H",
+   "state": "AL",
+   "why": "scanned",
+   "note": "Filed as a scanned image with no text; it has to be read from the page images",
+   "doc": "9116167",
+   "year": 2025,
+   "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/9116167.pdf"
+  },
+  {
+   "id": "hill",
+   "name": "J. French Hill",
+   "chamber": "H",
+   "state": "AR",
+   "why": "readable",
+   "note": "The report has text; the refresh should read it",
+   "doc": "10076109",
+   "year": 2025,
+   "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076109.pdf"
+  },
+  {
+   "id": "gosar",
+   "name": "Paul A. Gosar",
+   "chamber": "H",
+   "state": "AZ",
+   "why": "scanned",
+   "note": "Filed as a scanned image with no text; it has to be read from the page images",
+   "doc": "9116160",
+   "year": 2025,
+   "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/9116160.pdf"
+  },
+  {
+   "id": "matsui",
+   "name": "Doris O. Matsui",
+   "chamber": "H",
+   "state": "CA",
+   "why": "scanned",
+   "note": "Filed as a scanned image with no text; it has to be read from the page images",
+   "doc": "9116163",
+   "year": 2025,
+   "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/9116163.pdf"
+  },
+  {
+   "id": "wahab",
+   "name": "Aisha Wahab",
+   "chamber": "H",
+   "state": "CA",
+   "why": "scanned",
+   "note": "Filed as a scanned image with no text; it has to be read from the page images",
+   "doc": "9115881",
+   "year": 2026,
+   "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2026/9115881.pdf"
+  },
+  {
+   "id": "khanna",
+   "name": "Ro Khanna",
+   "chamber": "H",
+   "state": "CA",
+   "why": "scanned",
+   "note": "Filed as a scanned image with no text; it has to be read from the page images",
+   "doc": "9116272",
+   "year": 2025,
+   "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/9116272.pdf"
+  },
+  {
+   "id": "whitesides",
+   "name": "George Whitesides",
+   "chamber": "H",
+   "state": "CA",
+   "why": "scanned",
+   "note": "Filed as a scanned image with no text; it has to be read from the page images",
+   "doc": "9116304",
+   "year": 2025,
+   "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/9116304.pdf"
+  },
+  {
+   "id": "sherman",
+   "name": "Brad Sherman",
+   "chamber": "H",
+   "state": "CA",
+   "why": "scanned",
+   "note": "Filed as a scanned image with no text; it has to be read from the page images",
+   "doc": "9116209",
+   "year": 2025,
+   "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/9116209.pdf"
+  },
+  {
+   "id": "correa",
+   "name": "J. Luis Correa",
+   "chamber": "H",
+   "state": "CA",
+   "why": "readable",
+   "note": "The report has text; the refresh should read it",
+   "doc": "10077252",
+   "year": 2025,
+   "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077252.pdf"
+  },
+  {
+   "id": "bilirakis",
+   "name": "Gus M. Bilirakis",
+   "chamber": "H",
+   "state": "FL",
+   "why": "scanned",
+   "note": "Filed as a scanned image with no text; it has to be read from the page images",
+   "doc": "9116162",
+   "year": 2025,
+   "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/9116162.pdf"
+  },
+  {
+   "id": "steube",
+   "name": "W. Gregory Steube",
+   "chamber": "H",
+   "state": "FL",
+   "why": "readable",
+   "note": "The report has text; the refresh should read it",
+   "doc": "10075309",
+   "year": 2025,
+   "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075309.pdf"
+  },
+  {
+   "id": "mcbath",
+   "name": "Lucy McBath",
+   "chamber": "H",
+   "state": "GA",
+   "why": "readable",
+   "note": "The report has text; the refresh should read it",
+   "doc": "10074842",
+   "year": 2025,
+   "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10074842.pdf"
+  },
+  {
+   "id": "feenstra",
+   "name": "Randy Feenstra",
+   "chamber": "H",
+   "state": "IA",
+   "why": "readable",
+   "note": "The report has text; the refresh should read it",
+   "doc": "10076528",
+   "year": 2025,
+   "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076528.pdf"
+  },
+  {
+   "id": "quigley",
+   "name": "Mike Quigley",
+   "chamber": "H",
+   "state": "IL",
+   "why": "scanned",
+   "note": "Filed as a scanned image with no text; it has to be read from the page images",
+   "doc": "9116166",
+   "year": 2025,
+   "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/9116166.pdf"
+  },
+  {
+   "id": "guthrie",
+   "name": "Brett Guthrie",
+   "chamber": "H",
+   "state": "KY",
+   "why": "scanned",
+   "note": "Filed as a scanned image with no text; it has to be read from the page images",
+   "doc": "9116161",
+   "year": 2025,
+   "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/9116161.pdf"
+  },
+  {
+   "id": "hrogers",
+   "name": "Harold Rogers",
+   "chamber": "H",
+   "state": "KY",
+   "why": "scanned",
+   "note": "Filed as a scanned image with no text; it has to be read from the page images",
+   "doc": "9116232",
+   "year": 2025,
+   "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/9116232.pdf"
+  },
+  {
+   "id": "tcarter",
+   "name": "Troy A. Carter",
+   "chamber": "H",
+   "state": "LA",
+   "why": "scanned",
+   "note": "Filed as a scanned image with no text; it has to be read from the page images",
+   "doc": "9116155",
+   "year": 2025,
+   "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/9116155.pdf"
+  },
+  {
+   "id": "craig",
+   "name": "Angie Craig",
+   "chamber": "H",
+   "state": "MN",
+   "why": "scanned",
+   "note": "Filed as a scanned image with no text; it has to be read from the page images",
+   "doc": "9116157",
+   "year": 2025,
+   "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/9116157.pdf"
+  },
+  {
+   "id": "emmer",
+   "name": "Tom Emmer",
+   "chamber": "H",
+   "state": "MN",
+   "why": "scanned",
+   "note": "Filed as a scanned image with no text; it has to be read from the page images",
+   "doc": "9116158",
+   "year": 2025,
+   "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/9116158.pdf"
+  },
+  {
+   "id": "guest",
+   "name": "Michael Guest",
+   "chamber": "H",
+   "state": "MS",
+   "why": "scanned",
+   "note": "Filed as a scanned image with no text; it has to be read from the page images",
+   "doc": "9116295",
+   "year": 2025,
+   "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/9116295.pdf"
+  },
+  {
+   "id": "pou",
+   "name": "Nellie Pou",
+   "chamber": "H",
+   "state": "NJ",
+   "why": "readable",
+   "note": "The report has text; the refresh should read it",
+   "doc": "10077198",
+   "year": 2025,
+   "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077198.pdf"
+  },
+  {
+   "id": "titus",
+   "name": "Dina Titus",
+   "chamber": "H",
+   "state": "NV",
+   "why": "scanned",
+   "note": "Filed as a scanned image with no text; it has to be read from the page images",
+   "doc": "9116309",
+   "year": 2025,
+   "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/9116309.pdf"
+  },
+  {
+   "id": "nadler",
+   "name": "Jerrold Nadler",
+   "chamber": "H",
+   "state": "NY",
+   "why": "scanned",
+   "note": "Filed as a scanned image with no text; it has to be read from the page images",
+   "doc": "9116165",
+   "year": 2025,
+   "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/9116165.pdf"
+  },
+  {
+   "id": "stefanik",
+   "name": "Elise M. Stefanik",
+   "chamber": "H",
+   "state": "NY",
+   "why": "scanned",
+   "note": "Filed as a scanned image with no text; it has to be read from the page images",
+   "doc": "9116231",
+   "year": 2025,
+   "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/9116231.pdf"
+  },
+  {
+   "id": "harshbarger",
+   "name": "Diana Harshbarger",
+   "chamber": "H",
+   "state": "TN",
+   "why": "scanned",
+   "note": "Filed as a scanned image with no text; it has to be read from the page images",
+   "doc": "9116296",
+   "year": 2025,
+   "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/9116296.pdf"
+  },
+  {
+   "id": "fleischmann",
+   "name": "Charles J. \"Chuck\" Fleischmann",
+   "chamber": "H",
+   "state": "TN",
+   "why": "scanned",
+   "note": "Filed as a scanned image with no text; it has to be read from the page images",
+   "doc": "9116159",
+   "year": 2025,
+   "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/9116159.pdf"
+  },
+  {
+   "id": "self",
+   "name": "Keith Self",
+   "chamber": "H",
+   "state": "TX",
+   "why": "scanned",
+   "note": "Filed as a scanned image with no text; it has to be read from the page images",
+   "doc": "9116196",
+   "year": 2025,
+   "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/9116196.pdf"
+  },
+  {
+   "id": "ellzey",
+   "name": "Jake Ellzey",
+   "chamber": "H",
+   "state": "TX",
+   "why": "readable",
+   "note": "The report has text; the refresh should read it",
+   "doc": "10075218",
+   "year": 2025,
+   "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075218.pdf"
+  },
+  {
+   "id": "fletcher",
+   "name": "Lizzie Fletcher",
+   "chamber": "H",
+   "state": "TX",
+   "why": "readable",
+   "note": "The report has text; the refresh should read it",
+   "doc": "10076222",
+   "year": 2025,
+   "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076222.pdf"
+  },
+  {
+   "id": "mccaul",
+   "name": "Michael T. McCaul",
+   "chamber": "H",
+   "state": "TX",
+   "why": "scanned",
+   "note": "Filed as a scanned image with no text; it has to be read from the page images",
+   "doc": "9116377",
+   "year": 2025,
+   "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/9116377.pdf"
+  },
+  {
+   "id": "castro",
+   "name": "Joaquin Castro",
+   "chamber": "H",
+   "state": "TX",
+   "why": "scanned",
+   "note": "Filed as a scanned image with no text; it has to be read from the page images",
+   "doc": "9116275",
+   "year": 2025,
+   "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/9116275.pdf"
+  },
+  {
+   "id": "vindman",
+   "name": "Eugene Simon Vindman",
+   "chamber": "H",
+   "state": "VA",
+   "why": "readable",
+   "note": "The report has text; the refresh should read it",
+   "doc": "10074947",
+   "year": 2025,
+   "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10074947.pdf"
+  },
+  {
+   "id": "griffith",
+   "name": "H. Morgan Griffith",
+   "chamber": "H",
+   "state": "VA",
+   "why": "readable",
+   "note": "The report has text; the refresh should read it",
+   "doc": "10078018",
+   "year": 2025,
+   "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10078018.pdf"
+  },
+  {
+   "id": "balint",
+   "name": "Becca Balint",
+   "chamber": "H",
+   "state": "VT",
+   "why": "readable",
+   "note": "The report has text; the refresh should read it",
+   "doc": "10075825",
+   "year": 2025,
+   "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075825.pdf"
+  },
+  {
+   "id": "gmoore",
+   "name": "Gwen Moore",
+   "chamber": "H",
+   "state": "WI",
+   "why": "scanned",
+   "note": "Filed as a scanned image with no text; it has to be read from the page images",
+   "doc": "9116164",
+   "year": 2025,
+   "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/9116164.pdf"
+  }
+ ]
+}

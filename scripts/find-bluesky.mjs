@@ -2,6 +2,9 @@
 // official list of politicians' accounts, so this runs on your computer (Bluesky's public API needs no key).
 //   npm run social:bluesky              print what it finds, without changing anything
 //   npm run social:bluesky -- --write   also save the confirmed accounts to data/config.json
+//   npm run social:bluesky -- --write --linked-only   save only accounts linked from their own website (since Dec. 10, 2026,
+//                                       how autopilot runs it each quarter: a verified badge with a matching name can be a
+//                                       namesake, so those are listed for a person to look at, never saved on their own)
 // An account counts as confirmed when:
 //   1. it is linked from the person's official website or campaign website, or
 //   2. it carries Bluesky's verified badge and its display name is the person's name.
@@ -53,16 +56,18 @@ async function check(p){
 
 if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
   const write=process.argv.includes('--write');
+  const linkedOnly=process.argv.includes('--linked-only');let held=0;
   const path=new URL('../data/config.json',import.meta.url),config=JSON.parse(fs.readFileSync(path,'utf8'));
   let added=0;
   for(const p of config.people.filter(p=>p.ids)){
     const {found,domains}=await check(p).catch(e=>({found:new Map(),error:e.message,domains:[]}));
     p.social=p.social||{};const before=new Set(p.social.bluesky||[]);
-    const save=[...found].filter(([h])=>!domains.includes(h)).map(([h])=>h);
+    const save=[...found].filter(([h,why])=>!domains.includes(h)&&(!linkedOnly||why.startsWith('Linked from'))).map(([h])=>h);
+    if(linkedOnly)for(const [h,why] of found)if(!domains.includes(h)&&!why.startsWith('Linked from')&&!before.has(h)){held++;console.log(`  not saved, needs a look: @${h} (${why})`);}
     console.log(`${p.name}: ${found.size?[...found].map(([h,why])=>`@${h} (${why})`).join('; '):'no confirmed account'}`);
     if(write){for(const h of save)if(!before.has(h)){before.add(h);added++;}p.social.bluesky=[...before];}
     await pause(300);
   }
-  if(write){fs.writeFileSync(path,JSON.stringify(config,null,2));console.log(`\nSaved ${added} new account${added===1?'':'s'} to data/config.json. Restart the local server to pick them up.`);}
+  if(write){fs.writeFileSync(path,JSON.stringify(config,null,2));console.log(`\nSaved ${added} new account${added===1?'':'s'} to data/config.json. Restart the local server to pick them up.`);if(held)console.log(`${held} account${held===1?'':'s'} with only a verified badge and a matching name not saved (listed above).`);}
   else console.log('\nNothing was changed. Run with --write to save the confirmed accounts.');
 }

@@ -1,0 +1,5732 @@
+{
+ "about": "The state legislature bills this person sponsored or cosponsored, with their votes on them, from Open States and LegiScan as the local refresh collected them, and (with --legiscan, since Dec. 2, 2026) the other bills on the issue questions they voted on (role null), with the votes that decided them. Written by npm run state:export (scripts/export-state-records.mjs); matched to the alignment questions with npm run state:acts.",
+ "person": "bentz",
+ "name": "Cliff Bentz",
+ "built": "2026-12-17",
+ "counts": {
+  "bills": 382,
+  "votes": 112
+ },
+ "bills": [
+  {
+   "state": "OR",
+   "session": "2019 Legislative Measures",
+   "year": "2019",
+   "identifier": "HB2320",
+   "title": "Relating to lottery revenues; prescribing an effective date.",
+   "role": "cosponsor",
+   "date": "2019-06-30",
+   "url": "https://legiscan.com/OR/bill/HB2320/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB2320-2019"
+  },
+  {
+   "state": "OR",
+   "session": "2019 Legislative Measures",
+   "year": "2019",
+   "identifier": "HB2328",
+   "title": "Relating to unauthorized use of a vehicle.",
+   "role": "cosponsor",
+   "date": "2019-07-23",
+   "url": "https://legiscan.com/OR/bill/HB2328/2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-06-19",
+     "motion": "Senate Third Reading",
+     "option": "absent",
+     "result": "pass"
+    }
+   ],
+   "key": "OR-HB2328-2019"
+  },
+  {
+   "state": "OR",
+   "session": "2019 Legislative Measures",
+   "year": "2019",
+   "identifier": "HB2329",
+   "title": "Relating to energy facilities.",
+   "role": "sponsor",
+   "date": "2019-08-14",
+   "url": "https://legiscan.com/OR/bill/HB2329/2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-06-29",
+     "motion": "Senate Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "OR-HB2329-2019"
+  },
+  {
+   "state": "OR",
+   "session": "2019 Legislative Measures",
+   "year": "2019",
+   "identifier": "HB2529",
+   "title": "Relating to rare diseases; declaring an emergency.",
+   "role": "cosponsor",
+   "date": "2019-06-30",
+   "url": "https://legiscan.com/OR/bill/HB2529/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB2529-2019"
+  },
+  {
+   "state": "OR",
+   "session": "2019 Legislative Measures",
+   "year": "2019",
+   "identifier": "HB2570",
+   "title": "Relating to court appointed special advocates.",
+   "role": "cosponsor",
+   "date": "2019-06-30",
+   "url": "https://legiscan.com/OR/bill/HB2570/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB2570-2019"
+  },
+  {
+   "state": "OR",
+   "session": "2019 Legislative Measures",
+   "year": "2019",
+   "identifier": "HB2625",
+   "title": "Relating to missing Native American women; and declaring an emergency.",
+   "role": "cosponsor",
+   "date": "2019-05-17",
+   "url": "https://legiscan.com/OR/bill/HB2625/2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-04-30",
+     "motion": "Senate Committee Do pass the A-Eng bill",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-05-06",
+     "motion": "Senate Third Reading",
+     "option": "absent",
+     "result": "pass"
+    }
+   ],
+   "key": "OR-HB2625-2019"
+  },
+  {
+   "state": "OR",
+   "session": "2019 Legislative Measures",
+   "year": "2019",
+   "identifier": "HB2699",
+   "title": "Relating to property tax incentive benefits for brownfields; and prescribing an effective date.",
+   "role": "sponsor",
+   "date": "2019-07-02",
+   "url": "https://legiscan.com/OR/bill/HB2699/2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-06-06",
+     "motion": "Senate Committee Do pass the A-Eng bill",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-06-17",
+     "motion": "Senate Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "OR-HB2699-2019"
+  },
+  {
+   "state": "OR",
+   "session": "2019 Legislative Measures",
+   "year": "2019",
+   "identifier": "HB2837",
+   "title": "Relating to program providing financial assistance to recipients who receive supplemental nutrition assistance; declaring an emergency.",
+   "role": "cosponsor",
+   "date": "2019-06-30",
+   "url": "https://legiscan.com/OR/bill/HB2837/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB2837-2019"
+  },
+  {
+   "state": "OR",
+   "session": "2019 Legislative Measures",
+   "year": "2019",
+   "identifier": "HB3093",
+   "title": "Relating to the cost of prescription drugs.",
+   "role": "cosponsor",
+   "date": "2019-06-30",
+   "url": "https://legiscan.com/OR/bill/HB3093/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3093-2019"
+  },
+  {
+   "state": "OR",
+   "session": "2019 Legislative Measures",
+   "year": "2019",
+   "identifier": "HB3115",
+   "title": "Relating to resident status of foreign exchange students residing in dormitories.",
+   "role": "cosponsor",
+   "date": "2019-06-30",
+   "url": "https://legiscan.com/OR/bill/HB3115/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3115-2019"
+  },
+  {
+   "state": "OR",
+   "session": "2019 Legislative Measures",
+   "year": "2019",
+   "identifier": "HB3132",
+   "title": "Relating to voluntary stream restoration; declaring an emergency.",
+   "role": "cosponsor",
+   "date": "2019-06-30",
+   "url": "https://legiscan.com/OR/bill/HB3132/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3132-2019"
+  },
+  {
+   "state": "OR",
+   "session": "2019 Legislative Measures",
+   "year": "2019",
+   "identifier": "HB3163",
+   "title": "Relating to services for veterans.",
+   "role": "cosponsor",
+   "date": "2019-06-30",
+   "url": "https://legiscan.com/OR/bill/HB3163/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3163-2019"
+  },
+  {
+   "state": "OR",
+   "session": "2019 Legislative Measures",
+   "year": "2019",
+   "identifier": "HB3274",
+   "title": "Relating to renewable energy.",
+   "role": "sponsor",
+   "date": "2019-06-30",
+   "url": "https://legiscan.com/OR/bill/HB3274/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3274-2019"
+  },
+  {
+   "state": "OR",
+   "session": "2019 Legislative Measures",
+   "year": "2019",
+   "identifier": "HB3445",
+   "title": "Relating to the exemption of certain receipts from the corporate activity tax; prescribing an effective date.",
+   "role": "cosponsor",
+   "date": "2019-06-30",
+   "url": "https://legiscan.com/OR/bill/HB3445/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3445-2019"
+  },
+  {
+   "state": "OR",
+   "session": "2019 Legislative Measures",
+   "year": "2019",
+   "identifier": "HCR22",
+   "title": "Resolving that Legislative Assembly shall appropriate from General Fund to Department of Veterans' Affairs amount that is no less than amount appropriated in biennium beginning July 1, 2015, as adjusted.",
+   "role": "cosponsor",
+   "date": "2019-06-30",
+   "url": "https://legiscan.com/OR/bill/HCR22/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HCR22-2019"
+  },
+  {
+   "state": "OR",
+   "session": "2019 Legislative Measures",
+   "year": "2019",
+   "identifier": "SB1042",
+   "title": "Relating to abortion.",
+   "role": "cosponsor",
+   "date": "2019-06-30",
+   "url": "https://legiscan.com/OR/bill/SB1042/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-SB1042-2019"
+  },
+  {
+   "state": "OR",
+   "session": "2019 Legislative Measures",
+   "year": "2019",
+   "identifier": "SB2",
+   "title": "Relating to employment opportunities in eastern Oregon.",
+   "role": "sponsor",
+   "date": "2019-06-10",
+   "url": "https://legiscan.com/OR/bill/SB2/2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-02-12",
+     "motion": "Senate Committee Do pass with amendments. (Printed A-Eng.)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-02-21",
+     "motion": "Senate Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "OR-SB2-2019"
+  },
+  {
+   "state": "OR",
+   "session": "2019 Legislative Measures",
+   "year": "2019",
+   "identifier": "SB241",
+   "title": "Relating to tax credits for crop donation; prescribing an effective date.",
+   "role": "cosponsor",
+   "date": "2019-06-30",
+   "url": "https://legiscan.com/OR/bill/SB241/2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-02-12",
+     "motion": "Senate Committee Do pass and be referred to Finance and Revenue and to Tax Expenditures by prior reference",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-05-21",
+     "motion": "Senate Committee Without recommendation, subsequent referral to Tax Expenditures be rescinded by order of the President",
+     "option": "absent",
+     "result": "pass"
+    }
+   ],
+   "key": "OR-SB241-2019"
+  },
+  {
+   "state": "OR",
+   "session": "2019 Legislative Measures",
+   "year": "2019",
+   "identifier": "SB257",
+   "title": "Relating to state financial administration.",
+   "role": "cosponsor",
+   "date": "2019-06-30",
+   "url": "https://legiscan.com/OR/bill/SB257/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-SB257-2019"
+  },
+  {
+   "state": "OR",
+   "session": "2019 Legislative Measures",
+   "year": "2019",
+   "identifier": "SB279",
+   "title": "Relating to student loan servicers; declaring an emergency.",
+   "role": "sponsor",
+   "date": "2019-06-30",
+   "url": "https://legiscan.com/OR/bill/SB279/2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-04-03",
+     "motion": "Senate Committee Do pass with amendments and requesting referral to Ways and Means. (Printed A-Engrossed.)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "OR-SB279-2019"
+  },
+  {
+   "state": "OR",
+   "session": "2019 Legislative Measures",
+   "year": "2019",
+   "identifier": "SB289",
+   "title": "Relating to reimbursement for vision screenings of students; declaring an emergency.",
+   "role": "cosponsor",
+   "date": "2019-06-30",
+   "url": "https://legiscan.com/OR/bill/SB289/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-SB289-2019"
+  },
+  {
+   "state": "OR",
+   "session": "2019 Legislative Measures",
+   "year": "2019",
+   "identifier": "SB391",
+   "title": "Relating to illegal drug manufacturing sites.",
+   "role": "sponsor",
+   "date": "2019-06-30",
+   "url": "https://legiscan.com/OR/bill/SB391/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-SB391-2019"
+  },
+  {
+   "state": "OR",
+   "session": "2019 Legislative Measures",
+   "year": "2019",
+   "identifier": "SB392",
+   "title": "Relating to work time limits in certain places of employment.",
+   "role": "sponsor",
+   "date": "2019-06-30",
+   "url": "https://legiscan.com/OR/bill/SB392/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-SB392-2019"
+  },
+  {
+   "state": "OR",
+   "session": "2019 Legislative Measures",
+   "year": "2019",
+   "identifier": "SB393",
+   "title": "Relating to translator districts.",
+   "role": "sponsor",
+   "date": "2019-08-08",
+   "url": "https://legiscan.com/OR/bill/SB393/2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-06-05",
+     "motion": "Senate Committee Do pass with amendments. (Printed B-Eng.)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-06-13",
+     "motion": "Senate Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "OR-SB393-2019"
+  },
+  {
+   "state": "OR",
+   "session": "2019 Legislative Measures",
+   "year": "2019",
+   "identifier": "SB394",
+   "title": "Relating to translator districts.",
+   "role": "sponsor",
+   "date": "2019-06-17",
+   "url": "https://legiscan.com/OR/bill/SB394/2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-03-04",
+     "motion": "Senate Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "OR-SB394-2019"
+  },
+  {
+   "state": "OR",
+   "session": "2019 Legislative Measures",
+   "year": "2019",
+   "identifier": "SB395",
+   "title": "Relating to reverse 9-1-1; declaring an emergency.",
+   "role": "sponsor",
+   "date": "2019-06-30",
+   "url": "https://legiscan.com/OR/bill/SB395/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-SB395-2019"
+  },
+  {
+   "state": "OR",
+   "session": "2019 Legislative Measures",
+   "year": "2019",
+   "identifier": "SB396",
+   "title": "Relating to the towing of vehicles from fuel dispensaries.",
+   "role": "sponsor",
+   "date": "2019-06-17",
+   "url": "https://legiscan.com/OR/bill/SB396/2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-03-20",
+     "motion": "Senate Committee Do pass",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-03-28",
+     "motion": "Senate Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "OR-SB396-2019"
+  },
+  {
+   "state": "OR",
+   "session": "2019 Legislative Measures",
+   "year": "2019",
+   "identifier": "SB397",
+   "title": "Relating to highway speeds.",
+   "role": "sponsor",
+   "date": "2019-06-30",
+   "url": "https://legiscan.com/OR/bill/SB397/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-SB397-2019"
+  },
+  {
+   "state": "OR",
+   "session": "2019 Legislative Measures",
+   "year": "2019",
+   "identifier": "SB398",
+   "title": "Relating to elk depredation hunting tags.",
+   "role": "sponsor",
+   "date": "2019-06-30",
+   "url": "https://legiscan.com/OR/bill/SB398/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-SB398-2019"
+  },
+  {
+   "state": "OR",
+   "session": "2019 Legislative Measures",
+   "year": "2019",
+   "identifier": "SB399",
+   "title": "Relating to licensing requirements for property services contractors.",
+   "role": "sponsor",
+   "date": "2019-06-30",
+   "url": "https://legiscan.com/OR/bill/SB399/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-SB399-2019"
+  },
+  {
+   "state": "OR",
+   "session": "2019 Legislative Measures",
+   "year": "2019",
+   "identifier": "SB400",
+   "title": "Relating to transportation costs for summer programs; declaring an emergency.",
+   "role": "sponsor",
+   "date": "2019-06-30",
+   "url": "https://legiscan.com/OR/bill/SB400/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-SB400-2019"
+  },
+  {
+   "state": "OR",
+   "session": "2019 Legislative Measures",
+   "year": "2019",
+   "identifier": "SB401",
+   "title": "Relating to economic forecasts; declaring an emergency.",
+   "role": "sponsor",
+   "date": "2019-06-30",
+   "url": "https://legiscan.com/OR/bill/SB401/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-SB401-2019"
+  },
+  {
+   "state": "OR",
+   "session": "2019 Legislative Measures",
+   "year": "2019",
+   "identifier": "SB402",
+   "title": "Relating to driving privileges.",
+   "role": "sponsor",
+   "date": "2019-06-30",
+   "url": "https://legiscan.com/OR/bill/SB402/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-SB402-2019"
+  },
+  {
+   "state": "OR",
+   "session": "2019 Legislative Measures",
+   "year": "2019",
+   "identifier": "SB403",
+   "title": "Relating to vehicle identification number inspections.",
+   "role": "sponsor",
+   "date": "2019-06-30",
+   "url": "https://legiscan.com/OR/bill/SB403/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-SB403-2019"
+  },
+  {
+   "state": "OR",
+   "session": "2019 Legislative Measures",
+   "year": "2019",
+   "identifier": "SB404",
+   "title": "Relating to penalties for the unlawful taking of game mammals.",
+   "role": "sponsor",
+   "date": "2019-06-30",
+   "url": "https://legiscan.com/OR/bill/SB404/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-SB404-2019"
+  },
+  {
+   "state": "OR",
+   "session": "2019 Legislative Measures",
+   "year": "2019",
+   "identifier": "SB405",
+   "title": "Relating to transportation.",
+   "role": "sponsor",
+   "date": "2019-06-30",
+   "url": "https://legiscan.com/OR/bill/SB405/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-SB405-2019"
+  },
+  {
+   "state": "OR",
+   "session": "2019 Legislative Measures",
+   "year": "2019",
+   "identifier": "SB406",
+   "title": "Relating to late fees under the state building code.",
+   "role": "sponsor",
+   "date": "2019-06-30",
+   "url": "https://legiscan.com/OR/bill/SB406/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-SB406-2019"
+  },
+  {
+   "state": "OR",
+   "session": "2019 Legislative Measures",
+   "year": "2019",
+   "identifier": "SB407",
+   "title": "Relating to sentencing for wildlife law offenses.",
+   "role": "sponsor",
+   "date": "2019-06-30",
+   "url": "https://legiscan.com/OR/bill/SB407/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-SB407-2019"
+  },
+  {
+   "state": "OR",
+   "session": "2019 Legislative Measures",
+   "year": "2019",
+   "identifier": "SB500",
+   "title": "Relating to property tax exemption for disabled veterans; prescribing an effective date.",
+   "role": "cosponsor",
+   "date": "2019-06-30",
+   "url": "https://legiscan.com/OR/bill/SB500/2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-03-07",
+     "motion": "Senate Committee Do pass with amendments. (Printed A-Eng.)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-03-18",
+     "motion": "Senate Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "OR-SB500-2019"
+  },
+  {
+   "state": "OR",
+   "session": "2019 Legislative Measures",
+   "year": "2019",
+   "identifier": "SB510",
+   "title": "Relating to the Department of Human Services.",
+   "role": "sponsor",
+   "date": "2019-06-30",
+   "url": "https://legiscan.com/OR/bill/SB510/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-SB510-2019"
+  },
+  {
+   "state": "OR",
+   "session": "2019 Legislative Measures",
+   "year": "2019",
+   "identifier": "SB511",
+   "title": "Relating to ground water in Harney County.",
+   "role": "sponsor",
+   "date": "2019-06-30",
+   "url": "https://legiscan.com/OR/bill/SB511/2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-04-04",
+     "motion": "Senate Committee Without recommendation as to passage and referral to Rules and then to Ways and Means by prior reference",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "OR-SB511-2019"
+  },
+  {
+   "state": "OR",
+   "session": "2019 Legislative Measures",
+   "year": "2019",
+   "identifier": "SB512",
+   "title": "Relating to Local Innovation and Fast Track Housing Program.",
+   "role": "sponsor",
+   "date": "2019-06-30",
+   "url": "https://legiscan.com/OR/bill/SB512/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-SB512-2019"
+  },
+  {
+   "state": "OR",
+   "session": "2019 Legislative Measures",
+   "year": "2019",
+   "identifier": "SB513",
+   "title": "Relating to state financial administration; declaring an emergency.",
+   "role": "sponsor",
+   "date": "2019-06-30",
+   "url": "https://legiscan.com/OR/bill/SB513/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-SB513-2019"
+  },
+  {
+   "state": "OR",
+   "session": "2019 Legislative Measures",
+   "year": "2019",
+   "identifier": "SB514",
+   "title": "Relating to beverage containers.",
+   "role": "sponsor",
+   "date": "2019-06-30",
+   "url": "https://legiscan.com/OR/bill/SB514/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-SB514-2019"
+  },
+  {
+   "state": "OR",
+   "session": "2019 Legislative Measures",
+   "year": "2019",
+   "identifier": "SB515",
+   "title": "Relating to beverage containers.",
+   "role": "sponsor",
+   "date": "2019-06-30",
+   "url": "https://legiscan.com/OR/bill/SB515/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-SB515-2019"
+  },
+  {
+   "state": "OR",
+   "session": "2019 Legislative Measures",
+   "year": "2019",
+   "identifier": "SB516",
+   "title": "Relating to beverage containers.",
+   "role": "sponsor",
+   "date": "2019-06-30",
+   "url": "https://legiscan.com/OR/bill/SB516/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-SB516-2019"
+  },
+  {
+   "state": "OR",
+   "session": "2019 Legislative Measures",
+   "year": "2019",
+   "identifier": "SB517",
+   "title": "Relating to beverage containers.",
+   "role": "sponsor",
+   "date": "2019-06-30",
+   "url": "https://legiscan.com/OR/bill/SB517/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-SB517-2019"
+  },
+  {
+   "state": "OR",
+   "session": "2019 Legislative Measures",
+   "year": "2019",
+   "identifier": "SB518",
+   "title": "Relating to compensation of members of Oregon Transportation Commission.",
+   "role": "sponsor",
+   "date": "2019-06-30",
+   "url": "https://legiscan.com/OR/bill/SB518/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-SB518-2019"
+  },
+  {
+   "state": "OR",
+   "session": "2019 Legislative Measures",
+   "year": "2019",
+   "identifier": "SB526",
+   "title": "Relating to home visiting; and prescribing an effective date.",
+   "role": "cosponsor",
+   "date": "2019-08-08",
+   "url": "https://legiscan.com/OR/bill/SB526/2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-06-13",
+     "motion": "Senate Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "OR-SB526-2019"
+  },
+  {
+   "state": "OR",
+   "session": "2019 Legislative Measures",
+   "year": "2019",
+   "identifier": "SB529",
+   "title": "Relating to housing-limited cities.",
+   "role": "sponsor",
+   "date": "2019-06-30",
+   "url": "https://legiscan.com/OR/bill/SB529/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-SB529-2019"
+  },
+  {
+   "state": "OR",
+   "session": "2019 Legislative Measures",
+   "year": "2019",
+   "identifier": "SB533",
+   "title": "Relating to redirection of the employee contribution under the Public Employees Retirement System; declaring an emergency.",
+   "role": "sponsor",
+   "date": "2019-06-30",
+   "url": "https://legiscan.com/OR/bill/SB533/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-SB533-2019"
+  },
+  {
+   "state": "OR",
+   "session": "2019 Legislative Measures",
+   "year": "2019",
+   "identifier": "SB629",
+   "title": "Relating to dwellings in resource lands.",
+   "role": "sponsor",
+   "date": "2019-06-30",
+   "url": "https://legiscan.com/OR/bill/SB629/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-SB629-2019"
+  },
+  {
+   "state": "OR",
+   "session": "2019 Legislative Measures",
+   "year": "2019",
+   "identifier": "SB635",
+   "title": "Relating to liquor licensing fees.",
+   "role": "sponsor",
+   "date": "2019-06-30",
+   "url": "https://legiscan.com/OR/bill/SB635/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-SB635-2019"
+  },
+  {
+   "state": "OR",
+   "session": "2019 Legislative Measures",
+   "year": "2019",
+   "identifier": "SB638",
+   "title": "Relating to the adoption of research animals.",
+   "role": "cosponsor",
+   "date": "2019-06-21",
+   "url": "https://legiscan.com/OR/bill/SB638/2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-03-20",
+     "motion": "Senate Committee Do pass with amendments. (Printed A-Eng.)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-03-28",
+     "motion": "Senate Third Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-06-05",
+     "motion": "Senate Third Reading in Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "OR-SB638-2019"
+  },
+  {
+   "state": "OR",
+   "session": "2019 Legislative Measures",
+   "year": "2019",
+   "identifier": "SB672",
+   "title": "Relating to subsurface sewage disposal; declaring an emergency.",
+   "role": "sponsor",
+   "date": "2019-06-30",
+   "url": "https://legiscan.com/OR/bill/SB672/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-SB672-2019"
+  },
+  {
+   "state": "OR",
+   "session": "2019 Legislative Measures",
+   "year": "2019",
+   "identifier": "SB727",
+   "title": "Relating to program providing financial assistance to recipients who receive supplemental nutrition assistance; declaring an emergency.",
+   "role": "cosponsor",
+   "date": "2019-06-30",
+   "url": "https://legiscan.com/OR/bill/SB727/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-SB727-2019"
+  },
+  {
+   "state": "OR",
+   "session": "2019 Legislative Measures",
+   "year": "2019",
+   "identifier": "SB740",
+   "title": "Relating to cancer treatment.",
+   "role": "cosponsor",
+   "date": "2019-07-02",
+   "url": "https://legiscan.com/OR/bill/SB740/2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-03-26",
+     "motion": "Senate Third Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-06-10",
+     "motion": "Senate Third Reading in Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "OR-SB740-2019"
+  },
+  {
+   "state": "OR",
+   "session": "2019 Legislative Measures",
+   "year": "2019",
+   "identifier": "SB743",
+   "title": "Relating to the requirement of new additional travel lanes for certain interstate construction projects; prescribing an effective date.",
+   "role": "cosponsor",
+   "date": "2019-06-30",
+   "url": "https://legiscan.com/OR/bill/SB743/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-SB743-2019"
+  },
+  {
+   "state": "OR",
+   "session": "2019 Legislative Measures",
+   "year": "2019",
+   "identifier": "SB779",
+   "title": "Relating to date of election; prescribing an effective date.",
+   "role": "cosponsor",
+   "date": "2019-06-30",
+   "url": "https://legiscan.com/OR/bill/SB779/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-SB779-2019"
+  },
+  {
+   "state": "OR",
+   "session": "2019 Legislative Measures",
+   "year": "2019",
+   "identifier": "SB785",
+   "title": "Relating to the taxation of the property of jet boat companies; prescribing an effective date.",
+   "role": "cosponsor",
+   "date": "2019-06-30",
+   "url": "https://legiscan.com/OR/bill/SB785/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-SB785-2019"
+  },
+  {
+   "state": "OR",
+   "session": "2019 Legislative Measures",
+   "year": "2019",
+   "identifier": "SB850",
+   "title": "Relating to exemption from ad valorem property taxes for airport property; prescribing an effective date.",
+   "role": "sponsor",
+   "date": "2019-06-30",
+   "url": "https://legiscan.com/OR/bill/SB850/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-SB850-2019"
+  },
+  {
+   "state": "OR",
+   "session": "2019 Legislative Measures",
+   "year": "2019",
+   "identifier": "SB872",
+   "title": "Relating to the cost of prescription drugs.",
+   "role": "cosponsor",
+   "date": "2019-02-28",
+   "url": "https://legiscan.com/OR/bill/SB872/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-SB872-2019"
+  },
+  {
+   "state": "OR",
+   "session": "2019 Legislative Measures",
+   "year": "2019",
+   "identifier": "SB875",
+   "title": "Relating to the Eastern Oregon Border Economic Development Region; declaring an emergency.",
+   "role": "sponsor",
+   "date": "2019-06-30",
+   "url": "https://legiscan.com/OR/bill/SB875/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-SB875-2019"
+  },
+  {
+   "state": "OR",
+   "session": "2019 Legislative Measures",
+   "year": "2019",
+   "identifier": "SB901",
+   "title": "Relating to translator districts.",
+   "role": "sponsor",
+   "date": "2019-06-30",
+   "url": "https://legiscan.com/OR/bill/SB901/2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-06-05",
+     "motion": "Senate Committee Do pass the A-Eng bill",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-06-13",
+     "motion": "Senate Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "OR-SB901-2019"
+  },
+  {
+   "state": "OR",
+   "session": "2019 Legislative Measures",
+   "year": "2019",
+   "identifier": "SB902",
+   "title": "Relating to taxation; prescribing an effective date.",
+   "role": "sponsor",
+   "date": "2019-06-30",
+   "url": "https://legiscan.com/OR/bill/SB902/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-SB902-2019"
+  },
+  {
+   "state": "OR",
+   "session": "2019 Legislative Measures",
+   "year": "2019",
+   "identifier": "SB903",
+   "title": "Relating to water uses subject to transfer.",
+   "role": "sponsor",
+   "date": "2019-06-30",
+   "url": "https://legiscan.com/OR/bill/SB903/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-SB903-2019"
+  },
+  {
+   "state": "OR",
+   "session": "2019 Legislative Measures",
+   "year": "2019",
+   "identifier": "SB904",
+   "title": "Relating to state financial administration; declaring an emergency.",
+   "role": "sponsor",
+   "date": "2019-06-30",
+   "url": "https://legiscan.com/OR/bill/SB904/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-SB904-2019"
+  },
+  {
+   "state": "OR",
+   "session": "2019 Legislative Measures",
+   "year": "2019",
+   "identifier": "SB909",
+   "title": "Relating to comfort animals.",
+   "role": "sponsor",
+   "date": "2019-06-30",
+   "url": "https://legiscan.com/OR/bill/SB909/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-SB909-2019"
+  },
+  {
+   "state": "OR",
+   "session": "2019 Legislative Measures",
+   "year": "2019",
+   "identifier": "SB951",
+   "title": "Relating to the crime of patronizing a trafficked child.",
+   "role": "cosponsor",
+   "date": "2019-06-30",
+   "url": "https://legiscan.com/OR/bill/SB951/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-SB951-2019"
+  },
+  {
+   "state": "OR",
+   "session": "2019 Legislative Measures",
+   "year": "2019",
+   "identifier": "SCR37",
+   "title": "Recognizing and honoring Keanon Lowe for his brave and selfless actions at Parkrose High School.",
+   "role": "cosponsor",
+   "date": "2019-07-01",
+   "url": "https://legiscan.com/OR/bill/SCR37/2019",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2019-06-18",
+     "motion": "Senate Final Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "OR-SCR37-2019"
+  },
+  {
+   "state": "OR",
+   "session": "2019 Legislative Measures",
+   "year": "2019",
+   "identifier": "SCR5",
+   "title": "Designating basin wildrye as official state grass.",
+   "role": "sponsor",
+   "date": "2019-06-30",
+   "url": "https://legiscan.com/OR/bill/SCR5/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-SCR5-2019"
+  },
+  {
+   "state": "OR",
+   "session": "2019 Legislative Measures",
+   "year": "2019",
+   "identifier": "SJM8",
+   "title": "Calling on chief executive officers of certain social media companies to ensure fair representation of conservative views.",
+   "role": "cosponsor",
+   "date": "2019-06-30",
+   "url": "https://legiscan.com/OR/bill/SJM8/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-SJM8-2019"
+  },
+  {
+   "state": "OR",
+   "session": "2019 Legislative Measures",
+   "year": "2019",
+   "identifier": "SJR25",
+   "title": "Proposing amendment to Oregon Constitution relating to a property tax relief program for owner-occupied principal dwellings of certain seniors.",
+   "role": "cosponsor",
+   "date": "2019-06-30",
+   "url": "https://legiscan.com/OR/bill/SJR25/2019",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-SJR25-2019"
+  },
+  {
+   "state": "OR",
+   "session": "2018 Legislative Measures",
+   "year": "2018",
+   "identifier": "HB4008",
+   "title": "Relating to damages for civil causes of action that take into account race or ethnicity of plaintiff.",
+   "role": "cosponsor",
+   "date": "2018-03-26",
+   "url": "https://legiscan.com/OR/bill/HB4008/2018",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-02-27",
+     "motion": "Senate Committee Do pass the A-Eng bill",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2018-03-01",
+     "motion": "Senate Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "OR-HB4008-2018"
+  },
+  {
+   "state": "OR",
+   "session": "2018 Legislative Measures",
+   "year": "2018",
+   "identifier": "HB4046",
+   "title": "Relating to salary under the Public Employees Retirement System; and declaring an emergency.",
+   "role": "cosponsor",
+   "date": "2018-04-11",
+   "url": "https://legiscan.com/OR/bill/HB4046/2018",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-03-02",
+     "motion": "Senate Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "OR-HB4046-2018"
+  },
+  {
+   "state": "OR",
+   "session": "2018 Legislative Measures",
+   "year": "2018",
+   "identifier": "HB4056",
+   "title": "Relating to civil forfeiture proceeds; and declaring an emergency.",
+   "role": "sponsor",
+   "date": "2018-03-26",
+   "url": "https://legiscan.com/OR/bill/HB4056/2018",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-02-27",
+     "motion": "Senate Committee Do pass the A-Eng bill",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2018-03-01",
+     "motion": "Senate Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "OR-HB4056-2018"
+  },
+  {
+   "state": "OR",
+   "session": "2018 Legislative Measures",
+   "year": "2018",
+   "identifier": "HB4092",
+   "title": "Relating to state airports.",
+   "role": "cosponsor",
+   "date": "2018-03-03",
+   "url": "https://legiscan.com/OR/bill/HB4092/2018",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB4092-2018"
+  },
+  {
+   "state": "OR",
+   "session": "2018 Legislative Measures",
+   "year": "2018",
+   "identifier": "HB4134",
+   "title": "Relating to real property; and declaring an emergency.",
+   "role": "cosponsor",
+   "date": "2018-03-26",
+   "url": "https://legiscan.com/OR/bill/HB4134/2018",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-02-26",
+     "motion": "Senate Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "OR-HB4134-2018"
+  },
+  {
+   "state": "OR",
+   "session": "2018 Legislative Measures",
+   "year": "2018",
+   "identifier": "SB1530",
+   "title": "Relating to the development of a public education plan; prescribing an effective date.",
+   "role": "cosponsor",
+   "date": "2018-03-03",
+   "url": "https://legiscan.com/OR/bill/SB1530/2018",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-SB1530-2018"
+  },
+  {
+   "state": "OR",
+   "session": "2018 Legislative Measures",
+   "year": "2018",
+   "identifier": "SB1554",
+   "title": "Relating to determination of eligibility for public benefits of higher education savings account owner; and prescribing an effective date.",
+   "role": "cosponsor",
+   "date": "2018-04-11",
+   "url": "https://legiscan.com/OR/bill/SB1554/2018",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-02-12",
+     "motion": "Senate Committee Do pass with amendments. (Printed A-Eng.)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2018-02-15",
+     "motion": "Senate Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "OR-SB1554-2018"
+  },
+  {
+   "state": "OR",
+   "session": "2018 Legislative Measures",
+   "year": "2018",
+   "identifier": "SB1560",
+   "title": "Relating to wildfire suppression.",
+   "role": "cosponsor",
+   "date": "2018-03-03",
+   "url": "https://legiscan.com/OR/bill/SB1560/2018",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-SB1560-2018"
+  },
+  {
+   "state": "OR",
+   "session": "2018 Legislative Measures",
+   "year": "2018",
+   "identifier": "SB1562",
+   "title": "Relating to strangulation.",
+   "role": "cosponsor",
+   "date": "2018-04-11",
+   "url": "https://legiscan.com/OR/bill/SB1562/2018",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2018-02-15",
+     "motion": "Senate Committee Do pass with amendments. (Printed A-Eng.)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2018-02-20",
+     "motion": "Senate Third Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2018-03-03",
+     "motion": "Senate Third Reading in Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "OR-SB1562-2018"
+  },
+  {
+   "state": "OR",
+   "session": "2017 Legislative Measures",
+   "year": "2017",
+   "identifier": "HB2012",
+   "title": "Relating to Eastern Oregon Border Economic Development Region; and declaring an emergency.",
+   "role": "sponsor",
+   "date": "2017-08-18",
+   "url": "https://legiscan.com/OR/bill/HB2012/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-07-05",
+     "motion": "House Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "OR-HB2012-2017"
+  },
+  {
+   "state": "OR",
+   "session": "2017 Legislative Measures",
+   "year": "2017",
+   "identifier": "HB2100",
+   "title": "Relating to highways; and prescribing an effective date.",
+   "role": "cosponsor",
+   "date": "2017-07-28",
+   "url": "https://legiscan.com/OR/bill/HB2100/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-22",
+     "motion": "House Third Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2017-06-05",
+     "motion": "House Third Reading in Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "OR-HB2100-2017"
+  },
+  {
+   "state": "OR",
+   "session": "2017 Legislative Measures",
+   "year": "2017",
+   "identifier": "HB2471",
+   "title": "Relating to acquisition of service territory of electric utility; declaring an emergency.",
+   "role": "sponsor",
+   "date": "2017-07-07",
+   "url": "https://legiscan.com/OR/bill/HB2471/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB2471-2017"
+  },
+  {
+   "state": "OR",
+   "session": "2017 Legislative Measures",
+   "year": "2017",
+   "identifier": "HB2472",
+   "title": "Relating to medical examiners; declaring an emergency.",
+   "role": "sponsor",
+   "date": "2017-07-07",
+   "url": "https://legiscan.com/OR/bill/HB2472/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB2472-2017"
+  },
+  {
+   "state": "OR",
+   "session": "2017 Legislative Measures",
+   "year": "2017",
+   "identifier": "HB2473",
+   "title": "Relating to motor vehicle fuel dispensaries.",
+   "role": "sponsor",
+   "date": "2017-07-07",
+   "url": "https://legiscan.com/OR/bill/HB2473/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB2473-2017"
+  },
+  {
+   "state": "OR",
+   "session": "2017 Legislative Measures",
+   "year": "2017",
+   "identifier": "HB2474",
+   "title": "Relating to student loan disclosure.",
+   "role": "sponsor",
+   "date": "2017-07-07",
+   "url": "https://legiscan.com/OR/bill/HB2474/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB2474-2017"
+  },
+  {
+   "state": "OR",
+   "session": "2017 Legislative Measures",
+   "year": "2017",
+   "identifier": "HB2475",
+   "title": "Relating to nurses.",
+   "role": "sponsor",
+   "date": "2017-07-07",
+   "url": "https://legiscan.com/OR/bill/HB2475/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB2475-2017"
+  },
+  {
+   "state": "OR",
+   "session": "2017 Legislative Measures",
+   "year": "2017",
+   "identifier": "HB2476",
+   "title": "Relating to different employment terms for an employee who is not a member of a labor organization.",
+   "role": "sponsor",
+   "date": "2017-07-07",
+   "url": "https://legiscan.com/OR/bill/HB2476/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB2476-2017"
+  },
+  {
+   "state": "OR",
+   "session": "2017 Legislative Measures",
+   "year": "2017",
+   "identifier": "HB2477",
+   "title": "Relating to liability limits for county fairground activities.",
+   "role": "sponsor",
+   "date": "2017-07-07",
+   "url": "https://legiscan.com/OR/bill/HB2477/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB2477-2017"
+  },
+  {
+   "state": "OR",
+   "session": "2017 Legislative Measures",
+   "year": "2017",
+   "identifier": "HB2478",
+   "title": "Relating to greenhouse gas emissions; declaring an emergency.",
+   "role": "sponsor",
+   "date": "2017-07-07",
+   "url": "https://legiscan.com/OR/bill/HB2478/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB2478-2017"
+  },
+  {
+   "state": "OR",
+   "session": "2017 Legislative Measures",
+   "year": "2017",
+   "identifier": "HB2479",
+   "title": "Relating to nursing degrees at Treasure Valley Community College.",
+   "role": "sponsor",
+   "date": "2017-07-07",
+   "url": "https://legiscan.com/OR/bill/HB2479/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB2479-2017"
+  },
+  {
+   "state": "OR",
+   "session": "2017 Legislative Measures",
+   "year": "2017",
+   "identifier": "HB2480",
+   "title": "Relating to fossil fuel infrastructure.",
+   "role": "sponsor",
+   "date": "2017-07-07",
+   "url": "https://legiscan.com/OR/bill/HB2480/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB2480-2017"
+  },
+  {
+   "state": "OR",
+   "session": "2017 Legislative Measures",
+   "year": "2017",
+   "identifier": "HB2481",
+   "title": "Relating to indicating the cost per gallon of gasoline of the low carbon fuel standards; declaring an emergency.",
+   "role": "sponsor",
+   "date": "2017-07-07",
+   "url": "https://legiscan.com/OR/bill/HB2481/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB2481-2017"
+  },
+  {
+   "state": "OR",
+   "session": "2017 Legislative Measures",
+   "year": "2017",
+   "identifier": "HB2482",
+   "title": "Relating to self-service fuel dispensaries in low-population counties.",
+   "role": "sponsor",
+   "date": "2017-06-21",
+   "url": "https://legiscan.com/OR/bill/HB2482/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-30",
+     "motion": "House Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "OR-HB2482-2017"
+  },
+  {
+   "state": "OR",
+   "session": "2017 Legislative Measures",
+   "year": "2017",
+   "identifier": "HB2483",
+   "title": "Relating to recreational immunity; declaring an emergency.",
+   "role": "sponsor",
+   "date": "2017-07-07",
+   "url": "https://legiscan.com/OR/bill/HB2483/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB2483-2017"
+  },
+  {
+   "state": "OR",
+   "session": "2017 Legislative Measures",
+   "year": "2017",
+   "identifier": "HB2484",
+   "title": "Relating to a deferred minimum wage increase for certain counties that border Idaho; declaring an emergency.",
+   "role": "sponsor",
+   "date": "2017-07-07",
+   "url": "https://legiscan.com/OR/bill/HB2484/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB2484-2017"
+  },
+  {
+   "state": "OR",
+   "session": "2017 Legislative Measures",
+   "year": "2017",
+   "identifier": "HB2485",
+   "title": "Relating to changes in points of diversion for water rights subject to transfer.",
+   "role": "sponsor",
+   "date": "2017-07-07",
+   "url": "https://legiscan.com/OR/bill/HB2485/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB2485-2017"
+  },
+  {
+   "state": "OR",
+   "session": "2017 Legislative Measures",
+   "year": "2017",
+   "identifier": "HB2486",
+   "title": "Relating to aquatic invasive species.",
+   "role": "sponsor",
+   "date": "2017-07-07",
+   "url": "https://legiscan.com/OR/bill/HB2486/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB2486-2017"
+  },
+  {
+   "state": "OR",
+   "session": "2017 Legislative Measures",
+   "year": "2017",
+   "identifier": "HB2487",
+   "title": "Relating to controlled hunt permits.",
+   "role": "sponsor",
+   "date": "2017-07-07",
+   "url": "https://legiscan.com/OR/bill/HB2487/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB2487-2017"
+  },
+  {
+   "state": "OR",
+   "session": "2017 Legislative Measures",
+   "year": "2017",
+   "identifier": "HB2488",
+   "title": "Relating to prioritizing Oregon National Guard members in awarding Oregon Promise program grants.",
+   "role": "sponsor",
+   "date": "2017-07-07",
+   "url": "https://legiscan.com/OR/bill/HB2488/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB2488-2017"
+  },
+  {
+   "state": "OR",
+   "session": "2017 Legislative Measures",
+   "year": "2017",
+   "identifier": "HB2489",
+   "title": "Relating to highway speed.",
+   "role": "sponsor",
+   "date": "2017-07-07",
+   "url": "https://legiscan.com/OR/bill/HB2489/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB2489-2017"
+  },
+  {
+   "state": "OR",
+   "session": "2017 Legislative Measures",
+   "year": "2017",
+   "identifier": "HB2490",
+   "title": "Relating to felony drug convictions.",
+   "role": "sponsor",
+   "date": "2017-07-07",
+   "url": "https://legiscan.com/OR/bill/HB2490/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB2490-2017"
+  },
+  {
+   "state": "OR",
+   "session": "2017 Legislative Measures",
+   "year": "2017",
+   "identifier": "HB2491",
+   "title": "Relating to disabled person parking permits.",
+   "role": "sponsor",
+   "date": "2017-07-07",
+   "url": "https://legiscan.com/OR/bill/HB2491/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB2491-2017"
+  },
+  {
+   "state": "OR",
+   "session": "2017 Legislative Measures",
+   "year": "2017",
+   "identifier": "HB2492",
+   "title": "Relating to health care.",
+   "role": "sponsor",
+   "date": "2017-07-07",
+   "url": "https://legiscan.com/OR/bill/HB2492/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB2492-2017"
+  },
+  {
+   "state": "OR",
+   "session": "2017 Legislative Measures",
+   "year": "2017",
+   "identifier": "HB2493",
+   "title": "Relating to discovery obligations.",
+   "role": "sponsor",
+   "date": "2017-07-07",
+   "url": "https://legiscan.com/OR/bill/HB2493/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB2493-2017"
+  },
+  {
+   "state": "OR",
+   "session": "2017 Legislative Measures",
+   "year": "2017",
+   "identifier": "HB2494",
+   "title": "Relating to stocking levels on forestland tracts damaged by wildfire.",
+   "role": "sponsor",
+   "date": "2017-07-07",
+   "url": "https://legiscan.com/OR/bill/HB2494/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB2494-2017"
+  },
+  {
+   "state": "OR",
+   "session": "2017 Legislative Measures",
+   "year": "2017",
+   "identifier": "HB2495",
+   "title": "Relating to self-insuring to meet financial responsibility requirements for driving in this state; declaring an emergency.",
+   "role": "sponsor",
+   "date": "2017-07-07",
+   "url": "https://legiscan.com/OR/bill/HB2495/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB2495-2017"
+  },
+  {
+   "state": "OR",
+   "session": "2017 Legislative Measures",
+   "year": "2017",
+   "identifier": "HB2727",
+   "title": "Relating to rebutting presumptions of water right forfeiture.",
+   "role": "sponsor",
+   "date": "2017-07-07",
+   "url": "https://legiscan.com/OR/bill/HB2727/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB2727-2017"
+  },
+  {
+   "state": "OR",
+   "session": "2017 Legislative Measures",
+   "year": "2017",
+   "identifier": "HB2915",
+   "title": "Relating to payment of the federal minimum wage to a youth employee during the initial period of employment.",
+   "role": "cosponsor",
+   "date": "2017-07-07",
+   "url": "https://legiscan.com/OR/bill/HB2915/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB2915-2017"
+  },
+  {
+   "state": "OR",
+   "session": "2017 Legislative Measures",
+   "year": "2017",
+   "identifier": "HB2976",
+   "title": "Relating to public employer's disclosure of proposed collective bargaining agreements before signing; declaring an emergency.",
+   "role": "sponsor",
+   "date": "2017-07-07",
+   "url": "https://legiscan.com/OR/bill/HB2976/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB2976-2017"
+  },
+  {
+   "state": "OR",
+   "session": "2017 Legislative Measures",
+   "year": "2017",
+   "identifier": "HB2977",
+   "title": "Relating to cost analysis of collective bargaining agreements involving public employers; declaring an emergency.",
+   "role": "sponsor",
+   "date": "2017-07-07",
+   "url": "https://legiscan.com/OR/bill/HB2977/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB2977-2017"
+  },
+  {
+   "state": "OR",
+   "session": "2017 Legislative Measures",
+   "year": "2017",
+   "identifier": "HB2993",
+   "title": "Relating to transportation.",
+   "role": "sponsor",
+   "date": "2017-07-07",
+   "url": "https://legiscan.com/OR/bill/HB2993/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB2993-2017"
+  },
+  {
+   "state": "OR",
+   "session": "2017 Legislative Measures",
+   "year": "2017",
+   "identifier": "HB2994",
+   "title": "Relating to transportation.",
+   "role": "sponsor",
+   "date": "2017-07-07",
+   "url": "https://legiscan.com/OR/bill/HB2994/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB2994-2017"
+  },
+  {
+   "state": "OR",
+   "session": "2017 Legislative Measures",
+   "year": "2017",
+   "identifier": "HB2995",
+   "title": "Relating to transportation.",
+   "role": "sponsor",
+   "date": "2017-07-07",
+   "url": "https://legiscan.com/OR/bill/HB2995/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB2995-2017"
+  },
+  {
+   "state": "OR",
+   "session": "2017 Legislative Measures",
+   "year": "2017",
+   "identifier": "HB3006",
+   "title": "Relating to wildfire fighting resources; prescribing an effective date.",
+   "role": "cosponsor",
+   "date": "2017-07-07",
+   "url": "https://legiscan.com/OR/bill/HB3006/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-26",
+     "motion": "House Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "OR-HB3006-2017"
+  },
+  {
+   "state": "OR",
+   "session": "2017 Legislative Measures",
+   "year": "2017",
+   "identifier": "HB3041",
+   "title": "Relating to tax credits for crop donation; prescribing an effective date.",
+   "role": "sponsor",
+   "date": "2017-07-07",
+   "url": "https://legiscan.com/OR/bill/HB3041/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3041-2017"
+  },
+  {
+   "state": "OR",
+   "session": "2017 Legislative Measures",
+   "year": "2017",
+   "identifier": "HB3126",
+   "title": "Relating to translator districts.",
+   "role": "sponsor",
+   "date": "2017-07-07",
+   "url": "https://legiscan.com/OR/bill/HB3126/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3126-2017"
+  },
+  {
+   "state": "OR",
+   "session": "2017 Legislative Measures",
+   "year": "2017",
+   "identifier": "HB3185",
+   "title": "Relating to family engagement in education; prescribing an effective date.",
+   "role": "cosponsor",
+   "date": "2017-07-07",
+   "url": "https://legiscan.com/OR/bill/HB3185/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3185-2017"
+  },
+  {
+   "state": "OR",
+   "session": "2017 Legislative Measures",
+   "year": "2017",
+   "identifier": "HB3349",
+   "title": "Relating to beverage containers.",
+   "role": "cosponsor",
+   "date": "2017-07-07",
+   "url": "https://legiscan.com/OR/bill/HB3349/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3349-2017"
+  },
+  {
+   "state": "OR",
+   "session": "2017 Legislative Measures",
+   "year": "2017",
+   "identifier": "HB3386",
+   "title": "Relating to low carbon fuel standards; prescribing an effective date.",
+   "role": "sponsor",
+   "date": "2017-07-07",
+   "url": "https://legiscan.com/OR/bill/HB3386/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-17",
+     "motion": "House Committee Do pass with amendments and be referred to Rules. (Printed A-Eng.)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "OR-HB3386-2017"
+  },
+  {
+   "state": "OR",
+   "session": "2017 Legislative Measures",
+   "year": "2017",
+   "identifier": "HB3423",
+   "title": "Relating to date to enroll in community college to qualify for the Oregon Promise.",
+   "role": "cosponsor",
+   "date": "2017-06-28",
+   "url": "https://legiscan.com/OR/bill/HB3423/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-27",
+     "motion": "House Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "OR-HB3423-2017"
+  },
+  {
+   "state": "OR",
+   "session": "2017 Legislative Measures",
+   "year": "2017",
+   "identifier": "HB3427",
+   "title": "Relating to dams with high hazard ratings.",
+   "role": "cosponsor",
+   "date": "2017-08-18",
+   "url": "https://legiscan.com/OR/bill/HB3427/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-07-05",
+     "motion": "House Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "OR-HB3427-2017"
+  },
+  {
+   "state": "OR",
+   "session": "2017 Legislative Measures",
+   "year": "2017",
+   "identifier": "HCR6",
+   "title": "Recognizing and honoring Lance Corporal Dale G. Peterson (1986-2007) for his service to his country.",
+   "role": "sponsor",
+   "date": "2017-05-30",
+   "url": "https://legiscan.com/OR/bill/HCR6/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-03-02",
+     "motion": "House Special Order",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "OR-HCR6-2017"
+  },
+  {
+   "state": "OR",
+   "session": "2017 Legislative Measures",
+   "year": "2017",
+   "identifier": "HCR7",
+   "title": "Recognizing and honoring Sergeant David W. Johnson-DeFord (1967-2004) for his service to his country.",
+   "role": "sponsor",
+   "date": "2017-06-08",
+   "url": "https://legiscan.com/OR/bill/HCR7/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-02-15",
+     "motion": "House Read and Adopted",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "OR-HCR7-2017"
+  },
+  {
+   "state": "OR",
+   "session": "2017 Legislative Measures",
+   "year": "2017",
+   "identifier": "HJR9",
+   "title": "Proposing amendment to Oregon Constitution relating to the permanent limit on the rate of ad valorem property tax when two school districts merge.",
+   "role": "sponsor",
+   "date": "2017-07-07",
+   "url": "https://legiscan.com/OR/bill/HJR9/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-04-03",
+     "motion": "House Committee Be adopted. Refer to Rules",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "OR-HJR9-2017"
+  },
+  {
+   "state": "OR",
+   "session": "2017 Legislative Measures",
+   "year": "2017",
+   "identifier": "SB1029",
+   "title": "Relating to state financial administration; declaring an emergency.",
+   "role": "cosponsor",
+   "date": "2017-07-07",
+   "url": "https://legiscan.com/OR/bill/SB1029/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-SB1029-2017"
+  },
+  {
+   "state": "OR",
+   "session": "2017 Legislative Measures",
+   "year": "2017",
+   "identifier": "SB253",
+   "title": "Relating to student loan disclosure.",
+   "role": "cosponsor",
+   "date": "2017-06-22",
+   "url": "https://legiscan.com/OR/bill/SB253/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-06-05",
+     "motion": "House Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "OR-SB253-2017"
+  },
+  {
+   "state": "OR",
+   "session": "2017 Legislative Measures",
+   "year": "2017",
+   "identifier": "SB378",
+   "title": "Relating to charitable checkoffs; and prescribing an effective date.",
+   "role": "cosponsor",
+   "date": "2017-07-04",
+   "url": "https://legiscan.com/OR/bill/SB378/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-06-13",
+     "motion": "House Third Reading",
+     "option": "absent",
+     "result": "pass"
+    }
+   ],
+   "key": "OR-SB378-2017"
+  },
+  {
+   "state": "OR",
+   "session": "2017 Legislative Measures",
+   "year": "2017",
+   "identifier": "SB532",
+   "title": "Relating to lane of travel.",
+   "role": "sponsor",
+   "date": "2017-07-07",
+   "url": "https://legiscan.com/OR/bill/SB532/2017",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-SB532-2017"
+  },
+  {
+   "state": "OR",
+   "session": "2017 Legislative Measures",
+   "year": "2017",
+   "identifier": "SCR21",
+   "title": "Commemorating 69th anniversary of Vanport flood and remembering survivors and those who lost their lives.",
+   "role": "cosponsor",
+   "date": "2017-06-26",
+   "url": "https://legiscan.com/OR/bill/SCR21/2017",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2017-06-20",
+     "motion": "House Read and Adopted",
+     "option": "absent",
+     "result": "pass"
+    }
+   ],
+   "key": "OR-SCR21-2017"
+  },
+  {
+   "state": "OR",
+   "session": "2016 Legislative Measures",
+   "year": "2016",
+   "identifier": "HB4067",
+   "title": "Relating to employee whistleblowers.",
+   "role": "cosponsor",
+   "date": "2016-04-14",
+   "url": "https://legiscan.com/OR/bill/HB4067/2016",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-02-17",
+     "motion": "House Third Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2016-03-01",
+     "motion": "House Third Reading in Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "OR-HB4067-2016"
+  },
+  {
+   "state": "OR",
+   "session": "2016 Legislative Measures",
+   "year": "2016",
+   "identifier": "HB4101",
+   "title": "Relating to greenhouse gas emissions; declaring an emergency.",
+   "role": "sponsor",
+   "date": "2016-03-03",
+   "url": "https://legiscan.com/OR/bill/HB4101/2016",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB4101-2016"
+  },
+  {
+   "state": "OR",
+   "session": "2016 Legislative Measures",
+   "year": "2016",
+   "identifier": "HB4112",
+   "title": "Relating to compensation for teachers; prescribing an effective date.",
+   "role": "cosponsor",
+   "date": "2016-03-03",
+   "url": "https://legiscan.com/OR/bill/HB4112/2016",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB4112-2016"
+  },
+  {
+   "state": "OR",
+   "session": "2016 Legislative Measures",
+   "year": "2016",
+   "identifier": "HB4120",
+   "title": "Relating to earned income credits; prescribing an effective date.",
+   "role": "sponsor",
+   "date": "2016-03-03",
+   "url": "https://legiscan.com/OR/bill/HB4120/2016",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB4120-2016"
+  },
+  {
+   "state": "OR",
+   "session": "2016 Legislative Measures",
+   "year": "2016",
+   "identifier": "SCR206",
+   "title": "Recognizing and honoring Private George Nathan Wright and Specialist Four James Alfred Wright for their service to their country.",
+   "role": "cosponsor",
+   "date": "2016-02-29",
+   "url": "https://legiscan.com/OR/bill/SCR206/2016",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2016-02-25",
+     "motion": "House Read and Adopted",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "OR-SCR206-2016"
+  },
+  {
+   "state": "OR",
+   "session": "2015 Legislative Measures",
+   "year": "2015",
+   "identifier": "HB2036",
+   "title": "Relating to veterans memorial highways; and declaring an emergency.",
+   "role": "cosponsor",
+   "date": "2015-06-01",
+   "url": "https://legiscan.com/OR/bill/HB2036/2015",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-02-16",
+     "motion": "House Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "OR-HB2036-2015"
+  },
+  {
+   "state": "OR",
+   "session": "2015 Legislative Measures",
+   "year": "2015",
+   "identifier": "HB2373",
+   "title": "Relating to vehicle fuels.",
+   "role": "cosponsor",
+   "date": "2015-07-06",
+   "url": "https://legiscan.com/OR/bill/HB2373/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB2373-2015"
+  },
+  {
+   "state": "OR",
+   "session": "2015 Legislative Measures",
+   "year": "2015",
+   "identifier": "HB2623",
+   "title": "Relating to career and technical education; declaring an emergency.",
+   "role": "cosponsor",
+   "date": "2015-07-06",
+   "url": "https://legiscan.com/OR/bill/HB2623/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB2623-2015"
+  },
+  {
+   "state": "OR",
+   "session": "2015 Legislative Measures",
+   "year": "2015",
+   "identifier": "HB2624",
+   "title": "Relating to career and technical education; declaring an emergency.",
+   "role": "cosponsor",
+   "date": "2015-07-06",
+   "url": "https://legiscan.com/OR/bill/HB2624/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB2624-2015"
+  },
+  {
+   "state": "OR",
+   "session": "2015 Legislative Measures",
+   "year": "2015",
+   "identifier": "HB2632",
+   "title": "Relating to solar energy.",
+   "role": "sponsor",
+   "date": "2015-07-06",
+   "url": "https://legiscan.com/OR/bill/HB2632/2015",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-03-24",
+     "motion": "House Committee Do pass with amendments, be printed engrossed and be referred to Ways and Means by prior reference",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "OR-HB2632-2015"
+  },
+  {
+   "state": "OR",
+   "session": "2015 Legislative Measures",
+   "year": "2015",
+   "identifier": "HB2736",
+   "title": "Relating to transportation; declaring an emergency.",
+   "role": "cosponsor",
+   "date": "2015-07-06",
+   "url": "https://legiscan.com/OR/bill/HB2736/2015",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-04-20",
+     "motion": "House Committee Without recommendation as to passage and be referred to Rules",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "OR-HB2736-2015"
+  },
+  {
+   "state": "OR",
+   "session": "2015 Legislative Measures",
+   "year": "2015",
+   "identifier": "HB2776",
+   "title": "Relating to emergency protective orders.",
+   "role": "cosponsor",
+   "date": "2015-06-08",
+   "url": "https://legiscan.com/OR/bill/HB2776/2015",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-04-30",
+     "motion": "House Third Reading",
+     "option": "absent",
+     "result": "pass"
+    }
+   ],
+   "key": "OR-HB2776-2015"
+  },
+  {
+   "state": "OR",
+   "session": "2015 Legislative Measures",
+   "year": "2015",
+   "identifier": "HB2955",
+   "title": "Relating to Oregon Civics Day for Teachers; and declaring an emergency.",
+   "role": "cosponsor",
+   "date": "2015-07-22",
+   "url": "https://legiscan.com/OR/bill/HB2955/2015",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-06-29",
+     "motion": "House Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "OR-HB2955-2015"
+  },
+  {
+   "state": "OR",
+   "session": "2015 Legislative Measures",
+   "year": "2015",
+   "identifier": "HB2958",
+   "title": "Relating to limited licenses to sell insurance in connection with vehicle rentals; and declaring an emergency.",
+   "role": "sponsor",
+   "date": "2015-06-26",
+   "url": "https://legiscan.com/OR/bill/HB2958/2015",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-04-23",
+     "motion": "House Third Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2015-06-11",
+     "motion": "House Third Reading in Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "OR-HB2958-2015"
+  },
+  {
+   "state": "OR",
+   "session": "2015 Legislative Measures",
+   "year": "2015",
+   "identifier": "HB2969",
+   "title": "Relating to activities permitted at certified smoke shops; and declaring an emergency.",
+   "role": "cosponsor",
+   "date": "2015-05-18",
+   "url": "https://legiscan.com/OR/bill/HB2969/2015",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-03-25",
+     "motion": "House Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "OR-HB2969-2015"
+  },
+  {
+   "state": "OR",
+   "session": "2015 Legislative Measures",
+   "year": "2015",
+   "identifier": "HB2977",
+   "title": "Relating to civics proficiency; declaring an emergency.",
+   "role": "sponsor",
+   "date": "2015-07-06",
+   "url": "https://legiscan.com/OR/bill/HB2977/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB2977-2015"
+  },
+  {
+   "state": "OR",
+   "session": "2015 Legislative Measures",
+   "year": "2015",
+   "identifier": "HB2980",
+   "title": "Relating to district attorney diversion.",
+   "role": "sponsor",
+   "date": "2015-06-08",
+   "url": "https://legiscan.com/OR/bill/HB2980/2015",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-04-29",
+     "motion": "House Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "OR-HB2980-2015"
+  },
+  {
+   "state": "OR",
+   "session": "2015 Legislative Measures",
+   "year": "2015",
+   "identifier": "HB2981",
+   "title": "Relating to Fallen Hero roadside memorial signs; declaring an emergency.",
+   "role": "sponsor",
+   "date": "2015-07-06",
+   "url": "https://legiscan.com/OR/bill/HB2981/2015",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-03-20",
+     "motion": "House Committee Do Pass",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2015-04-02",
+     "motion": "House Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "OR-HB2981-2015"
+  },
+  {
+   "state": "OR",
+   "session": "2015 Legislative Measures",
+   "year": "2015",
+   "identifier": "HB2983",
+   "title": "Relating to restrictions on economic activities to protect fish habitat.",
+   "role": "sponsor",
+   "date": "2015-07-06",
+   "url": "https://legiscan.com/OR/bill/HB2983/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB2983-2015"
+  },
+  {
+   "state": "OR",
+   "session": "2015 Legislative Measures",
+   "year": "2015",
+   "identifier": "HB2997",
+   "title": "Relating to state financial administration; and declaring an emergency.",
+   "role": "cosponsor",
+   "date": "2015-07-08",
+   "url": "https://legiscan.com/OR/bill/HB2997/2015",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-06-10",
+     "motion": "House Third Reading",
+     "option": "absent",
+     "result": "pass"
+    }
+   ],
+   "key": "OR-HB2997-2015"
+  },
+  {
+   "state": "OR",
+   "session": "2015 Legislative Measures",
+   "year": "2015",
+   "identifier": "HB2998",
+   "title": "Relating to western juniper; and declaring an emergency.",
+   "role": "cosponsor",
+   "date": "2015-07-08",
+   "url": "https://legiscan.com/OR/bill/HB2998/2015",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-06-10",
+     "motion": "House Third Reading",
+     "option": "absent",
+     "result": "pass"
+    }
+   ],
+   "key": "OR-HB2998-2015"
+  },
+  {
+   "state": "OR",
+   "session": "2015 Legislative Measures",
+   "year": "2015",
+   "identifier": "HB3000",
+   "title": "Relating to cougars; providing for criminal sentence reduction that requires approval by a two-thirds majority.",
+   "role": "cosponsor",
+   "date": "2015-07-06",
+   "url": "https://legiscan.com/OR/bill/HB3000/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3000-2015"
+  },
+  {
+   "state": "OR",
+   "session": "2015 Legislative Measures",
+   "year": "2015",
+   "identifier": "HB3006",
+   "title": "Relating to criminal street gangs.",
+   "role": "sponsor",
+   "date": "2015-07-06",
+   "url": "https://legiscan.com/OR/bill/HB3006/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3006-2015"
+  },
+  {
+   "state": "OR",
+   "session": "2015 Legislative Measures",
+   "year": "2015",
+   "identifier": "HB3007",
+   "title": "Relating to sage grouse habitat mitigation.",
+   "role": "sponsor",
+   "date": "2015-07-06",
+   "url": "https://legiscan.com/OR/bill/HB3007/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3007-2015"
+  },
+  {
+   "state": "OR",
+   "session": "2015 Legislative Measures",
+   "year": "2015",
+   "identifier": "HB3008",
+   "title": "Relating to attorney fees; declaring an emergency.",
+   "role": "sponsor",
+   "date": "2015-07-06",
+   "url": "https://legiscan.com/OR/bill/HB3008/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3008-2015"
+  },
+  {
+   "state": "OR",
+   "session": "2015 Legislative Measures",
+   "year": "2015",
+   "identifier": "HB3009",
+   "title": "Relating to human services; declaring an emergency.",
+   "role": "sponsor",
+   "date": "2015-07-06",
+   "url": "https://legiscan.com/OR/bill/HB3009/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3009-2015"
+  },
+  {
+   "state": "OR",
+   "session": "2015 Legislative Measures",
+   "year": "2015",
+   "identifier": "HB3010",
+   "title": "Relating to career training education; declaring an emergency.",
+   "role": "sponsor",
+   "date": "2015-07-06",
+   "url": "https://legiscan.com/OR/bill/HB3010/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3010-2015"
+  },
+  {
+   "state": "OR",
+   "session": "2015 Legislative Measures",
+   "year": "2015",
+   "identifier": "HB3011",
+   "title": "Relating to the operation of devices for dispensing Class 1 flammable liquids.",
+   "role": "sponsor",
+   "date": "2015-06-26",
+   "url": "https://legiscan.com/OR/bill/HB3011/2015",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-04-17",
+     "motion": "House Committee Do pass as amended and be printed engrossed",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2015-04-29",
+     "motion": "House Third Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2015-06-11",
+     "motion": "House Third Reading in Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "OR-HB3011-2015"
+  },
+  {
+   "state": "OR",
+   "session": "2015 Legislative Measures",
+   "year": "2015",
+   "identifier": "HB3012",
+   "title": "Relating to fish hatchery funding.",
+   "role": "cosponsor",
+   "date": "2015-07-22",
+   "url": "https://legiscan.com/OR/bill/HB3012/2015",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-06-26",
+     "motion": "House Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "OR-HB3012-2015"
+  },
+  {
+   "state": "OR",
+   "session": "2015 Legislative Measures",
+   "year": "2015",
+   "identifier": "HB3014",
+   "title": "Relating to grandparent rights.",
+   "role": "cosponsor",
+   "date": "2015-06-05",
+   "url": "https://legiscan.com/OR/bill/HB3014/2015",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-03-09",
+     "motion": "House Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "OR-HB3014-2015"
+  },
+  {
+   "state": "OR",
+   "session": "2015 Legislative Measures",
+   "year": "2015",
+   "identifier": "HB3015",
+   "title": "Relating to names after entering into certain legal relationships; and declaring an emergency.",
+   "role": "sponsor",
+   "date": "2015-06-24",
+   "url": "https://legiscan.com/OR/bill/HB3015/2015",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-03-24",
+     "motion": "House Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "OR-HB3015-2015"
+  },
+  {
+   "state": "OR",
+   "session": "2015 Legislative Measures",
+   "year": "2015",
+   "identifier": "HB3032",
+   "title": "Relating to administration of small estates.",
+   "role": "cosponsor",
+   "date": "2015-07-06",
+   "url": "https://legiscan.com/OR/bill/HB3032/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3032-2015"
+  },
+  {
+   "state": "OR",
+   "session": "2015 Legislative Measures",
+   "year": "2015",
+   "identifier": "HB3035",
+   "title": "Relating to flashing lights in school zones; and declaring an emergency.",
+   "role": "cosponsor",
+   "date": "2015-06-01",
+   "url": "https://legiscan.com/OR/bill/HB3035/2015",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-03-30",
+     "motion": "House Committee Do Pass",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2015-04-06",
+     "motion": "House Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "OR-HB3035-2015"
+  },
+  {
+   "state": "OR",
+   "session": "2015 Legislative Measures",
+   "year": "2015",
+   "identifier": "HB3089",
+   "title": "Relating to mining; and declaring an emergency.",
+   "role": "sponsor",
+   "date": "2015-08-17",
+   "url": "https://legiscan.com/OR/bill/HB3089/2015",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-07-01",
+     "motion": "House Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "OR-HB3089-2015"
+  },
+  {
+   "state": "OR",
+   "session": "2015 Legislative Measures",
+   "year": "2015",
+   "identifier": "HB3090",
+   "title": "Relating to mining.",
+   "role": "sponsor",
+   "date": "2015-07-06",
+   "url": "https://legiscan.com/OR/bill/HB3090/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3090-2015"
+  },
+  {
+   "state": "OR",
+   "session": "2015 Legislative Measures",
+   "year": "2015",
+   "identifier": "HB3091",
+   "title": "Relating to carbon emission reduction programs; declaring an emergency.",
+   "role": "sponsor",
+   "date": "2015-07-06",
+   "url": "https://legiscan.com/OR/bill/HB3091/2015",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-04-21",
+     "motion": "House Committee Do pass as amended, be printed engrossed, and bill be referred to Ways and Means",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "OR-HB3091-2015"
+  },
+  {
+   "state": "OR",
+   "session": "2015 Legislative Measures",
+   "year": "2015",
+   "identifier": "HB3092",
+   "title": "Relating to online impersonation.",
+   "role": "sponsor",
+   "date": "2015-07-06",
+   "url": "https://legiscan.com/OR/bill/HB3092/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3092-2015"
+  },
+  {
+   "state": "OR",
+   "session": "2015 Legislative Measures",
+   "year": "2015",
+   "identifier": "HB3094",
+   "title": "Relating to highway speed.",
+   "role": "sponsor",
+   "date": "2015-07-06",
+   "url": "https://legiscan.com/OR/bill/HB3094/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3094-2015"
+  },
+  {
+   "state": "OR",
+   "session": "2015 Legislative Measures",
+   "year": "2015",
+   "identifier": "HB3095",
+   "title": "Relating to reports of death; declaring an emergency.",
+   "role": "sponsor",
+   "date": "2015-07-06",
+   "url": "https://legiscan.com/OR/bill/HB3095/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3095-2015"
+  },
+  {
+   "state": "OR",
+   "session": "2015 Legislative Measures",
+   "year": "2015",
+   "identifier": "HB3096",
+   "title": "Relating to study of mineral resource potential in Oregon.",
+   "role": "sponsor",
+   "date": "2015-07-06",
+   "url": "https://legiscan.com/OR/bill/HB3096/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3096-2015"
+  },
+  {
+   "state": "OR",
+   "session": "2015 Legislative Measures",
+   "year": "2015",
+   "identifier": "HB3097",
+   "title": "Relating to a prospective employee's criminal information; declaring an emergency.",
+   "role": "sponsor",
+   "date": "2015-07-06",
+   "url": "https://legiscan.com/OR/bill/HB3097/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3097-2015"
+  },
+  {
+   "state": "OR",
+   "session": "2015 Legislative Measures",
+   "year": "2015",
+   "identifier": "HB3107",
+   "title": "Relating to assistance animals in residential rental units.",
+   "role": "cosponsor",
+   "date": "2015-07-06",
+   "url": "https://legiscan.com/OR/bill/HB3107/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3107-2015"
+  },
+  {
+   "state": "OR",
+   "session": "2015 Legislative Measures",
+   "year": "2015",
+   "identifier": "HB3143",
+   "title": "Relating to notices about help for victims of human trafficking; and declaring an emergency.",
+   "role": "cosponsor",
+   "date": "2015-06-05",
+   "url": "https://legiscan.com/OR/bill/HB3143/2015",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-04-30",
+     "motion": "House Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "OR-HB3143-2015"
+  },
+  {
+   "state": "OR",
+   "session": "2015 Legislative Measures",
+   "year": "2015",
+   "identifier": "HB3144",
+   "title": "Relating to tax credits for crop donation; prescribing an effective date.",
+   "role": "cosponsor",
+   "date": "2015-07-06",
+   "url": "https://legiscan.com/OR/bill/HB3144/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3144-2015"
+  },
+  {
+   "state": "OR",
+   "session": "2015 Legislative Measures",
+   "year": "2015",
+   "identifier": "HB3146",
+   "title": "Relating to the education of nonresident students; declaring an emergency.",
+   "role": "cosponsor",
+   "date": "2015-07-06",
+   "url": "https://legiscan.com/OR/bill/HB3146/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3146-2015"
+  },
+  {
+   "state": "OR",
+   "session": "2015 Legislative Measures",
+   "year": "2015",
+   "identifier": "HB3147",
+   "title": "Relating to expedited development of industrial uses.",
+   "role": "cosponsor",
+   "date": "2015-07-06",
+   "url": "https://legiscan.com/OR/bill/HB3147/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3147-2015"
+  },
+  {
+   "state": "OR",
+   "session": "2015 Legislative Measures",
+   "year": "2015",
+   "identifier": "HB3148",
+   "title": "Relating to financial assistance to households of lower income following a wildfire; and declaring an emergency.",
+   "role": "cosponsor",
+   "date": "2015-07-22",
+   "url": "https://legiscan.com/OR/bill/HB3148/2015",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-07-01",
+     "motion": "House Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "OR-HB3148-2015"
+  },
+  {
+   "state": "OR",
+   "session": "2015 Legislative Measures",
+   "year": "2015",
+   "identifier": "HB3164",
+   "title": "Relating to retailer agreements for farm implement purchasing; and declaring an emergency.",
+   "role": "sponsor",
+   "date": "2015-07-01",
+   "url": "https://legiscan.com/OR/bill/HB3164/2015",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-04-23",
+     "motion": "House Third Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2015-06-11",
+     "motion": "House Third Reading in Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "OR-HB3164-2015"
+  },
+  {
+   "state": "OR",
+   "session": "2015 Legislative Measures",
+   "year": "2015",
+   "identifier": "HB3165",
+   "title": "Relating to urban growth boundaries.",
+   "role": "sponsor",
+   "date": "2015-07-06",
+   "url": "https://legiscan.com/OR/bill/HB3165/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3165-2015"
+  },
+  {
+   "state": "OR",
+   "session": "2015 Legislative Measures",
+   "year": "2015",
+   "identifier": "HB3166",
+   "title": "Relating to teacher licensing; and declaring an emergency.",
+   "role": "sponsor",
+   "date": "2015-07-22",
+   "url": "https://legiscan.com/OR/bill/HB3166/2015",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-06-26",
+     "motion": "House Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "OR-HB3166-2015"
+  },
+  {
+   "state": "OR",
+   "session": "2015 Legislative Measures",
+   "year": "2015",
+   "identifier": "HB3167",
+   "title": "Relating to alcohol server permits.",
+   "role": "sponsor",
+   "date": "2015-07-06",
+   "url": "https://legiscan.com/OR/bill/HB3167/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3167-2015"
+  },
+  {
+   "state": "OR",
+   "session": "2015 Legislative Measures",
+   "year": "2015",
+   "identifier": "HB3168",
+   "title": "Relating to monetary obligations of defendants.",
+   "role": "sponsor",
+   "date": "2015-06-01",
+   "url": "https://legiscan.com/OR/bill/HB3168/2015",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-04-21",
+     "motion": "House Third Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2015-05-18",
+     "motion": "House Third Reading in Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "OR-HB3168-2015"
+  },
+  {
+   "state": "OR",
+   "session": "2015 Legislative Measures",
+   "year": "2015",
+   "identifier": "HB3169",
+   "title": "Relating to water; declaring an emergency.",
+   "role": "sponsor",
+   "date": "2015-07-06",
+   "url": "https://legiscan.com/OR/bill/HB3169/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3169-2015"
+  },
+  {
+   "state": "OR",
+   "session": "2015 Legislative Measures",
+   "year": "2015",
+   "identifier": "HB3170",
+   "title": "Relating to driving while under the influence of intoxicants.",
+   "role": "sponsor",
+   "date": "2015-07-06",
+   "url": "https://legiscan.com/OR/bill/HB3170/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3170-2015"
+  },
+  {
+   "state": "OR",
+   "session": "2015 Legislative Measures",
+   "year": "2015",
+   "identifier": "HB3171",
+   "title": "Relating to employee stock ownership plans.",
+   "role": "sponsor",
+   "date": "2015-07-06",
+   "url": "https://legiscan.com/OR/bill/HB3171/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3171-2015"
+  },
+  {
+   "state": "OR",
+   "session": "2015 Legislative Measures",
+   "year": "2015",
+   "identifier": "HB3172",
+   "title": "Relating to collection of tax from elderly taxpayers; prescribing an effective date.",
+   "role": "sponsor",
+   "date": "2015-07-06",
+   "url": "https://legiscan.com/OR/bill/HB3172/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3172-2015"
+  },
+  {
+   "state": "OR",
+   "session": "2015 Legislative Measures",
+   "year": "2015",
+   "identifier": "HB3173",
+   "title": "Relating to research at public universities.",
+   "role": "sponsor",
+   "date": "2015-07-06",
+   "url": "https://legiscan.com/OR/bill/HB3173/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3173-2015"
+  },
+  {
+   "state": "OR",
+   "session": "2015 Legislative Measures",
+   "year": "2015",
+   "identifier": "HB3174",
+   "title": "Relating to discipline of pharmacists.",
+   "role": "sponsor",
+   "date": "2015-07-06",
+   "url": "https://legiscan.com/OR/bill/HB3174/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3174-2015"
+  },
+  {
+   "state": "OR",
+   "session": "2015 Legislative Measures",
+   "year": "2015",
+   "identifier": "HB3178",
+   "title": "Relating to prescription drugs.",
+   "role": "sponsor",
+   "date": "2015-07-06",
+   "url": "https://legiscan.com/OR/bill/HB3178/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3178-2015"
+  },
+  {
+   "state": "OR",
+   "session": "2015 Legislative Measures",
+   "year": "2015",
+   "identifier": "HB3179",
+   "title": "Relating to prescription drugs.",
+   "role": "sponsor",
+   "date": "2015-07-06",
+   "url": "https://legiscan.com/OR/bill/HB3179/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3179-2015"
+  },
+  {
+   "state": "OR",
+   "session": "2015 Legislative Measures",
+   "year": "2015",
+   "identifier": "HB3232",
+   "title": "Relating to the breast cancer awareness registration plate program; declaring an emergency.",
+   "role": "cosponsor",
+   "date": "2015-07-06",
+   "url": "https://legiscan.com/OR/bill/HB3232/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3232-2015"
+  },
+  {
+   "state": "OR",
+   "session": "2015 Legislative Measures",
+   "year": "2015",
+   "identifier": "HB3241",
+   "title": "Relating to patient centered primary care homes; declaring an emergency.",
+   "role": "sponsor",
+   "date": "2015-07-06",
+   "url": "https://legiscan.com/OR/bill/HB3241/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3241-2015"
+  },
+  {
+   "state": "OR",
+   "session": "2015 Legislative Measures",
+   "year": "2015",
+   "identifier": "HB3247",
+   "title": "Relating to qualified equity investment tax credits.",
+   "role": "sponsor",
+   "date": "2015-07-06",
+   "url": "https://legiscan.com/OR/bill/HB3247/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3247-2015"
+  },
+  {
+   "state": "OR",
+   "session": "2015 Legislative Measures",
+   "year": "2015",
+   "identifier": "HB3292",
+   "title": "Relating to tourist facilities.",
+   "role": "cosponsor",
+   "date": "2015-06-05",
+   "url": "https://legiscan.com/OR/bill/HB3292/2015",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-04-30",
+     "motion": "House Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "OR-HB3292-2015"
+  },
+  {
+   "state": "OR",
+   "session": "2015 Legislative Measures",
+   "year": "2015",
+   "identifier": "HB3294",
+   "title": "Relating to voters' pamphlet statements in special district elections; declaring an emergency.",
+   "role": "cosponsor",
+   "date": "2015-07-06",
+   "url": "https://legiscan.com/OR/bill/HB3294/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3294-2015"
+  },
+  {
+   "state": "OR",
+   "session": "2015 Legislative Measures",
+   "year": "2015",
+   "identifier": "HB3304",
+   "title": "Relating to licenses issued by the State Landscape Contractors Board.",
+   "role": "cosponsor",
+   "date": "2015-07-13",
+   "url": "https://legiscan.com/OR/bill/HB3304/2015",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-06-17",
+     "motion": "House Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "OR-HB3304-2015"
+  },
+  {
+   "state": "OR",
+   "session": "2015 Legislative Measures",
+   "year": "2015",
+   "identifier": "HB3334",
+   "title": "Relating to sage grouse habitat; declaring an emergency.",
+   "role": "sponsor",
+   "date": "2015-07-06",
+   "url": "https://legiscan.com/OR/bill/HB3334/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3334-2015"
+  },
+  {
+   "state": "OR",
+   "session": "2015 Legislative Measures",
+   "year": "2015",
+   "identifier": "HB3441",
+   "title": "Relating to involuntary medication of defendants.",
+   "role": "cosponsor",
+   "date": "2015-07-06",
+   "url": "https://legiscan.com/OR/bill/HB3441/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3441-2015"
+  },
+  {
+   "state": "OR",
+   "session": "2015 Legislative Measures",
+   "year": "2015",
+   "identifier": "HB3492",
+   "title": "Relating to taxation of solar projects; and prescribing an effective date.",
+   "role": "cosponsor",
+   "date": "2015-07-01",
+   "url": "https://legiscan.com/OR/bill/HB3492/2015",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-03-26",
+     "motion": "House Committee Without recommendation as to passage, refer to Revenue by prior reference",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2015-05-12",
+     "motion": "House Committee Do pass as amended and be printed engrossed",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2015-05-20",
+     "motion": "House Third Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2015-06-17",
+     "motion": "House Third Reading in Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "OR-HB3492-2015"
+  },
+  {
+   "state": "OR",
+   "session": "2015 Legislative Measures",
+   "year": "2015",
+   "identifier": "HB3503",
+   "title": "Relating to offenders with minor children.",
+   "role": "cosponsor",
+   "date": "2015-08-17",
+   "url": "https://legiscan.com/OR/bill/HB3503/2015",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-06-26",
+     "motion": "House Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "OR-HB3503-2015"
+  },
+  {
+   "state": "OR",
+   "session": "2015 Legislative Measures",
+   "year": "2015",
+   "identifier": "HB3510",
+   "title": "Relating to the form of legislative measures.",
+   "role": "cosponsor",
+   "date": "2015-07-06",
+   "url": "https://legiscan.com/OR/bill/HB3510/2015",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-05-19",
+     "motion": "House Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "OR-HB3510-2015"
+  },
+  {
+   "state": "OR",
+   "session": "2015 Legislative Measures",
+   "year": "2015",
+   "identifier": "HB3513",
+   "title": "Relating to health care.",
+   "role": "cosponsor",
+   "date": "2015-07-06",
+   "url": "https://legiscan.com/OR/bill/HB3513/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3513-2015"
+  },
+  {
+   "state": "OR",
+   "session": "2015 Legislative Measures",
+   "year": "2015",
+   "identifier": "HB3515",
+   "title": "Relating to listing of gray wolf as threatened or endangered species; declaring an emergency.",
+   "role": "cosponsor",
+   "date": "2015-07-06",
+   "url": "https://legiscan.com/OR/bill/HB3515/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3515-2015"
+  },
+  {
+   "state": "OR",
+   "session": "2015 Legislative Measures",
+   "year": "2015",
+   "identifier": "HB3546",
+   "title": "Relating to habitat projects by cattle producers; declaring an emergency.",
+   "role": "sponsor",
+   "date": "2015-07-06",
+   "url": "https://legiscan.com/OR/bill/HB3546/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3546-2015"
+  },
+  {
+   "state": "OR",
+   "session": "2015 Legislative Measures",
+   "year": "2015",
+   "identifier": "HB3548",
+   "title": "Relating to elections.",
+   "role": "sponsor",
+   "date": "2015-07-06",
+   "url": "https://legiscan.com/OR/bill/HB3548/2015",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-06-29",
+     "motion": "House Withdraw from Committee",
+     "option": "yes",
+     "result": "fail"
+    }
+   ],
+   "key": "OR-HB3548-2015"
+  },
+  {
+   "state": "OR",
+   "session": "2015 Legislative Measures",
+   "year": "2015",
+   "identifier": "HCR11",
+   "title": "Honoring Ramona Line for decades of service as Chief Clerk of Oregon House of Representatives.",
+   "role": "cosponsor",
+   "date": "2015-04-29",
+   "url": "https://legiscan.com/OR/bill/HCR11/2015",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-03-02",
+     "motion": "House Read and Adopted",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "OR-HCR11-2015"
+  },
+  {
+   "state": "OR",
+   "session": "2015 Legislative Measures",
+   "year": "2015",
+   "identifier": "HCR20",
+   "title": "Honoring civic leader, author, journalist and entrepreneur Gerald \"Gerry\" Frank.",
+   "role": "cosponsor",
+   "date": "2015-05-26",
+   "url": "https://legiscan.com/OR/bill/HCR20/2015",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-04-21",
+     "motion": "House Read and Adopted",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "OR-HCR20-2015"
+  },
+  {
+   "state": "OR",
+   "session": "2015 Legislative Measures",
+   "year": "2015",
+   "identifier": "HCR21",
+   "title": "Expressing support for citizens of Compact of Free Association nations residing in the United States.",
+   "role": "cosponsor",
+   "date": "2015-06-19",
+   "url": "https://legiscan.com/OR/bill/HCR21/2015",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-05-14",
+     "motion": "House Read and Adopted",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "OR-HCR21-2015"
+  },
+  {
+   "state": "OR",
+   "session": "2015 Legislative Measures",
+   "year": "2015",
+   "identifier": "HCR6",
+   "title": "Honoring William \"Bill Kitt\" Kittredge for his role as influential leader in early years of Oregon's statehood.",
+   "role": "cosponsor",
+   "date": "2015-03-23",
+   "url": "https://legiscan.com/OR/bill/HCR6/2015",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-02-23",
+     "motion": "House Read and Adopted",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "OR-HCR6-2015"
+  },
+  {
+   "state": "OR",
+   "session": "2015 Legislative Measures",
+   "year": "2015",
+   "identifier": "HJM12",
+   "title": "Giving notice to President of United States and Congress that Legislative Assembly claims sovereignty under Tenth Amendment to United States Constitution over all powers not otherwise enumerated and granted to federal government under United States Constitution.",
+   "role": "cosponsor",
+   "date": "2015-07-06",
+   "url": "https://legiscan.com/OR/bill/HJM12/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HJM12-2015"
+  },
+  {
+   "state": "OR",
+   "session": "2015 Legislative Measures",
+   "year": "2015",
+   "identifier": "HJR28",
+   "title": "Proposing amendment to Oregon Constitution relating to legislative review of state agency administrative rules.",
+   "role": "cosponsor",
+   "date": "2015-07-06",
+   "url": "https://legiscan.com/OR/bill/HJR28/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HJR28-2015"
+  },
+  {
+   "state": "OR",
+   "session": "2015 Legislative Measures",
+   "year": "2015",
+   "identifier": "HJR31",
+   "title": "Proposing amendment to Oregon Constitution relating to the impeachment of statewide elected Executive Branch officials.",
+   "role": "cosponsor",
+   "date": "2015-07-06",
+   "url": "https://legiscan.com/OR/bill/HJR31/2015",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-05-19",
+     "motion": "House Read and Adopted",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "OR-HJR31-2015"
+  },
+  {
+   "state": "OR",
+   "session": "2015 Legislative Measures",
+   "year": "2015",
+   "identifier": "HR4",
+   "title": "Recognizing State of Oregon's dependence on federal funds to provide needed services and operations and further recognizing risks of reductions in federal funds due to changes in federal budget priorities and federal tax revenues.",
+   "role": "cosponsor",
+   "date": "2015-07-06",
+   "url": "https://legiscan.com/OR/bill/HR4/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HR4-2015"
+  },
+  {
+   "state": "OR",
+   "session": "2015 Legislative Measures",
+   "year": "2015",
+   "identifier": "SB408",
+   "title": "Relating to state financial administration; declaring an emergency.",
+   "role": "cosponsor",
+   "date": "2015-07-06",
+   "url": "https://legiscan.com/OR/bill/SB408/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-SB408-2015"
+  },
+  {
+   "state": "OR",
+   "session": "2015 Legislative Measures",
+   "year": "2015",
+   "identifier": "SB634",
+   "title": "Relating to the sunset of the homestead property tax deferral program; prescribing an effective date.",
+   "role": "cosponsor",
+   "date": "2015-07-06",
+   "url": "https://legiscan.com/OR/bill/SB634/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-SB634-2015"
+  },
+  {
+   "state": "OR",
+   "session": "2015 Legislative Measures",
+   "year": "2015",
+   "identifier": "SB635",
+   "title": "Relating to estate tax.",
+   "role": "cosponsor",
+   "date": "2015-07-06",
+   "url": "https://legiscan.com/OR/bill/SB635/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-SB635-2015"
+  },
+  {
+   "state": "OR",
+   "session": "2015 Legislative Measures",
+   "year": "2015",
+   "identifier": "SB636",
+   "title": "Relating to concealed handgun licenses for servicemembers.",
+   "role": "cosponsor",
+   "date": "2015-07-06",
+   "url": "https://legiscan.com/OR/bill/SB636/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-SB636-2015"
+  },
+  {
+   "state": "OR",
+   "session": "2015 Legislative Measures",
+   "year": "2015",
+   "identifier": "SB637",
+   "title": "Relating to the property tax exemption for personal property; prescribing an effective date.",
+   "role": "cosponsor",
+   "date": "2015-07-06",
+   "url": "https://legiscan.com/OR/bill/SB637/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-SB637-2015"
+  },
+  {
+   "state": "OR",
+   "session": "2015 Legislative Measures",
+   "year": "2015",
+   "identifier": "SB657",
+   "title": "Relating to state finance.",
+   "role": "cosponsor",
+   "date": "2015-07-06",
+   "url": "https://legiscan.com/OR/bill/SB657/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-SB657-2015"
+  },
+  {
+   "state": "OR",
+   "session": "2015 Legislative Measures",
+   "year": "2015",
+   "identifier": "SB674",
+   "title": "Relating to the Career and Technical Education Revitalization Grant Program; declaring an emergency.",
+   "role": "cosponsor",
+   "date": "2015-07-06",
+   "url": "https://legiscan.com/OR/bill/SB674/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-SB674-2015"
+  },
+  {
+   "state": "OR",
+   "session": "2015 Legislative Measures",
+   "year": "2015",
+   "identifier": "SB700",
+   "title": "Relating to state financial administration; declaring an emergency.",
+   "role": "cosponsor",
+   "date": "2015-07-06",
+   "url": "https://legiscan.com/OR/bill/SB700/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-SB700-2015"
+  },
+  {
+   "state": "OR",
+   "session": "2015 Legislative Measures",
+   "year": "2015",
+   "identifier": "SB757",
+   "title": "Relating to state financial administration; declaring an emergency.",
+   "role": "cosponsor",
+   "date": "2015-07-06",
+   "url": "https://legiscan.com/OR/bill/SB757/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-SB757-2015"
+  },
+  {
+   "state": "OR",
+   "session": "2015 Legislative Measures",
+   "year": "2015",
+   "identifier": "SB800",
+   "title": "Relating to the Task Force on Reserve Funds; and declaring an emergency.",
+   "role": "sponsor",
+   "date": "2015-07-28",
+   "url": "https://legiscan.com/OR/bill/SB800/2015",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-07-02",
+     "motion": "House Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "OR-SB800-2015"
+  },
+  {
+   "state": "OR",
+   "session": "2015 Legislative Measures",
+   "year": "2015",
+   "identifier": "SB873",
+   "title": "Relating to utility facilities on land zoned for exclusive farm use; declaring an emergency.",
+   "role": "cosponsor",
+   "date": "2015-07-06",
+   "url": "https://legiscan.com/OR/bill/SB873/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-SB873-2015"
+  },
+  {
+   "state": "OR",
+   "session": "2015 Legislative Measures",
+   "year": "2015",
+   "identifier": "SB970",
+   "title": "Relating to air ambulance services in rural areas of this state; declaring an emergency.",
+   "role": "sponsor",
+   "date": "2015-07-06",
+   "url": "https://legiscan.com/OR/bill/SB970/2015",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-SB970-2015"
+  },
+  {
+   "state": "OR",
+   "session": "2015 Legislative Measures",
+   "year": "2015",
+   "identifier": "SCR15",
+   "title": "Declaring that lobby message center in Oregon State Capitol shall be known as David S. Barrows Lobby Center.",
+   "role": "cosponsor",
+   "date": "2015-06-30",
+   "url": "https://legiscan.com/OR/bill/SCR15/2015",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2015-06-24",
+     "motion": "House Special Order",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "OR-SCR15-2015"
+  },
+  {
+   "state": "OR",
+   "session": "2014 Legislative Measures",
+   "year": "2014",
+   "identifier": "HB4072",
+   "title": "Relating to employee wellness programs; prescribing an effective date.",
+   "role": "cosponsor",
+   "date": "2014-03-07",
+   "url": "https://legiscan.com/OR/bill/HB4072/2014",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2014-02-27",
+     "motion": "House",
+     "option": "yes",
+     "result": "fail"
+    }
+   ],
+   "key": "OR-HB4072-2014"
+  },
+  {
+   "state": "OR",
+   "session": "2014 Legislative Measures",
+   "year": "2014",
+   "identifier": "HB4073",
+   "title": "Relating to use of nicotine by minors.",
+   "role": "cosponsor",
+   "date": "2014-03-07",
+   "url": "https://legiscan.com/OR/bill/HB4073/2014",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2014-02-27",
+     "motion": "House Withdraw from Committee",
+     "option": "yes",
+     "result": "fail"
+    }
+   ],
+   "key": "OR-HB4073-2014"
+  },
+  {
+   "state": "OR",
+   "session": "2014 Legislative Measures",
+   "year": "2014",
+   "identifier": "HB4075",
+   "title": "Relating to hunting.",
+   "role": "cosponsor",
+   "date": "2014-03-07",
+   "url": "https://legiscan.com/OR/bill/HB4075/2014",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB4075-2014"
+  },
+  {
+   "state": "OR",
+   "session": "2014 Legislative Measures",
+   "year": "2014",
+   "identifier": "HB4077",
+   "title": "Relating to the Oregon Education Investment Board; declaring an emergency.",
+   "role": "cosponsor",
+   "date": "2014-03-07",
+   "url": "https://legiscan.com/OR/bill/HB4077/2014",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB4077-2014"
+  },
+  {
+   "state": "OR",
+   "session": "2014 Legislative Measures",
+   "year": "2014",
+   "identifier": "HB4078",
+   "title": "Relating to post-acknowledgement changes to regional framework plan in Metro; and declaring an emergency.",
+   "role": "cosponsor",
+   "date": "2014-04-08",
+   "url": "https://legiscan.com/OR/bill/HB4078/2014",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2014-02-28",
+     "motion": "House Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "OR-HB4078-2014"
+  },
+  {
+   "state": "OR",
+   "session": "2014 Legislative Measures",
+   "year": "2014",
+   "identifier": "HB4079",
+   "title": "Relating to a lottery savings game; declaring an emergency.",
+   "role": "cosponsor",
+   "date": "2014-03-07",
+   "url": "https://legiscan.com/OR/bill/HB4079/2014",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB4079-2014"
+  },
+  {
+   "state": "OR",
+   "session": "2014 Legislative Measures",
+   "year": "2014",
+   "identifier": "HB4091",
+   "title": "Relating to preference in employment based on service in uniformed services.",
+   "role": "cosponsor",
+   "date": "2014-03-07",
+   "url": "https://legiscan.com/OR/bill/HB4091/2014",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2014-02-27",
+     "motion": "House Withdraw from Committee",
+     "option": "yes",
+     "result": "fail"
+    }
+   ],
+   "key": "OR-HB4091-2014"
+  },
+  {
+   "state": "OR",
+   "session": "2014 Legislative Measures",
+   "year": "2014",
+   "identifier": "HB4092",
+   "title": "Relating to industrial use of land in Malheur County.",
+   "role": "sponsor",
+   "date": "2014-03-07",
+   "url": "https://legiscan.com/OR/bill/HB4092/2014",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB4092-2014"
+  },
+  {
+   "state": "OR",
+   "session": "2014 Legislative Measures",
+   "year": "2014",
+   "identifier": "HB4093",
+   "title": "Relating to wild bird conservation; and declaring an emergency.",
+   "role": "sponsor",
+   "date": "2014-03-18",
+   "url": "https://legiscan.com/OR/bill/HB4093/2014",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2014-02-14",
+     "motion": "House Third Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2014-02-28",
+     "motion": "House Third Reading in Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "OR-HB4093-2014"
+  },
+  {
+   "state": "OR",
+   "session": "2014 Legislative Measures",
+   "year": "2014",
+   "identifier": "HB4120",
+   "title": "Relating to scholarships for children of individuals killed or disabled while providing public safety services.",
+   "role": "cosponsor",
+   "date": "2014-03-18",
+   "url": "https://legiscan.com/OR/bill/HB4120/2014",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2014-02-06",
+     "motion": "House Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "OR-HB4120-2014"
+  },
+  {
+   "state": "OR",
+   "session": "2014 Legislative Measures",
+   "year": "2014",
+   "identifier": "HB4136",
+   "title": "Relating to school mascots; declaring an emergency.",
+   "role": "cosponsor",
+   "date": "2014-03-07",
+   "url": "https://legiscan.com/OR/bill/HB4136/2014",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB4136-2014"
+  },
+  {
+   "state": "OR",
+   "session": "2014 Legislative Measures",
+   "year": "2014",
+   "identifier": "HB4137",
+   "title": "Relating to primary care incentive programs; appropriating money; declaring an emergency.",
+   "role": "cosponsor",
+   "date": "2014-03-07",
+   "url": "https://legiscan.com/OR/bill/HB4137/2014",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB4137-2014"
+  },
+  {
+   "state": "OR",
+   "session": "2014 Legislative Measures",
+   "year": "2014",
+   "identifier": "HB4153",
+   "title": "Relating to the siting of facilities in areas of high unemployment; declaring an emergency.",
+   "role": "cosponsor",
+   "date": "2014-03-07",
+   "url": "https://legiscan.com/OR/bill/HB4153/2014",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB4153-2014"
+  },
+  {
+   "state": "OR",
+   "session": "2014 Legislative Measures",
+   "year": "2014",
+   "identifier": "SB1541",
+   "title": "Relating to tax credits for crop donation; and prescribing an effective date.",
+   "role": "cosponsor",
+   "date": "2014-04-03",
+   "url": "https://legiscan.com/OR/bill/SB1541/2014",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2014-02-25",
+     "motion": "House Committee Do Pass",
+     "option": "no",
+     "result": "pass"
+    },
+    {
+     "date": "2014-03-04",
+     "motion": "House Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "OR-SB1541-2014"
+  },
+  {
+   "state": "OR",
+   "session": "2014 Legislative Measures",
+   "year": "2014",
+   "identifier": "SB1577",
+   "title": "Relating to assistance; and declaring an emergency.",
+   "role": "cosponsor",
+   "date": "2014-03-10",
+   "url": "https://legiscan.com/OR/bill/SB1577/2014",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2014-02-21",
+     "motion": "House Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "OR-SB1577-2014"
+  },
+  {
+   "state": "OR",
+   "session": "2013 Legislative Measures",
+   "year": "2013",
+   "identifier": "HB2016",
+   "title": "Relating to limiting liability of landowner allowing access to land for specified purposes.",
+   "role": "sponsor",
+   "date": "2013-07-08",
+   "url": "https://legiscan.com/OR/bill/HB2016/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB2016-2013"
+  },
+  {
+   "state": "OR",
+   "session": "2013 Legislative Measures",
+   "year": "2013",
+   "identifier": "HB2274",
+   "title": "Relating to reporting of information related to greenhouse gas emissions.",
+   "role": "sponsor",
+   "date": "2013-07-08",
+   "url": "https://legiscan.com/OR/bill/HB2274/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB2274-2013"
+  },
+  {
+   "state": "OR",
+   "session": "2013 Legislative Measures",
+   "year": "2013",
+   "identifier": "HB2387",
+   "title": "Relating to placement of statues in National Statuary Hall; declaring an emergency.",
+   "role": "sponsor",
+   "date": "2013-07-08",
+   "url": "https://legiscan.com/OR/bill/HB2387/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB2387-2013"
+  },
+  {
+   "state": "OR",
+   "session": "2013 Legislative Measures",
+   "year": "2013",
+   "identifier": "HB2696",
+   "title": "Relating to tollway projects; declaring an emergency.",
+   "role": "sponsor",
+   "date": "2013-07-08",
+   "url": "https://legiscan.com/OR/bill/HB2696/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB2696-2013"
+  },
+  {
+   "state": "OR",
+   "session": "2013 Legislative Measures",
+   "year": "2013",
+   "identifier": "HB2800",
+   "title": "Relating to the Interstate 5 bridge replacement project; and declaring an emergency.",
+   "role": "sponsor",
+   "date": "2013-03-12",
+   "url": "https://legiscan.com/OR/bill/HB2800/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB2800-2013"
+  },
+  {
+   "state": "OR",
+   "session": "2013 Legislative Measures",
+   "year": "2013",
+   "identifier": "HB2841",
+   "title": "Relating to mining.",
+   "role": "sponsor",
+   "date": "2013-07-08",
+   "url": "https://legiscan.com/OR/bill/HB2841/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB2841-2013"
+  },
+  {
+   "state": "OR",
+   "session": "2013 Legislative Measures",
+   "year": "2013",
+   "identifier": "HB2842",
+   "title": "Relating to water quality; declaring an emergency.",
+   "role": "sponsor",
+   "date": "2013-07-08",
+   "url": "https://legiscan.com/OR/bill/HB2842/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB2842-2013"
+  },
+  {
+   "state": "OR",
+   "session": "2013 Legislative Measures",
+   "year": "2013",
+   "identifier": "HB2882",
+   "title": "Relating to food assistance; declaring an emergency.",
+   "role": "sponsor",
+   "date": "2013-07-08",
+   "url": "https://legiscan.com/OR/bill/HB2882/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB2882-2013"
+  },
+  {
+   "state": "OR",
+   "session": "2013 Legislative Measures",
+   "year": "2013",
+   "identifier": "HB2883",
+   "title": "Relating to a tax credit for armed forces personnel overseas Internet service; prescribing an effective date.",
+   "role": "sponsor",
+   "date": "2013-07-08",
+   "url": "https://legiscan.com/OR/bill/HB2883/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB2883-2013"
+  },
+  {
+   "state": "OR",
+   "session": "2013 Legislative Measures",
+   "year": "2013",
+   "identifier": "HB2884",
+   "title": "Relating to foods of minimal nutritional value; declaring an emergency.",
+   "role": "sponsor",
+   "date": "2013-07-08",
+   "url": "https://legiscan.com/OR/bill/HB2884/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB2884-2013"
+  },
+  {
+   "state": "OR",
+   "session": "2013 Legislative Measures",
+   "year": "2013",
+   "identifier": "HB2891",
+   "title": "Relating to Korean Vietnam War veterans; declaring an emergency.",
+   "role": "sponsor",
+   "date": "2013-07-08",
+   "url": "https://legiscan.com/OR/bill/HB2891/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB2891-2013"
+  },
+  {
+   "state": "OR",
+   "session": "2013 Legislative Measures",
+   "year": "2013",
+   "identifier": "HB2910",
+   "title": "Relating to possession of a weapon by a corrections officer; declaring an emergency.",
+   "role": "sponsor",
+   "date": "2013-07-08",
+   "url": "https://legiscan.com/OR/bill/HB2910/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB2910-2013"
+  },
+  {
+   "state": "OR",
+   "session": "2013 Legislative Measures",
+   "year": "2013",
+   "identifier": "HB2921",
+   "title": "Relating to state financial administration; appropriating money; declaring an emergency.",
+   "role": "sponsor",
+   "date": "2013-07-08",
+   "url": "https://legiscan.com/OR/bill/HB2921/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB2921-2013"
+  },
+  {
+   "state": "OR",
+   "session": "2013 Legislative Measures",
+   "year": "2013",
+   "identifier": "HB2944",
+   "title": "Relating to electronic legal material; and declaring an emergency.",
+   "role": "sponsor",
+   "date": "2013-05-23",
+   "url": "https://legiscan.com/OR/bill/HB2944/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB2944-2013"
+  },
+  {
+   "state": "OR",
+   "session": "2013 Legislative Measures",
+   "year": "2013",
+   "identifier": "HB2980",
+   "title": "Relating to agriculture workforce housing; prescribing an effective date.",
+   "role": "sponsor",
+   "date": "2013-07-08",
+   "url": "https://legiscan.com/OR/bill/HB2980/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB2980-2013"
+  },
+  {
+   "state": "OR",
+   "session": "2013 Legislative Measures",
+   "year": "2013",
+   "identifier": "HB2981",
+   "title": "Relating to rural renewable energy development zones; and prescribing an effective date.",
+   "role": "sponsor",
+   "date": "2013-06-13",
+   "url": "https://legiscan.com/OR/bill/HB2981/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB2981-2013"
+  },
+  {
+   "state": "OR",
+   "session": "2013 Legislative Measures",
+   "year": "2013",
+   "identifier": "HB3066",
+   "title": "Relating to the repeal of the public purpose expenditure standard.",
+   "role": "sponsor",
+   "date": "2013-07-08",
+   "url": "https://legiscan.com/OR/bill/HB3066/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3066-2013"
+  },
+  {
+   "state": "OR",
+   "session": "2013 Legislative Measures",
+   "year": "2013",
+   "identifier": "HB3249",
+   "title": "Relating to grandparent rights.",
+   "role": "sponsor",
+   "date": "2013-06-18",
+   "url": "https://legiscan.com/OR/bill/HB3249/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3249-2013"
+  },
+  {
+   "state": "OR",
+   "session": "2013 Legislative Measures",
+   "year": "2013",
+   "identifier": "HB3250",
+   "title": "Relating to child abuse investigations.",
+   "role": "sponsor",
+   "date": "2013-07-08",
+   "url": "https://legiscan.com/OR/bill/HB3250/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3250-2013"
+  },
+  {
+   "state": "OR",
+   "session": "2013 Legislative Measures",
+   "year": "2013",
+   "identifier": "HB3265",
+   "title": "Relating to health care.",
+   "role": "sponsor",
+   "date": "2013-07-08",
+   "url": "https://legiscan.com/OR/bill/HB3265/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3265-2013"
+  },
+  {
+   "state": "OR",
+   "session": "2013 Legislative Measures",
+   "year": "2013",
+   "identifier": "HB3266",
+   "title": "Relating to waste collection vehicles.",
+   "role": "sponsor",
+   "date": "2013-05-28",
+   "url": "https://legiscan.com/OR/bill/HB3266/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3266-2013"
+  },
+  {
+   "state": "OR",
+   "session": "2013 Legislative Measures",
+   "year": "2013",
+   "identifier": "HB3267",
+   "title": "Relating to industrial use of land in Malheur County.",
+   "role": "sponsor",
+   "date": "2013-07-08",
+   "url": "https://legiscan.com/OR/bill/HB3267/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3267-2013"
+  },
+  {
+   "state": "OR",
+   "session": "2013 Legislative Measures",
+   "year": "2013",
+   "identifier": "HB3268",
+   "title": "Relating to mitigation; declaring an emergency.",
+   "role": "sponsor",
+   "date": "2013-07-08",
+   "url": "https://legiscan.com/OR/bill/HB3268/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3268-2013"
+  },
+  {
+   "state": "OR",
+   "session": "2013 Legislative Measures",
+   "year": "2013",
+   "identifier": "HB3269",
+   "title": "Relating to the inspection of dams.",
+   "role": "sponsor",
+   "date": "2013-07-08",
+   "url": "https://legiscan.com/OR/bill/HB3269/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3269-2013"
+  },
+  {
+   "state": "OR",
+   "session": "2013 Legislative Measures",
+   "year": "2013",
+   "identifier": "HB3270",
+   "title": "Relating to teleconference equipment in rural areas; appropriating money.",
+   "role": "sponsor",
+   "date": "2013-07-08",
+   "url": "https://legiscan.com/OR/bill/HB3270/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3270-2013"
+  },
+  {
+   "state": "OR",
+   "session": "2013 Legislative Measures",
+   "year": "2013",
+   "identifier": "HB3271",
+   "title": "Relating to dispute resolution.",
+   "role": "sponsor",
+   "date": "2013-07-08",
+   "url": "https://legiscan.com/OR/bill/HB3271/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3271-2013"
+  },
+  {
+   "state": "OR",
+   "session": "2013 Legislative Measures",
+   "year": "2013",
+   "identifier": "HB3326",
+   "title": "Relating to the state building code.",
+   "role": "sponsor",
+   "date": "2013-07-08",
+   "url": "https://legiscan.com/OR/bill/HB3326/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3326-2013"
+  },
+  {
+   "state": "OR",
+   "session": "2013 Legislative Measures",
+   "year": "2013",
+   "identifier": "HB3387",
+   "title": "Relating to Oregon Sheep Commission assessments.",
+   "role": "sponsor",
+   "date": "2013-07-08",
+   "url": "https://legiscan.com/OR/bill/HB3387/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3387-2013"
+  },
+  {
+   "state": "OR",
+   "session": "2013 Legislative Measures",
+   "year": "2013",
+   "identifier": "HB3395",
+   "title": "Relating to cougars; providing for criminal sentence reduction that requires approval by a two-thirds majority.",
+   "role": "sponsor",
+   "date": "2013-07-08",
+   "url": "https://legiscan.com/OR/bill/HB3395/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3395-2013"
+  },
+  {
+   "state": "OR",
+   "session": "2013 Legislative Measures",
+   "year": "2013",
+   "identifier": "HB3396",
+   "title": "Relating to basis for appeal to Land Use Board of Appeals; declaring an emergency.",
+   "role": "sponsor",
+   "date": "2013-07-08",
+   "url": "https://legiscan.com/OR/bill/HB3396/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3396-2013"
+  },
+  {
+   "state": "OR",
+   "session": "2013 Legislative Measures",
+   "year": "2013",
+   "identifier": "HB3441",
+   "title": "Relating to the hatchery research center near Alsea; and declaring an emergency.",
+   "role": "sponsor",
+   "date": "2013-07-25",
+   "url": "https://legiscan.com/OR/bill/HB3441/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3441-2013"
+  },
+  {
+   "state": "OR",
+   "session": "2013 Legislative Measures",
+   "year": "2013",
+   "identifier": "HB3464",
+   "title": "Relating to public borrowing for Coos Bay channel project; and declaring an emergency.",
+   "role": "sponsor",
+   "date": "2013-08-26",
+   "url": "https://legiscan.com/OR/bill/HB3464/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3464-2013"
+  },
+  {
+   "state": "OR",
+   "session": "2013 Legislative Measures",
+   "year": "2013",
+   "identifier": "HB3475",
+   "title": "Relating to qualifying investment contracts; prescribing an effective date.",
+   "role": "sponsor",
+   "date": "2013-07-08",
+   "url": "https://legiscan.com/OR/bill/HB3475/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3475-2013"
+  },
+  {
+   "state": "OR",
+   "session": "2013 Legislative Measures",
+   "year": "2013",
+   "identifier": "HB3491",
+   "title": "Relating to the Columbia River Treaty; declaring an emergency.",
+   "role": "sponsor",
+   "date": "2013-07-08",
+   "url": "https://legiscan.com/OR/bill/HB3491/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3491-2013"
+  },
+  {
+   "state": "OR",
+   "session": "2013 Legislative Measures",
+   "year": "2013",
+   "identifier": "HB3507",
+   "title": "Relating to statewide response to domestic violence; appropriating money; declaring an emergency.",
+   "role": "sponsor",
+   "date": "2013-07-08",
+   "url": "https://legiscan.com/OR/bill/HB3507/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3507-2013"
+  },
+  {
+   "state": "OR",
+   "session": "2013 Legislative Measures",
+   "year": "2013",
+   "identifier": "HB3514",
+   "title": "Relating to university police.",
+   "role": "sponsor",
+   "date": "2013-07-08",
+   "url": "https://legiscan.com/OR/bill/HB3514/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3514-2013"
+  },
+  {
+   "state": "OR",
+   "session": "2013 Legislative Measures",
+   "year": "2013",
+   "identifier": "HB3529",
+   "title": "Relating to wolves.",
+   "role": "sponsor",
+   "date": "2013-07-08",
+   "url": "https://legiscan.com/OR/bill/HB3529/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3529-2013"
+  },
+  {
+   "state": "OR",
+   "session": "2013 Legislative Measures",
+   "year": "2013",
+   "identifier": "HB3530",
+   "title": "Relating to the transfer of water rights to in-stream use.",
+   "role": "sponsor",
+   "date": "2013-07-08",
+   "url": "https://legiscan.com/OR/bill/HB3530/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3530-2013"
+  },
+  {
+   "state": "OR",
+   "session": "2013 Legislative Measures",
+   "year": "2013",
+   "identifier": "HB3541",
+   "title": "Relating to the Oregon Tort Claims Act.",
+   "role": "sponsor",
+   "date": "2013-07-08",
+   "url": "https://legiscan.com/OR/bill/HB3541/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3541-2013"
+  },
+  {
+   "state": "OR",
+   "session": "2013 Legislative Measures",
+   "year": "2013",
+   "identifier": "HCR31",
+   "title": "Honoring Ashton James Eaton for outstanding achievements.",
+   "role": "sponsor",
+   "date": "2013-06-25",
+   "url": "https://legiscan.com/OR/bill/HCR31/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HCR31-2013"
+  },
+  {
+   "state": "OR",
+   "session": "2013 Legislative Measures",
+   "year": "2013",
+   "identifier": "HCR32",
+   "title": "In memoriam: Lynn Lundquist, 1934-2013.",
+   "role": "sponsor",
+   "date": "2013-07-03",
+   "url": "https://legiscan.com/OR/bill/HCR32/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HCR32-2013"
+  },
+  {
+   "state": "OR",
+   "session": "2013 Legislative Measures",
+   "year": "2013",
+   "identifier": "HCR35",
+   "title": "Honoring teacher and coach Bobbie Steninger of Lakeview, Oregon.",
+   "role": "sponsor",
+   "date": "2013-07-03",
+   "url": "https://legiscan.com/OR/bill/HCR35/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HCR35-2013"
+  },
+  {
+   "state": "OR",
+   "session": "2013 Legislative Measures",
+   "year": "2013",
+   "identifier": "HJM16",
+   "title": "Expressing support for United States policy to prevent the government of the Islamic Republic of Iran from acquiring nuclear weapons capability.",
+   "role": "sponsor",
+   "date": "2013-07-08",
+   "url": "https://legiscan.com/OR/bill/HJM16/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HJM16-2013"
+  },
+  {
+   "state": "OR",
+   "session": "2013 Legislative Measures",
+   "year": "2013",
+   "identifier": "HJM17",
+   "title": "Urging Congress to direct Pentagon to reopen and review Leonard DeWitt's nomination for Medal of Honor.",
+   "role": "sponsor",
+   "date": "2013-06-17",
+   "url": "https://legiscan.com/OR/bill/HJM17/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HJM17-2013"
+  },
+  {
+   "state": "OR",
+   "session": "2013 Legislative Measures",
+   "year": "2013",
+   "identifier": "HJM20",
+   "title": "Urging Congress to investigate the alleged abuses of power by the Internal Revenue Service and to correct the abuses.",
+   "role": "sponsor",
+   "date": "2013-07-01",
+   "url": "https://legiscan.com/OR/bill/HJM20/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HJM20-2013"
+  },
+  {
+   "state": "OR",
+   "session": "2013 Legislative Measures",
+   "year": "2013",
+   "identifier": "HJR21",
+   "title": "Proposing amendment to Oregon Constitution relating to equal rights.",
+   "role": "sponsor",
+   "date": "2013-07-08",
+   "url": "https://legiscan.com/OR/bill/HJR21/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HJR21-2013"
+  },
+  {
+   "state": "OR",
+   "session": "2013 Legislative Measures",
+   "year": "2013",
+   "identifier": "HJR29",
+   "title": "Proposing amendment to Oregon Constitution relating to Oregon State Lottery.",
+   "role": "sponsor",
+   "date": "2013-07-08",
+   "url": "https://legiscan.com/OR/bill/HJR29/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HJR29-2013"
+  },
+  {
+   "state": "OR",
+   "session": "2013 Legislative Measures",
+   "year": "2013",
+   "identifier": "HJR34",
+   "title": "Proposing amendment to Oregon Constitution relating to recall petitions.",
+   "role": "sponsor",
+   "date": "2013-07-08",
+   "url": "https://legiscan.com/OR/bill/HJR34/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HJR34-2013"
+  },
+  {
+   "state": "OR",
+   "session": "2013 Legislative Measures",
+   "year": "2013",
+   "identifier": "SB222",
+   "title": "Relating to accelerated college credit programs; and declaring an emergency.",
+   "role": "sponsor",
+   "date": "2013-08-21",
+   "url": "https://legiscan.com/OR/bill/SB222/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-SB222-2013"
+  },
+  {
+   "state": "OR",
+   "session": "2013 Legislative Measures",
+   "year": "2013",
+   "identifier": "SB430",
+   "title": "Relating to subtractions for crop contributions; prescribing an effective date.",
+   "role": "sponsor",
+   "date": "2013-07-08",
+   "url": "https://legiscan.com/OR/bill/SB430/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-SB430-2013"
+  },
+  {
+   "state": "OR",
+   "session": "2013 Legislative Measures",
+   "year": "2013",
+   "identifier": "SB456",
+   "title": "Relating to state financial administration; appropriating money; declaring an emergency.",
+   "role": "sponsor",
+   "date": "2013-07-08",
+   "url": "https://legiscan.com/OR/bill/SB456/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-SB456-2013"
+  },
+  {
+   "state": "OR",
+   "session": "2013 Legislative Measures",
+   "year": "2013",
+   "identifier": "SB498",
+   "title": "Relating to the Career and Technical Education Revitalization Grant Program; appropriating money; and declaring an emergency.",
+   "role": "sponsor",
+   "date": "2013-08-21",
+   "url": "https://legiscan.com/OR/bill/SB498/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-SB498-2013"
+  },
+  {
+   "state": "OR",
+   "session": "2013 Legislative Measures",
+   "year": "2013",
+   "identifier": "SB569",
+   "title": "Relating to telemedicine; and declaring an emergency.",
+   "role": "sponsor",
+   "date": "2013-06-21",
+   "url": "https://legiscan.com/OR/bill/SB569/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-SB569-2013"
+  },
+  {
+   "state": "OR",
+   "session": "2013 Legislative Measures",
+   "year": "2013",
+   "identifier": "SB596",
+   "title": "Relating to the amendment of legislative measures.",
+   "role": "sponsor",
+   "date": "2013-07-08",
+   "url": "https://legiscan.com/OR/bill/SB596/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-SB596-2013"
+  },
+  {
+   "state": "OR",
+   "session": "2013 Legislative Measures",
+   "year": "2013",
+   "identifier": "SB651",
+   "title": "Relating to legislators; declaring an emergency.",
+   "role": "sponsor",
+   "date": "2013-07-08",
+   "url": "https://legiscan.com/OR/bill/SB651/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-SB651-2013"
+  },
+  {
+   "state": "OR",
+   "session": "2013 Legislative Measures",
+   "year": "2013",
+   "identifier": "SB671",
+   "title": "Relating to estate tax.",
+   "role": "sponsor",
+   "date": "2013-07-08",
+   "url": "https://legiscan.com/OR/bill/SB671/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-SB671-2013"
+  },
+  {
+   "state": "OR",
+   "session": "2013 Legislative Measures",
+   "year": "2013",
+   "identifier": "SB693",
+   "title": "Relating to transmission lines on land zoned for exclusive farm use.",
+   "role": "sponsor",
+   "date": "2013-07-08",
+   "url": "https://legiscan.com/OR/bill/SB693/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-SB693-2013"
+  },
+  {
+   "state": "OR",
+   "session": "2013 Legislative Measures",
+   "year": "2013",
+   "identifier": "SB739",
+   "title": "Relating to Oregon Studies; appropriating money; and declaring an emergency.",
+   "role": "sponsor",
+   "date": "2013-08-21",
+   "url": "https://legiscan.com/OR/bill/SB739/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-SB739-2013"
+  },
+  {
+   "state": "OR",
+   "session": "2013 Legislative Measures",
+   "year": "2013",
+   "identifier": "SB820",
+   "title": "Relating to veterans' educational benefits; declaring an emergency.",
+   "role": "sponsor",
+   "date": "2013-07-08",
+   "url": "https://legiscan.com/OR/bill/SB820/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-SB820-2013"
+  },
+  {
+   "state": "OR",
+   "session": "2013 Legislative Measures",
+   "year": "2013",
+   "identifier": "SB842",
+   "title": "Relating to mining; declaring an emergency.",
+   "role": "sponsor",
+   "date": "2013-07-08",
+   "url": "https://legiscan.com/OR/bill/SB842/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-SB842-2013"
+  },
+  {
+   "state": "OR",
+   "session": "2013 Legislative Measures",
+   "year": "2013",
+   "identifier": "SB848",
+   "title": "Relating to the Timms Hamby Computer Archive Center; declaring an emergency.",
+   "role": "sponsor",
+   "date": "2013-07-08",
+   "url": "https://legiscan.com/OR/bill/SB848/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-SB848-2013"
+  },
+  {
+   "state": "OR",
+   "session": "2013 Legislative Measures",
+   "year": "2013",
+   "identifier": "SB856",
+   "title": "Relating to local finance; declaring an emergency.",
+   "role": "sponsor",
+   "date": "2013-07-08",
+   "url": "https://legiscan.com/OR/bill/SB856/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-SB856-2013"
+  },
+  {
+   "state": "OR",
+   "session": "2013 Legislative Measures",
+   "year": "2013",
+   "identifier": "SCR17",
+   "title": "In memoriam: Michael McLaran, 1960-2013.",
+   "role": "sponsor",
+   "date": "2013-06-13",
+   "url": "https://legiscan.com/OR/bill/SCR17/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-SCR17-2013"
+  },
+  {
+   "state": "OR",
+   "session": "2013 Legislative Measures",
+   "year": "2013",
+   "identifier": "SJM10",
+   "title": "Urging Congress to transfer management of Oregon and California Railroad grant lands.",
+   "role": "sponsor",
+   "date": "2013-07-08",
+   "url": "https://legiscan.com/OR/bill/SJM10/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-SJM10-2013"
+  },
+  {
+   "state": "OR",
+   "session": "2013 Legislative Measures",
+   "year": "2013",
+   "identifier": "SJM11",
+   "title": "Urging Congress to support efforts to reinstate separation of commercial and investment banking functions in effect under the Banking Act of 1933.",
+   "role": "sponsor",
+   "date": "2013-07-06",
+   "url": "https://legiscan.com/OR/bill/SJM11/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-SJM11-2013"
+  },
+  {
+   "state": "OR",
+   "session": "2013 Legislative Measures",
+   "year": "2013",
+   "identifier": "SJR26",
+   "title": "Proposing amendment to Oregon Constitution to modify gender-specific language and correct grammatical errors.",
+   "role": "sponsor",
+   "date": "2013-07-08",
+   "url": "https://legiscan.com/OR/bill/SJR26/2013",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-SJR26-2013"
+  },
+  {
+   "state": "OR",
+   "session": "2012 Legislative Measures",
+   "year": "2012",
+   "identifier": "HB4040",
+   "title": "Relating to investment for economic development; appropriating money; and declaring an emergency.",
+   "role": "sponsor",
+   "date": "2012-04-06",
+   "url": "https://legiscan.com/OR/bill/HB4040/2012",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB4040-2012"
+  },
+  {
+   "state": "OR",
+   "session": "2012 Legislative Measures",
+   "year": "2012",
+   "identifier": "HB4048",
+   "title": "Relating to failing to make reports involving children; declaring an emergency.",
+   "role": "sponsor",
+   "date": "2012-03-05",
+   "url": "https://legiscan.com/OR/bill/HB4048/2012",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB4048-2012"
+  },
+  {
+   "state": "OR",
+   "session": "2012 Legislative Measures",
+   "year": "2012",
+   "identifier": "HB4066",
+   "title": "Relating to taxation of centrally assessed property; prescribing an effective date.",
+   "role": "sponsor",
+   "date": "2012-03-05",
+   "url": "https://legiscan.com/OR/bill/HB4066/2012",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB4066-2012"
+  },
+  {
+   "state": "OR",
+   "session": "2012 Legislative Measures",
+   "year": "2012",
+   "identifier": "HB4068",
+   "title": "Relating to food banks; and declaring an emergency.",
+   "role": "sponsor",
+   "date": "2012-02-27",
+   "url": "https://legiscan.com/OR/bill/HB4068/2012",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB4068-2012"
+  },
+  {
+   "state": "OR",
+   "session": "2012 Legislative Measures",
+   "year": "2012",
+   "identifier": "HB4075",
+   "title": "Relating to mitigation; declaring an emergency.",
+   "role": "sponsor",
+   "date": "2012-03-05",
+   "url": "https://legiscan.com/OR/bill/HB4075/2012",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB4075-2012"
+  },
+  {
+   "state": "OR",
+   "session": "2012 Legislative Measures",
+   "year": "2012",
+   "identifier": "HB4158",
+   "title": "Relating to wolves; declaring an emergency.",
+   "role": "sponsor",
+   "date": "2012-03-05",
+   "url": "https://legiscan.com/OR/bill/HB4158/2012",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB4158-2012"
+  },
+  {
+   "state": "OR",
+   "session": "2012 Legislative Measures",
+   "year": "2012",
+   "identifier": "SB1586",
+   "title": "Relating to investment for economic development; appropriating money; declaring an emergency.",
+   "role": "sponsor",
+   "date": "2012-03-05",
+   "url": "https://legiscan.com/OR/bill/SB1586/2012",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-SB1586-2012"
+  },
+  {
+   "state": "OR",
+   "session": "2011 Legislative Measures",
+   "year": "2011",
+   "identifier": "HB2367",
+   "title": "Relating to county law libraries.",
+   "role": "sponsor",
+   "date": "2011-06-02",
+   "url": "https://legiscan.com/OR/bill/HB2367/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB2367-2011"
+  },
+  {
+   "state": "OR",
+   "session": "2011 Legislative Measures",
+   "year": "2011",
+   "identifier": "HB2507",
+   "title": "Relating to the use of a mobile communication device while operating a motor vehicle.",
+   "role": "sponsor",
+   "date": "2011-06-30",
+   "url": "https://legiscan.com/OR/bill/HB2507/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB2507-2011"
+  },
+  {
+   "state": "OR",
+   "session": "2011 Legislative Measures",
+   "year": "2011",
+   "identifier": "HB2867",
+   "title": "Relating to the Deschutes Basin; declaring an emergency.",
+   "role": "sponsor",
+   "date": "2011-06-30",
+   "url": "https://legiscan.com/OR/bill/HB2867/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB2867-2011"
+  },
+  {
+   "state": "OR",
+   "session": "2011 Legislative Measures",
+   "year": "2011",
+   "identifier": "HB2960",
+   "title": "Relating to energy; appropriating money; and declaring an emergency.",
+   "role": "sponsor",
+   "date": "2011-06-23",
+   "url": "https://legiscan.com/OR/bill/HB2960/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB2960-2011"
+  },
+  {
+   "state": "OR",
+   "session": "2011 Legislative Measures",
+   "year": "2011",
+   "identifier": "HB3029",
+   "title": "Relating to transportation planning.",
+   "role": "sponsor",
+   "date": "2011-06-30",
+   "url": "https://legiscan.com/OR/bill/HB3029/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3029-2011"
+  },
+  {
+   "state": "OR",
+   "session": "2011 Legislative Measures",
+   "year": "2011",
+   "identifier": "HB3107",
+   "title": "Relating to self-insurance programs of public bodies; declaring an emergency.",
+   "role": "sponsor",
+   "date": "2011-06-30",
+   "url": "https://legiscan.com/OR/bill/HB3107/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3107-2011"
+  },
+  {
+   "state": "OR",
+   "session": "2011 Legislative Measures",
+   "year": "2011",
+   "identifier": "HB3182",
+   "title": "Relating to firearms.",
+   "role": "sponsor",
+   "date": "2011-06-30",
+   "url": "https://legiscan.com/OR/bill/HB3182/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3182-2011"
+  },
+  {
+   "state": "OR",
+   "session": "2011 Legislative Measures",
+   "year": "2011",
+   "identifier": "HB3190",
+   "title": "Relating to eminent domain; declaring an emergency.",
+   "role": "sponsor",
+   "date": "2011-06-30",
+   "url": "https://legiscan.com/OR/bill/HB3190/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3190-2011"
+  },
+  {
+   "state": "OR",
+   "session": "2011 Legislative Measures",
+   "year": "2011",
+   "identifier": "HB3231",
+   "title": "Relating to the expenditure for political purposes of moneys collected from state employees by labor organizations through payroll deduction.",
+   "role": "sponsor",
+   "date": "2011-06-30",
+   "url": "https://legiscan.com/OR/bill/HB3231/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3231-2011"
+  },
+  {
+   "state": "OR",
+   "session": "2011 Legislative Measures",
+   "year": "2011",
+   "identifier": "HB3234",
+   "title": "Relating to wineries sited in exclusive farm use zones.",
+   "role": "sponsor",
+   "date": "2011-06-30",
+   "url": "https://legiscan.com/OR/bill/HB3234/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3234-2011"
+  },
+  {
+   "state": "OR",
+   "session": "2011 Legislative Measures",
+   "year": "2011",
+   "identifier": "HB3241",
+   "title": "Relating to memorial services for deceased persons.",
+   "role": "sponsor",
+   "date": "2011-06-30",
+   "url": "https://legiscan.com/OR/bill/HB3241/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3241-2011"
+  },
+  {
+   "state": "OR",
+   "session": "2011 Legislative Measures",
+   "year": "2011",
+   "identifier": "HB3244",
+   "title": "Relating to Oregon Educators Benefit Board.",
+   "role": "sponsor",
+   "date": "2011-06-30",
+   "url": "https://legiscan.com/OR/bill/HB3244/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3244-2011"
+  },
+  {
+   "state": "OR",
+   "session": "2011 Legislative Measures",
+   "year": "2011",
+   "identifier": "HB3273",
+   "title": "Relating to address on Department of Transportation records.",
+   "role": "sponsor",
+   "date": "2011-06-09",
+   "url": "https://legiscan.com/OR/bill/HB3273/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3273-2011"
+  },
+  {
+   "state": "OR",
+   "session": "2011 Legislative Measures",
+   "year": "2011",
+   "identifier": "HB3275",
+   "title": "Relating to civil actions.",
+   "role": "sponsor",
+   "date": "2011-06-30",
+   "url": "https://legiscan.com/OR/bill/HB3275/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3275-2011"
+  },
+  {
+   "state": "OR",
+   "session": "2011 Legislative Measures",
+   "year": "2011",
+   "identifier": "HB3276",
+   "title": "Relating to natural gas as fuel for state-owned vehicles.",
+   "role": "sponsor",
+   "date": "2011-06-30",
+   "url": "https://legiscan.com/OR/bill/HB3276/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3276-2011"
+  },
+  {
+   "state": "OR",
+   "session": "2011 Legislative Measures",
+   "year": "2011",
+   "identifier": "HB3277",
+   "title": "Relating to judicial review of administrative rules; declaring an emergency.",
+   "role": "sponsor",
+   "date": "2011-06-30",
+   "url": "https://legiscan.com/OR/bill/HB3277/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3277-2011"
+  },
+  {
+   "state": "OR",
+   "session": "2011 Legislative Measures",
+   "year": "2011",
+   "identifier": "HB3278",
+   "title": "Relating to condemnation; declaring an emergency.",
+   "role": "sponsor",
+   "date": "2011-06-30",
+   "url": "https://legiscan.com/OR/bill/HB3278/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3278-2011"
+  },
+  {
+   "state": "OR",
+   "session": "2011 Legislative Measures",
+   "year": "2011",
+   "identifier": "HB3299",
+   "title": "Relating to emergency preparedness parks; appropriating money.",
+   "role": "sponsor",
+   "date": "2011-06-30",
+   "url": "https://legiscan.com/OR/bill/HB3299/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3299-2011"
+  },
+  {
+   "state": "OR",
+   "session": "2011 Legislative Measures",
+   "year": "2011",
+   "identifier": "HB3321",
+   "title": "Relating to vehicle fuels.",
+   "role": "sponsor",
+   "date": "2011-06-30",
+   "url": "https://legiscan.com/OR/bill/HB3321/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3321-2011"
+  },
+  {
+   "state": "OR",
+   "session": "2011 Legislative Measures",
+   "year": "2011",
+   "identifier": "HB3354",
+   "title": "Relating to U.S. Highway 30.",
+   "role": "sponsor",
+   "date": "2011-06-21",
+   "url": "https://legiscan.com/OR/bill/HB3354/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3354-2011"
+  },
+  {
+   "state": "OR",
+   "session": "2011 Legislative Measures",
+   "year": "2011",
+   "identifier": "HB3359",
+   "title": "Relating to residency of students; and declaring an emergency.",
+   "role": "sponsor",
+   "date": "2011-06-21",
+   "url": "https://legiscan.com/OR/bill/HB3359/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3359-2011"
+  },
+  {
+   "state": "OR",
+   "session": "2011 Legislative Measures",
+   "year": "2011",
+   "identifier": "HB3426",
+   "title": "Relating to marijuana grow sites; declaring an emergency.",
+   "role": "sponsor",
+   "date": "2011-06-30",
+   "url": "https://legiscan.com/OR/bill/HB3426/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3426-2011"
+  },
+  {
+   "state": "OR",
+   "session": "2011 Legislative Measures",
+   "year": "2011",
+   "identifier": "HB3428",
+   "title": "Relating to cougars; providing for criminal sentence reduction that requires approval by a two-thirds majority.",
+   "role": "sponsor",
+   "date": "2011-06-30",
+   "url": "https://legiscan.com/OR/bill/HB3428/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3428-2011"
+  },
+  {
+   "state": "OR",
+   "session": "2011 Legislative Measures",
+   "year": "2011",
+   "identifier": "HB3429",
+   "title": "Relating to the wood content of buildings constructed using state funding; declaring an emergency.",
+   "role": "sponsor",
+   "date": "2011-06-30",
+   "url": "https://legiscan.com/OR/bill/HB3429/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3429-2011"
+  },
+  {
+   "state": "OR",
+   "session": "2011 Legislative Measures",
+   "year": "2011",
+   "identifier": "HB3430",
+   "title": "Relating to estray animals.",
+   "role": "sponsor",
+   "date": "2011-06-30",
+   "url": "https://legiscan.com/OR/bill/HB3430/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3430-2011"
+  },
+  {
+   "state": "OR",
+   "session": "2011 Legislative Measures",
+   "year": "2011",
+   "identifier": "HB3433",
+   "title": "Relating to renewal of Family Abuse Prevention Act orders.",
+   "role": "sponsor",
+   "date": "2011-06-01",
+   "url": "https://legiscan.com/OR/bill/HB3433/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3433-2011"
+  },
+  {
+   "state": "OR",
+   "session": "2011 Legislative Measures",
+   "year": "2011",
+   "identifier": "HB3439",
+   "title": "Relating to the privatization of Department of Corrections institutions.",
+   "role": "sponsor",
+   "date": "2011-06-30",
+   "url": "https://legiscan.com/OR/bill/HB3439/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3439-2011"
+  },
+  {
+   "state": "OR",
+   "session": "2011 Legislative Measures",
+   "year": "2011",
+   "identifier": "HB3512",
+   "title": "Relating to abortion.",
+   "role": "sponsor",
+   "date": "2011-06-30",
+   "url": "https://legiscan.com/OR/bill/HB3512/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3512-2011"
+  },
+  {
+   "state": "OR",
+   "session": "2011 Legislative Measures",
+   "year": "2011",
+   "identifier": "HB3523",
+   "title": "Relating to prescribing psychologists; declaring an emergency.",
+   "role": "sponsor",
+   "date": "2011-06-30",
+   "url": "https://legiscan.com/OR/bill/HB3523/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3523-2011"
+  },
+  {
+   "state": "OR",
+   "session": "2011 Legislative Measures",
+   "year": "2011",
+   "identifier": "HB3541",
+   "title": "Relating to therapeutic substitution.",
+   "role": "sponsor",
+   "date": "2011-06-30",
+   "url": "https://legiscan.com/OR/bill/HB3541/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3541-2011"
+  },
+  {
+   "state": "OR",
+   "session": "2011 Legislative Measures",
+   "year": "2011",
+   "identifier": "HB3560",
+   "title": "Relating to wolves; appropriating money; and declaring an emergency.",
+   "role": "sponsor",
+   "date": "2011-08-02",
+   "url": "https://legiscan.com/OR/bill/HB3560/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3560-2011"
+  },
+  {
+   "state": "OR",
+   "session": "2011 Legislative Measures",
+   "year": "2011",
+   "identifier": "HB3561",
+   "title": "Relating to wolves.",
+   "role": "sponsor",
+   "date": "2011-06-30",
+   "url": "https://legiscan.com/OR/bill/HB3561/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3561-2011"
+  },
+  {
+   "state": "OR",
+   "session": "2011 Legislative Measures",
+   "year": "2011",
+   "identifier": "HB3562",
+   "title": "Relating to wolves.",
+   "role": "sponsor",
+   "date": "2011-06-30",
+   "url": "https://legiscan.com/OR/bill/HB3562/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3562-2011"
+  },
+  {
+   "state": "OR",
+   "session": "2011 Legislative Measures",
+   "year": "2011",
+   "identifier": "HB3563",
+   "title": "Relating to wolves.",
+   "role": "sponsor",
+   "date": "2011-06-30",
+   "url": "https://legiscan.com/OR/bill/HB3563/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3563-2011"
+  },
+  {
+   "state": "OR",
+   "session": "2011 Legislative Measures",
+   "year": "2011",
+   "identifier": "HB3591",
+   "title": "Relating to economic impacts of water quality variances.",
+   "role": "sponsor",
+   "date": "2011-06-17",
+   "url": "https://legiscan.com/OR/bill/HB3591/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3591-2011"
+  },
+  {
+   "state": "OR",
+   "session": "2011 Legislative Measures",
+   "year": "2011",
+   "identifier": "HB3605",
+   "title": "Relating to public employee retirement.",
+   "role": "sponsor",
+   "date": "2011-06-30",
+   "url": "https://legiscan.com/OR/bill/HB3605/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3605-2011"
+  },
+  {
+   "state": "OR",
+   "session": "2011 Legislative Measures",
+   "year": "2011",
+   "identifier": "HB3610",
+   "title": "Relating to roll-your-own tobacco machines.",
+   "role": "sponsor",
+   "date": "2011-06-30",
+   "url": "https://legiscan.com/OR/bill/HB3610/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3610-2011"
+  },
+  {
+   "state": "OR",
+   "session": "2011 Legislative Measures",
+   "year": "2011",
+   "identifier": "HB3611",
+   "title": "Relating to death certificates.",
+   "role": "sponsor",
+   "date": "2011-06-17",
+   "url": "https://legiscan.com/OR/bill/HB3611/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3611-2011"
+  },
+  {
+   "state": "OR",
+   "session": "2011 Legislative Measures",
+   "year": "2011",
+   "identifier": "HB3613",
+   "title": "Relating to the regulation of agricultural practices affecting water quality.",
+   "role": "sponsor",
+   "date": "2011-06-30",
+   "url": "https://legiscan.com/OR/bill/HB3613/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3613-2011"
+  },
+  {
+   "state": "OR",
+   "session": "2011 Legislative Measures",
+   "year": "2011",
+   "identifier": "HB3632",
+   "title": "Relating to compressed natural gas; prescribing an effective date.",
+   "role": "sponsor",
+   "date": "2011-06-30",
+   "url": "https://legiscan.com/OR/bill/HB3632/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3632-2011"
+  },
+  {
+   "state": "OR",
+   "session": "2011 Legislative Measures",
+   "year": "2011",
+   "identifier": "HB3652",
+   "title": "Relating to vehicle fuels.",
+   "role": "sponsor",
+   "date": "2011-06-30",
+   "url": "https://legiscan.com/OR/bill/HB3652/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3652-2011"
+  },
+  {
+   "state": "OR",
+   "session": "2011 Legislative Measures",
+   "year": "2011",
+   "identifier": "HB3653",
+   "title": "Relating to dog training on land zoned for exclusive farm use; declaring an emergency.",
+   "role": "sponsor",
+   "date": "2011-06-30",
+   "url": "https://legiscan.com/OR/bill/HB3653/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3653-2011"
+  },
+  {
+   "state": "OR",
+   "session": "2011 Legislative Measures",
+   "year": "2011",
+   "identifier": "HB3658",
+   "title": "Relating to the development of a medal to honor Oregon military members who have fallen in the line of duty.",
+   "role": "sponsor",
+   "date": "2011-08-02",
+   "url": "https://legiscan.com/OR/bill/HB3658/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3658-2011"
+  },
+  {
+   "state": "OR",
+   "session": "2011 Legislative Measures",
+   "year": "2011",
+   "identifier": "HB3664",
+   "title": "Relating to medical marijuana; declaring an emergency.",
+   "role": "sponsor",
+   "date": "2011-06-30",
+   "url": "https://legiscan.com/OR/bill/HB3664/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3664-2011"
+  },
+  {
+   "state": "OR",
+   "session": "2011 Legislative Measures",
+   "year": "2011",
+   "identifier": "HB3678",
+   "title": "Relating to personal injury protection benefits; declaring an emergency.",
+   "role": "sponsor",
+   "date": "2011-06-30",
+   "url": "https://legiscan.com/OR/bill/HB3678/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3678-2011"
+  },
+  {
+   "state": "OR",
+   "session": "2011 Legislative Measures",
+   "year": "2011",
+   "identifier": "HB3686",
+   "title": "Relating to regulatory streamlining; declaring an emergency.",
+   "role": "sponsor",
+   "date": "2011-06-30",
+   "url": "https://legiscan.com/OR/bill/HB3686/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3686-2011"
+  },
+  {
+   "state": "OR",
+   "session": "2011 Legislative Measures",
+   "year": "2011",
+   "identifier": "HCR23",
+   "title": "In memoriam: Ben Westlund, 1949-2010.",
+   "role": "sponsor",
+   "date": "2011-05-16",
+   "url": "https://legiscan.com/OR/bill/HCR23/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HCR23-2011"
+  },
+  {
+   "state": "OR",
+   "session": "2011 Legislative Measures",
+   "year": "2011",
+   "identifier": "HCR37",
+   "title": "Expressing thanks and deeply held appreciation to United States Armed Forces, intelligence agencies, diplomatic corps and President of United States for bringing Osama bin Laden to justice.",
+   "role": "sponsor",
+   "date": "2011-06-23",
+   "url": "https://legiscan.com/OR/bill/HCR37/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HCR37-2011"
+  },
+  {
+   "state": "OR",
+   "session": "2011 Legislative Measures",
+   "year": "2011",
+   "identifier": "HCR41",
+   "title": "In memoriam: Harold J. Schnitzer, 1923-2011.",
+   "role": "sponsor",
+   "date": "2011-06-27",
+   "url": "https://legiscan.com/OR/bill/HCR41/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HCR41-2011"
+  },
+  {
+   "state": "OR",
+   "session": "2011 Legislative Measures",
+   "year": "2011",
+   "identifier": "HJM18",
+   "title": "Urging Congress to change funding of veterans' health care from discretionary entitlement to permanent and direct entitlement.",
+   "role": "sponsor",
+   "date": "2011-05-20",
+   "url": "https://legiscan.com/OR/bill/HJM18/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HJM18-2011"
+  },
+  {
+   "state": "OR",
+   "session": "2011 Legislative Measures",
+   "year": "2011",
+   "identifier": "HJM20",
+   "title": "Urging Congress to enact legislation requiring Federal Aviation Administration to expedite approval process for unmanned aircraft testing in rural areas.",
+   "role": "sponsor",
+   "date": "2011-06-10",
+   "url": "https://legiscan.com/OR/bill/HJM20/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HJM20-2011"
+  },
+  {
+   "state": "OR",
+   "session": "2011 Legislative Measures",
+   "year": "2011",
+   "identifier": "HJM22",
+   "title": "Urging federal government to fund bridge and highway projects within Columbia Crossing area.",
+   "role": "sponsor",
+   "date": "2011-06-30",
+   "url": "https://legiscan.com/OR/bill/HJM22/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HJM22-2011"
+  },
+  {
+   "state": "OR",
+   "session": "2011 Legislative Measures",
+   "year": "2011",
+   "identifier": "HJM25",
+   "title": "Urging Congress to extend Secure Rural Schools and Community Self-Determination Act of 2000.",
+   "role": "sponsor",
+   "date": "2011-05-26",
+   "url": "https://legiscan.com/OR/bill/HJM25/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HJM25-2011"
+  },
+  {
+   "state": "OR",
+   "session": "2011 Legislative Measures",
+   "year": "2011",
+   "identifier": "HJM28",
+   "title": "Urging United States Department of Energy to remove Hanford Nuclear Reservation from list of candidate sites for national permanent disposal of radioactive waste.",
+   "role": "sponsor",
+   "date": "2011-06-28",
+   "url": "https://legiscan.com/OR/bill/HJM28/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HJM28-2011"
+  },
+  {
+   "state": "OR",
+   "session": "2011 Legislative Measures",
+   "year": "2011",
+   "identifier": "HJR27",
+   "title": "Recognizing need for Veterans Remembered Flag.",
+   "role": "sponsor",
+   "date": "2011-06-30",
+   "url": "https://legiscan.com/OR/bill/HJR27/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HJR27-2011"
+  },
+  {
+   "state": "OR",
+   "session": "2011 Legislative Measures",
+   "year": "2011",
+   "identifier": "HJR46",
+   "title": "Proposing amendment to Oregon Constitution relating to panel of special masters to create state legislative and congressional redistricting plan.",
+   "role": "sponsor",
+   "date": "2011-06-30",
+   "url": "https://legiscan.com/OR/bill/HJR46/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HJR46-2011"
+  },
+  {
+   "state": "OR",
+   "session": "2011 Legislative Measures",
+   "year": "2011",
+   "identifier": "HR2",
+   "title": "Celebrating the friendship between the United States of America and the Republic of Turkey by proposing an Oregonian-Turkish Friendship Task Force.",
+   "role": "sponsor",
+   "date": "2011-04-14",
+   "url": "https://legiscan.com/OR/bill/HR2/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HR2-2011"
+  },
+  {
+   "state": "OR",
+   "session": "2011 Legislative Measures",
+   "year": "2011",
+   "identifier": "SB191",
+   "title": "Relating to the task force on the impact of the Oregon Opportunity program.",
+   "role": "sponsor",
+   "date": "2011-06-30",
+   "url": "https://legiscan.com/OR/bill/SB191/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-SB191-2011"
+  },
+  {
+   "state": "OR",
+   "session": "2011 Legislative Measures",
+   "year": "2011",
+   "identifier": "SB704",
+   "title": "Relating to construction contractor license exemptions; and declaring an emergency.",
+   "role": "sponsor",
+   "date": "2011-06-01",
+   "url": "https://legiscan.com/OR/bill/SB704/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-SB704-2011"
+  },
+  {
+   "state": "OR",
+   "session": "2011 Legislative Measures",
+   "year": "2011",
+   "identifier": "SB809",
+   "title": "Relating to Edward Dickinson Baker.",
+   "role": "sponsor",
+   "date": "2011-05-19",
+   "url": "https://legiscan.com/OR/bill/SB809/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-SB809-2011"
+  },
+  {
+   "state": "OR",
+   "session": "2011 Legislative Measures",
+   "year": "2011",
+   "identifier": "SB817",
+   "title": "Relating to tax credits for investments in low-income communities; and prescribing an effective date.",
+   "role": "sponsor",
+   "date": "2011-08-09",
+   "url": "https://legiscan.com/OR/bill/SB817/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-SB817-2011"
+  },
+  {
+   "state": "OR",
+   "session": "2011 Legislative Measures",
+   "year": "2011",
+   "identifier": "SB976",
+   "title": "Relating to a law enforcement medal of ultimate sacrifice.",
+   "role": "sponsor",
+   "date": "2011-06-22",
+   "url": "https://legiscan.com/OR/bill/SB976/2011",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-SB976-2011"
+  },
+  {
+   "state": "OR",
+   "session": "2010 1st Special Session",
+   "year": "2010",
+   "identifier": "HB3603",
+   "title": "Relating to repeal of assessment on health insurance premiums; declaring an emergency.",
+   "role": "sponsor",
+   "date": "2010-02-25",
+   "url": "https://legiscan.com/OR/bill/HB3603/2010",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3603-2010"
+  },
+  {
+   "state": "OR",
+   "session": "2010 1st Special Session",
+   "year": "2010",
+   "identifier": "HB3608",
+   "title": "Relating to tax treatment of waste materials; prescribing an effective date.",
+   "role": "sponsor",
+   "date": "2010-02-25",
+   "url": "https://legiscan.com/OR/bill/HB3608/2010",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3608-2010"
+  },
+  {
+   "state": "OR",
+   "session": "2010 1st Special Session",
+   "year": "2010",
+   "identifier": "HB3627",
+   "title": "Relating to subtraction for investment of severance pay in small business; and prescribing an effective date.",
+   "role": "sponsor",
+   "date": "2010-03-18",
+   "url": "https://legiscan.com/OR/bill/HB3627/2010",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3627-2010"
+  },
+  {
+   "state": "OR",
+   "session": "2010 1st Special Session",
+   "year": "2010",
+   "identifier": "HB3638",
+   "title": "Relating to employment of legislators following legislative service; declaring an emergency.",
+   "role": "sponsor",
+   "date": "2010-02-25",
+   "url": "https://legiscan.com/OR/bill/HB3638/2010",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "OR-HB3638-2010"
+  }
+ ]
+}

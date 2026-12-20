@@ -55,3 +55,71 @@ export function pacKindTotals(data,rows){
   return [...by.values()].map(o=>({...o,total:Math.round(o.total*100)/100,label:o.kind==='unknown'?'Not matched to an FEC committee':PAC_KINDS[o.kind].label}))
     .sort((a,b)=>(a.kind==='unknown')-(b.kind==='unknown')||b.total-a.total||order.indexOf(a.kind)-order.indexOf(b.kind));
 }
+
+// ---- Full committee names. The FEC's contribution records cut a long committee name at 39 characters, so research.json's
+// pacNames holds "American Association For Justice Politi". expandPacNames(data) (run once when the data loads) restores
+// the name where it can be done without guessing:
+//  1. from the committee's own FEC record (pacCommittees), only when the cut name is word for word the start of that
+//     record's name, so a similar-looking name of a different committee is never swapped in; or
+//  2. by finishing an obvious cut-off ending ("Politi", "Commi", "PA") or spelling out "Pol Action Cmte".
+// A name that fits neither stays as it is. The cut names are kept in data.pacNamesCut (same positions) so anything
+// keyed to the old spelling can still be found.
+const wnorm=w=>String(w||'').toLowerCase().replace(/&/g,'and').replace(/[^a-z0-9]/g,'');
+const SMALL=new Set(['of','for','and','the','to','in','at','on','a','an','by','or']);
+const KEEP_UPPER=new Set(['PAC','LLC','LLP','LP','USA','US','U.S.','U.S.A.','NA','N.A.','II','III','IV','DC','PC','PA']);
+const capWord=(w,first)=>{
+  const bare=w.replace(/[^A-Za-z.]/g,'');
+  if(KEEP_UPPER.has(bare.toUpperCase())&&bare===bare.toUpperCase())return w;
+  const lower=w.toLowerCase();
+  if(!first&&SMALL.has(lower))return lower;
+  return lower.replace(/(^|[-\/(.'’])([a-z])/g,(m,p,c)=>p+c.toUpperCase()).replace(/'S\b/g,"'s");
+};
+// "AMERICAN ASSOCIATION FOR JUSTICE POLITICAL ACTION COMMITTEE (AAJ PAC)" -> words without the trailing alias in brackets.
+const fecWords=name=>String(name||'').replace(/\s*[(\[][^)\]]*[)\]]\s*$/,'').replace(/\s+(?:a\.?k\.?a\.?|d\/b\/a)\b.*$/i,'').trim().split(/\s+/).filter(Boolean);
+export function expandFromFec(raw,fecName){
+  const r=String(raw||'').trim().split(/\s+/).filter(Boolean),f=fecWords(fecName);
+  if(!r.length||f.length<r.length)return null;
+  for(let k=0;k<r.length;k++){
+    const a=wnorm(r[k]),b=wnorm(f[k]);
+    if(!a||!b)return null;
+    if(k<r.length-1?a!==b:!b.startsWith(a))return null;
+  }
+  const lastCut=wnorm(r[r.length-1])!==wnorm(f[r.length-1]);
+  if(!lastCut&&f.length===r.length)return null;                       // nothing was cut
+  const head=r.slice(0,lastCut?-1:r.length),tail=f.slice(lastCut?r.length-1:r.length);
+  const out=[...head,...tail.map((w,i)=>capWord(w,head.length===0&&i===0))].join(' ');
+  return out;
+}
+// Endings that are plainly a cut-off of the usual words. Only used when the name is long enough to have been cut.
+export function finishEnding(raw,strict=false){
+  let s=String(raw||'').trim();
+  s=s.replace(/\s*\((?![^)]*\))[^)]*$/,'').trim();                    // a bracket opened by the cut and never closed: "PAC (anduril P"
+  const m=/^(.*?)\s*(\S+)$/.exec(s);if(!m)return s;
+  const [,rest,last]=m,l=last.toLowerCase();
+  if(/^poli(?:t(?:i(?:c(?:a)?)?)?)?$/.test(l)&&l.length>=5)return `${rest} Political Action Committee`;
+  if((l.length>=5||(l.length>=3&&/\baction$/i.test(rest)))&&'committee'.startsWith(l)&&l!=='committee')return `${rest} Committee`;
+  if(strict)return s;
+  if(/^action$/.test(l)&&/\bpolitical$/i.test(rest))return `${s} Committee`;
+  if(/^political$/.test(l))return `${s} Action Committee`;
+  if(l==='pa')return `${rest} PAC`;
+  return s;
+}
+const CUT_AT=[38,39];
+export function expandPacNames(data){
+  if(!data||!Array.isArray(data.pacNames)||data.pacNamesCut)return data;
+  const cut=[...data.pacNames];let changed=0;
+  data.pacNames=data.pacNames.map((n,i)=>{
+    let out=n;
+    const c=(data.pacCommittees||{})[(data.pacIds||[])[i]];
+    if(CUT_AT.includes(String(n).length)){
+      const full=c&&expandFromFec(n,c[0]);
+      out=finishEnding(full||n);
+    }else out=finishEnding(n,true);   // cut at some other length: only the plainly unfinished words
+    // Spelled-out abbreviations, wherever they appear (these are FEC's own short forms, not cut-offs).
+    out=out.replace(/\bPol\.? Action (?:Cmte|Comm(?:ittee)?)\b\.?/i,'Political Action Committee').replace(/\bCmte\b\.?/gi,m=>m.slice(0,4)===m.slice(0,4).toUpperCase()&&m.length>1&&m[1]===m[1].toUpperCase()?'COMMITTEE':'Committee');
+    if(out!==n)changed++;
+    return out;
+  });
+  data.pacNamesCut=cut;data.pacNamesExpanded=changed;
+  return data;
+}
