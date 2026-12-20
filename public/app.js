@@ -1555,7 +1555,7 @@ function stFrame(s,key,{res,breakdown='',rows=false,formula='',breakdownTitle='S
 
 // ----- Ideology -----
 // The issues the group ratings are shown under, in order; each group's side and issue come from public/group-ratings.json.
-const RATING_ISSUES=['Guns','Abortion','Environment','Labor','Taxes & spending','Civil rights','Overall','Immigration','Family & religion','Seniors',
+const RATING_ISSUES=['Guns','Abortion','Environment','Labor','Taxes & spending','Civil rights','Democracy','Overall','Immigration','Family & religion','Seniors',
   'Money in politics','Animal welfare','Crypto & tech','Israel, Palestine & Iran','Policing','Marijuana','Bipartisanship'];
 // Groups with no current ratings of members of Congress aren't shown: no scorecard, states only, or an old one.
 const RATING_HIDDEN=new Set(['none','states','old']);
@@ -1823,6 +1823,7 @@ const EVC={official:['ev-off','Official records'],independent:['ev-ind','Indepen
 const evLine=(k,text)=>`<p class="tw-ev"><span class="ev ${EVC[k][0]}"><i aria-hidden="true"></i>${EVC[k][1]}</span><span>${esc(text)}</span></p>`;
 function promiseEvidence(p){
   const acts=p.acts||[],plural=(n,w)=>`${n} ${w}${n===1?'':'s'}`;
+  if(p.record?.url)return `<p class="tw-ev"><span class="ev ${EVC.official[0]}"><i aria-hidden="true"></i>${EVC.official[1]}</span><span>${esc(p.record.text||'Reviewed against the public record.')} <a href="${esc(p.record.url)}" target="_blank" rel="noopener">record ↗</a></span></p>`;
   if(acts.length){
     const state=acts.filter(a=>String(a[1]).startsWith('state:')),fed=acts.filter(a=>!String(a[1]).startsWith('state:'));
     const roll=c=>fed.filter(a=>(a[2]==='y'||a[2]==='n')&&String(a[1]).includes(`#${c}`)).length;

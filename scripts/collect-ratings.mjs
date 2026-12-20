@@ -602,6 +602,11 @@ export const PROBED={
   iaff:['International Association of Fire Fighters','none','Labor','to-build','https://www.iaff.org/legislative-scorecard/'],
   afa:['America First Foundation','none','Immigration','to-build','https://americafirstfoundation.org/scorecard'],
   lugar:['The Lugar Center (Bipartisan Index)','none','Bipartisanship','to-build','https://www.thelugarcenter.org/ourwork-Bipartisan-Index.html'],
+  centeraction:['Center Action Fund','liberal','Environment','to-build','https://centeractionfund.org/119th-scorecards/'],
+  defendthevote:['Defend the Vote Action Fund','liberal','Democracy','to-build','https://wedefendthevote.org/2026-scorecard/'],
+  ila:['Institute for Legislative Analysis (Limited Government Index)','conservative','Overall','to-build','https://www.limitedgov.org/scorecard'],
+  monroesociety:['The Monroe Society','none','Overall','to-build','https://monroesociety.org/report-cards/congress'],
+  mfaaction:['Moms for America Action','conservative','Overall','to-build','https://momsforamerica.reportcard.limitedgov.org/lawmakers?state=US&year=2025'],
 };
 // The statuses not shown on profiles.
 export const HIDDEN=new Set(['none','states','old']);

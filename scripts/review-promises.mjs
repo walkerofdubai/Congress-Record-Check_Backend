@@ -54,7 +54,9 @@ export function addCheck(research,personId,statement){
   const p=[...research.members,...research.cands,...(research.featured||[])].find(x=>x.id===personId);
   if(!p)return false;(p.statements||=[]).push(statement);return true;
 }
-// The people with a profile on the site (members, candidates, the featured president): only they can hold checks.
+// The people with a full research profile (members, candidates, the featured president): only they can hold checks in
+// public/research.json. Basic Senate, House and member-elect profiles keep reviewed checks in promise-decisions.json;
+// scripts/build-promises.mjs puts those into their scored promise list.
 export const profiledIds=research=>new Set([...research.members,...research.cands,...(research.featured||[])].map(p=>p.id));
 // Verdicts given for someone who had no profile then, added now that they have one. Returns how many were added.
 export function addWaiting(research,decisions){
@@ -92,25 +94,31 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
   if(!fs.existsSync(queueFile)){console.log('No review queue yet: run npm run promises:find first.');process.exit(1);}
   const queue=JSON.parse(fs.readFileSync(queueFile,'utf8')),decisions=fs.existsSync(decisionsFile)?JSON.parse(fs.readFileSync(decisionsFile,'utf8')):{};
   const research=JSON.parse(fs.readFileSync(researchFile,'utf8')),ids=profiledIds(research),all=process.argv.includes('--all');
-  const save=()=>{fs.writeFileSync(researchFile,JSON.stringify(research,null,2));fs.writeFileSync(decisionsFile,JSON.stringify(Object.fromEntries(Object.entries(decisions).sort(([a],[b])=>a.localeCompare(b))),null,1)+'\n');};
+  const basePeople=[];
+  for(const [file,key] of [['public/senate.json','senators'],['public/house.json','members'],['public/members-elect.json','members']]){
+    const f=path.join(root,file);if(fs.existsSync(f)){const x=JSON.parse(fs.readFileSync(f,'utf8'));basePeople.push(...(x[key]||[]));}
+  }
+  const basicIds=new Set(basePeople.map(p=>p.id).filter(id=>id&&!ids.has(id))),siteIds=new Set([...ids,...basicIds]);
+  const save=()=>{fs.writeFileSync(researchFile,JSON.stringify(research,null,2)+'\n');fs.writeFileSync(decisionsFile,JSON.stringify(Object.fromEntries(Object.entries(decisions).sort(([a],[b])=>a.localeCompare(b))),null,1)+'\n');};
   const caught=addWaiting(research,decisions);if(caught){save();console.log(`${caught} verdicts given earlier were added to people who now have a profile.`);}
   // --only high (or medium): the surest items alone.
   const only=arg('--only',null),levels=only==='high'?['high']:only==='medium'?['high','medium']:null;
   // --skip-debate: leave out the statements made in debate the day of the vote or the day before (shown, not scored).
   const open=queue.items.filter(x=>!decisions[x.id]&&(!levels||levels.includes(x.confidence||'low'))&&!(x.debate&&process.argv.includes('--skip-debate')));
   // People without a profile can't hold a check on the site, so they wait unless asked for.
-  const todo=all?open:open.filter(x=>ids.has(x.person)),without=open.length-todo.length;
+  const todo=all?open:open.filter(x=>siteIds.has(x.person)),without=open.length-todo.length;
   console.log(`${todo.length} of ${queue.items.length} items in the queue (built ${queue.built}) still to review.${without?` ${without} more are for people without a profile on the site, left out (add -- --all to review them too; their verdicts are kept for when they have one).`:''}`);
   if(process.argv.includes('--list')){todo.forEach((x,i)=>console.log(card(x,i,todo.length)));process.exit(0);}
   if(process.argv.includes('--auto')){
-    const today=new Date().toISOString().slice(0,10);let added=0,kept=0;
+    const today=new Date().toISOString().slice(0,10);let added=0,kept=0,basicKept=0;
     for(const item of todo){const v=autoVerdict(item);if(!v)continue;
       const st=reviewedStatement(item,v,item.draft.why,today);st.found.auto=true;
       if(addCheck(research,item.person,st)){decisions[item.id]={decision:v,at:today,auto:true};added++;}
-      else{decisions[item.id]={decision:v,at:today,auto:true,waiting:'no profile',person:item.person,statement:st};kept++;}
+      else{const basic=basicIds.has(item.person);decisions[item.id]={decision:v,at:today,auto:true,waiting:basic?'basic profile':'no profile',person:item.person,statement:st};kept++;if(basic)basicKept++;}
     }
     if(added||kept)save();
-    console.log(`Decided automatically: ${added} added to the site${kept?`, ${kept} kept for people without a profile yet`:''}; ${todo.length-added-kept} not sure enough yet, left in the queue (not counted).`);
+    const otherKept=kept-basicKept;
+    console.log(`Decided automatically: ${added} added to full profiles${basicKept?`, ${basicKept} saved for basic profiles`:''}${otherKept?`, ${otherKept} held for people without a site profile yet`:''}; ${todo.length-added-kept} not sure enough yet, left in the queue (not counted).`);
     process.exit(0);
   }
   if(!todo.length)process.exit(0);
@@ -135,8 +143,8 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
     const assessment=KEYS[answer];
     const note=(await ask(`  Note for the site (Enter for: ${assessment===item.draft.assessment?item.draft.why:verdictLabel(assessment)}): `)).trim();
     const st=reviewedStatement(item,assessment,note||(assessment===item.draft.assessment?item.draft.why:`Reviewed: ${verdictLabel(assessment)}. ${item.draft.why}`),today);
-    if(!addCheck(research,item.person,st)){decisions[item.id]={decision:assessment,at:today,waiting:'no profile',person:item.person,statement:st};kept++;save();
-      console.log(`  ${item.name} has no profile on the site yet, so this is kept in data/promise-decisions.json and added when they have one.`);continue;}
+    if(!addCheck(research,item.person,st)){const waiting=basicIds.has(item.person)?'basic profile':'no profile';decisions[item.id]={decision:assessment,at:today,waiting,person:item.person,statement:st};kept++;save();
+      console.log(waiting==='basic profile'?`  ${item.name} has a basic profile; this reviewed check is kept in data/promise-decisions.json for their Trustworthy score.`:`  ${item.name} has no profile on the site yet, so this is kept in data/promise-decisions.json and added when they have one.`);continue;}
     decisions[item.id]={decision:assessment,at:today};added++;save();
     console.log(`  Added to ${item.name}'s record as ${verdictLabel(assessment)}.`);
   }

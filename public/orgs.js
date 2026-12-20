@@ -113,6 +113,11 @@ export const RATING_ABOUT={
   iaff:'Union of professional fire fighters and emergency medical workers. It grades members of Congress A to F on votes and bills that affect them.',
   afa:'Nonprofit behind the America First Scorecard. It gives members of Congress a letter grade on stand-alone bills about immigration, trade and foreign policy.',
   lugar:'Nonpartisan group founded by former Sen. Richard Lugar that promotes bipartisan governance. Its Bipartisan Index scores members on how often they work across the aisle.',
+  centeraction:'Center Action Fund is the political arm of Center for Biological Diversity, which focuses on environmental protection and wildlife conservation. Its 119th Congress scorecard reports current and lifetime alignment with its environmental positions; absences count against members.',
+  defendthevote:'Defend the Vote Action Fund is a voting-rights and democracy advocacy organization. Its 2025–26 scorecard grades support for voting-rights and election-integrity measures and opposition to bills it says weaken democracy, transparency or accountability.',
+  ila:'The Institute for Legislative Analysis is a limited-government research and advocacy organization. Its 2025 Limited Government Index measures the weighted share of scored votes that match its positions; members with too few rated votes are left ungraded.',
+  monroesociety:'The Monroe Society describes itself as an American nationalist organization. Its 119th Congress scorecard compares weighted roll-call votes with its positions on immigration, foreign policy, trade, workers and integrity; members with insufficient votes are marked incomplete.',
+  mfaaction:'Moms for America Action is a conservative advocacy group focused on parental rights, education and family policy. Its 2025 scorecard reports the share of weighted votes matching its positions across multiple policy categories, with a minimum-vote threshold.',
 };
 // Well-known committees by name (compared without case or punctuation).
 const NAMED_ABOUT={

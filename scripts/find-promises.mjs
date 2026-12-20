@@ -90,6 +90,12 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
   const db=new DatabaseSync(dbFile,{readOnly:true});
   const records=kinds=>db.prepare(`SELECT j.kind,j.subject,r.payload FROM jobs j JOIN records r ON r.run_id=j.published_run WHERE j.kind IN (${kinds.map(()=>'?').join(',')})`).all(...kinds).map(x=>({...x,r:JSON.parse(x.payload)}));
   const researchPeople=[...research.members,...research.cands,...(research.featured||[])];
+  const basicPeople=[
+    ...(read('public/senate.json').senators||[]),
+    ...(read('public/house.json').members||[]),
+    ...(read('public/members-elect.json').members||[])
+  ];
+  const siteIds=new Set([...researchPeople,...basicPeople].map(p=>p.id).filter(Boolean));
   const personOf=new Map([...config.people.map(p=>[p.id,{...p}])]);
   for(const p of researchPeople){const o=personOf.get(p.id)||{};personOf.set(p.id,{...p,...o,stateName:p.stateName||o.stateName,bioguide:o.bioguide||p.bioguide,statements:p.statements||[],bills:p.bills||[]});}
 
@@ -156,8 +162,7 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
   const decisionsFile=path.resolve(arg('--decisions',DECISIONS)),decisions=fs.existsSync(decisionsFile)?JSON.parse(fs.readFileSync(decisionsFile,'utf8')):{};
   const grouped=F.groupFindings(found);
   const onFile=grouped.filter(x=>F.checkedBills(personOf.get(x.person),saved).has(x.bill)),decided=grouped.filter(x=>decisions[x.id]&&!onFile.includes(x));
-  const profiled=new Set(researchPeople.map(p=>p.id));
-  const items=grouped.filter(x=>!onFile.includes(x)&&!decided.includes(x)).map(x=>({...x,name:personOf.get(x.person)?.name||x.person,measure:measureOf(x.bill),title:titleOf.get(x.bill)||'',did:x.did.slice(-8),...(profiled.has(x.person)?{}:{noProfile:true})}))
+  const items=grouped.filter(x=>!onFile.includes(x)&&!decided.includes(x)).map(x=>({...x,name:personOf.get(x.person)?.name||x.person,measure:measureOf(x.bill),title:titleOf.get(x.bill)||'',did:x.did.slice(-8),...(siteIds.has(x.person)?{}:{noProfile:true})}))
     // The checks that will count first (made two days or more before the vote), surest first; then the ones said in debate.
     // (people without a profile on the site last: their checks can't be shown until they have one)
     .sort((a,b)=>(a.noProfile?1:0)-(b.noProfile?1:0)||(a.debate?1:0)-(b.debate?1:0)||F.CONFIDENCE_ORDER[a.confidence]-F.CONFIDENCE_ORDER[b.confidence]||b.said.date.localeCompare(a.said.date));

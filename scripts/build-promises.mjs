@@ -204,6 +204,32 @@ export function impliedPromise(e){
 // What a grade needs from a promise (public/grades.js promiseScore): its key, questions, status, date and kind, and the
 // deadline and review that can change its status.
 export const compactPromise=p=>({key:p.key,qs:p.qs,status:p.status,date:p.date,kind:p.kind,...(p.deadline?{deadline:p.deadline}:{}),...(p.reviewed?{reviewed:p.reviewed}:{})});
+const FINDER_STATUS={consistent:'kept',partial:'partly',changed:'partly',contradiction:'broken'};
+const validDay=d=>/^\d{4}-\d{2}-\d{2}$/.test(String(d||'')),validUrl=u=>/^https?:\/\//.test(String(u||''));
+const cleanQuote=s=>String(s||'').replace(/^\s*["“]+|["”]+\s*$/g,'').trim();
+// A decision made for a basic profile is already reviewed, but cannot be attached to public/research.json. Preserve it
+// as a scored promise/check with both source links in that person's full promise file.
+export function reviewedFinderCheck(id,decision){
+  const s=decision?.statement,status=FINDER_STATUS[s?.assessment],said=s?.said,did=s?.did;
+  if(!s?.promise||s.debate||!status||!validDay(said?.date)||!validUrl(said?.src?.u)||!did?.text||!validUrl(did?.src?.u))return null;
+  return {key:`finder:${id}`,qs:[],quote:cleanQuote(said.text),date:said.date,url:said.src.u,where:said.src.t||'Reviewed public statement',kind:'check',
+    status,rule:'reviewed',why:s.note||`Reviewed as ${status}.`,reviewed:validDay(decision.at)?decision.at:null,acts:[],before:[],beforeN:0,
+    record:{text:did.text,url:did.src.u},found:s.found||{by:'promise finder'}};
+}
+// Apply only saved decisions for basic profiles. Rebuilding from the decision file is repeatable; identical quote/date
+// pairs are counted once even when the finder linked the same statement to more than one bill.
+export function addReviewedFinderChecks(people,decisions,basicIds){
+  const order=Object.fromEntries(STATUSES.map((s,i)=>[s,i])),stats={added:0,duplicates:0,notCountable:0},addedPeople=new Set();
+  for(const [id,decision] of Object.entries(decisions||{})){
+    const person=decision?.person;if(!person||!basicIds?.has(person)||!decision.waiting)continue;
+    const check=reviewedFinderCheck(id,decision);if(!check){stats.notCountable++;continue;}
+    const list=people[person]||[],quote=norm(check.quote);
+    if(list.some(p=>p.date===check.date&&[p.quote,p.sentence].some(s=>norm(s)===quote))||list.some(p=>p.key===check.key)){stats.duplicates++;continue;}
+    list.push(check);list.sort((a,b)=>order[a.status]-order[b.status]||b.date.localeCompare(a.date));people[person]=list;
+    stats.added++;addedPeople.add(person);
+  }
+  stats.people=addedPeople.size;return stats;
+}
 export const PROMISE_DIR='public/promises';
 export function buildPromises({statements,people,evidence,campaign,dirs,elect,reviews={},activity=null,today,implied={},state=null}){
   const out={},queue=[],skipped=[];
@@ -252,6 +278,7 @@ function main(){
   const winners=new Set();
   for(const r of [...R.races,...(R.liteRaces||[])]){const w=r.result?.winner;if(!w)continue;winners.add(w);for(const n of r.nominees||[])if((n.id||n.fecCand)===w&&n.profile)winners.add(n.profile);}
   const reviews=has('data/promise-reviews.json')?read('data/promise-reviews.json').people||{}:{};
+  const decisions=has('data/promise-decisions.json')?read('data/promise-decisions.json'):{};
   const evDir=path.join(ROOT,'public','question-evidence'),everyone=Object.fromEntries(fs.readdirSync(evDir).filter(f=>f.endsWith('.json')).map(f=>[f.slice(0,-5),JSON.parse(fs.readFileSync(path.join(evDir,f),'utf8'))]));
   const implied=has('data/implied-promises.json')?read('data/implied-promises.json').people||{}:{};
   const QSTATE=has('public/question-state.json')?read('public/question-state.json').people||{}:{};
@@ -259,15 +286,17 @@ function main(){
     evidence:bg=>has(`public/question-evidence/${bg}.json`)?read(`public/question-evidence/${bg}.json`):null,
     campaign:id=>has(`data/campaign-text/${id}.json`)?read(`data/campaign-text/${id}.json`):null,
     elect:p=>electIds.has(p.id)||(!dirs.has(p.bioguide)&&winners.has(p.id))});
+  const finder=addReviewedFinderChecks(out,decisions,basicIds);
   // The basic profiles' promises in full, one file each (old files cleared), and in public/promises.json what the grade needs.
   const dir=path.join(ROOT,PROMISE_DIR);fs.rmSync(dir,{recursive:true,force:true});fs.mkdirSync(dir,{recursive:true});
   for(const id of Object.keys(out))if(basicIds.has(id)){
     fs.writeFileSync(path.join(dir,`${id}.json`),JSON.stringify({person:id,built:today,promises:out[id]}));out[id]=out[id].map(compactPromise);}
-  fs.writeFileSync(path.join(ROOT,'public','promises.json'),JSON.stringify({about:'Each profiled politician\'s promises to voters and whether they kept them: {person id: [{key, qs: [[question, side]], quote, sentence (the full sentence a short quote was cut from), date, url, where, kind (campaign, office, or implied: a position they ran on and were backed for, approved by a reviewer, with its signal, break and reaction), status (kept, partly (partially kept), broken, alleged (allegedly broken: no action while others acted), unclear, no-action, not-tested), rule (all-for, all-against, reversal, mixed, one-bill, no-action, grace, not-in-office, left-office, reviewed), why, deadline, starts (the day someone who won takes office), forN, againstN, acts: [[question, bill, kind, date, side]] after the promise, before: the latest 3 earlier ones, beforeN}]}. waitingReview: {person id: possible promises waiting for a first review, not listed or counted}. Written by scripts/build-promises.mjs from data/question-statements.json, public/question-evidence/ and data/promise-reviews.json.',
-    built:today,graceMonths:GRACE_MONTHS,people:out,
-    waitingReview:waitingReview(...['data/promise-queue.json','data/promise-extractions-queue.json'].filter(has).map(read))}));
+  const waitingQueues=['data/promise-queue.json','data/promise-extractions-queue.json'].filter(has).map(f=>{const q=read(f);return f==='data/promise-queue.json'?{...q,items:(q.items||[]).filter(item=>!decisions[item.id])}:q;});
+  fs.writeFileSync(path.join(ROOT,'public','promises.json'),JSON.stringify({about:'Each profiled politician\'s promises to voters and whether they kept them: {person id: [{key, qs: [[question, side]], quote, sentence (the full sentence a short quote was cut from), date, url, where, kind (campaign, office, check, or implied: a position they ran on and were backed for, approved by a reviewer, with its signal, break and reaction), status (kept, partly (partially kept), broken, alleged (allegedly broken: no action while others acted), unclear, no-action, not-tested), rule (all-for, all-against, reversal, mixed, one-bill, no-action, grace, not-in-office, left-office, reviewed), why, deadline, starts (the day someone who won takes office), forN, againstN, acts: [[question, bill, kind, date, side]] after the promise, before: the latest 3 earlier ones, beforeN, record: {text, url} (reviewed promise-finder check)}]. waitingReview: {person id: possible promises waiting for a first review, not listed or counted}. Written by scripts/build-promises.mjs from data/question-statements.json, public/question-evidence/, data/promise-reviews.json and reviewed basic-profile checks in data/promise-decisions.json.',
+    built:today,graceMonths:GRACE_MONTHS,people:out,waitingReview:waitingReview(...waitingQueues)}));
   const all=Object.values(out).flat(),n={};for(const p of all)n[p.status]=(n[p.status]||0)+1;
   console.log(`${all.length} promises for ${Object.keys(out).length} people: ${STATUSES.filter(s=>n[s]).map(s=>`${n[s]} ${s}`).join(', ')}.`);
+  if(finder.added||finder.duplicates||finder.notCountable)console.log(`Reviewed promise-finder checks for basic profiles: ${finder.added} added across ${finder.people} people, ${finder.duplicates} duplicate${finder.duplicates===1?'':'s'} skipped, ${finder.notCountable} unscored decision${finder.notCountable===1?'':'s'} skipped.`);
   if(skipped.length)console.log(`${skipped.length} implied promise${skipped.length===1?'':'s'} left out (data/implied-promises.json):\n  ${skipped.join('\n  ')}`);
   if(queue.length)console.log(`${queue.length} unclear, for a reviewer (data/promise-reviews.json):\n  ${queue.join('\n  ')}`);
 }
