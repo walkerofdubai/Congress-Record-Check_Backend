@@ -720,7 +720,7 @@ export function provisionalPartExplain(part,{clear=0,n=0,factChecked=0}={}){
 
 // q: the question each score answers, in everyday words (Dec. 2, 2026); q2: what it's built from, in plain fact.
 export const SIX=[
-  {key:'ideology',name:'Ideology',tag:'POLITICAL POSITION',q:'Left, right, or somewhere in between? Where do they actually stand, not just where their campaign ads say they do?',q2:'Overall and issue by issue, from how they vote, what they sponsor and what they say.',grade:false},
+  {key:'ideology',name:'Ideology',tag:'POLITICAL POSITION',q:'Left, right, or somewhere in between? Where do they actually stand, not just where their campaign ads say they do.',q2:'Overall and issue by issue, from how they vote, what they sponsor and what they say.',grade:false},
   {key:'word',name:'Trustworthy',tag:'TRUST',q:'Do they really plan to do what they say, and do they speak the truth? Can you trust their takes?',q2:'Every promise checked against how they voted afterward, plus their claims rated by independent fact-checkers.',grade:true},
   {key:'showsup',name:'Effectiveness',tag:'JOB PERFORMANCE',q:'All talk, no action? Do they actually do their job, or are they too busy campaigning, fundraising and going on TV to show up?',q2:'Do they show up to vote, move their bills forward and work across the aisle?',grade:true},
   {key:'unbought',name:'Big Money Independence',tag:'MONEY & INDEPENDENCE',q:'Are they bought and paid for by special interests, or funded by everyday people like you?',q2:'Follow the money: small donors vs. PACs and bundled checks, plus the stocks they own and trade. It\'s about the money, not how they vote.',grade:true},
