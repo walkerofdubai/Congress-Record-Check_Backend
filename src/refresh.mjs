@@ -146,12 +146,17 @@ const plannedJobs=c=>[...startJobs(c),...c.people.flatMap(p=>personJobs(p,c)),..
 // committee move to the new cycle, and their committee check, read again, may name another committee (addFinance).
 // Records other checks found stay as they are: roll calls, hearings, committee meetings, Congressional Record days,
 // bills. A check reading a page right now is moved on a later start; until every one has moved, the old scope stays.
-// A database without a scope (one made earlier, or a new one) takes the config's as it is.
+// A database without a scope saved (a new one, or one made before Dec. 20, 2026) is taken to be set up for the scope
+// its own checks show (scopeOf), so it moves too if the config moved on before its first start on this code.
 async function ensureScope(db){
-  const c=config,scope=JSON.stringify(seedScope(c)),known=(await statement(db,"SELECT value FROM metadata WHERE key='scope'").first())?.value;
+  const c=config,scope=JSON.stringify(seedScope(c));
+  let known=(await statement(db,"SELECT value FROM metadata WHERE key='scope'").first())?.value;
   if(known===scope)return;
-  const save=()=>statement(db,"INSERT OR REPLACE INTO metadata(key,value) VALUES('scope',?)",scope).run();
-  if(!known)return save();
+  const save=value=>statement(db,"INSERT OR REPLACE INTO metadata(key,value) VALUES('scope',?)",value).run();
+  // A database with no scope saved (a new one, or one made before Dec. 20, 2026) is set up for what its own checks
+  // show, so one first started on this code after the config has moved on still moves.
+  if(!known){const one=sql=>statement(db,sql).first();known=JSON.stringify(scopeOf(c,{senate:await one(SCOPE_SQL.senate),house:await one(SCOPE_SQL.house),cycle:await one(SCOPE_SQL.cycle)}));}
+  if(known===scope)return save(scope);
   const planned=plannedJobs(c),adds=planned.map(j=>statement(db,'INSERT OR IGNORE INTO jobs (id,kind,subject,args,next_due) VALUES (?,?,?,?,0)',j.id,j.kind,j.subject,JSON.stringify(j.args)));
   for(let i=0;i<adds.length;i+=600)await db.batch(adds.slice(i,i+600));
   const jobs=new Map(((await statement(db,'SELECT id,kind,subject,args,status,run_id,published_run FROM jobs').all()).results||[]).map(j=>[j.id,{...j,args:JSON.parse(j.args)}]));
@@ -167,7 +172,19 @@ async function ensureScope(db){
     if(moved.length)moves.push([j,{...j.args,...Object.fromEntries(moved.map(k=>[k,c[k]]))}]);
   }
   let left=0;for(const [j,args] of moves)if(!await moveJob(db,j,j.args,args))left++;
-  if(!left)await save();
+  // With checks still to move, the old scope is kept (saved, if it was only read from the checks), so a later start
+  // moves them rather than reading the scope from checks that have mostly moved.
+  await save(left?known:scope);
+}
+// The cycle, Congress, session and year a database's checks are set up for, from the checks themselves, for a database
+// with no scope saved (ensureScope, and the bundled-snapshot export, scripts/export-seed.mjs): the Senate's roll-call
+// list (its Congress and session), the House's (its year), and the cycle most people's FEC and sponsored-bill checks
+// name. What the checks don't show is taken to be the config's. SCOPE_SQL's rows go in as read.
+export const SCOPE_SQL={senate:"SELECT args FROM jobs WHERE id='senate-index'",house:"SELECT args FROM jobs WHERE id='house-next'",
+  cycle:"SELECT json_extract(args,'$.cycle') AS v,COUNT(*) AS n FROM jobs WHERE kind IN ('committee','outside','legislation','campaign','pac') AND json_extract(args,'$.cycle') IS NOT NULL GROUP BY v ORDER BY n DESC LIMIT 1"};
+export function scopeOf(c,{senate,house,cycle}){
+  const s=senate?JSON.parse(senate.args):{},h=house?JSON.parse(house.args):{};
+  return {cycle:cycle?.v??c.cycle,congress:s.congress??c.congress,session:s.session??c.session,year:h.year??c.year};
 }
 async function ensureFeeds(db){
   const v=await statement(db,"SELECT value FROM metadata WHERE key='feeds'").first(),sig=feedSignature();

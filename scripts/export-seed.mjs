@@ -11,7 +11,7 @@ import path from 'node:path';
 import {fileURLToPath,pathToFileURL} from 'node:url';
 import {DatabaseSync} from 'node:sqlite';
 import config from '../data/config.json' with {type:'json'};
-import {seedScope,voterHashes} from '../src/refresh.mjs';
+import {seedScope,voterHashes,scopeOf,SCOPE_SQL} from '../src/refresh.mjs';
 import {HOSTS} from '../src/sources.mjs';
 import {SEED_DIR,PART_BYTES,seedLine,seedParts,mergeKind,leaksKey,readSeedMeta,seedFileNames,kindOfFile,fileLines} from './seed-files.mjs';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
@@ -21,9 +21,11 @@ const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 export function exportSeed({db,root,scope,voters,secrets=[],now=new Date(),limit=PART_BYTES}){
   // A database whose checks are still set up for another cycle, Congress, session or year (data/config.json has moved
   // on and the refresh hasn't started since: ensureScope in src/refresh.mjs) isn't exported, so its records aren't
-  // labeled with the new scope. One made before Dec. 20, 2026 has no scope saved and is exported as before.
-  const set=db.prepare("SELECT value FROM metadata WHERE key='scope'").get()?.value;
-  if(set&&set!==JSON.stringify(scope))return {written:false,jobs:0,counts:{},changed:[],removed:[],withheld:[],behind:JSON.parse(set)};
+  // labeled with the new scope. One with no scope saved (made before Dec. 20, 2026, and not started on this code since)
+  // is set up for what its own checks show (scopeOf).
+  const one=sql=>db.prepare(sql).get();
+  const set=db.prepare("SELECT value FROM metadata WHERE key='scope'").get()?.value??JSON.stringify(scopeOf(scope,{senate:one(SCOPE_SQL.senate),house:one(SCOPE_SQL.house),cycle:one(SCOPE_SQL.cycle)}));
+  if(set!==JSON.stringify(scope))return {written:false,jobs:0,counts:{},changed:[],removed:[],withheld:[],behind:JSON.parse(set)};
   const dir=path.join(root,SEED_DIR),old=readSeedMeta(root);
   const sameScope=old?.version===1&&JSON.stringify(old.scope)===JSON.stringify(scope);
   const oldFiles=seedFileNames(root),known=new Set(db.prepare('SELECT id FROM jobs').all().map(r=>r.id));

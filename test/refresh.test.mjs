@@ -228,6 +228,37 @@ test('an existing database moves its checks to the new Congress when data/config
   }finally{Object.assign(config,was);}
   db.close();
 });
+test('a database with no scope saved, first started on this code after data/config.json moved on, still moves (Dec. 20, 2026)',async()=>{
+  const db=openDatabase(':memory:');db.exec(migration);await initialize(db);
+  const {default:config}=await import('../data/config.json',{with:{type:'json'}});
+  const was=seedScope(config),next={cycle:was.cycle+2,congress:was.congress+1,session:1,year:was.year+1},later=Date.now()+864e5;
+  const job=async id=>{const r=await statement(db,'SELECT args FROM jobs WHERE id=?',id).first();return r&&JSON.parse(r.args);};
+  const scope=async()=>(await statement(db,"SELECT value FROM metadata WHERE key='scope'").first())?.value;
+  const unsave=()=>statement(db,"DELETE FROM metadata WHERE key='scope'").run();
+  const mcclellan=config.people.find(p=>p.id==='mcclellan');
+  await statement(db,"UPDATE jobs SET status='ready',last_success='2026-12-01T12:00:00.000Z',next_due=?",later).run();
+  // Made before scopes were saved, with the config where it was: nothing is read again, and the scope is saved.
+  await unsave();await initialize(db);
+  assert.equal(await scope(),JSON.stringify(was));
+  assert.equal((await statement(db,'SELECT COUNT(*) n FROM jobs WHERE next_due<?',later).first()).n,0);
+  // The config moves on before its first start on this code: the checks show the scope they're set up for.
+  await unsave();
+  await statement(db,"UPDATE jobs SET status='running' WHERE id='legislation:mcclellan'").run();
+  Object.assign(config,next);
+  try{
+    await initialize(db);
+    assert.deepEqual(await job('senate-index'),{congress:next.congress,session:next.session});
+    assert.equal((await job('committee:mcclellan')).cycle,next.cycle);
+    // The check reading a page is left to finish, and the scope the checks showed is saved, so the next start moves it
+    // rather than reading the scope from checks that have mostly moved.
+    assert.equal((await job('legislation:mcclellan')).congress,was.congress);
+    assert.equal(await scope(),JSON.stringify(was));
+    await statement(db,"UPDATE jobs SET status='ready' WHERE id='legislation:mcclellan'").run();await initialize(db);
+    assert.deepEqual(await job('legislation:mcclellan'),{bioguide:mcclellan.bioguide,congress:next.congress,cycle:next.cycle});
+    assert.equal(await scope(),JSON.stringify(seedScope(config)));
+  }finally{Object.assign(config,was);}
+  db.close();
+});
 test('concurrent refreshers respect the lock',async()=>{
   const db=database();await addJob(db,'campaign:ossoff','campaign','ossoff',args);
   await statement(db,"INSERT INTO locks VALUES ('refresh','other',?)",Date.now()+60000).run();

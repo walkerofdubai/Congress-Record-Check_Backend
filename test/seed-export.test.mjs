@@ -119,6 +119,12 @@ test('a database still set up for another Congress isn\'t exported; once it has 
   behind.prepare("INSERT INTO metadata(key,value) VALUES('scope',?)").run(JSON.stringify(earlier));
   const r=exportSeed({db:behind,root,scope,voters});
   assert.equal(r.written,false);assert.deepEqual(r.behind,earlier);assert.equal(fs.existsSync(path.join(root,SEED_DIR)),false);
+  // The same with no scope saved (a database made before Dec. 20, 2026, not started on the new code since): its
+  // Senate roll-call list shows the Congress its checks are set up for.
+  const unsaved=database();put(unsaved,'campaign:ossoff',{published:'2026-12-01T12:00:00.000Z'});
+  unsaved.prepare("INSERT INTO jobs (id,kind,subject,args) VALUES ('senate-index','senate-index','Senate',?)").run(JSON.stringify({congress:earlier.congress,session:earlier.session}));
+  const u=exportSeed({db:unsaved,root,scope,voters});
+  assert.equal(u.written,false);assert.deepEqual(u.behind,earlier);assert.equal(fs.existsSync(path.join(root,SEED_DIR)),false);
   // A database the refresh has moved to a new Congress.
   const file=path.join(tmp(),'records.sqlite'),was=seedScope(config),next={cycle:was.cycle+2,congress:was.congress+1,session:1,year:was.year+1};
   const db=openDatabase(file);db.exec('PRAGMA synchronous=OFF');db.exec(migration);await initialize(db);
