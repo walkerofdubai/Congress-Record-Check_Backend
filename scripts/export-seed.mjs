@@ -19,6 +19,11 @@ const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 // db: a node:sqlite database with the refresh's tables. Writes data/seed/ under root and says what changed; meta.json
 // (and its export date, which tells installs there's something new to load) only changes when a file does.
 export function exportSeed({db,root,scope,voters,secrets=[],now=new Date(),limit=PART_BYTES}){
+  // A database whose checks are still set up for another cycle, Congress, session or year (data/config.json has moved
+  // on and the refresh hasn't started since: ensureScope in src/refresh.mjs) isn't exported, so its records aren't
+  // labeled with the new scope. One made before Dec. 20, 2026 has no scope saved and is exported as before.
+  const set=db.prepare("SELECT value FROM metadata WHERE key='scope'").get()?.value;
+  if(set&&set!==JSON.stringify(scope))return {written:false,jobs:0,counts:{},changed:[],removed:[],withheld:[],behind:JSON.parse(set)};
   const dir=path.join(root,SEED_DIR),old=readSeedMeta(root);
   const sameScope=old?.version===1&&JSON.stringify(old.scope)===JSON.stringify(scope);
   const oldFiles=seedFileNames(root),known=new Set(db.prepare('SELECT id FROM jobs').all().map(r=>r.id));
@@ -58,6 +63,7 @@ function main(argv){
   const secrets=names.map(k=>process.env[k]).filter(v=>v&&v.length>=8);
   const unread=db.prepare('SELECT COUNT(*) n FROM jobs WHERE last_success IS NULL').get().n;
   const r=exportSeed({db,root,scope:seedScope(config),voters:voterHashes(),secrets});db.close();
+  if(r.behind){console.log(`Bundled snapshot left as it is: this database's checks are still set up for ${JSON.stringify(r.behind)}, not data/config.json's ${JSON.stringify(seedScope(config))}. Start the site (npm start) so they move, then export again.`);return;}
   if(r.withheld.length)console.log(`Left out ${r.withheld.length} record${r.withheld.length===1?'':'s'} carrying a key: ${r.withheld.slice(0,10).join(', ')}${r.withheld.length>10?'…':''}`);
   if(!r.jobs){console.log('Nothing to export yet: no job has completed a refresh here.');return;}
   const what=`${r.jobs} records (${(r.bytes/1e6).toFixed(1)} MB) in ${SEED_DIR.replace(/\\/g,'/')}/`;

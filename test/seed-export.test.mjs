@@ -111,3 +111,35 @@ test('what one computer exports, a new copy of the site opens with',async()=>{
   assert.equal((await getProfile({DB:fresh},'ossoff')).sections.campaign.receipts,4321);
   assert.equal(await initialize(fresh,readSeed(root)),0,'the same export is not loaded twice');fresh.close();
 });
+
+test('a database still set up for another Congress isn\'t exported; once it has moved, what it hasn\'t read for the new one is left out (Dec. 20, 2026)',async()=>{
+  const root=tmp(),earlier={...scope,congress:scope.congress-1};
+  // data/config.json has moved on, and this database's checks haven't yet (the refresh hasn't started since).
+  const behind=database();put(behind,'campaign:ossoff',{published:'2026-12-01T12:00:00.000Z'});
+  behind.prepare("INSERT INTO metadata(key,value) VALUES('scope',?)").run(JSON.stringify(earlier));
+  const r=exportSeed({db:behind,root,scope,voters});
+  assert.equal(r.written,false);assert.deepEqual(r.behind,earlier);assert.equal(fs.existsSync(path.join(root,SEED_DIR)),false);
+  // A database the refresh has moved to a new Congress.
+  const file=path.join(tmp(),'records.sqlite'),was=seedScope(config),next={cycle:was.cycle+2,congress:was.congress+1,session:1,year:was.year+1};
+  const db=openDatabase(file);db.exec('PRAGMA synchronous=OFF');db.exec(migration);await initialize(db);
+  const run=(sql,...a)=>db.prepare(sql).bind(...a).run();
+  for(const id of ['legislation:mcclellan','hearing:CHRG-119hhrg00001'])
+    await run("INSERT OR IGNORE INTO jobs (id,kind,subject,args) VALUES (?,?,?,'{\"pkg\":\"CHRG-119hhrg00001\"}')",id,id.split(':')[0],id.split(':')[1]);
+  const trades=(await db.prepare("SELECT id FROM jobs WHERE kind='trades-senate' LIMIT 1").first()).id;
+  for(const id of ['legislation:mcclellan','hearing:CHRG-119hhrg00001',trades]){
+    await run("UPDATE jobs SET status='ready',last_success='2026-12-01T12:00:00.000Z',published_run=? WHERE id=?",'run-'+id,id);
+    await run("INSERT INTO snapshots(job_id,run_id,payload,updated_at) VALUES(?,?,'{}','2026-12-01T12:00:00.000Z')",id,'run-'+id);
+  }
+  Object.assign(config,next);
+  try{
+    await initialize(db);db.close();
+    const sync=new DatabaseSync(file),out=tmp();
+    const e=exportSeed({db:sync,root:out,scope:seedScope(config),voters:voterHashes()});sync.close();
+    const ids=jobsOf(out).map(j=>j.id);
+    assert.equal(e.behind,undefined);
+    assert.ok(ids.includes('hearing:CHRG-119hhrg00001'),'a fixed record goes out as it is');
+    assert.ok(ids.includes(trades),'a check whose cycle, Congress, session and year didn\'t change goes out');
+    assert.ok(!ids.includes('legislation:mcclellan'),'the earlier Congress\'s bills don\'t go out as the new one\'s');
+    assert.deepEqual(readSeed(out).scope,seedScope(config));
+  }finally{Object.assign(config,was);}
+});

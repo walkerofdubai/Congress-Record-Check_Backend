@@ -24,8 +24,16 @@ export async function addJob(db,id,kind,subject,args,due=0) {
   await statement(db,'INSERT OR IGNORE INTO jobs (id,kind,subject,args,next_due) VALUES (?,?,?,?,?)',id,kind,subject,JSON.stringify(args),due).run();
 }
 const financeJobs=(p,committee,cycle)=>['campaign','pac'].map(kind=>({id:`${kind}:${p.id}`,kind,subject:p.id,args:{committee,cycle}}));
+// A person's campaign totals and PAC money once their committee check has found the committee. Since Dec. 20, 2026 a
+// check already there moves to the committee and cycle found (a new cycle, or a new principal committee for it),
+// unless data/config.json names the committee (fecCmte).
 async function addFinance(db,p,committee,cycle) {
-  for(const j of financeJobs(p,committee,cycle))await addJob(db,j.id,j.kind,j.subject,j.args);
+  for(const j of financeJobs(p,committee,cycle)){
+    await addJob(db,j.id,j.kind,j.subject,j.args);
+    if(p.fecCmte)continue;
+    const had=await statement(db,'SELECT id,args,status,run_id,published_run FROM jobs WHERE id=?',j.id).first(),args=JSON.parse(had.args);
+    if(!sameSettings(j.args,args))await moveJob(db,had,args,fill(args,j.args));
+  }
 }
 export const seedScope=c=>({cycle:c.cycle,congress:c.congress,session:c.session,year:c.year});
 const SCOPE_KEYS=['cycle','congress','session','year'];
@@ -34,6 +42,25 @@ const SCOPE_KEYS=['cycle','congress','session','year'];
 const blank=v=>v==null||v===''||(typeof v==='object'&&!Object.keys(v).length);
 const canonical=v=>JSON.stringify(v,(k,x)=>x&&typeof x==='object'&&!Array.isArray(x)?Object.fromEntries(Object.entries(x).sort(([a],[b])=>a<b?-1:1)):x);
 const sameSettings=(planned,seeded)=>Object.entries(planned).every(([k,v])=>blank(v)||canonical(v)===canonical(seeded?.[k]));
+// A check's settings with the given ones in place, except those left blank, which another check fills in.
+const fill=(args,given)=>({...args,...Object.fromEntries(Object.entries(given).filter(([,v])=>!blank(v)))});
+// The settings a check is compared on: the House's list of new roll calls by its year alone, since the roll call it
+// asks for next moves on as it reads.
+const settingsOf=j=>j.kind==='house-next'?{year:j.args.year}:j.args;
+// A check given other settings (ensureScope, addFinance) is read again as soon as the refresh runs, from the start, its
+// unpublished pages dropped; its published snapshot stays on the site meanwhile. When its cycle, Congress, session or
+// year changed, its last read is forgotten too, since that was for the old one: until it's read again, the
+// bundled-snapshot export leaves it out (scripts/export-seed.mjs), so a record for the 119th Congress isn't sent out as
+// the 120th's, and a seeded copy read with the new settings is taken (mergeSeed). Other changes keep it (a senator's
+// trade reports read from another year on still count as read meanwhile). A check reading a page right now (status
+// running) is left as it is: returns false then.
+async function moveJob(db,j,from,args){
+  const forget=SCOPE_KEYS.some(k=>Object.hasOwn(args,k)&&canonical(args[k])!==canonical(from?.[k]));
+  const r=await statement(db,"UPDATE jobs SET args=?,next_due=0,cursor=NULL,page=0,run_id=NULL,last_success=CASE WHEN ? THEN NULL ELSE last_success END,failures=0,error=CASE WHEN status='blocked' THEN error ELSE NULL END,status=CASE WHEN status='blocked' THEN status ELSE 'pending' END WHERE id=? AND status!='running'",JSON.stringify(args),forget?1:0,j.id).run();
+  if(!r?.meta?.changes)return false;
+  if(j.run_id&&j.run_id!==j.published_run)await statement(db,'DELETE FROM records WHERE run_id=?',j.run_id).run();
+  return true;
+}
 // Which of a seed's records still hold under this config when the seed was exported for another cycle, Congress,
 // session or year (since Dec. 20, 2026; before, such a seed was ignored whole, so a new copy started empty from the day
 // data/config.json moved to a new Congress until the publishing computer exported again):
@@ -44,7 +71,7 @@ const sameSettings=(planned,seeded)=>Object.entries(planned).every(([k,v])=>blan
 //   record and counts.
 // Anyone no longer configured is left out.
 function seedFilter(c){
-  const plan=new Map(plannedJobs(c).map(j=>[j.id,j.args])),people=new Set(c.people.map(p=>p.id)),perPerson=personKinds(c);
+  const plan=new Map(plannedJobs(c).map(j=>[j.id,settingsOf(j)])),people=new Set(c.people.map(p=>p.id)),perPerson=personKinds(c);
   return j=>{
     if(plan.has(j.id))return sameSettings(plan.get(j.id),j.args);
     if(perPerson.has(j.kind)&&j.id===`${j.kind}:${j.subject}`)return people.has(j.subject)&&SCOPE_KEYS.every(k=>j.args?.[k]==null||j.args[k]===c[k]);
@@ -110,6 +137,38 @@ function startJobs(c){
 // Every job this config sets up before any check runs (the rest are added by checks: roll calls an index lists,
 // hearings, a campaign's totals once its committee is known).
 const plannedJobs=c=>[...startJobs(c),...c.people.flatMap(p=>personJobs(p,c)),...feedJobs(c)];
+// The cycle, Congress, session and year (seedScope) this database's checks are set up for, kept in metadata ("scope")
+// since Dec. 20, 2026. When data/config.json moves on (a new Congress sits on Jan. 3 of an odd year), the checks it
+// sets up are added if missing (the new Congress's key roll calls) and each one brought up to the config's settings
+// and read again (moveJob): a person's bills for the new Congress, committees and money for the new cycle, the
+// Senate's roll-call list for the new session, the House's from the new year's first roll call. Fields another check
+// fills in are kept (a person's top donor organizations). A person's campaign totals and PAC money found through their
+// committee move to the new cycle, and their committee check, read again, may name another committee (addFinance).
+// Records other checks found stay as they are: roll calls, hearings, committee meetings, Congressional Record days,
+// bills. A check reading a page right now is moved on a later start; until every one has moved, the old scope stays.
+// A database without a scope (one made earlier, or a new one) takes the config's as it is.
+async function ensureScope(db){
+  const c=config,scope=JSON.stringify(seedScope(c)),known=(await statement(db,"SELECT value FROM metadata WHERE key='scope'").first())?.value;
+  if(known===scope)return;
+  const save=()=>statement(db,"INSERT OR REPLACE INTO metadata(key,value) VALUES('scope',?)",scope).run();
+  if(!known)return save();
+  const planned=plannedJobs(c),adds=planned.map(j=>statement(db,'INSERT OR IGNORE INTO jobs (id,kind,subject,args,next_due) VALUES (?,?,?,?,0)',j.id,j.kind,j.subject,JSON.stringify(j.args)));
+  for(let i=0;i<adds.length;i+=600)await db.batch(adds.slice(i,i+600));
+  const jobs=new Map(((await statement(db,'SELECT id,kind,subject,args,status,run_id,published_run FROM jobs').all()).results||[]).map(j=>[j.id,{...j,args:JSON.parse(j.args)}]));
+  const moves=[];
+  for(const p of planned){
+    const j=jobs.get(p.id);
+    if(j&&p.kind!=='vote'&&!sameSettings(settingsOf(p),j.args))moves.push([j,p.kind==='house-next'?p.args:fill(j.args,p.args)]);
+  }
+  const ids=new Set(planned.map(j=>j.id)),people=new Set(c.people.map(p=>p.id)),perPerson=personKinds(c);
+  for(const j of jobs.values()){
+    if(ids.has(j.id)||!perPerson.has(j.kind)||j.id!==`${j.kind}:${j.subject}`||!people.has(j.subject))continue;
+    const moved=SCOPE_KEYS.filter(k=>j.args?.[k]!=null&&j.args[k]!==c[k]);
+    if(moved.length)moves.push([j,{...j.args,...Object.fromEntries(moved.map(k=>[k,c[k]]))}]);
+  }
+  let left=0;for(const [j,args] of moves)if(!await moveJob(db,j,j.args,args))left++;
+  if(!left)await save();
+}
 async function ensureFeeds(db){
   const v=await statement(db,"SELECT value FROM metadata WHERE key='feeds'").first(),sig=feedSignature();
   if(v?.value===sig)return;
@@ -186,12 +245,12 @@ export async function initialize(db,seed=null) {
   // INSERT OR IGNORE preserves checkpoints and dates between restarts/deployments.
   const initialized=await statement(db,"SELECT value FROM metadata WHERE key='initialized'").first();
   // Returns how many records came from the seed.
-  if(initialized){await ensureFeeds(db);return seed?mergeSeed(db,seed):0;}
+  if(initialized){await ensureFeeds(db);await ensureScope(db);return seed?mergeSeed(db,seed):0;}
   const c=config;
   for(const j of startJobs(c))await addJob(db,j.id,j.kind,j.subject,j.args);
   for(const p of c.people)await addPerson(db,p,c);
   const taken=seed?await mergeSeed(db,seed,{fresh:true}):0;
-  await ensureFeeds(db);
+  await ensureFeeds(db);await ensureScope(db);
   await statement(db,"INSERT OR REPLACE INTO metadata(key,value) VALUES('initialized',?)",nowISO()).run();
   return taken;
 }
