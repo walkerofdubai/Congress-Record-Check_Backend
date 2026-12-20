@@ -11,6 +11,7 @@ import {newestNews} from './news-file.mjs';
 import {applyFixes,REPORT as LINK_REPORT} from './check-links.mjs';
 import {runDue,liveSite,REMINDERS,retryAfterRestart,clearReminder} from './autopilot.mjs';
 import {playwrightReady} from './playwright-check.mjs';
+import {readSeed} from './seed-files.mjs';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 await fs.mkdir(path.join(root,'.local'),{recursive:true});
 const db=openDatabase(path.join(root,'.local','records.sqlite'));
@@ -37,9 +38,10 @@ const env={DB:db,LOCAL_MODE:true,SCRIPT_KEYS_SET,...keys,ASSETS:{async fetch(req
     return page?new Response(page,{status:404,headers:{'Content-Type':mime['.html'],'Cache-Control':'no-cache','X-Content-Type-Options':'nosniff'}}):new Response('Not found',{status:404});
   }
 }}};
-// The bundled seed is only read when this computer's database is new.
-const seed=await fs.readFile(path.join(root,'data','seed.json'),'utf8').then(JSON.parse,()=>null);
-await initialize(db,seed);
+// The bundled snapshot (data/seed/, scripts/seed-files.mjs): on every start, whatever this computer hasn't read yet, or
+// read before the snapshot's copy, is taken from it, so the site opens with its records; the refresh reads what's newer.
+const seeded=await initialize(db,readSeed(root));
+if(seeded)console.log(`Loaded ${seeded.toLocaleString('en-US')} records from the bundled snapshot (data/seed/).`);
 const port=Number(process.env.PORT||8787);
 if(!Number.isInteger(port)||port<1024||port>65535)throw new Error('PORT must be an integer from 1024 to 65535');
 const server=http.createServer(async(req,res)=>{

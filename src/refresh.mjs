@@ -28,21 +28,34 @@ async function addFinance(db,p,committee,cycle) {
   if(!p.light)await addJob(db,`pac:${p.id}`,'pac',p.id,{committee,cycle});
 }
 export const seedScope=c=>({cycle:c.cycle,congress:c.congress,session:c.session,year:c.year});
-// A bundled seed lets a new database start from previously published snapshots instead of empty.
-async function applySeed(db,seed) {
+// The bundled seed (scripts/seed-files.mjs) loaded into this database, new or not (since Dec. 20, 2026; before, only a
+// new database read it): each record this computer hasn't read, or read before the seed's copy was, is taken from the
+// seed with its original check date, so the refresh only reads what's newer. A job in the middle of a run is left to
+// finish. A seed for another cycle, Congress or session is ignored, and one already loaded (the same export date) isn't
+// read again. Roll calls hold the positions of the people configured when the seed was exported: a new database takes
+// the seed's voters (and ensureFeeds re-reads them if they differ); an existing one re-reads such a seeded roll call once.
+// Returns how many records it took.
+export async function mergeSeed(db,seed,{fresh=false}={}) {
   const scope=JSON.stringify(seedScope(config));
-  if(seed?.version!==1||JSON.stringify(seed.scope)!==scope||!Array.isArray(seed.jobs))return 0;
-  // Roll calls in the seed hold the positions of the people configured when it was exported.
-  for(const [chamber,value] of Object.entries(seed.voters||{}))await statement(db,'INSERT OR REPLACE INTO metadata(key,value) VALUES(?,?)',`voters-${chamber}`,value).run();
+  if(seed?.version!==1||JSON.stringify(seed.scope)!==scope||!seed.jobs)return 0;
+  if(!fresh&&(await statement(db,"SELECT value FROM metadata WHERE key='seeded'").first())?.value===seed.exportedAt)return 0;
+  if(fresh)for(const [chamber,value] of Object.entries(seed.voters||{}))await statement(db,'INSERT OR REPLACE INTO metadata(key,value) VALUES(?,?)',`voters-${chamber}`,value).run();
+  const now=voterHashes();let taken=0,batch=[];
   for(const j of seed.jobs) {
-    await addJob(db,j.id,j.kind,j.subject,j.args);
+    const local=await statement(db,'SELECT last_success,cursor,status FROM jobs WHERE id=?',j.id).first();
+    if(local&&(local.cursor!=null||local.status==='running'))continue;
+    if(local?.last_success&&!(Date.parse(j.lastSuccess)>Date.parse(local.last_success)))continue;
+    const chamber=j.kind==='vote'?j.id.split(':')[1]:null,reread=!fresh&&chamber&&seed.voters?.[chamber]!==now[chamber];
+    if(!local)batch.push(statement(db,'INSERT OR IGNORE INTO jobs (id,kind,subject,args,next_due) VALUES (?,?,?,?,0)',j.id,j.kind,j.subject,JSON.stringify(j.args)));
     // Seeded data keeps its original check date, so an old seed is refreshed promptly once keys are present.
-    await db.batch([
-      statement(db,"UPDATE jobs SET args=?,status='ready',last_success=?,checked_through=?,published_run=?,next_due=? WHERE id=?",JSON.stringify(j.args),j.lastSuccess,j.checkedThrough,j.run,nextRefresh(j.kind,Date.parse(j.lastSuccess),j.args),j.id),
-      statement(db,'INSERT OR REPLACE INTO snapshots(job_id,run_id,payload,updated_at) VALUES(?,?,?,?)',j.id,j.run,JSON.stringify(j.snapshot),j.lastSuccess)
-    ]);
+    batch.push(statement(db,"UPDATE jobs SET args=?,status='ready',error=NULL,failures=0,last_success=?,checked_through=?,published_run=?,next_due=? WHERE id=?",JSON.stringify(j.args),j.lastSuccess,j.checkedThrough,j.run,reread?0:nextRefresh(j.kind,Date.parse(j.lastSuccess),j.args),j.id),
+      statement(db,'INSERT OR REPLACE INTO snapshots(job_id,run_id,payload,updated_at) VALUES(?,?,?,?)',j.id,j.run,JSON.stringify(j.snapshot),j.lastSuccess));
+    taken++;
+    if(batch.length>=600){await db.batch(batch);batch=[];}
   }
-  return seed.jobs.length;
+  if(batch.length)await db.batch(batch);
+  await statement(db,"INSERT OR REPLACE INTO metadata(key,value) VALUES('seeded',?)",String(seed.exportedAt)).run();
+  return taken;
 }
 // The jobs the configured sources call for, and a signature of them: when a source, a person or a key bill is added,
 // the signature changes and the missing jobs are added, without touching existing ones.
@@ -142,7 +155,8 @@ async function removeDeparted(db){
 export async function initialize(db,seed=null) {
   // INSERT OR IGNORE preserves checkpoints and dates between restarts/deployments.
   const initialized=await statement(db,"SELECT value FROM metadata WHERE key='initialized'").first();
-  if(initialized) return ensureFeeds(db);
+  // Returns how many records came from the seed.
+  if(initialized){await ensureFeeds(db);return seed?mergeSeed(db,seed):0;}
   const c=config;
   await addJob(db,'senate-index','senate-index','Senate',{congress:c.congress,session:c.session});
   const house=c.selectedVotes.filter(v=>v.chamber==='H'&&v.year===c.year);
@@ -150,9 +164,10 @@ export async function initialize(db,seed=null) {
   await addJob(db,'house-next','house-next','House',{year:c.year,number:latest+1});
   for(const v of [...c.selectedVotes].reverse())await addJob(db,`vote:${v.chamber}:${v.chamber==='H'?v.year:v.congress+':'+v.session}:${v.number}`,'vote',v.id,v);
   for(const p of c.people)await addPerson(db,p,c);
-  if(seed&&await applySeed(db,seed))await statement(db,"INSERT OR REPLACE INTO metadata(key,value) VALUES('seeded',?)",seed.exportedAt).run();
+  const taken=seed?await mergeSeed(db,seed,{fresh:true}):0;
   await ensureFeeds(db);
   await statement(db,"INSERT OR REPLACE INTO metadata(key,value) VALUES('initialized',?)",nowISO()).run();
+  return taken;
 }
 function needsKey(kind,env){const h=hostOf(kind);return h?missingKey(h,env):null;}
 const keyMessage=m=>m==='SEC contact line'?'SEC contact line needed (SEC_USER_AGENT)':m==='Threads'?'Threads access token needed (THREADS_ACCESS_TOKEN)':`${m} API key needed`;

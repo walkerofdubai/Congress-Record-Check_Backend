@@ -70,7 +70,7 @@ test('a published vote is never scheduled again and does not go stale',async()=>
   await statement(db,"UPDATE jobs SET last_success='2020-01-01T00:00:00.000Z'").run();await runRefresh(env,{steps:1});assert.equal(requests,1);
   const job=(await getStatus(env)).jobs.find(j=>j.id==='vote:H:2026:1');assert.equal(job.status,'ready');assert.equal(job.stale,false);db.close();
 });
-test('a new database starts from the bundled seed; a mismatched seed or an existing database is left alone',async()=>{
+test('a new database starts from the bundled seed; a mismatched seed, or the same export loaded again, is left alone',async()=>{
   const config=withRemovedConfig(JSON.parse(await fs.readFile(new URL('../data/config.json',import.meta.url),'utf8')));
   const checked='2026-10-01T12:00:00.000Z',vote={chamber:'S',congress:117,session:1,number:1};
   const seed={version:1,exportedAt:checked,scope:seedScope(config),voters:voterHashes(),jobs:[
@@ -86,6 +86,38 @@ test('a new database starts from the bundled seed; a mismatched seed or an exist
   assert.equal((await getProfile(env,'ossoff')).sections.campaign.receipts,4321);db.close();
   db=fresh();await initialize(db,{...seed,scope:{...seed.scope,cycle:2028}});
   assert.equal((await getProfile({DB:db},'ossoff')).sections.campaign,undefined);db.close();
+});
+test('an existing database takes the seed\'s newer records and keeps its own newer ones (Dec. 20, 2026)',async()=>{
+  const config=withRemovedConfig(JSON.parse(await fs.readFile(new URL('../data/config.json',import.meta.url),'utf8')));
+  const vote={chamber:'S',congress:117,session:1,number:1},snap=n=>normalizeCampaign(campaign(n),args.committee,2026);
+  const camp=(at,n)=>({id:'campaign:ossoff',kind:'campaign',subject:'ossoff',args:{committee:args.committee,cycle:2026},lastSuccess:at,checkedThrough:'2026-06-30',run:'r'+n,snapshot:snap(n)});
+  const seedOf=(exportedAt,jobs,voters=voterHashes())=>({version:1,exportedAt,scope:seedScope(config),voters,jobs});
+  const db=openDatabase(':memory:');db.exec(migration);const env={DB:db};
+  // A database that already exists (started before there was a seed) and has read nothing yet.
+  assert.equal(await initialize(db),0);assert.equal((await getProfile(env,'ossoff')).sections.campaign,undefined);
+  // The seed fills what it hasn't read.
+  assert.equal(await initialize(db,seedOf('2026-10-02T00:00:00.000Z',[camp('2026-10-01T12:00:00.000Z',4321)])),1);
+  assert.equal((await getProfile(env,'ossoff')).sections.campaign.receipts,4321);
+  // The same export isn't read again, even with different contents.
+  assert.equal(await initialize(db,seedOf('2026-10-02T00:00:00.000Z',[camp('2026-12-01T12:00:00.000Z',1)])),0);
+  // This computer reads something newer; an older copy in the next export doesn't replace it.
+  await statement(db,"UPDATE jobs SET last_success='2026-11-01T12:00:00.000Z' WHERE id='campaign:ossoff'").run();
+  await statement(db,"INSERT OR REPLACE INTO snapshots(job_id,run_id,payload,updated_at) VALUES('campaign:ossoff','local',?,'2026-11-01T12:00:00.000Z')",JSON.stringify(snap(5555))).run();
+  // A roll call the seed read with other voters is taken, and read again once.
+  const roll={id:'vote:S:117:1:1',kind:'vote',subject:'117-1-1',args:vote,lastSuccess:'2026-10-01T12:00:00.000Z',checkedThrough:null,run:'v1',snapshot:{id:'117-1-1',chamber:'S',number:1,date:'2021-01-06',positions:{ossoff:'Yea'}}};
+  assert.equal(await initialize(db,seedOf('2026-11-15T00:00:00.000Z',[camp('2026-10-15T12:00:00.000Z',1),roll],{...voterHashes(),S:'other'})),1);
+  const profile=await getProfile(env,'ossoff');assert.equal(profile.sections.campaign.receipts,5555);assert.equal(profile.votes[0].position,'Yea');
+  assert.equal((await statement(db,"SELECT next_due FROM jobs WHERE id='vote:S:117:1:1'").first()).next_due,0);
+  // A newer copy in the seed replaces this computer's older one, and clears its error.
+  await statement(db,"UPDATE jobs SET error='Timed out',failures=2 WHERE id='campaign:ossoff'").run();
+  assert.equal(await initialize(db,seedOf('2026-12-02T00:00:00.000Z',[camp('2026-12-01T12:00:00.000Z',7777)])),1);
+  assert.equal((await getProfile(env,'ossoff')).sections.campaign.receipts,7777);
+  const job=await statement(db,"SELECT status,error,failures,next_due FROM jobs WHERE id='campaign:ossoff'").first();
+  assert.deepEqual({...job},{status:'ready',error:null,failures:0,next_due:Date.parse('2026-12-01T12:00:00.000Z')+86400000});
+  // A job in the middle of a run is left to finish.
+  await statement(db,"UPDATE jobs SET cursor='page-2',status='pending' WHERE id='campaign:ossoff'").run();
+  assert.equal(await initialize(db,seedOf('2026-12-10T00:00:00.000Z',[camp('2026-12-09T12:00:00.000Z',8888)])),0);
+  assert.equal((await getProfile(env,'ossoff')).sections.campaign.receipts,7777);db.close();
 });
 test('concurrent refreshers respect the lock',async()=>{
   const db=database();await addJob(db,'campaign:ossoff','campaign','ossoff',args);
