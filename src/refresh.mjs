@@ -23,25 +23,49 @@ export const statement=(db,sql,...args)=>db.prepare(sql).bind(...args);
 export async function addJob(db,id,kind,subject,args,due=0) {
   await statement(db,'INSERT OR IGNORE INTO jobs (id,kind,subject,args,next_due) VALUES (?,?,?,?,?)',id,kind,subject,JSON.stringify(args),due).run();
 }
+const financeJobs=(p,committee,cycle)=>['campaign','pac'].map(kind=>({id:`${kind}:${p.id}`,kind,subject:p.id,args:{committee,cycle}}));
 async function addFinance(db,p,committee,cycle) {
-  await addJob(db,`campaign:${p.id}`,'campaign',p.id,{committee,cycle});
-  await addJob(db,`pac:${p.id}`,'pac',p.id,{committee,cycle});
+  for(const j of financeJobs(p,committee,cycle))await addJob(db,j.id,j.kind,j.subject,j.args);
 }
 export const seedScope=c=>({cycle:c.cycle,congress:c.congress,session:c.session,year:c.year});
+const SCOPE_KEYS=['cycle','congress','session','year'];
+// A field the config leaves empty in a check's settings is one another check fills in (a person's top donor
+// organizations, their outside spenders), so it doesn't count when the seed's settings are compared with the config's.
+const blank=v=>v==null||v===''||(typeof v==='object'&&!Object.keys(v).length);
+const canonical=v=>JSON.stringify(v,(k,x)=>x&&typeof x==='object'&&!Array.isArray(x)?Object.fromEntries(Object.entries(x).sort(([a],[b])=>a<b?-1:1)):x);
+const sameSettings=(planned,seeded)=>Object.entries(planned).every(([k,v])=>blank(v)||canonical(v)===canonical(seeded?.[k]));
+// Which of a seed's records still hold under this config when the seed was exported for another cycle, Congress,
+// session or year (since Dec. 20, 2026; before, such a seed was ignored whole, so a new copy started empty from the day
+// data/config.json moved to a new Congress until the publishing computer exported again):
+// - a check this config sets up (plannedJobs) counts if its settings are the ones this config gives it;
+// - a person's check that another check adds (campaign totals and PAC money found through their committee) counts if
+//   the person is still configured and it names no cycle, Congress, session or year but this config's;
+// - a record another check found (a roll call, hearing, committee meeting, Congressional Record day, bill) is a fixed
+//   record and counts.
+// Anyone no longer configured is left out.
+function seedFilter(c){
+  const plan=new Map(plannedJobs(c).map(j=>[j.id,j.args])),people=new Set(c.people.map(p=>p.id)),perPerson=personKinds(c);
+  return j=>{
+    if(plan.has(j.id))return sameSettings(plan.get(j.id),j.args);
+    if(perPerson.has(j.kind)&&j.id===`${j.kind}:${j.subject}`)return people.has(j.subject)&&SCOPE_KEYS.every(k=>j.args?.[k]==null||j.args[k]===c[k]);
+    return true;
+  };
+}
 // The bundled seed (scripts/seed-files.mjs) loaded into this database, new or not (since Dec. 20, 2026; before, only a
 // new database read it): each record this computer hasn't read, or read before the seed's copy was, is taken from the
 // seed with its original check date, so the refresh only reads what's newer. A job in the middle of a run is left to
-// finish. A seed for another cycle, Congress or session is ignored, and one already loaded (the same export date) isn't
-// read again. Roll calls hold the positions of the people configured when the seed was exported: a new database takes
-// the seed's voters (and ensureFeeds re-reads them if they differ); an existing one re-reads such a seeded roll call once.
-// Returns how many records it took.
+// finish. A seed for another cycle, Congress, session or year gives only the records that still hold (seedFilter), and
+// one already loaded (the same export date) isn't read again. Roll calls hold the positions of the people configured
+// when the seed was exported: a new database takes the seed's voters (and ensureFeeds re-reads them if they differ); an
+// existing one re-reads such a seeded roll call once. Returns how many records it took.
 export async function mergeSeed(db,seed,{fresh=false}={}) {
-  const scope=JSON.stringify(seedScope(config));
-  if(seed?.version!==1||JSON.stringify(seed.scope)!==scope||!seed.jobs)return 0;
+  if(seed?.version!==1||!seed.scope||!seed.jobs)return 0;
+  const fits=JSON.stringify(seed.scope)===JSON.stringify(seedScope(config))?()=>true:seedFilter(config);
   if(!fresh&&(await statement(db,"SELECT value FROM metadata WHERE key='seeded'").first())?.value===seed.exportedAt)return 0;
   if(fresh)for(const [chamber,value] of Object.entries(seed.voters||{}))await statement(db,'INSERT OR REPLACE INTO metadata(key,value) VALUES(?,?)',`voters-${chamber}`,value).run();
   const now=voterHashes();let taken=0,batch=[];
   for(const j of seed.jobs) {
+    if(!fits(j))continue;
     const local=await statement(db,'SELECT last_success,cursor,status FROM jobs WHERE id=?',j.id).first();
     if(local&&(local.cursor!=null||local.status==='running'))continue;
     if(local?.last_success&&!(Date.parse(j.lastSuccess)>Date.parse(local.last_success)))continue;
@@ -60,7 +84,7 @@ export async function mergeSeed(db,seed,{fresh=false}={}) {
 // The jobs the configured sources call for, and a signature of them: when a source, a person or a key bill is added,
 // the signature changes and the missing jobs are added, without touching existing ones. Every configured person gets
 // every eligible source check; each feed decides whether it has the IDs and other details it needs for that person.
-const feedJobs=()=>FEED_KINDS.flatMap(kind=>FEEDS[kind].jobs(config).map(j=>({...j,kind})));
+const feedJobs=(c=config)=>FEED_KINDS.flatMap(kind=>FEEDS[kind].jobs(c).map(j=>({...j,kind})));
 const hash=text=>{let h=0;for(const c of text)h=(Math.imul(h,31)+c.charCodeAt(0))|0;return (h>>>0).toString(36);};
 // Whose positions each chamber's roll calls record: Senate votes match people by LIS ID, House votes by Bioguide ID.
 const voters=chamber=>hash(config.people.filter(p=>chamber==='S'?p.lis:p.bioguide&&p.chamber==='H').map(p=>p.id).sort().join('|'));
@@ -70,12 +94,22 @@ export function feedSignature(){
 }
 // Each person's campaign, PAC, outside-spending and sponsored-bill jobs. Added again with the feed jobs, so a person
 // added to the config later gets them in an existing database too.
-async function addPerson(db,p,c){
-  if(p.fecCmte)await addFinance(db,p,p.fecCmte,c.cycle);
-  else if(p.fecCand)await addJob(db,`committee:${p.id}`,'committee',p.id,{candidate:p.fecCand,cycle:c.cycle});
-  if(p.fecCand)await addJob(db,`outside:${p.id}`,'outside',p.id,{candidate:p.fecCand,cycle:c.cycle});
-  if(p.bioguide)await addJob(db,`legislation:${p.id}`,'legislation',p.id,{bioguide:p.bioguide,congress:c.congress,cycle:c.cycle});
+const personJobs=(p,c)=>[
+  ...(p.fecCmte?financeJobs(p,p.fecCmte,c.cycle):p.fecCand?[{id:`committee:${p.id}`,kind:'committee',subject:p.id,args:{candidate:p.fecCand,cycle:c.cycle}}]:[]),
+  ...(p.fecCand?[{id:`outside:${p.id}`,kind:'outside',subject:p.id,args:{candidate:p.fecCand,cycle:c.cycle}}]:[]),
+  ...(p.bioguide?[{id:`legislation:${p.id}`,kind:'legislation',subject:p.id,args:{bioguide:p.bioguide,congress:c.congress,cycle:c.cycle}}]:[])];
+async function addPerson(db,p,c){for(const j of personJobs(p,c))await addJob(db,j.id,j.kind,j.subject,j.args);}
+// The jobs a new database starts with: the roll-call indexes and the config's key roll calls.
+const voteJobId=v=>`vote:${v.chamber}:${v.chamber==='H'?v.year:v.congress+':'+v.session}:${v.number}`;
+function startJobs(c){
+  const house=c.selectedVotes.filter(v=>v.chamber==='H'&&v.year===c.year),latest=Math.max(0,...house.map(v=>v.number));
+  return [{id:'senate-index',kind:'senate-index',subject:'Senate',args:{congress:c.congress,session:c.session}},
+    {id:'house-next',kind:'house-next',subject:'House',args:{year:c.year,number:latest+1}},
+    ...[...c.selectedVotes].reverse().map(v=>({id:voteJobId(v),kind:'vote',subject:v.id,args:v}))];
 }
+// Every job this config sets up before any check runs (the rest are added by checks: roll calls an index lists,
+// hearings, a campaign's totals once its committee is known).
+const plannedJobs=c=>[...startJobs(c),...c.people.flatMap(p=>personJobs(p,c)),...feedJobs(c)];
 async function ensureFeeds(db){
   const v=await statement(db,"SELECT value FROM metadata WHERE key='feeds'").first(),sig=feedSignature();
   if(v?.value===sig)return;
@@ -127,13 +161,17 @@ async function removeRetired(db){
     await statement(db,'DELETE FROM jobs WHERE kind=?',kind).run();
   }
 }
+// The kinds of check that are one per person, named "<kind>:<person id>".
+const PERSON_LEGACY=['campaign','committee','pac','outside','legislation'];
+function personKinds(c){
+  const ids=new Set(c.people.map(p=>p.id));
+  return new Set([...PERSON_LEGACY,...FEED_KINDS.filter(k=>!FEEDS[k].scope&&(()=>{const js=FEEDS[k].jobs(c);return js.length>0&&js.every(j=>ids.has(j.subject));})())]);
+}
 // Someone taken out of the config (a House member who left, when scripts/build-house.mjs runs after a new Congress is
 // sworn in): their own checks and results go, so the refresh stops reading for them. Only the kinds of checks that are
 // one per person are looked at, and only checks named "<kind>:<their id>".
-const PERSON_LEGACY=['campaign','committee','pac','outside','legislation'];
 async function removeDeparted(db){
-  const ids=new Set(config.people.map(p=>p.id));
-  const perPerson=new Set([...PERSON_LEGACY,...FEED_KINDS.filter(k=>!FEEDS[k].scope&&(()=>{const js=FEEDS[k].jobs(config);return js.length>0&&js.every(j=>ids.has(j.subject));})())]);
+  const ids=new Set(config.people.map(p=>p.id)),perPerson=personKinds(config);
   const {results}=await statement(db,'SELECT id,kind,subject FROM jobs').all();
   for(const j of results||[]){
     if(!perPerson.has(j.kind)||ids.has(j.subject)||j.id!==`${j.kind}:${j.subject}`)continue;
@@ -150,11 +188,7 @@ export async function initialize(db,seed=null) {
   // Returns how many records came from the seed.
   if(initialized){await ensureFeeds(db);return seed?mergeSeed(db,seed):0;}
   const c=config;
-  await addJob(db,'senate-index','senate-index','Senate',{congress:c.congress,session:c.session});
-  const house=c.selectedVotes.filter(v=>v.chamber==='H'&&v.year===c.year);
-  const latest=Math.max(0,...house.map(v=>v.number));
-  await addJob(db,'house-next','house-next','House',{year:c.year,number:latest+1});
-  for(const v of [...c.selectedVotes].reverse())await addJob(db,`vote:${v.chamber}:${v.chamber==='H'?v.year:v.congress+':'+v.session}:${v.number}`,'vote',v.id,v);
+  for(const j of startJobs(c))await addJob(db,j.id,j.kind,j.subject,j.args);
   for(const p of c.people)await addPerson(db,p,c);
   const taken=seed?await mergeSeed(db,seed,{fresh:true}):0;
   await ensureFeeds(db);

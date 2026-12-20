@@ -70,7 +70,7 @@ test('a published vote is never scheduled again and does not go stale',async()=>
   await statement(db,"UPDATE jobs SET last_success='2020-01-01T00:00:00.000Z'").run();await runRefresh(env,{steps:1});assert.equal(requests,1);
   const job=(await getStatus(env)).jobs.find(j=>j.id==='vote:H:2026:1');assert.equal(job.status,'ready');assert.equal(job.stale,false);db.close();
 });
-test('a new database starts from the bundled seed; a mismatched seed, or the same export loaded again, is left alone',async()=>{
+test('a new database starts from the bundled seed; the same export isn\'t loaded again, and one for another cycle gives only what still holds',async()=>{
   const config=withRemovedConfig(JSON.parse(await fs.readFile(new URL('../data/config.json',import.meta.url),'utf8')));
   const checked='2026-10-01T12:00:00.000Z',vote={chamber:'S',congress:117,session:1,number:1};
   const seed={version:1,exportedAt:checked,scope:seedScope(config),voters:voterHashes(),jobs:[
@@ -84,8 +84,46 @@ test('a new database starts from the bundled seed; a mismatched seed, or the sam
   assert.equal(jobs['vote:S:117:1:1'].next_due,Number.MAX_SAFE_INTEGER);assert.equal(jobs['pac:ossoff'].status,'pending');
   await initialize(db,{...seed,jobs:[{...seed.jobs[0],snapshot:normalizeCampaign(campaign(1),args.committee,2026)}]});
   assert.equal((await getProfile(env,'ossoff')).sections.campaign.receipts,4321);db.close();
+  // Exported for another cycle: this campaign record names a committee that isn't the one the config gives Ossoff.
   db=fresh();await initialize(db,{...seed,scope:{...seed.scope,cycle:2028}});
   assert.equal((await getProfile({DB:db},'ossoff')).sections.campaign,undefined);db.close();
+});
+test('a seed exported for an earlier Congress gives the records that still hold under this config (Dec. 20, 2026)',async()=>{
+  const fresh=()=>{const db=openDatabase(':memory:');db.exec(migration);return db;};
+  // The checks this config sets up, as a new database starts with them.
+  const plain=fresh();await initialize(plain);
+  const planned=(await statement(plain,'SELECT id,kind,subject,args FROM jobs').all()).results.map(j=>({...j,args:JSON.parse(j.args)}));plain.close();
+  const has=new Set(planned.map(j=>j.id)),cfg=JSON.parse(await fs.readFile(new URL('../data/config.json',import.meta.url),'utf8'));
+  const now=seedScope(cfg),old={cycle:now.cycle-2,congress:now.congress-1,session:now.session,year:now.year-2};
+  const bluesky=planned.find(j=>j.kind==='bluesky'),legislation=planned.find(j=>j.kind==='legislation');
+  const months=planned.find(j=>j.kind==='donor-months'&&Array.isArray(j.args.orgs)&&!j.args.orgs.length);
+  // Someone whose campaign totals come once the FEC check finds their committee.
+  const chained=cfg.people.find(p=>p.fecCand&&!p.fecCmte&&has.has(`committee:${p.id}`)&&!has.has(`campaign:${p.id}`));
+  assert.ok(bluesky&&legislation&&months&&chained,'the config has each kind of check this test needs');
+  const at='2026-12-01T12:00:00.000Z',rec=(id,kind,subject,args)=>({id,kind,subject,args,lastSuccess:at,checkedThrough:null,run:'r-'+id,snapshot:{from:'seed'}});
+  const taken=[
+    rec(bluesky.id,'bluesky',bluesky.subject,bluesky.args),                                  // the settings this config gives it
+    rec(months.id,'donor-months',months.subject,{...months.args,orgs:['EXAMPLE CORP']}),     // plus what another check filled in
+    rec(`campaign:${chained.id}`,'campaign',chained.id,{committee:'C00000001',cycle:now.cycle}), // found through the committee, this cycle
+    rec('hearing:CHRG-118hhrg00001','hearing','CHRG-118hhrg00001',{pkg:'CHRG-118hhrg00001'})],   // a fixed record a check found
+    left=[
+    rec(legislation.id,'legislation',legislation.subject,{...legislation.args,congress:old.congress}), // the earlier Congress's bills
+    rec(`pac:${chained.id}`,'pac',chained.id,{committee:'C00000001',cycle:old.cycle}),            // the earlier cycle's PAC money
+    rec('campaign:nobody-configured','campaign','nobody-configured',{committee:'C00000002',cycle:now.cycle})]; // no longer configured
+  const seed={version:1,exportedAt:'2026-12-02T00:00:00.000Z',scope:old,voters:voterHashes(),jobs:[...taken,...left]};
+  const seededIds=async db=>new Set((await statement(db,"SELECT job_id FROM snapshots WHERE run_id LIKE 'r-%'").all()).results.map(r=>r.job_id));
+  for(const existing of [false,true]){
+    const db=fresh();if(existing)await initialize(db);
+    assert.equal(await initialize(db,seed),taken.length,existing?'an existing database':'a new database');
+    const ids=await seededIds(db);
+    for(const j of taken)assert.ok(ids.has(j.id),`${j.id} is taken`);
+    for(const j of left)assert.ok(!ids.has(j.id),`${j.id} is left out`);
+    const job=async id=>{const r=await statement(db,'SELECT args,status,next_due FROM jobs WHERE id=?',id).first();return r&&{...r,args:JSON.parse(r.args)};};
+    assert.deepEqual((await job(months.id)).args.orgs,['EXAMPLE CORP']);
+    // The earlier Congress's check keeps this config's settings and is read as soon as the refresh runs.
+    assert.deepEqual(await job(legislation.id),{args:legislation.args,status:'pending',next_due:0});
+    db.close();
+  }
 });
 test('an existing database takes the seed\'s newer records and keeps its own newer ones (Dec. 20, 2026)',async()=>{
   const config=withRemovedConfig(JSON.parse(await fs.readFile(new URL('../data/config.json',import.meta.url),'utf8')));
